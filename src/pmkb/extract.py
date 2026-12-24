@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import Any
 
 from . import config
-from .normalize import normalize_arabic_search, normalize_digits, strip_tashkeel, split_sentences
+from .normalize import TASHKEEL, normalize_arabic_search, normalize_digits, normalize_with_map, strip_tashkeel, split_sentences
 
 SURAHS = (
     "الفاتحة البقرة آل عمران النساء المائدة الأنعام الأعراف الأنفال التوبة يونس هود يوسف الرعد إبراهيم الحجر النحل الإسراء الكهف مريم طه الأنبياء الحج المؤمنون النور الفرقان الشعراء النمل القصص العنكبوت الروم لقمان السجدة الأحزاب سبأ فاطر يس الصافات ص الزمر غافر فصلت الشورى الزخرف الدخان الجاثية الأحقاف محمد الفتح الحجرات ق قارعة? "
@@ -166,10 +166,78 @@ def classify_sentence(sent: str) -> tuple[str, str | None, float]:
     return "author_statement", "ابن قيم الجوزية", 0.6
 
 
-def extract_from_passage(p: dict[str, Any], matcher: AliasMatcher) -> dict[str, Any]:
+def _is_diacritic(ch: str) -> bool:
+    return ch in TASHKEEL or "\u064b" <= ch <= "\u065f"
+
+
+def _raw_window(text: str, imap: list[int] | None, start: int, end: int) -> tuple[str, str]:
+    """Return (raw matched span with diacritics, next non-diacritic raw character)."""
+    if not imap or end <= start or start >= len(imap):
+        return "", ""
+    rs = imap[start]
+    re_ = imap[end - 1] + 1
+    while re_ < len(text) and _is_diacritic(text[re_]):
+        re_ += 1
+    i = re_
+    while i < len(text) and _is_diacritic(text[i]):
+        i += 1
+    nxt = text[i] if i < len(text) else ""
+    return text[rs:re_], nxt
+
+
+def apply_match_rules(m: dict[str, Any], rules: dict[str, Any] | None, text: str, text_norm: str,
+                      imap: list[int] | None, page: int, section_title_norm: str) -> bool:
+    """Return True if a raw dictionary match passes the entity's disambiguation rules."""
+    if not rules:
+        return True
+    start, end = m["start"], m["end"]
+    # page scope (e.g. homographs restricted to the entry page)
+    for lo, hi in rules.get("page_allow") or []:
+        if not (lo <= page <= hi):
+            return False
+    if rules.get("section_title_exclude"):
+        for pat in rules["section_title_exclude"]:
+            if re.search(pat, section_title_norm):
+                return False
+    ctx = text_norm[max(0, start - 100): min(len(text_norm), end + 100)]
+    for pat in rules.get("context_exclude") or []:
+        if re.search(pat, ctx):
+            return False
+    reqs = rules.get("context_require") or []
+    if reqs and not any(re.search(pat, ctx) for pat in reqs):
+        return False
+    raw_span, raw_next = _raw_window(text, imap, start, end)
+    has_tash = any(_is_diacritic(ch) for ch in raw_span)
+    if has_tash:
+        for pat in rules.get("diacritic_exclude") or []:
+            if re.search(pat, raw_span):
+                return False
+        dreq = rules.get("diacritic_require") or []
+        if dreq and not any(re.search(pat, raw_span) for pat in dreq):
+            return False
+    for pat in rules.get("diacritic_follow_exclude") or []:
+        if raw_next and re.search(pat, raw_next):
+            return False
+    return True
+
+
+def extract_from_passage(p: dict[str, Any], matcher: AliasMatcher,
+                         rules_by_id: dict[str, dict[str, Any] | None] | None = None,
+                         section_title: str = "") -> dict[str, Any]:
     text = p["text"]
     text_norm = p["text_search"]
-    mentions = matcher.find(text_norm)
+    raw_mentions = matcher.find(text_norm)
+    # Map normalized indices back to raw (diacritized) text for homograph rules.
+    if rules_by_id:
+        mapped_norm, imap = normalize_with_map(text)
+        if mapped_norm != text_norm:
+            imap = None
+    else:
+        imap = None
+    section_title_norm = norm(section_title) if section_title else ""
+    mentions = [m for m in raw_mentions
+                if apply_match_rules(m, (rules_by_id or {}).get(m["entity_id"]), text, text_norm, imap,
+                                     p.get("page_number") or 0, section_title_norm)]
     ent_ids = []
     for m in mentions:
         if m["entity_id"] not in ent_ids:
@@ -229,13 +297,28 @@ def extract_from_passage(p: dict[str, Any], matcher: AliasMatcher) -> dict[str, 
     # ---------------- Sentence-level claims
     claims = []
     sentences = split_sentences(text)
+    # Assign filtered mentions to sentences through normalized sentence offsets.
+    sent_spans: list[tuple[int, int] | None] = []
+    cursor = 0
     for sent in sentences:
+        sn = norm(sent)
+        if sn:
+            pos = text_norm.find(sn, cursor)
+            if pos >= 0:
+                sent_spans.append((pos, pos + len(sn)))
+                cursor = pos + len(sn)
+                continue
+        sent_spans.append(None)
+    for sent, span in zip(sentences, sent_spans):
         if len(sent) < 20:
             continue
-        sent_norm = norm(sent)
-        s_ents = [m["entity_id"] for m in mentions if m["start"] < len(text_norm)]
-        # overlap with Quran / hadith / quote spans (position-based; recompute on sentence offsets is unreliable
-        # after normalization, so we classify by content markers instead)
+        # entities in this sentence (only filtered, context-valid mentions)
+        se_ids = []
+        if span:
+            s0, s1 = span
+            for m in mentions:
+                if m["start"] >= s0 and m["end"] <= s1 and m["entity_id"] not in se_ids:
+                    se_ids.append(m["entity_id"])
         has_quote = "«" in sent and "»" in sent
         plain_sent = strip_tashkeel(sent)
         if "﴿" in sent and "﴾" in sent:
@@ -246,11 +329,7 @@ def extract_from_passage(p: dict[str, Any], matcher: AliasMatcher) -> dict[str, 
             ctype, attributed, conf = "quoted_other", None, 0.45
         else:
             ctype, attributed, conf = classify_sentence(sent)
-        # entities in this sentence
-        se_ids = []
-        for m in matcher.find(sent_norm):
-            if m["entity_id"] not in se_ids:
-                se_ids.append(m["entity_id"])
+        # entities in this sentence already assigned from filtered mentions
         flags = []
         if ctype == "quoted_other" and not attributed:
             flags.append("attribution_unclear")
@@ -311,6 +390,8 @@ def run_extraction() -> dict[str, Any]:
 
     # ---------- TOC-level-4 items -> entities
     toc_items = [s for s in structure["sections"] if s["level"] == 4]
+    # عناوين مكررة لا تدل على عنصر طبي: sec-185 «صبر» مبحث الصبر (الفضيلة) وليس نبات الصَّبِر (sec-186).
+    TOC_SECTION_BLOCK = {"sec-185": "مبحث الصبر (الفضيلة) لا نبات الصَّبِر"}
     extra_entities: list[dict[str, Any]] = []
     toc_entity_links: list[dict[str, Any]] = []
     def _base(s: str) -> str:
@@ -331,6 +412,8 @@ def run_extraction() -> dict[str, Any]:
         return None
 
     for s in toc_items:
+        if s["section_id"] in TOC_SECTION_BLOCK:
+            continue
         t = s["title"].strip()
         n = norm(t)
         matched_entity = match_lexicon_entity(n)
@@ -354,7 +437,9 @@ def run_extraction() -> dict[str, Any]:
         if re.match(r"^لحم\s+", t) or re.match(r"^لبن\s+", t) or re.match(r"^ماء\s+", t) or t in ("الدجاج", "الجراد", "اللبن"):
             typ, cat = "food", ("meats_poultry" if t.startswith("لحم") or t in ("الدجاج", "الجراد") else ("dairy_eggs" if t.startswith("لبن") else "water"))
         else:
-            typ, cat = "substance", "other_substances"
+            # Only substantive foods/ingredients become TOC entities; headings such as
+            # «أشكال الجماع» أو «تحريم الدبر» أو «أنواع المحبة» ليست عناصر معرفية.
+            continue
         eid = "toc_" + str(link["section_id"]).replace("sec-", "")
         new_e = {
             "id": eid, "name_ar": t, "type": typ, "category_id": cat, "aliases": [t],
@@ -368,6 +453,7 @@ def run_extraction() -> dict[str, Any]:
     # aliases-only entities (not in lexicon) can also be recognised: rebuild matcher with extras
     all_entities = entities + extra_entities
     matcher = AliasMatcher(all_entities, cfg["extraction"]["min_entity_alias_len"])
+    rules_by_id = {e["id"]: e.get("match_rules") for e in all_entities}
 
     # ---------- extract per passage
     mentions_out: list[dict[str, Any]] = []
@@ -383,7 +469,7 @@ def run_extraction() -> dict[str, Any]:
     had_n = claim_n = q_n = rec_n = note_n = 0
 
     for p in passages:
-        res = extract_from_passage(p, matcher)
+        res = extract_from_passage(p, matcher, rules_by_id, p.get("_section_title") or "")
         # mentions
         for m in res["mentions"]:
             mentions_out.append({

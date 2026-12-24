@@ -68,6 +68,7 @@ def clean_text(s: Any, limit: int = 200) -> str:
     t = re.sub(r"<style.*?</style>|<script.*?</script>", " ", t, flags=re.S | re.I)
     t = re.sub(r"<[^>]+>", " ", t)
     t = html.unescape(t)
+    t = re.sub("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0E\uFE0F\u2B00-\u2BFF\u200d\u20e3]", "", t)
     t = re.sub(r"\s+", " ", t).strip()
     return t[:limit].strip()
 

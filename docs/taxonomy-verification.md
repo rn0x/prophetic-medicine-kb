@@ -1,6 +1,6 @@
 # التحقق من الأسماء العلمية (مُوَلَّد آلياً من `data/knowledge/taxonomy_verification.json`)
 
-تاريخ التحقق: 2026-12-24T13:00:06+00:00  
+تاريخ التحقق: 2026-12-24T20:02:42+00:00  
 المصادر: GBIF Backbone Taxonomy (https://www.gbif.org) · iNaturalist taxa API (https://api.inaturalist.org) · PubChem PUG REST (https://pubchem.ncbi.nlm.nih.gov)
 
 > **ماذا يثبت هذا التحقق؟** يثبت أن الاسم اللاتيني/الكيميائي المستخدم في المعجم موجود في قواعد تصنيفية/كيميائية مفتوحة، وما اسمه المقبول ورتبته وعائلته. **لا يثبت** أن الاسم العربي التاريخي في الكتاب يعادل هذا النوع بعينه؛ ذلك تقدير علمي مسجل في `scientific_name_status` في المعجم (commonly_identified / genus_level / uncertain).
@@ -9,8 +9,8 @@
 
 | حالة التحقق | العدد | المعنى |
 |---|---|---|
-| `verified_accepted` | 70 | اسم مقبول مطابق (GBIF + iNaturalist) |
-| `verified_genus` | 15 | جنس متحقق منه (استخدام على مستوى الجنس) |
+| `verified_accepted` | 69 | اسم مقبول مطابق (GBIF + iNaturalist) |
+| `verified_genus` | 16 | جنس متحقق منه (استخدام على مستوى الجنس) |
 | `verified_chemical_identity` | 5 | هوية كيميائية/معدنية متحققة (PubChem) |
 | `verified_synonym` | 3 | اسم مرادف وله اسم مقبول مسجل |
 | `verified_multi_candidate` | 3 | عدة أسماء مرشحة لكلٍ منها تحقق |
@@ -31,7 +31,7 @@
 | `onion` — البصل | Allium cepa | commonly_identified | Allium cepa L. | SPECIES | Amaryllidaceae | `verified_accepted` | EXACT / ACCEPTED (100) | [Allium cepa](https://www.inaturalist.org/taxa/48592) (active) | — |
 | `costus` — القسط | Saussurea costus | commonly_identified | Dolomiaea costus (Falc.) Kasana & A.K.Pandey | SPECIES | Asteraceae | `verified_synonym` | EXACT / SYNONYM (100) | [Dolomiaea costus](https://www.inaturalist.org/taxa/1420140) (active) | — |
 | `aloe` — الصبر | Aloe spp. | genus_level | Aloe L. | GENUS | Asphodelaceae | `verified_genus` | EXACT / ACCEPTED (96) | [Aloe](https://www.inaturalist.org/taxa/71956) (active) | — |
-| `colocynth` — الحنظل | Citrullus colocynthis | commonly_identified | Citrullus colocynthis (L.) Schrad. | SPECIES | Cucurbitaceae | `verified_accepted` | EXACT / ACCEPTED (100) | [Citrullus colocynthis](https://www.inaturalist.org/taxa/160657) (active) | — |
+| `colocynth` — الحنظل | Citrullus colocynthis | commonly_identified | Citrullus colocynthis (L.) Schrad. | SPECIES | Cucurbitaceae | `verified_accepted` | EXACT / ACCEPTED (100) | [Citrullus colocynthis](https://www.inaturalist.org/taxa/159257) (active) | — |
 | `wormwood` — الشيح | Artemisia spp. | genus_level | Artemisia L. | GENUS | Asteraceae | `verified_name_in_use` | EXACT / DOUBTFUL (96) | [Artemisia](https://www.inaturalist.org/taxa/52855) (active) | — |
 | `saffron` — الزعفران | Crocus sativus | commonly_identified | Crocus sativus L. | SPECIES | Iridaceae | `verified_accepted` | EXACT / ACCEPTED (99) | [Crocus sativus](https://www.inaturalist.org/taxa/118933) (active) | — |
 | `rose` — الورد | Rosa spp. | genus_level | Rosa L. | GENUS | Rosaceae | `verified_genus` | EXACT / ACCEPTED (98) | [Rosa](https://www.inaturalist.org/taxa/53438) (active) | — |
@@ -48,7 +48,7 @@
 | `shabram` — الشبرم | Euphorbia spp. | uncertain | Euphorbia L. | GENUS | Euphorbiaceae | `verified_name_in_use` | EXACT / DOUBTFUL (96) | [Euphorbia](https://www.inaturalist.org/taxa/51822) (active) | — |
 | `anzarot` — العنزروت | Astragalus sarcocolla | commonly_identified | Astragalus sarcocolla Dymock | SPECIES | Fabaceae | `verified_accepted` | EXACT / ACCEPTED (100) | [Astragalus sarcocolla](https://www.inaturalist.org/taxa/1145557) (active) | — |
 | `myrrh` — المر | Commiphora spp. | genus_level | Commiphora Jacq. | GENUS | Burseraceae | `verified_genus` | EXACT / ACCEPTED (98) | [Commiphora](https://www.inaturalist.org/taxa/184094) (active) | — |
-| `asafoetida` — الحلتيت | Ferula spp. | genus_level | Ferula L. | GENUS | Apiaceae | `verified_genus` | EXACT / ACCEPTED (98) | [Ferula](https://www.inaturalist.org/taxa/82620) (active) | — |
+| `asafoetida` — الحلتيت | Ferula spp. | genus_level | Ferula L. | GENUS | Apiaceae | `verified_genus` | EXACT / ACCEPTED (98) | [Ferula](https://www.inaturalist.org/taxa/82618) (active) | — |
 | `harmal` — الحرمل | Peganum harmala | commonly_identified | Peganum harmala L. | SPECIES | Tetradiclidaceae | `verified_accepted` | EXACT / ACCEPTED (100) | [Peganum harmala](https://www.inaturalist.org/taxa/78374) (active) | — |
 | `safflower` — العصفر | Carthamus tinctorius | commonly_identified | Carthamus tinctorius L. | SPECIES | Asteraceae | `verified_accepted` | EXACT / ACCEPTED (100) | [Carthamus tinctorius](https://www.inaturalist.org/taxa/76135) (active) | — |
 | `lupin` — الترمس | Lupinus spp. | genus_level | Lupinus L. | GENUS | Fabaceae | `verified_genus` | EXACT / ACCEPTED (98) | [Lupinus](https://www.inaturalist.org/taxa/47121) (active) | — |
@@ -71,7 +71,7 @@
 | `quince` — السفرجل | Cydonia oblonga | commonly_identified | Cydonia oblonga Mill. | SPECIES | Rosaceae | `verified_accepted` | EXACT / ACCEPTED (99) | [Cydonia oblonga](https://www.inaturalist.org/taxa/82853) (active) | — |
 | `grape` — العنب | Vitis vinifera | commonly_identified | Vitis vinifera L. | SPECIES | Vitaceae | `verified_accepted` | EXACT / ACCEPTED (99) | [Vitis vinifera](https://www.inaturalist.org/taxa/79519) (active) | — |
 | `raisin` — الزبيب | Vitis vinifera | commonly_identified | Vitis vinifera L. | SPECIES | Vitaceae | `verified_accepted` | EXACT / ACCEPTED (99) | [Vitis vinifera](https://www.inaturalist.org/taxa/79519) (active) | — |
-| `citron` — الأترج | Citrus medica | commonly_identified | Citrus medica L. | SPECIES | Rutaceae | `verified_accepted` | EXACT / ACCEPTED (99) | [Citrus medica](https://www.inaturalist.org/taxa/123356) (active) | — |
+| `citron` — الأترج | Citrus medica | commonly_identified | Citrus medica L. | SPECIES | Rutaceae | `verified_accepted` | EXACT / ACCEPTED (99) | [Citrus medica](https://www.inaturalist.org/taxa/122656) (active) | — |
 | `watermelon` — البطيخ | Citrullus lanatus | commonly_identified | Citrullus lanatus (Thunb.) Matsum. & Nakai | SPECIES | Cucurbitaceae | `verified_accepted` | EXACT / ACCEPTED (99) | [Citrullus lanatus](https://www.inaturalist.org/taxa/70054) (active) | — |
 | `cucumber` — القثاء | Cucumis sativus | commonly_identified | Cucumis sativus L. | SPECIES | Cucurbitaceae | `verified_accepted` | EXACT / ACCEPTED (100) | [Cucumis sativus](https://www.inaturalist.org/taxa/54919) (active) | — |
 | `pumpkin` — اليقطين | Lagenaria siceraria / Cucurbita pepo | uncertain | Lagenaria siceraria (Molina) Standl. / Cucurbita pepo L. | MULTI | Cucurbitaceae / Cucurbitaceae | `verified_multi_candidate` | — | — | — |
@@ -80,7 +80,7 @@
 | `leek` — الكراث | Allium ampeloprasum | commonly_identified | Allium ampeloprasum L. | SPECIES | Amaryllidaceae | `verified_accepted` | EXACT / ACCEPTED (99) | [Allium ampeloprasum](https://www.inaturalist.org/taxa/122912) (active) | — |
 | `celery` — الكرفس | Apium graveolens | commonly_identified | Apium graveolens L. | SPECIES | Apiaceae | `verified_accepted` | EXACT / ACCEPTED (99) | [Apium graveolens](https://www.inaturalist.org/taxa/58788) (active) | — |
 | `truffle` — الكمأة | Terfezia spp. | genus_level | Terfezia (Tul. & C.Tul.) Tul. & C.Tul. | GENUS | Pezizaceae | `verified_genus` | EXACT / ACCEPTED (98) | [Terfezia](https://www.inaturalist.org/taxa/637214) (active) | — |
-| `nabq` — النبق | Ziziphus spina-christi | commonly_identified | Ziziphus spina-christi (L.) Desf. | SPECIES | Rhamnaceae | `verified_accepted` | EXACT / ACCEPTED (99) | [Ziziphus spina-christi](https://www.inaturalist.org/taxa/321919) (active) | — |
+| `nabq` — النبق | Ziziphus spina-christi | commonly_identified | Ziziphus spina-christi (L.) Desf. | SPECIES | Rhamnaceae | `verified_accepted` | EXACT / ACCEPTED (99) | [Ziziphus spina-christi](https://www.inaturalist.org/taxa/322319) (active) | — |
 | `talh` — الطلح | Vachellia spp. (Acacia) | genus_level | Vachellia Wight & Arn. | GENUS | Fabaceae | `verified_genus` | EXACT / ACCEPTED (98) | [Vachellia](https://www.inaturalist.org/taxa/72418) (active) | — |
 | `kabath` — الكباث | Salvadora persica | commonly_identified | Salvadora persica L. | SPECIES | Salvadoraceae | `verified_accepted` | EXACT / ACCEPTED (99) | [Salvadora persica](https://www.inaturalist.org/taxa/197082) (active) | — |
 | `sugar_cane` — قصب السكر | Saccharum officinarum | commonly_identified | Saccharum officinarum L. | SPECIES | Poaceae | `verified_accepted` | EXACT / ACCEPTED (100) | [Saccharum officinarum](https://www.inaturalist.org/taxa/128270) (active) | — |
@@ -92,7 +92,7 @@
 | `walnut` — الجوز | Juglans regia | commonly_identified | Juglans regia L. | SPECIES | Juglandaceae | `verified_accepted` | EXACT / ACCEPTED (100) | [Juglans regia](https://www.inaturalist.org/taxa/63935) (active) | — |
 | `wheat` — القمح | Triticum aestivum | commonly_identified | Triticum aestivum L. | SPECIES | Poaceae | `verified_accepted` | EXACT / ACCEPTED (99) | [Triticum aestivum](https://www.inaturalist.org/taxa/64161) (active) | — |
 | `barley` — الشعير | Hordeum vulgare | commonly_identified | Hordeum vulgare L. | SPECIES | Poaceae | `verified_accepted` | EXACT / ACCEPTED (100) | [Hordeum vulgare](https://www.inaturalist.org/taxa/57182) (active) | — |
-| `rice` — الأرز | Oryza sativa | commonly_identified | Oryza sativa L. | SPECIES | Poaceae | `verified_accepted` | EXACT / ACCEPTED (99) | [Oryza sativa](https://www.inaturalist.org/taxa/61381) (active) | — |
+| `rice` — الأرز (الصنوبر) | Pinus spp. | genus_level | Pinus L. | GENUS | Pinaceae | `verified_genus` | EXACT / ACCEPTED (98) | [Pinus](https://www.inaturalist.org/taxa/47561) (active) | — |
 | `lentil` — العدس | Lens culinaris | commonly_identified | Vicia lens (L.) Coss. & Germ. | SPECIES | Fabaceae | `verified_synonym` | EXACT / SYNONYM (99) | [Vicia lens](https://www.inaturalist.org/taxa/1375470) (active) | — |
 | `chickpea` — الحمص | Cicer arietinum | commonly_identified | Cicer arietinum L. | SPECIES | Fabaceae | `verified_accepted` | EXACT / ACCEPTED (100) | [Cicer arietinum](https://www.inaturalist.org/taxa/122854) (active) | — |
 | `fava_bean` — الفول | Vicia faba | commonly_identified | Vicia faba L. | SPECIES | Fabaceae | `verified_accepted` | EXACT / ACCEPTED (100) | [Vicia faba](https://www.inaturalist.org/taxa/57309) (active) | — |
@@ -114,7 +114,7 @@
 | `gold` — الذهب | Gold (Au) | commonly_identified | Gold | chemical | — | `verified_chemical_identity` | — | — | CID [23985](https://pubchem.ncbi.nlm.nih.gov/compound/23985) · Au |
 | `lime` — النورة | Calcium hydroxide | commonly_identified | Calcium Hydroxide | chemical | — | `verified_chemical_identity` | — | — | CID [6093208](https://pubchem.ncbi.nlm.nih.gov/compound/6093208) · CaH2O2 |
 | `agarwood` — العود | Aquilaria spp. | genus_level | Aquilaria Lam. | GENUS | Thymelaeaceae | `verified_genus` | EXACT / ACCEPTED (98) | [Aquilaria](https://www.inaturalist.org/taxa/184168) (active) | — |
-| `frankincense` — اللبان | Boswellia spp. | genus_level | Boswellia Roxb. ex Colebr. | GENUS | Burseraceae | `verified_genus` | EXACT / ACCEPTED (97) | [Boswellia](https://www.inaturalist.org/taxa/184575) (active) | — |
+| `frankincense` — اللبان | Boswellia spp. | genus_level | Boswellia Roxb. ex Colebr. | GENUS | Burseraceae | `verified_genus` | EXACT / ACCEPTED (97) | [Boswellia](https://www.inaturalist.org/taxa/183917) (active) | — |
 | `fly` — الذباب | Musca domestica | commonly_identified | Musca domestica Linnaeus, 1758 | SPECIES | Muscidae | `verified_accepted` | EXACT / ACCEPTED (99) | [Musca domestica](https://www.inaturalist.org/taxa/120156) (active) | — |
 | `dabb` — الضب | Uromastyx spp. | genus_level | Uromastyx Merrem, 1820 | GENUS | Agamidae | `verified_genus` | EXACT / ACCEPTED (98) | [Uromastyx](https://www.inaturalist.org/taxa/31313) (active) | — |
 | `camel_animal` — الإبل | Camelus dromedarius | commonly_identified | Camelus dromedarius Linnaeus, 1758 | SPECIES | Camelidae | `verified_accepted` | EXACT / ACCEPTED (100) | [Camelus dromedarius](https://www.inaturalist.org/taxa/81542) (active) | — |

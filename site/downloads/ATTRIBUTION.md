@@ -6,7 +6,7 @@
 
 **الإجمالي: 240 صورة** (ويكيميديا كومنز: 225 · iNaturalist: 12 · Openverse: 3). كل صورة توضيحية مرشحة لعنصر في الكتاب، وليست صورة من الطبعة ولا تحققاً تصنيفياً للهوية. التراخيص المقبولة فقط: CC0 / Public Domain / CC BY / CC BY-SA؛ رُفضت NC وND وGFDL-only وملفات الويكي المحلية.
 
-توزيع التراخيص: Public domain: 74 · CC BY-SA 3.0: 63 · CC BY-SA 4.0: 36 · CC BY 4.0: 19 · CC BY-SA 2.0: 11 · CC BY 2.0: 11 · CC BY 3.0: 10 · CC0: 6 · CC BY 2.5: 3 · CC BY-SA 2.5: 2 · CC BY-SA 3.0 de: 2 · CC0 1.0: 1 · CC BY-SA 1.0: 1 · CC BY-SA 3.0 igo: 1
+توزيع التراخيص: Public domain: 75 · CC BY-SA 3.0: 61 · CC BY-SA 4.0: 38 · CC BY 4.0: 19 · CC BY 2.0: 13 · CC BY-SA 2.0: 10 · CC BY 3.0: 8 · CC0: 6 · CC BY 2.5: 3 · CC BY-SA 2.5: 2 · CC BY-SA 3.0 de: 2 · CC0 1.0: 1 · CC BY-SA 1.0: 1 · CC BY-SA 3.0 igo: 1
 
 | العنصر | الملف | المؤلف | الترخيص | المصدر (صفحة الملف) |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@
 | asafoetida | `data/images/external/asafoetida.jpg` | Iustinus | Public domain (—) | https://commons.wikimedia.org/wiki/File:Ferula_communis2.jpg |
 | asthma | `data/images/external/asthma.jpg` | BruceBlaus | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Asthma_(Lungs).png |
 | avicenna | `data/images/external/avicenna.jpg` | Iran post | Public domain (—) | https://commons.wikimedia.org/wiki/File:1950_%22Avicenna%22_stamp_of_Iran.jpg |
-| back | `data/images/external/back.jpg` | Taken at City Studios in Stockholm (www.stockholmsfotografen.se), September 29, 2011, with assistance from KYO (The orga | CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) | https://commons.wikimedia.org/wiki/File:Posterior_view_of_human_female_and_male_backs_(cropped).jpg |
+| back | `data/images/external/back.jpg` | henry Vandyke Carter Lumbar_triangle : derivative work: Rafael Di Marcon Barros | Public domain (—) | https://commons.wikimedia.org/wiki/File:Back_Muscles.jpg |
 | banana | `data/images/external/banana.jpg` | Wilfredo Rodríguez (Wilfredor) | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Cavendish_banana_from_Maracaibo.jpg |
 | barley | `data/images/external/barley.jpg` | Cliff from Arlington, Virginia, USA | CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) | https://commons.wikimedia.org/wiki/File:Barley_(Hordeum_vulgare)_-_United_States_National_Arboretum_-_24_May_2009.jpg |
 | barley_water | `data/images/external/barley_water.jpg` | Tamorlan | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Agua_de_Cebada-alicante.jpg |
@@ -45,12 +45,12 @@
 | brain | `data/images/external/brain.jpg` | Jensflorian | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Brain_autopsy_lateral_view.jpg |
 | bread | `data/images/external/bread.jpg` | 3268zauber | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG |
 | bukhari | `data/images/external/bukhari.jpg` | Unknown author Unknown author | Public domain (—) | https://commons.wikimedia.org/wiki/File:Imam_Al-Bukh%C4%81r%C4%AB,_,_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png |
-| butter | `data/images/external/butter.jpg` | Matěj Baťha | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:%C5%A0v%C3%A9dsk%C3%BD_kol%C3%A1%C4%8D_naruby_904_(cropped).JPG |
+| butter | `data/images/external/butter.jpg` | Photo courtesy photos-public-domain.com | CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) | https://commons.wikimedia.org/wiki/File:Stick-of-butter-salted.jpg |
 | camel_animal | `data/images/external/camel_animal.jpg` | Florian Prischl | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Camelus_dromedarius_in_Nuweiba.jpg |
 | camel_meat | `data/images/external/camel_meat.jpg` | Jjron | CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) | https://commons.wikimedia.org/wiki/File:07._Camel_Profile,_near_Silverton,_NSW,_07.07.2007.jpg |
 | camel_milk | `data/images/external/camel_milk.jpg` | krebsmaus07 from Flickr | CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) | https://commons.wikimedia.org/wiki/File:Fresh_camel_milk_(Dubai)_(cropped).jpg |
 | camphor | `data/images/external/camphor.jpg` | Zeimusu | CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) | https://commons.wikimedia.org/wiki/File:Cinnamomum_camphora20050314.jpg |
-| cautery | `data/images/external/cautery.jpg` | Li Tang 李唐 b. ca. 1070 - d. after 1150 | Public domain (—) | https://commons.wikimedia.org/wiki/File:Moxibustion_by_Li_Tang.jpg |
+| cautery | `data/images/external/cautery.jpg` | Ashashyou | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Arabic_cauterization_therapy.JPG |
 | celery | `data/images/external/celery.jpg` | Lombroso | Public domain (—) | https://commons.wikimedia.org/wiki/File:Celery_1.jpg |
 | chard | `data/images/external/chard.jpg` | Neelix at English Wikipedia | Public domain (—) | https://commons.wikimedia.org/wiki/File:Chard_(Beta_vulgaris_var_cicla).jpg |
 | cheese | `data/images/external/cheese.jpg` | Tim Reckmann | CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) | https://commons.wikimedia.org/wiki/File:International_cheese_platters.jpg |
@@ -105,7 +105,7 @@
 | gold | `data/images/external/gold.jpg` | Alchemist-hp ( talk ) www.pse-mendelejew.de | CC BY-SA 3.0 de (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en) | https://commons.wikimedia.org/wiki/File:Gold-crystals.jpg |
 | gout | `data/images/external/gout.jpg` | www.scientificanimations.com/ | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Gout_Signs_and_Symptoms.jpg |
 | grape | `data/images/external/grape.jpg` | zebedeugalinha | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) | https://www.inaturalist.org/observations/375989659 |
-| hair | `data/images/external/hair.jpg` | 4028mdk09 | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Borsten_ausgewachsenes_Mangalitza-Schwein.JPG |
+| hair | `data/images/external/hair.jpg` | Elph | Public domain (—) | https://commons.wikimedia.org/wiki/File:Brown_hair.jpg |
 | harmal | `data/images/external/harmal.jpg` | Krzysztof Ziarnek, Kenraiz | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Peganum_harmala_kz02.jpg |
 | head | `data/images/external/head.jpg` | OldakQuill | Public domain (—) | https://commons.wikimedia.org/wiki/File:Proportions_of_the_Head.jpg |
 | headache | `data/images/external/headache.jpg` | CDC | Public domain (—) | https://commons.wikimedia.org/wiki/File:Symptoms-headache.jpg |
@@ -163,7 +163,7 @@
 | narcissus | `data/images/external/narcissus.jpg` | Olei | CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) | https://commons.wikimedia.org/wiki/File:Narcissus_poeticus_subsp._radiiflorus.1658.jpg |
 | nasai | `data/images/external/nasai.jpg` | إسلام | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A6%D9%8A.png |
 | nile_water | `data/images/external/nile_water.jpg` | Fiktube | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Beautiful_nature_along_Nile_River_01.jpg |
-| nose | `data/images/external/nose.jpg` | Elucidate | CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) | https://commons.wikimedia.org/wiki/File:Dog_nose.jpg |
+| nose | `data/images/external/nose.jpg` | https://www.scientificanimations.com | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:3D_Medical_Animation_Nose_Top_section.jpg |
 | numbness | `data/images/external/numbness.jpg` | OpenStax College | CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) | https://commons.wikimedia.org/wiki/File:1319_Nerve_StructureN.jpg |
 | obsession | `data/images/external/obsession.jpg` | M.Bitton | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:OCD_Cycle.svg |
 | oil | `data/images/external/oil.jpg` | Lemone | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Olive_oil_from_Oneglia.jpg |
@@ -185,7 +185,7 @@
 | rain_water | `data/images/external/rain_water.jpg` | W.carter | CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) | https://commons.wikimedia.org/wiki/File:Hard_rain_on_a_roof.jpg |
 | raisin | `data/images/external/raisin.jpg` | Paweł Kuźniar ( Jojo_1 , Jojo ) | CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) | https://commons.wikimedia.org/wiki/File:Raisins_01.jpg |
 | rhazes | `data/images/external/rhazes.jpg` | Hossein Behzad | Public domain (—) | https://commons.wikimedia.org/wiki/File:%D8%B2%DA%A9%D8%B1%DB%8C%D8%A7%DB%8C_%D8%B1%D8%A7%D8%B2%DB%8C_%D8%A7%D8%AB%D8%B1_%D8%AD%D8%B3%DB%8C%D9%86_%D8%A8%D9%87%D8%B2%D8%A7%D8%AF_(cropped).jpg |
-| rice | `data/images/external/rice.jpg` | China News Service | CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) | https://commons.wikimedia.org/wiki/File:20201102.Hengnan.Hybrid_rice_Sanyou-1.6.jpg |
+| rice | `data/images/external/rice.jpg` | Vlad & Marina Butsky on Flickr | CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) | https://commons.wikimedia.org/wiki/File:Pinus_jeffreyi_at_Lassen_Volcanic_National_Park.jpg |
 | roasted_meat | `data/images/external/roasted_meat.jpg` | www.elbpresse.de | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Grillen_-_BBQ_-_Barbeque_-_Fleisch_auf_dem_Grill.jpg |
 | rose | `data/images/external/rose.jpg` | Stan Shebs | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Rosa_rubiginosa_1.jpg |
 | royal_jelly | `data/images/external/royal_jelly.jpg` | Waugsberg | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Weiselzellen_68a.jpg |
@@ -209,10 +209,10 @@
 | sidr_honey | `data/images/external/sidr_honey.jpg` | Scott Bauer, USDA ARS | Public domain (—) | https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg |
 | silk | `data/images/external/silk.jpg` | Kuebi = Armin Kübelbeck | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Silk_raw_01a.jpg |
 | silver | `data/images/external/silver.jpg` | Alchemist-hp ( talk ) ( www.pse-mendelejew.de ) | CC BY-SA 3.0 de (https://creativecommons.org/licenses/by-sa/3.0/de/deed.en) | https://commons.wikimedia.org/wiki/File:Silver_crystal.jpg |
-| skin | `data/images/external/skin.jpg` | Greg Willis from Denver, CO, usa | CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) | https://commons.wikimedia.org/wiki/File:Elephant_skin_(3689577529).jpg |
+| skin | `data/images/external/skin.jpg` | CommonismNow | CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) | https://commons.wikimedia.org/wiki/File:Human_skin_structure.jpg |
 | sleep | `data/images/external/sleep.jpg` | Domenico Fetti | Public domain (—) | https://commons.wikimedia.org/wiki/File:Domenico_Fetti_-_Sleeping_Girl_-_WGA7863.jpg |
 | smallpox | `data/images/external/smallpox.jpg` | Photo Credit: Content Providers(s): CDC/James Hicks | Public domain (—) | https://commons.wikimedia.org/wiki/File:Child_with_Smallpox_Bangladesh.jpg |
-| snow_water | `data/images/external/snow_water.jpg` | Kabelleger / David Gubler ( http://www.bahnbilder.ch ). | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:CargoNet_Di_12_Euro_4000_L%C3%B8nsdal_-_Bolna.jpg |
+| snow_water | `data/images/external/snow_water.jpg` | Jason Hollinger | CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) | https://commons.wikimedia.org/wiki/File:Feathery_Snow_Crystals_(2217830221).jpg |
 | spleen | `data/images/external/spleen.jpg` | Arcadian | Public domain (—) | https://commons.wikimedia.org/wiki/File:Illu_spleen.jpg |
 | stomach | `data/images/external/stomach.jpg` | Henry Vandyke Carter | Public domain (—) | https://commons.wikimedia.org/wiki/File:Gray1046.svg |
 | stroke | `data/images/external/stroke.jpg` | Marvin 101 | CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/) | https://commons.wikimedia.org/wiki/File:MCA-Stroke-Brain-Humn-2A.jpg |
@@ -251,7 +251,7 @@
 | zad_almaad | `data/images/external/zad_almaad.jpg` | ابن قيم الجوزية | Public domain (—) | https://commons.wikimedia.org/wiki/File:%D8%B2%D8%A7%D8%AF_%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF_%D9%81%D9%8A_%D9%87%D8%AF%D9%8A_%D8%AE%D9%8A%D8%B1_%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%AF.svg |
 | zamzam | `data/images/external/zamzam.jpg` | Mohammad Bahareth | CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) | https://commons.wikimedia.org/wiki/File:%D8%A8%D8%A6%D8%B1_%D8%B2%D9%85%D8%B2%D9%85_%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A.jpg |
 
-> صفحة العرض `site/` تستخدم نسخاً مصغّرة (≤760px) من 240 صورة مرتبطة بعناصر التصدير العام (219 منها في v0.3.0)، مع نسبة المؤلف والترخيص ورابط المصدر داخل صفحة كل عنصر وجدول `site/attribution/index.html`. الصور الـ21 الإضافية لعناصر معجمية غير واردة في المتن تبقى ضمن الأرشيف الكامل `pmkb-public-images.zip` وهذا الملف.
+> صفحة العرض `site/` تستخدم نسخاً مصغّرة (≤760px) من 218 صورة مرتبطة بعناصر التصدير العام، مع نسبة المؤلف والترخيص ورابط المصدر داخل صفحة كل عنصر وجدول `site/attribution/index.html`. الصور الـ22 الإضافية (لعُنصر معجمي بلا إشارة نصية مطابقة أو غير مدرج في النطاق العام) تبقى ضمن الأرشيف الكامل `pmkb-public-images.zip` وهذا الملف.
 > ترخيص البيانات المنظمة بإعداد المشروع: CC BY 4.0؛ النص التراثي: الملك العام؛ الصور: بحسب كل ملف كما في الجدول أعلاه.
 
 ## 2. صور الطبعة (محلية — غير منشورة)

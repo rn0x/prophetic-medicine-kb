@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:34:55+00:00",
+ "generated_at": "2026-12-24T20:16:19+00:00",
  "book": "الطب النبوي — ابن قيم الجوزية (نسخة PDF مصورة، 617 صفحة)",
  "ocr": {
   "total_pages": 617,
@@ -35,30 +35,30 @@
   "passages_public": 636
  },
  "entities": {
-  "total": 259,
-  "matched_in_text": 233,
+  "total": 253,
+  "matched_in_text": 226,
   "by_type": {
-   "food": 46,
+   "food": 45,
    "plant": 40,
    "disease": 34,
    "body_part": 25,
    "method": 17,
    "person": 16,
-   "substance": 14,
    "symptom": 12,
    "book": 9,
    "beverage": 8,
+   "substance": 8,
    "animal": 5,
    "mineral": 4,
    "oil": 3
   },
   "plants": 40,
-  "foods": 46,
+  "foods": 45,
   "diseases_symptoms": 46,
   "treatment_methods": 17,
-  "with_scientific_name": 86,
+  "with_scientific_name": 85,
   "scientific_name_status": {
-   "commonly_identified": 69,
+   "commonly_identified": 68,
    "genus_level": 15,
    "uncertain": 2
   }
@@ -69,8 +69,8 @@
   "verified_or_resolved": 98,
   "unresolved": 0,
   "by_status": {
-   "verified_accepted": 70,
-   "verified_genus": 15,
+   "verified_accepted": 69,
+   "verified_genus": 16,
    "verified_chemical_identity": 5,
    "verified_multi_candidate": 3,
    "verified_synonym": 3,
@@ -108,9 +108,9 @@
   "external_sources": 17,
   "safety_notes_book_statements": 414,
   "safety_notes_modern_project_flags": 4,
-  "relations": 5055,
-  "knowledge_cards": 233,
-  "cards_public": 233
+  "relations": 4388,
+  "knowledge_cards": 226,
+  "cards_public": 226
  },
  "takhrij_hints_local": {
   "hints_total": 620,
@@ -144,7 +144,7 @@
  "incomplete_or_unverified": {
   "claims_unreviewed": 4383,
   "hadiths_pending_takhrij": 337,
-  "cards_unreviewed": 233,
+  "cards_unreviewed": 226,
   "quality_reviews_open": 785,
   "entities_toc_only": 0,
   "pages_flagged_ocr": 51

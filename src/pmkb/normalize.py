@@ -76,25 +76,78 @@ def normalize_arabic_search(text: str) -> str:
     Unifies alef/hamza forms, ta marbuta, alef maqsura, removes tashkeel/tatweel,
     normalizes digits and punctuation, lowercases Latin, collapses whitespace.
     """
-    if not text:
-        return ""
-    text = unicodedata.normalize("NFKC", text)
-    text = ZERO_WIDTH_RE.sub("", text)
-    text = CONTROL_RE.sub(" ", text)
-    text = strip_tashkeel(text)
-    text = normalize_digits(text)
-    # unify letters
-    text = re.sub("[إأآٱٲٳ]", "ا", text)
-    text = text.replace("ى", "ي").replace("ئ", "ي").replace("ؤ", "و")
-    text = text.replace("ة", "ه")
-    text = text.replace("ء", "")
-    text = re.sub("[ک]", "ك", text).replace("ی", "ي")
-    # punctuation → space (keep word boundaries)
-    text = re.sub(r"[^\w\s]|_", " ", text)
-    text = re.sub(r"[\u064b-\u065f\u0670]", "", text)
-    text = text.lower()
-    text = re.sub(r"\s+", " ", text).strip()
-    return text
+    return _normalize_search_with_map(text)[0]
+
+
+def normalize_with_map(text: str) -> tuple[str, list[int]]:
+    """Same output as `normalize_arabic_search`, plus a map from each normalized
+
+    character index to its index in the original string. Used to inspect the raw
+    (diacritized) form of a normalized dictionary match for homograph disambiguation.
+    """
+    return _normalize_search_with_map(text)
+
+
+def _normalize_search_with_map(orig: str) -> tuple[str, list[int]]:
+    if not orig:
+        return "", []
+    # Per-character NFKC keeps original character offsets valid even when a
+    # compatibility character expands to several characters.
+    stage: list[tuple[str, int]] = []
+    for i, ch in enumerate(orig):
+        for nch in unicodedata.normalize("NFKC", ch):
+            if ZERO_WIDTH_RE.match(nch):
+                continue
+            if ord(nch) < 32 and nch not in "\n\r\t":
+                nch = " "
+            stage.append((nch, i))
+    # Strip tashkeel and tatweel
+    stage = [(ch, i) for ch, i in stage
+             if ch not in TASHKEEL and ch != TATWEEL and not ("\u064b" <= ch <= "\u065f") and ch != "\u0670"]
+    conv: list[tuple[str, int]] = []
+    for ch, i in stage:
+        if ch in "إأآٱٲٳ":
+            ch = "ا"
+        elif ch in ("ى", "ئ"):
+            ch = "ي"
+        elif ch == "ؤ":
+            ch = "و"
+        elif ch == "ة":
+            ch = "ه"
+        elif ch == "ء":
+            continue
+        elif ch == "ک":
+            ch = "ك"
+        elif ch == "ی":
+            ch = "ي"
+        elif "٠" <= ch <= "٩":
+            ch = str(ord(ch) - ord("٠"))
+        elif ch in "۰۱۲۳۴۵۶۷۸۹":
+            ch = str("۰۱۲۳۴۵۶۷۸۹".index(ch))
+        elif ch.isalnum() or ch == "_":
+            if "A" <= ch <= "Z":
+                ch = ch.lower()
+        else:
+            ch = " "
+        conv.append((ch, i))
+    out: list[str] = []
+    imap: list[int] = []
+    prev_space = True
+    for ch, i in conv:
+        if ch == " ":
+            if prev_space:
+                continue
+            out.append(" ")
+            imap.append(i)
+            prev_space = True
+        else:
+            out.append(ch)
+            imap.append(i)
+            prev_space = False
+    while out and out[-1] == " ":
+        out.pop()
+        imap.pop()
+    return "".join(out), imap
 
 
 def normalize_for_match(text: str) -> str:

@@ -1,9 +1,5 @@
 [
  {
-  "claim_id": "clm-00055",
-  "entity_id": "sciatica"
- },
- {
   "claim_id": "clm-00056",
   "entity_id": "fasting"
  },
@@ -44,10 +40,6 @@
   "entity_id": "hair"
  },
  {
-  "claim_id": "clm-00064",
-  "entity_id": "throat"
- },
- {
   "claim_id": "clm-00065",
   "entity_id": "istifragh"
  },
@@ -73,10 +65,6 @@
  },
  {
   "claim_id": "clm-00069",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-00069",
   "entity_id": "water"
  },
  {
@@ -84,32 +72,12 @@
   "entity_id": "heart"
  },
  {
-  "claim_id": "clm-00072",
-  "entity_id": "lime"
- },
- {
   "claim_id": "clm-00076",
   "entity_id": "tadawi"
  },
  {
-  "claim_id": "clm-00077",
-  "entity_id": "snow_water"
- },
- {
   "claim_id": "clm-00084",
   "entity_id": "bones"
- },
- {
-  "claim_id": "clm-00090",
-  "entity_id": "rutab"
- },
- {
-  "claim_id": "clm-00091",
-  "entity_id": "rutab"
- },
- {
-  "claim_id": "clm-00101",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-00103",
@@ -133,10 +101,6 @@
  },
  {
   "claim_id": "clm-00116",
-  "entity_id": "date_fruit"
- },
- {
-  "claim_id": "clm-00116",
   "entity_id": "sea_water"
  },
  {
@@ -149,15 +113,7 @@
  },
  {
   "claim_id": "clm-00118",
-  "entity_id": "al_qanun"
- },
- {
-  "claim_id": "clm-00118",
   "entity_id": "heart"
- },
- {
-  "claim_id": "clm-00119",
-  "entity_id": "kidney"
  },
  {
   "claim_id": "clm-00120",
@@ -172,20 +128,12 @@
   "entity_id": "tadawi"
  },
  {
-  "claim_id": "clm-00124",
-  "entity_id": "ear"
- },
- {
   "claim_id": "clm-00126",
   "entity_id": "musnad_ahmad"
  },
  {
   "claim_id": "clm-00133",
   "entity_id": "ruqyah"
- },
- {
-  "claim_id": "clm-00141",
-  "entity_id": "ear"
  },
  {
   "claim_id": "clm-00141",
@@ -198,10 +146,6 @@
  {
   "claim_id": "clm-00146",
   "entity_id": "heart"
- },
- {
-  "claim_id": "clm-00146",
-  "entity_id": "snow_water"
  },
  {
   "claim_id": "clm-00146",
@@ -220,28 +164,8 @@
   "entity_id": "ruqyah"
  },
  {
-  "claim_id": "clm-00152",
-  "entity_id": "snow_water"
- },
- {
-  "claim_id": "clm-00161",
-  "entity_id": "malik"
- },
- {
-  "claim_id": "clm-00167",
-  "entity_id": "facial_palsy"
- },
- {
-  "claim_id": "clm-00171",
-  "entity_id": "ear"
- },
- {
   "claim_id": "clm-00171",
   "entity_id": "heart"
- },
- {
-  "claim_id": "clm-00172",
-  "entity_id": "al_qanun"
  },
  {
   "claim_id": "clm-00172",
@@ -260,24 +184,12 @@
   "entity_id": "heart"
  },
  {
-  "claim_id": "clm-00182",
-  "entity_id": "rose"
- },
- {
   "claim_id": "clm-00183",
   "entity_id": "heart"
  },
  {
   "claim_id": "clm-00184",
   "entity_id": "milk"
- },
- {
-  "claim_id": "clm-00194",
-  "entity_id": "bones"
- },
- {
-  "claim_id": "clm-00194",
-  "entity_id": "snow_water"
  },
  {
   "claim_id": "clm-00201",
@@ -302,26 +214,6 @@
  {
   "claim_id": "clm-00215",
   "entity_id": "clay"
- },
- {
-  "claim_id": "clm-00219",
-  "entity_id": "snow_water"
- },
- {
-  "claim_id": "clm-00220",
-  "entity_id": "snow_water"
- },
- {
-  "claim_id": "clm-00221",
-  "entity_id": "snow_water"
- },
- {
-  "claim_id": "clm-00225",
-  "entity_id": "snow_water"
- },
- {
-  "claim_id": "clm-00227",
-  "entity_id": "kidney"
  },
  {
   "claim_id": "clm-00236",
@@ -453,10 +345,6 @@
  },
  {
   "claim_id": "clm-00272",
-  "entity_id": "snow_water"
- },
- {
-  "claim_id": "clm-00272",
   "entity_id": "water"
  },
  {
@@ -568,10 +456,6 @@
   "entity_id": "joints"
  },
  {
-  "claim_id": "clm-00301",
-  "entity_id": "kidney"
- },
- {
   "claim_id": "clm-00303",
   "entity_id": "fever"
  },
@@ -588,16 +472,8 @@
   "entity_id": "water"
  },
  {
-  "claim_id": "clm-00308",
-  "entity_id": "ear"
- },
- {
   "claim_id": "clm-00310",
   "entity_id": "water"
- },
- {
-  "claim_id": "clm-00311",
-  "entity_id": "ear"
  },
  {
   "claim_id": "clm-00311",
@@ -606,10 +482,6 @@
  {
   "claim_id": "clm-00311",
   "entity_id": "sleep"
- },
- {
-  "claim_id": "clm-00311",
-  "entity_id": "snow_water"
  },
  {
   "claim_id": "clm-00311",
@@ -622,10 +494,6 @@
  {
   "claim_id": "clm-00313",
   "entity_id": "diarrhea"
- },
- {
-  "claim_id": "clm-00313",
-  "entity_id": "gold"
  },
  {
   "claim_id": "clm-00313",
@@ -682,10 +550,6 @@
  {
   "claim_id": "clm-00319",
   "entity_id": "rose"
- },
- {
-  "claim_id": "clm-00320",
-  "entity_id": "egg"
  },
  {
   "claim_id": "clm-00320",
@@ -780,14 +644,6 @@
   "entity_id": "honey"
  },
  {
-  "claim_id": "clm-00333",
-  "entity_id": "kidney"
- },
- {
-  "claim_id": "clm-00334",
-  "entity_id": "ear"
- },
- {
   "claim_id": "clm-00343",
   "entity_id": "quran_healing"
  },
@@ -802,14 +658,6 @@
  {
   "claim_id": "clm-00348",
   "entity_id": "plague"
- },
- {
-  "claim_id": "clm-00351",
-  "entity_id": "malik"
- },
- {
-  "claim_id": "clm-00351",
-  "entity_id": "muslim"
  },
  {
   "claim_id": "clm-00351",
@@ -905,23 +753,11 @@
  },
  {
   "claim_id": "clm-00371",
-  "entity_id": "muslim"
- },
- {
-  "claim_id": "clm-00371",
   "entity_id": "plague"
- },
- {
-  "claim_id": "clm-00372",
-  "entity_id": "rose"
  },
  {
   "claim_id": "clm-00374",
   "entity_id": "blood"
- },
- {
-  "claim_id": "clm-00374",
-  "entity_id": "melancholia"
  },
  {
   "claim_id": "clm-00374",
@@ -956,10 +792,6 @@
   "entity_id": "hippocrates"
  },
  {
-  "claim_id": "clm-00392",
-  "entity_id": "palm_pollen"
- },
- {
   "claim_id": "clm-00399",
   "entity_id": "camel_animal"
  },
@@ -980,10 +812,6 @@
   "entity_id": "hima"
  },
  {
-  "claim_id": "clm-00405",
-  "entity_id": "aloe"
- },
- {
   "claim_id": "clm-00407",
   "entity_id": "exercise"
  },
@@ -1005,19 +833,11 @@
  },
  {
   "claim_id": "clm-00411",
-  "entity_id": "back"
- },
- {
-  "claim_id": "clm-00411",
   "entity_id": "heart"
  },
  {
   "claim_id": "clm-00411",
   "entity_id": "tadawi"
- },
- {
-  "claim_id": "clm-00415",
-  "entity_id": "snow_water"
  },
  {
   "claim_id": "clm-00422",
@@ -1032,24 +852,12 @@
   "entity_id": "hima"
  },
  {
-  "claim_id": "clm-00434",
-  "entity_id": "back"
- },
- {
-  "claim_id": "clm-00434",
-  "entity_id": "ear"
- },
- {
   "claim_id": "clm-00439",
   "entity_id": "camel_animal"
  },
  {
   "claim_id": "clm-00443",
   "entity_id": "dropsy"
- },
- {
-  "claim_id": "clm-00443",
-  "entity_id": "malik"
  },
  {
   "claim_id": "clm-00444",
@@ -1070,10 +878,6 @@
  {
   "claim_id": "clm-00452",
   "entity_id": "dropsy"
- },
- {
-  "claim_id": "clm-00453",
-  "entity_id": "fever"
  },
  {
   "claim_id": "clm-00454",
@@ -1116,10 +920,6 @@
   "entity_id": "camel_milk"
  },
  {
-  "claim_id": "clm-00458",
-  "entity_id": "insomnia"
- },
- {
   "claim_id": "clm-00460",
   "entity_id": "dropsy"
  },
@@ -1154,10 +954,6 @@
  {
   "claim_id": "clm-00464",
   "entity_id": "milk"
- },
- {
-  "claim_id": "clm-00464",
-  "entity_id": "scabies"
  },
  {
   "claim_id": "clm-00464",
@@ -1325,10 +1121,6 @@
  },
  {
   "claim_id": "clm-00507",
-  "entity_id": "malik"
- },
- {
-  "claim_id": "clm-00507",
   "entity_id": "sunan_ibn_majah"
  },
  {
@@ -1474,10 +1266,6 @@
  {
   "claim_id": "clm-00537",
   "entity_id": "istifragh"
- },
- {
-  "claim_id": "clm-00537",
-  "entity_id": "kidney"
  },
  {
   "claim_id": "clm-00537",
@@ -1648,10 +1436,6 @@
   "entity_id": "hijama"
  },
  {
-  "claim_id": "clm-00560",
-  "entity_id": "rose"
- },
- {
   "claim_id": "clm-00562",
   "entity_id": "head"
  },
@@ -1662,10 +1446,6 @@
  {
   "claim_id": "clm-00562",
   "entity_id": "toothache"
- },
- {
-  "claim_id": "clm-00563",
-  "entity_id": "back"
  },
  {
   "claim_id": "clm-00563",
@@ -1964,10 +1744,6 @@
   "entity_id": "tadawi"
  },
  {
-  "claim_id": "clm-00658",
-  "entity_id": "melancholia"
- },
- {
   "claim_id": "clm-00659",
   "entity_id": "epilepsy"
  },
@@ -2057,15 +1833,7 @@
  },
  {
   "claim_id": "clm-00691",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-00691",
   "entity_id": "tadawi"
- },
- {
-  "claim_id": "clm-00691",
-  "entity_id": "toc_154"
  },
  {
   "claim_id": "clm-00695",
@@ -2080,16 +1848,8 @@
   "entity_id": "epilepsy"
  },
  {
-  "claim_id": "clm-00697",
-  "entity_id": "kidney"
- },
- {
   "claim_id": "clm-00699",
   "entity_id": "brain"
- },
- {
-  "claim_id": "clm-00699",
-  "entity_id": "butter"
  },
  {
   "claim_id": "clm-00700",
@@ -2109,19 +1869,11 @@
  },
  {
   "claim_id": "clm-00703",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-00703",
   "entity_id": "dua"
  },
  {
   "claim_id": "clm-00704",
   "entity_id": "tadawi"
- },
- {
-  "claim_id": "clm-00706",
-  "entity_id": "aloe"
  },
  {
   "claim_id": "clm-00706",
@@ -2132,16 +1884,8 @@
   "entity_id": "epilepsy"
  },
  {
-  "claim_id": "clm-00707",
-  "entity_id": "aloe"
- },
- {
   "claim_id": "clm-00708",
   "entity_id": "ibn_majah"
- },
- {
-  "claim_id": "clm-00708",
-  "entity_id": "malik"
  },
  {
   "claim_id": "clm-00708",
@@ -2154,10 +1898,6 @@
  {
   "claim_id": "clm-00709",
   "entity_id": "joints"
- },
- {
-  "claim_id": "clm-00709",
-  "entity_id": "sciatica"
  },
  {
   "claim_id": "clm-00711",
@@ -2264,10 +2004,6 @@
   "entity_id": "skin"
  },
  {
-  "claim_id": "clm-00740",
-  "entity_id": "veins"
- },
- {
   "claim_id": "clm-00745",
   "entity_id": "diarrhea"
  },
@@ -2298,10 +2034,6 @@
  {
   "claim_id": "clm-00754",
   "entity_id": "lice"
- },
- {
-  "claim_id": "clm-00754",
-  "entity_id": "melancholia"
  },
  {
   "claim_id": "clm-00754",
@@ -2342,10 +2074,6 @@
  {
   "claim_id": "clm-00758",
   "entity_id": "ghee"
- },
- {
-  "claim_id": "clm-00758",
-  "entity_id": "melancholia"
  },
  {
   "claim_id": "clm-00764",
@@ -2421,10 +2149,6 @@
  },
  {
   "claim_id": "clm-00775",
-  "entity_id": "malik"
- },
- {
-  "claim_id": "clm-00775",
   "entity_id": "silk"
  },
  {
@@ -2441,15 +2165,7 @@
  },
  {
   "claim_id": "clm-00781",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-00781",
   "entity_id": "silk"
- },
- {
-  "claim_id": "clm-00784",
-  "entity_id": "snow_water"
  },
  {
   "claim_id": "clm-00785",
@@ -2477,10 +2193,6 @@
  },
  {
   "claim_id": "clm-00794",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-00794",
   "entity_id": "silk"
  },
  {
@@ -2494,18 +2206,6 @@
  {
   "claim_id": "clm-00800",
   "entity_id": "heart"
- },
- {
-  "claim_id": "clm-00800",
-  "entity_id": "melancholia"
- },
- {
-  "claim_id": "clm-00800",
-  "entity_id": "rutab"
- },
- {
-  "claim_id": "clm-00800",
-  "entity_id": "snow_water"
  },
  {
   "claim_id": "clm-00801",
@@ -2576,16 +2276,8 @@
   "entity_id": "silk"
  },
  {
-  "claim_id": "clm-00821",
-  "entity_id": "sciatica"
- },
- {
   "claim_id": "clm-00822",
   "entity_id": "gold"
- },
- {
-  "claim_id": "clm-00823",
-  "entity_id": "sciatica"
  },
  {
   "claim_id": "clm-00826",
@@ -2645,10 +2337,6 @@
  },
  {
   "claim_id": "clm-00835",
-  "entity_id": "pleurisy"
- },
- {
-  "claim_id": "clm-00835",
   "entity_id": "tumor"
  },
  {
@@ -2658,10 +2346,6 @@
  {
   "claim_id": "clm-00837",
   "entity_id": "al_qanun"
- },
- {
-  "claim_id": "clm-00837",
-  "entity_id": "pleurisy"
  },
  {
   "claim_id": "clm-00838",
@@ -2709,10 +2393,6 @@
  },
  {
   "claim_id": "clm-00843",
-  "entity_id": "pleurisy"
- },
- {
-  "claim_id": "clm-00843",
   "entity_id": "tumor"
  },
  {
@@ -2722,10 +2402,6 @@
  {
   "claim_id": "clm-00844",
   "entity_id": "tumor"
- },
- {
-  "claim_id": "clm-00845",
-  "entity_id": "pleurisy"
  },
  {
   "claim_id": "clm-00845",
@@ -2784,10 +2460,6 @@
   "entity_id": "pleurisy"
  },
  {
-  "claim_id": "clm-00859",
-  "entity_id": "sciatica"
- },
- {
   "claim_id": "clm-00860",
   "entity_id": "agarwood"
  },
@@ -2814,10 +2486,6 @@
  {
   "claim_id": "clm-00873",
   "entity_id": "ahmad"
- },
- {
-  "claim_id": "clm-00876",
-  "entity_id": "ear"
  },
  {
   "claim_id": "clm-00876",
@@ -2865,15 +2533,7 @@
  },
  {
   "claim_id": "clm-00882",
-  "entity_id": "fever"
- },
- {
-  "claim_id": "clm-00882",
   "entity_id": "head"
- },
- {
-  "claim_id": "clm-00882",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-00883",
@@ -2972,10 +2632,6 @@
   "entity_id": "head"
  },
  {
-  "claim_id": "clm-00899",
-  "entity_id": "snow_water"
- },
- {
   "claim_id": "clm-00900",
   "entity_id": "insomnia"
  },
@@ -3053,10 +2709,6 @@
  },
  {
   "claim_id": "clm-00926",
-  "entity_id": "kidney"
- },
- {
-  "claim_id": "clm-00926",
   "entity_id": "tadawi"
  },
  {
@@ -3109,14 +2761,6 @@
  },
  {
   "claim_id": "clm-00934",
-  "entity_id": "lime"
- },
- {
-  "claim_id": "clm-00934",
-  "entity_id": "pleurisy"
- },
- {
-  "claim_id": "clm-00934",
   "entity_id": "rose"
  },
  {
@@ -3130,10 +2774,6 @@
  {
   "claim_id": "clm-00935",
   "entity_id": "smallpox"
- },
- {
-  "claim_id": "clm-00937",
-  "entity_id": "lime"
  },
  {
   "claim_id": "clm-00938",
@@ -3202,14 +2842,6 @@
  {
   "claim_id": "clm-00959",
   "entity_id": "heart"
- },
- {
-  "claim_id": "clm-00959",
-  "entity_id": "rose"
- },
- {
-  "claim_id": "clm-00959",
-  "entity_id": "snow_water"
  },
  {
   "claim_id": "clm-00959",
@@ -3352,10 +2984,6 @@
   "entity_id": "date_fruit"
  },
  {
-  "claim_id": "clm-01000",
-  "entity_id": "rutab"
- },
- {
   "claim_id": "clm-01006",
   "entity_id": "date_fruit"
  },
@@ -3388,10 +3016,6 @@
   "entity_id": "date_fruit"
  },
  {
-  "claim_id": "clm-01017",
-  "entity_id": "jammar"
- },
- {
   "claim_id": "clm-01022",
   "entity_id": "dua"
  },
@@ -3414,10 +3038,6 @@
  {
   "claim_id": "clm-01052",
   "entity_id": "hima"
- },
- {
-  "claim_id": "clm-01053",
-  "entity_id": "bones"
  },
  {
   "claim_id": "clm-01053",
@@ -3461,15 +3081,7 @@
  },
  {
   "claim_id": "clm-01056",
-  "entity_id": "date_palm"
- },
- {
-  "claim_id": "clm-01056",
   "entity_id": "massage"
- },
- {
-  "claim_id": "clm-01056",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-01056",
@@ -3498,10 +3110,6 @@
  {
   "claim_id": "clm-01061",
   "entity_id": "health_preservation"
- },
- {
-  "claim_id": "clm-01061",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-01062",
@@ -3542,14 +3150,6 @@
  {
   "claim_id": "clm-01071",
   "entity_id": "hima"
- },
- {
-  "claim_id": "clm-01072",
-  "entity_id": "fever"
- },
- {
-  "claim_id": "clm-01072",
-  "entity_id": "sciatica"
  },
  {
   "claim_id": "clm-01072",
@@ -3636,10 +3236,6 @@
   "entity_id": "chard"
  },
  {
-  "claim_id": "clm-01093",
-  "entity_id": "fever"
- },
- {
   "claim_id": "clm-01094",
   "entity_id": "hima"
  },
@@ -3666,10 +3262,6 @@
  {
   "claim_id": "clm-01109",
   "entity_id": "date_fruit"
- },
- {
-  "claim_id": "clm-01109",
-  "entity_id": "fever"
  },
  {
   "claim_id": "clm-01109",
@@ -3713,14 +3305,6 @@
  },
  {
   "claim_id": "clm-01113",
-  "entity_id": "costus"
- },
- {
-  "claim_id": "clm-01113",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01113",
   "entity_id": "head"
  },
  {
@@ -3742,14 +3326,6 @@
  {
   "claim_id": "clm-01115",
   "entity_id": "insomnia"
- },
- {
-  "claim_id": "clm-01115",
-  "entity_id": "pleurisy"
- },
- {
-  "claim_id": "clm-01115",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-01115",
@@ -3780,10 +3356,6 @@
   "entity_id": "migraine"
  },
  {
-  "claim_id": "clm-01116",
-  "entity_id": "snow_water"
- },
- {
   "claim_id": "clm-01117",
   "entity_id": "brain"
  },
@@ -3798,10 +3370,6 @@
  {
   "claim_id": "clm-01117",
   "entity_id": "head"
- },
- {
-  "claim_id": "clm-01117",
-  "entity_id": "melancholia"
  },
  {
   "claim_id": "clm-01117",
@@ -3820,16 +3388,8 @@
   "entity_id": "ophthalmia"
  },
  {
-  "claim_id": "clm-01120",
-  "entity_id": "kidney"
- },
- {
   "claim_id": "clm-01121",
   "entity_id": "heart"
- },
- {
-  "claim_id": "clm-01123",
-  "entity_id": "kidney"
  },
  {
   "claim_id": "clm-01124",
@@ -3904,14 +3464,6 @@
   "entity_id": "eye"
  },
  {
-  "claim_id": "clm-01134",
-  "entity_id": "kidney"
- },
- {
-  "claim_id": "clm-01135",
-  "entity_id": "kidney"
- },
- {
   "claim_id": "clm-01135",
   "entity_id": "numbness"
  },
@@ -3922,14 +3474,6 @@
  {
   "claim_id": "clm-01135",
   "entity_id": "water"
- },
- {
-  "claim_id": "clm-01137",
-  "entity_id": "snow_water"
- },
- {
-  "claim_id": "clm-01143",
-  "entity_id": "ear"
  },
  {
   "claim_id": "clm-01143",
@@ -4057,10 +3601,6 @@
  },
  {
   "claim_id": "clm-01170",
-  "entity_id": "sugar_cane"
- },
- {
-  "claim_id": "clm-01170",
   "entity_id": "tumor"
  },
  {
@@ -4090,10 +3630,6 @@
  {
   "claim_id": "clm-01175",
   "entity_id": "rose"
- },
- {
-  "claim_id": "clm-01175",
-  "entity_id": "toc_192"
  },
  {
   "claim_id": "clm-01176",
@@ -4142,10 +3678,6 @@
  {
   "claim_id": "clm-01195",
   "entity_id": "blood"
- },
- {
-  "claim_id": "clm-01195",
-  "entity_id": "fever"
  },
  {
   "claim_id": "clm-01195",
@@ -4273,10 +3805,6 @@
  },
  {
   "claim_id": "clm-01232",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-01232",
   "entity_id": "talbinah"
  },
  {
@@ -4328,10 +3856,6 @@
   "entity_id": "barley_water"
  },
  {
-  "claim_id": "clm-01248",
-  "entity_id": "insomnia"
- },
- {
   "claim_id": "clm-01249",
   "entity_id": "barley_water"
  },
@@ -4369,10 +3893,6 @@
  },
  {
   "claim_id": "clm-01259",
-  "entity_id": "malik"
- },
- {
-  "claim_id": "clm-01259",
   "entity_id": "tadawi"
  },
  {
@@ -4401,10 +3921,6 @@
  },
  {
   "claim_id": "clm-01266",
-  "entity_id": "kidney"
- },
- {
-  "claim_id": "clm-01266",
   "entity_id": "veins"
  },
  {
@@ -4420,14 +3936,6 @@
   "entity_id": "hijama"
  },
  {
-  "claim_id": "clm-01270",
-  "entity_id": "back"
- },
- {
-  "claim_id": "clm-01271",
-  "entity_id": "back"
- },
- {
   "claim_id": "clm-01272",
   "entity_id": "tadawi"
  },
@@ -4436,16 +3944,8 @@
   "entity_id": "tadawi"
  },
  {
-  "claim_id": "clm-01278",
-  "entity_id": "gold"
- },
- {
   "claim_id": "clm-01279",
   "entity_id": "istifragh"
- },
- {
-  "claim_id": "clm-01280",
-  "entity_id": "back"
  },
  {
   "claim_id": "clm-01280",
@@ -4470,10 +3970,6 @@
  {
   "claim_id": "clm-01284",
   "entity_id": "tadawi"
- },
- {
-  "claim_id": "clm-01287",
-  "entity_id": "al_qanun"
  },
  {
   "claim_id": "clm-01287",
@@ -4504,24 +4000,12 @@
   "entity_id": "tadawi"
  },
  {
-  "claim_id": "clm-01291",
-  "entity_id": "sciatica"
- },
- {
   "claim_id": "clm-01292",
   "entity_id": "tadawi"
  },
  {
   "claim_id": "clm-01294",
   "entity_id": "heart"
- },
- {
-  "claim_id": "clm-01294",
-  "entity_id": "rose"
- },
- {
-  "claim_id": "clm-01296",
-  "entity_id": "sciatica"
  },
  {
   "claim_id": "clm-01300",
@@ -4578,10 +4062,6 @@
  {
   "claim_id": "clm-01312",
   "entity_id": "istifragh"
- },
- {
-  "claim_id": "clm-01312",
-  "entity_id": "veins"
  },
  {
   "claim_id": "clm-01314",
@@ -4654,10 +4134,6 @@
  {
   "claim_id": "clm-01347",
   "entity_id": "istifragh"
- },
- {
-  "claim_id": "clm-01350",
-  "entity_id": "back"
  },
  {
   "claim_id": "clm-01350",
@@ -4760,10 +4236,6 @@
   "entity_id": "wound"
  },
  {
-  "claim_id": "clm-01374",
-  "entity_id": "sea_water"
- },
- {
   "claim_id": "clm-01383",
   "entity_id": "uterus"
  },
@@ -4796,28 +4268,12 @@
   "entity_id": "head"
  },
  {
-  "claim_id": "clm-01401",
-  "entity_id": "myrrh"
- },
- {
-  "claim_id": "clm-01401",
-  "entity_id": "sciatica"
- },
- {
   "claim_id": "clm-01404",
   "entity_id": "cheese"
  },
  {
-  "claim_id": "clm-01405",
-  "entity_id": "ahmad"
- },
- {
   "claim_id": "clm-01428",
   "entity_id": "water"
- },
- {
-  "claim_id": "clm-01436",
-  "entity_id": "ear"
  },
  {
   "claim_id": "clm-01445",
@@ -4837,23 +4293,7 @@
  },
  {
   "claim_id": "clm-01450",
-  "entity_id": "ear"
- },
- {
-  "claim_id": "clm-01450",
   "entity_id": "shafii"
- },
- {
-  "claim_id": "clm-01456",
-  "entity_id": "ear"
- },
- {
-  "claim_id": "clm-01458",
-  "entity_id": "ear"
- },
- {
-  "claim_id": "clm-01461",
-  "entity_id": "ear"
  },
  {
   "claim_id": "clm-01465",
@@ -4862,26 +4302,6 @@
  {
   "claim_id": "clm-01474",
   "entity_id": "ahmad"
- },
- {
-  "claim_id": "clm-01475",
-  "entity_id": "ear"
- },
- {
-  "claim_id": "clm-01477",
-  "entity_id": "ear"
- },
- {
-  "claim_id": "clm-01480",
-  "entity_id": "ear"
- },
- {
-  "claim_id": "clm-01482",
-  "entity_id": "ear"
- },
- {
-  "claim_id": "clm-01484",
-  "entity_id": "ear"
  },
  {
   "claim_id": "clm-01490",
@@ -4936,20 +4356,12 @@
   "entity_id": "health_preservation"
  },
  {
-  "claim_id": "clm-01528",
-  "entity_id": "rose"
- },
- {
   "claim_id": "clm-01533",
   "entity_id": "tadawi"
  },
  {
   "claim_id": "clm-01539",
   "entity_id": "istifragh"
- },
- {
-  "claim_id": "clm-01540",
-  "entity_id": "kidney"
  },
  {
   "claim_id": "clm-01547",
@@ -5004,10 +4416,6 @@
   "entity_id": "sunan_ibn_majah"
  },
  {
-  "claim_id": "clm-01572",
-  "entity_id": "melancholia"
- },
- {
   "claim_id": "clm-01576",
   "entity_id": "tuberculosis"
  },
@@ -5029,10 +4437,6 @@
  },
  {
   "claim_id": "clm-01610",
-  "entity_id": "rutab"
- },
- {
-  "claim_id": "clm-01610",
   "entity_id": "scabies"
  },
  {
@@ -5042,10 +4446,6 @@
  {
   "claim_id": "clm-01621",
   "entity_id": "plague"
- },
- {
-  "claim_id": "clm-01626",
-  "entity_id": "kidney"
  },
  {
   "claim_id": "clm-01633",
@@ -5100,10 +4500,6 @@
   "entity_id": "tadawi"
  },
  {
-  "claim_id": "clm-01679",
-  "entity_id": "sciatica"
- },
- {
   "claim_id": "clm-01680",
   "entity_id": "hima"
  },
@@ -5136,10 +4532,6 @@
   "entity_id": "meat"
  },
  {
-  "claim_id": "clm-01706",
-  "entity_id": "eye"
- },
- {
   "claim_id": "clm-01708",
   "entity_id": "head"
  },
@@ -5176,16 +4568,8 @@
   "entity_id": "lice"
  },
  {
-  "claim_id": "clm-01714",
-  "entity_id": "throat"
- },
- {
   "claim_id": "clm-01715",
   "entity_id": "head"
- },
- {
-  "claim_id": "clm-01715",
-  "entity_id": "throat"
  },
  {
   "claim_id": "clm-01717",
@@ -5200,14 +4584,6 @@
   "entity_id": "head"
  },
  {
-  "claim_id": "clm-01718",
-  "entity_id": "throat"
- },
- {
-  "claim_id": "clm-01721",
-  "entity_id": "throat"
- },
- {
   "claim_id": "clm-01722",
   "entity_id": "head"
  },
@@ -5216,44 +4592,20 @@
   "entity_id": "shafii"
  },
  {
-  "claim_id": "clm-01722",
-  "entity_id": "throat"
- },
- {
   "claim_id": "clm-01724",
   "entity_id": "head"
- },
- {
-  "claim_id": "clm-01724",
-  "entity_id": "throat"
  },
  {
   "claim_id": "clm-01725",
   "entity_id": "head"
  },
  {
-  "claim_id": "clm-01732",
-  "entity_id": "walnut"
- },
- {
-  "claim_id": "clm-01733",
-  "entity_id": "walnut"
- },
- {
   "claim_id": "clm-01744",
   "entity_id": "head"
  },
  {
-  "claim_id": "clm-01744",
-  "entity_id": "throat"
- },
- {
   "claim_id": "clm-01745",
   "entity_id": "tadawi"
- },
- {
-  "claim_id": "clm-01746",
-  "entity_id": "eye"
  },
  {
   "claim_id": "clm-01746",
@@ -5264,40 +4616,16 @@
   "entity_id": "tadawi"
  },
  {
-  "claim_id": "clm-01747",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01748",
-  "entity_id": "eye"
- },
- {
   "claim_id": "clm-01748",
   "entity_id": "ruqyah"
- },
- {
-  "claim_id": "clm-01749",
-  "entity_id": "eye"
  },
  {
   "claim_id": "clm-01750",
   "entity_id": "sunen_abi_dawud"
  },
  {
-  "claim_id": "clm-01752",
-  "entity_id": "eye"
- },
- {
   "claim_id": "clm-01753",
   "entity_id": "tirmidhi"
- },
- {
-  "claim_id": "clm-01754",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01756",
-  "entity_id": "eye"
  },
  {
   "claim_id": "clm-01757",
@@ -5313,67 +4641,11 @@
  },
  {
   "claim_id": "clm-01762",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01762",
   "entity_id": "malik"
- },
- {
-  "claim_id": "clm-01764",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01765",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01769",
-  "entity_id": "eye"
  },
  {
   "claim_id": "clm-01769",
   "entity_id": "head"
- },
- {
-  "claim_id": "clm-01770",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01771",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01775",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01776",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01777",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01778",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01782",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01784",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01786",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01788",
-  "entity_id": "eye"
  },
  {
   "claim_id": "clm-01792",
@@ -5404,36 +4676,12 @@
   "entity_id": "ruqyah"
  },
  {
-  "claim_id": "clm-01803",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01804",
-  "entity_id": "eye"
- },
- {
   "claim_id": "clm-01807",
   "entity_id": "ruqyah"
  },
  {
-  "claim_id": "clm-01808",
-  "entity_id": "eye"
- },
- {
   "claim_id": "clm-01816",
   "entity_id": "dua"
- },
- {
-  "claim_id": "clm-01818",
-  "entity_id": "scabies"
- },
- {
-  "claim_id": "clm-01823",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01824",
-  "entity_id": "eye"
  },
  {
   "claim_id": "clm-01824",
@@ -5468,16 +4716,8 @@
   "entity_id": "dua"
  },
  {
-  "claim_id": "clm-01838",
-  "entity_id": "insomnia"
- },
- {
   "claim_id": "clm-01842",
   "entity_id": "heart"
- },
- {
-  "claim_id": "clm-01842",
-  "entity_id": "insomnia"
  },
  {
   "claim_id": "clm-01844",
@@ -5492,52 +4732,12 @@
   "entity_id": "tadawi"
  },
  {
-  "claim_id": "clm-01848",
-  "entity_id": "back"
- },
- {
-  "claim_id": "clm-01848",
-  "entity_id": "pumpkin"
- },
- {
-  "claim_id": "clm-01849",
-  "entity_id": "eye"
- },
- {
   "claim_id": "clm-01849",
   "entity_id": "tadawi"
  },
  {
-  "claim_id": "clm-01850",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01854",
-  "entity_id": "ahmad"
- },
- {
-  "claim_id": "clm-01854",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01857",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01861",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01862",
-  "entity_id": "eye"
- },
- {
   "claim_id": "clm-01862",
   "entity_id": "ruqyah"
- },
- {
-  "claim_id": "clm-01866",
-  "entity_id": "eye"
  },
  {
   "claim_id": "clm-01867",
@@ -5550,42 +4750,22 @@
  {
   "claim_id": "clm-01867",
   "entity_id": "tadawi"
- },
- {
-  "claim_id": "clm-01869",
-  "entity_id": "ear"
  },
  {
   "claim_id": "clm-01870",
   "entity_id": "sahih_muslim"
  },
  {
-  "claim_id": "clm-01871",
-  "entity_id": "eye"
- },
- {
   "claim_id": "clm-01872",
   "entity_id": "abu_dawud"
  },
  {
   "claim_id": "clm-01872",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01872",
   "entity_id": "ruqyah"
  },
  {
   "claim_id": "clm-01874",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01874",
   "entity_id": "ruqyah"
- },
- {
-  "claim_id": "clm-01876",
-  "entity_id": "eye"
  },
  {
   "claim_id": "clm-01876",
@@ -5605,15 +4785,7 @@
  },
  {
   "claim_id": "clm-01879",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01879",
   "entity_id": "ruqyah"
- },
- {
-  "claim_id": "clm-01880",
-  "entity_id": "eye"
  },
  {
   "claim_id": "clm-01880",
@@ -5662,10 +4834,6 @@
  {
   "claim_id": "clm-01907",
   "entity_id": "ruqyah"
- },
- {
-  "claim_id": "clm-01908",
-  "entity_id": "ear"
  },
  {
   "claim_id": "clm-01909",
@@ -5773,10 +4941,6 @@
  },
  {
   "claim_id": "clm-01951",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-01951",
   "entity_id": "ruqyah"
  },
  {
@@ -5794,14 +4958,6 @@
  {
   "claim_id": "clm-01961",
   "entity_id": "agarwood"
- },
- {
-  "claim_id": "clm-01962",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-01963",
-  "entity_id": "eye"
  },
  {
   "claim_id": "clm-01963",
@@ -5824,14 +4980,6 @@
   "entity_id": "ruqyah"
  },
  {
-  "claim_id": "clm-01968",
-  "entity_id": "ear"
- },
- {
-  "claim_id": "clm-01969",
-  "entity_id": "ear"
- },
- {
   "claim_id": "clm-01969",
   "entity_id": "ruqyah"
  },
@@ -5842,10 +4990,6 @@
  {
   "claim_id": "clm-01970",
   "entity_id": "tadawi"
- },
- {
-  "claim_id": "clm-01973",
-  "entity_id": "ear"
  },
  {
   "claim_id": "clm-01974",
@@ -5885,10 +5029,6 @@
  },
  {
   "claim_id": "clm-01986",
-  "entity_id": "muslim"
- },
- {
-  "claim_id": "clm-01986",
   "entity_id": "ruqyah"
  },
  {
@@ -5916,44 +5056,16 @@
   "entity_id": "tadawi"
  },
  {
-  "claim_id": "clm-02007",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-02009",
-  "entity_id": "snow_water"
- },
- {
   "claim_id": "clm-02014",
   "entity_id": "sleep"
- },
- {
-  "claim_id": "clm-02026",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-02027",
-  "entity_id": "aloe"
  },
  {
   "claim_id": "clm-02028",
   "entity_id": "dua"
  },
  {
-  "claim_id": "clm-02029",
-  "entity_id": "aloe"
- },
- {
   "claim_id": "clm-02032",
   "entity_id": "tirmidhi"
- },
- {
-  "claim_id": "clm-02045",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-02046",
-  "entity_id": "pumpkin"
  },
  {
   "claim_id": "clm-02051",
@@ -5968,24 +5080,8 @@
   "entity_id": "ahmad"
  },
  {
-  "claim_id": "clm-02057",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-02058",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-02059",
-  "entity_id": "aloe"
- },
- {
   "claim_id": "clm-02066",
   "entity_id": "tadawi"
- },
- {
-  "claim_id": "clm-02068",
-  "entity_id": "back"
  },
  {
   "claim_id": "clm-02072",
@@ -6033,10 +5129,6 @@
  },
  {
   "claim_id": "clm-02103",
-  "entity_id": "muslim"
- },
- {
-  "claim_id": "clm-02103",
   "entity_id": "tirmidhi"
  },
  {
@@ -6056,20 +5148,12 @@
   "entity_id": "sunen_abi_dawud"
  },
  {
-  "claim_id": "clm-02115",
-  "entity_id": "aloe"
- },
- {
   "claim_id": "clm-02121",
   "entity_id": "tirmidhi"
  },
  {
   "claim_id": "clm-02123",
   "entity_id": "istifragh"
- },
- {
-  "claim_id": "clm-02123",
-  "entity_id": "kidney"
  },
  {
   "claim_id": "clm-02138",
@@ -6132,10 +5216,6 @@
   "entity_id": "heart"
  },
  {
-  "claim_id": "clm-02165",
-  "entity_id": "rose"
- },
- {
   "claim_id": "clm-02166",
   "entity_id": "dua"
  },
@@ -6182,10 +5262,6 @@
  {
   "claim_id": "clm-02213",
   "entity_id": "heart"
- },
- {
-  "claim_id": "clm-02213",
-  "entity_id": "rose"
  },
  {
   "claim_id": "clm-02217",
@@ -6424,10 +5500,6 @@
   "entity_id": "date_fruit"
  },
  {
-  "claim_id": "clm-02321",
-  "entity_id": "rutab"
- },
- {
   "claim_id": "clm-02323",
   "entity_id": "vinegar"
  },
@@ -6468,24 +5540,8 @@
   "entity_id": "ibn_majah"
  },
  {
-  "claim_id": "clm-02336",
-  "entity_id": "pleurisy"
- },
- {
-  "claim_id": "clm-02338",
-  "entity_id": "pleurisy"
- },
- {
   "claim_id": "clm-02340",
   "entity_id": "stomach"
- },
- {
-  "claim_id": "clm-02345",
-  "entity_id": "back"
- },
- {
-  "claim_id": "clm-02351",
-  "entity_id": "pleurisy"
  },
  {
   "claim_id": "clm-02352",
@@ -6589,10 +5645,6 @@
  },
  {
   "claim_id": "clm-02375",
-  "entity_id": "snow_water"
- },
- {
-  "claim_id": "clm-02375",
   "entity_id": "water"
  },
  {
@@ -6637,10 +5689,6 @@
  },
  {
   "claim_id": "clm-02381",
-  "entity_id": "rutab"
- },
- {
-  "claim_id": "clm-02381",
   "entity_id": "veins"
  },
  {
@@ -6649,15 +5697,7 @@
  },
  {
   "claim_id": "clm-02390",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-02390",
   "entity_id": "water"
- },
- {
-  "claim_id": "clm-02391",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-02391",
@@ -6701,10 +5741,6 @@
  },
  {
   "claim_id": "clm-02405",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-02405",
   "entity_id": "water"
  },
  {
@@ -6729,10 +5765,6 @@
  },
  {
   "claim_id": "clm-02410",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-02410",
   "entity_id": "stomach"
  },
  {
@@ -6750,10 +5782,6 @@
  {
   "claim_id": "clm-02425",
   "entity_id": "stomach"
- },
- {
-  "claim_id": "clm-02429",
-  "entity_id": "malik"
  },
  {
   "claim_id": "clm-02429",
@@ -6780,20 +5808,12 @@
   "entity_id": "stomach"
  },
  {
-  "claim_id": "clm-02438",
-  "entity_id": "kidney"
- },
- {
   "claim_id": "clm-02440",
   "entity_id": "liver"
  },
  {
   "claim_id": "clm-02440",
   "entity_id": "stomach"
- },
- {
-  "claim_id": "clm-02444",
-  "entity_id": "sciatica"
  },
  {
   "claim_id": "clm-02449",
@@ -6818,10 +5838,6 @@
  {
   "claim_id": "clm-02454",
   "entity_id": "liver"
- },
- {
-  "claim_id": "clm-02454",
-  "entity_id": "rose"
  },
  {
   "claim_id": "clm-02454",
@@ -6944,14 +5960,6 @@
   "entity_id": "health_preservation"
  },
  {
-  "claim_id": "clm-02515",
-  "entity_id": "snow_water"
- },
- {
-  "claim_id": "clm-02516",
-  "entity_id": "snow_water"
- },
- {
   "claim_id": "clm-02517",
   "entity_id": "head"
  },
@@ -6960,32 +5968,12 @@
   "entity_id": "health_preservation"
  },
  {
-  "claim_id": "clm-02517",
-  "entity_id": "snow_water"
- },
- {
   "claim_id": "clm-02518",
   "entity_id": "camel_animal"
  },
  {
-  "claim_id": "clm-02518",
-  "entity_id": "snow_water"
- },
- {
-  "claim_id": "clm-02519",
-  "entity_id": "snow_water"
- },
- {
-  "claim_id": "clm-02525",
-  "entity_id": "back"
- },
- {
   "claim_id": "clm-02525",
   "entity_id": "eye"
- },
- {
-  "claim_id": "clm-02525",
-  "entity_id": "snow_water"
  },
  {
   "claim_id": "clm-02531",
@@ -7093,10 +6081,6 @@
  },
  {
   "claim_id": "clm-02554",
-  "entity_id": "facial_palsy"
- },
- {
-  "claim_id": "clm-02554",
   "entity_id": "sleep"
  },
  {
@@ -7188,16 +6172,8 @@
   "entity_id": "sleep"
  },
  {
-  "claim_id": "clm-02591",
-  "entity_id": "kidney"
- },
- {
   "claim_id": "clm-02594",
   "entity_id": "heart"
- },
- {
-  "claim_id": "clm-02595",
-  "entity_id": "back"
  },
  {
   "claim_id": "clm-02597",
@@ -7228,10 +6204,6 @@
   "entity_id": "skin"
  },
  {
-  "claim_id": "clm-02615",
-  "entity_id": "veins"
- },
- {
   "claim_id": "clm-02616",
   "entity_id": "exercise"
  },
@@ -7249,15 +6221,7 @@
  },
  {
   "claim_id": "clm-02620",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-02620",
   "entity_id": "exercise"
- },
- {
-  "claim_id": "clm-02621",
-  "entity_id": "aloe"
  },
  {
   "claim_id": "clm-02624",
@@ -7270,10 +6234,6 @@
  {
   "claim_id": "clm-02625",
   "entity_id": "head"
- },
- {
-  "claim_id": "clm-02626",
-  "entity_id": "toc_192"
  },
  {
   "claim_id": "clm-02627",
@@ -7294,10 +6254,6 @@
  {
   "claim_id": "clm-02628",
   "entity_id": "heart"
- },
- {
-  "claim_id": "clm-02628",
-  "entity_id": "kidney"
  },
  {
   "claim_id": "clm-02629",
@@ -7328,10 +6284,6 @@
   "entity_id": "galen"
  },
  {
-  "claim_id": "clm-02640",
-  "entity_id": "rutab"
- },
- {
   "claim_id": "clm-02641",
   "entity_id": "blood"
  },
@@ -7348,24 +6300,8 @@
   "entity_id": "exercise"
  },
  {
-  "claim_id": "clm-02652",
-  "entity_id": "gold"
- },
- {
-  "claim_id": "clm-02658",
-  "entity_id": "sciatica"
- },
- {
   "claim_id": "clm-02659",
   "entity_id": "ahmad"
- },
- {
-  "claim_id": "clm-02663",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-02664",
-  "entity_id": "sciatica"
  },
  {
   "claim_id": "clm-02668",
@@ -7376,16 +6312,8 @@
   "entity_id": "ibn_majah"
  },
  {
-  "claim_id": "clm-02671",
-  "entity_id": "malik"
- },
- {
   "claim_id": "clm-02675",
   "entity_id": "sahih_muslim"
- },
- {
-  "claim_id": "clm-02677",
-  "entity_id": "sciatica"
  },
  {
   "claim_id": "clm-02677",
@@ -7394,10 +6322,6 @@
  {
   "claim_id": "clm-02681",
   "entity_id": "sunen_abi_dawud"
- },
- {
-  "claim_id": "clm-02682",
-  "entity_id": "camel_animal"
  },
  {
   "claim_id": "clm-02687",
@@ -7440,40 +6364,12 @@
   "entity_id": "health_preservation"
  },
  {
-  "claim_id": "clm-02706",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-02706",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-02711",
-  "entity_id": "toc_108"
- },
- {
-  "claim_id": "clm-02712",
-  "entity_id": "sciatica"
- },
- {
   "claim_id": "clm-02722",
   "entity_id": "uterus"
  },
  {
   "claim_id": "clm-02722",
   "entity_id": "water"
- },
- {
-  "claim_id": "clm-02725",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-02727",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-02734",
-  "entity_id": "toc_109"
  },
  {
   "claim_id": "clm-02734",
@@ -7492,36 +6388,8 @@
   "entity_id": "tirmidhi"
  },
  {
-  "claim_id": "clm-02741",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-02742",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-02743",
-  "entity_id": "sciatica"
- },
- {
   "claim_id": "clm-02743",
   "entity_id": "tirmidhi"
- },
- {
-  "claim_id": "clm-02746",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-02747",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-02749",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-02750",
-  "entity_id": "sciatica"
  },
  {
   "claim_id": "clm-02753",
@@ -7532,32 +6400,12 @@
   "entity_id": "tirmidhi"
  },
  {
-  "claim_id": "clm-02761",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-02764",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-02765",
-  "entity_id": "sciatica"
- },
- {
   "claim_id": "clm-02765",
   "entity_id": "shafii"
- },
- {
-  "claim_id": "clm-02769",
-  "entity_id": "sciatica"
  },
  {
   "claim_id": "clm-02770",
   "entity_id": "shafii"
- },
- {
-  "claim_id": "clm-02781",
-  "entity_id": "sciatica"
  },
  {
   "claim_id": "clm-02785",
@@ -7612,14 +6460,6 @@
   "entity_id": "heart"
  },
  {
-  "claim_id": "clm-02832",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-02842",
-  "entity_id": "sciatica"
- },
- {
   "claim_id": "clm-02847",
   "entity_id": "heart"
  },
@@ -7632,32 +6472,12 @@
   "entity_id": "heart"
  },
  {
-  "claim_id": "clm-02853",
-  "entity_id": "toc_113"
- },
- {
-  "claim_id": "clm-02855",
-  "entity_id": "toc_113"
- },
- {
   "claim_id": "clm-02862",
   "entity_id": "musnad_ahmad"
  },
  {
-  "claim_id": "clm-02864",
-  "entity_id": "back"
- },
- {
   "claim_id": "clm-02868",
   "entity_id": "ahmad"
- },
- {
-  "claim_id": "clm-02871",
-  "entity_id": "myrrh"
- },
- {
-  "claim_id": "clm-02873",
-  "entity_id": "toc_114"
  },
  {
   "claim_id": "clm-02876",
@@ -7666,10 +6486,6 @@
  {
   "claim_id": "clm-02880",
   "entity_id": "obsession"
- },
- {
-  "claim_id": "clm-02880",
-  "entity_id": "toc_114"
  },
  {
   "claim_id": "clm-02891",
@@ -7688,18 +6504,6 @@
   "entity_id": "ibn_majah"
  },
  {
-  "claim_id": "clm-02901",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-02902",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-02903",
-  "entity_id": "sciatica"
- },
- {
   "claim_id": "clm-02906",
   "entity_id": "heart"
  },
@@ -7713,10 +6517,6 @@
  },
  {
   "claim_id": "clm-02911",
-  "entity_id": "back"
- },
- {
-  "claim_id": "clm-02911",
   "entity_id": "nile_water"
  },
  {
@@ -7725,23 +6525,7 @@
  },
  {
   "claim_id": "clm-02923",
-  "entity_id": "camel_animal"
- },
- {
-  "claim_id": "clm-02923",
   "entity_id": "heart"
- },
- {
-  "claim_id": "clm-02925",
-  "entity_id": "pumpkin"
- },
- {
-  "claim_id": "clm-02931",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-02931",
-  "entity_id": "katam"
  },
  {
   "claim_id": "clm-02937",
@@ -7758,10 +6542,6 @@
  {
   "claim_id": "clm-02946",
   "entity_id": "heart"
- },
- {
-  "claim_id": "clm-02948",
-  "entity_id": "ahmad"
  },
  {
   "claim_id": "clm-02959",
@@ -7804,44 +6584,12 @@
   "entity_id": "sahih_muslim"
  },
  {
-  "claim_id": "clm-02969",
-  "entity_id": "toc_192"
- },
- {
   "claim_id": "clm-02970",
   "entity_id": "nasai"
  },
  {
   "claim_id": "clm-02970",
   "entity_id": "sunen_abi_dawud"
- },
- {
-  "claim_id": "clm-02971",
-  "entity_id": "toc_192"
- },
- {
-  "claim_id": "clm-02972",
-  "entity_id": "toc_192"
- },
- {
-  "claim_id": "clm-02974",
-  "entity_id": "grape"
- },
- {
-  "claim_id": "clm-02974",
-  "entity_id": "toc_192"
- },
- {
-  "claim_id": "clm-02977",
-  "entity_id": "muslim"
- },
- {
-  "claim_id": "clm-02977",
-  "entity_id": "toc_192"
- },
- {
-  "claim_id": "clm-02980",
-  "entity_id": "sciatica"
  },
  {
   "claim_id": "clm-02982",
@@ -7948,20 +6696,12 @@
   "entity_id": "citron"
  },
  {
-  "claim_id": "clm-03002",
-  "entity_id": "toc_192"
- },
- {
   "claim_id": "clm-03003",
   "entity_id": "citron"
  },
  {
   "claim_id": "clm-03003",
   "entity_id": "meat"
- },
- {
-  "claim_id": "clm-03003",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03005",
@@ -7997,10 +6737,6 @@
  },
  {
   "claim_id": "clm-03009",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-03009",
   "entity_id": "stomach"
  },
  {
@@ -8020,16 +6756,8 @@
   "entity_id": "fat"
  },
  {
-  "claim_id": "clm-03018",
-  "entity_id": "toc_192"
- },
- {
   "claim_id": "clm-03020",
   "entity_id": "rice"
- },
- {
-  "claim_id": "clm-03025",
-  "entity_id": "ahmad"
  },
  {
   "claim_id": "clm-03025",
@@ -8058,10 +6786,6 @@
  {
   "claim_id": "clm-03027",
   "entity_id": "pomegranate"
- },
- {
-  "claim_id": "clm-03027",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03027",
@@ -8117,14 +6841,6 @@
  },
  {
   "claim_id": "clm-03032",
-  "entity_id": "sea_water"
- },
- {
-  "claim_id": "clm-03032",
-  "entity_id": "snow_water"
- },
- {
-  "claim_id": "clm-03032",
   "entity_id": "tirmidhi"
  },
  {
@@ -8142,10 +6858,6 @@
  {
   "claim_id": "clm-03034",
   "entity_id": "ginger"
- },
- {
-  "claim_id": "clm-03034",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03034",
@@ -8206,14 +6918,6 @@
  {
   "claim_id": "clm-03044",
   "entity_id": "khalal"
- },
- {
-  "claim_id": "clm-03044",
-  "entity_id": "rutab"
- },
- {
-  "claim_id": "clm-03045",
-  "entity_id": "al_qanun"
  },
  {
   "claim_id": "clm-03046",
@@ -8294,10 +6998,6 @@
  {
   "claim_id": "clm-03052",
   "entity_id": "al_qanun"
- },
- {
-  "claim_id": "clm-03052",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03052",
@@ -8465,10 +7165,6 @@
  },
  {
   "claim_id": "clm-03071",
-  "entity_id": "melancholia"
- },
- {
-  "claim_id": "clm-03071",
   "entity_id": "piles"
  },
  {
@@ -8488,12 +7184,12 @@
   "entity_id": "date_fruit"
  },
  {
-  "claim_id": "clm-03075",
-  "entity_id": "rutab"
+  "claim_id": "clm-03076",
+  "entity_id": "liver"
  },
  {
   "claim_id": "clm-03076",
-  "entity_id": "liver"
+  "entity_id": "rice"
  },
  {
   "claim_id": "clm-03076",
@@ -8510,10 +7206,6 @@
  {
   "claim_id": "clm-03077",
   "entity_id": "teeth"
- },
- {
-  "claim_id": "clm-03078",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03080",
@@ -8701,10 +7393,6 @@
  },
  {
   "claim_id": "clm-03107",
-  "entity_id": "snow_water"
- },
- {
-  "claim_id": "clm-03107",
   "entity_id": "stroke"
  },
  {
@@ -8738,10 +7426,6 @@
  {
   "claim_id": "clm-03110",
   "entity_id": "tharid"
- },
- {
-  "claim_id": "clm-03111",
-  "entity_id": "sciatica"
  },
  {
   "claim_id": "clm-03114",
@@ -8829,15 +7513,7 @@
  },
  {
   "claim_id": "clm-03123",
-  "entity_id": "rutab"
- },
- {
-  "claim_id": "clm-03123",
   "entity_id": "stomach"
- },
- {
-  "claim_id": "clm-03124",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03126",
@@ -8948,10 +7624,6 @@
   "entity_id": "pumpkin"
  },
  {
-  "claim_id": "clm-03147",
-  "entity_id": "rutab"
- },
- {
   "claim_id": "clm-03148",
   "entity_id": "headache"
  },
@@ -8986,10 +7658,6 @@
  {
   "claim_id": "clm-03149",
   "entity_id": "scabies"
- },
- {
-  "claim_id": "clm-03149",
-  "entity_id": "snow_water"
  },
  {
   "claim_id": "clm-03149",
@@ -9062,10 +7730,6 @@
  {
   "claim_id": "clm-03158",
   "entity_id": "abu_hanifa"
- },
- {
-  "claim_id": "clm-03162",
-  "entity_id": "aloe"
  },
  {
   "claim_id": "clm-03163",
@@ -9168,10 +7832,6 @@
   "entity_id": "leukoderma"
  },
  {
-  "claim_id": "clm-03168",
-  "entity_id": "snow_water"
- },
- {
   "claim_id": "clm-03170",
   "entity_id": "head"
  },
@@ -9206,10 +7866,6 @@
  {
   "claim_id": "clm-03173",
   "entity_id": "fenugreek"
- },
- {
-  "claim_id": "clm-03173",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03175",
@@ -9308,10 +7964,6 @@
   "entity_id": "stomach"
  },
  {
-  "claim_id": "clm-03182",
-  "entity_id": "snow_water"
- },
- {
   "claim_id": "clm-03184",
   "entity_id": "fenugreek"
  },
@@ -9366,10 +8018,6 @@
  {
   "claim_id": "clm-03198",
   "entity_id": "meat"
- },
- {
-  "claim_id": "clm-03199",
-  "entity_id": "pleurisy"
  },
  {
   "claim_id": "clm-03200",
@@ -9480,10 +8128,6 @@
   "entity_id": "tumor"
  },
  {
-  "claim_id": "clm-03213",
-  "entity_id": "toc_154"
- },
- {
   "claim_id": "clm-03215",
   "entity_id": "bukhari"
  },
@@ -9496,14 +8140,6 @@
   "entity_id": "rhazes"
  },
  {
-  "claim_id": "clm-03216",
-  "entity_id": "ahmad"
- },
- {
-  "claim_id": "clm-03217",
-  "entity_id": "veins"
- },
- {
   "claim_id": "clm-03218",
   "entity_id": "basil"
  },
@@ -9513,19 +8149,11 @@
  },
  {
   "claim_id": "clm-03218",
-  "entity_id": "sugar_cane"
- },
- {
-  "claim_id": "clm-03218",
   "entity_id": "teeth"
  },
  {
   "claim_id": "clm-03219",
   "entity_id": "fat"
- },
- {
-  "claim_id": "clm-03219",
-  "entity_id": "malik"
  },
  {
   "claim_id": "clm-03219",
@@ -9576,10 +8204,6 @@
   "entity_id": "oil"
  },
  {
-  "claim_id": "clm-03226",
-  "entity_id": "rutab"
- },
- {
   "claim_id": "clm-03227",
   "entity_id": "fat"
  },
@@ -9612,10 +8236,6 @@
   "entity_id": "fat"
  },
  {
-  "claim_id": "clm-03232",
-  "entity_id": "rutab"
- },
- {
   "claim_id": "clm-03233",
   "entity_id": "fat"
  },
@@ -9634,10 +8254,6 @@
  {
   "claim_id": "clm-03236",
   "entity_id": "kidney_stones"
- },
- {
-  "claim_id": "clm-03236",
-  "entity_id": "snow_water"
  },
  {
   "claim_id": "clm-03236",
@@ -9692,10 +8308,6 @@
   "entity_id": "heart"
  },
  {
-  "claim_id": "clm-03245",
-  "entity_id": "melancholia"
- },
- {
   "claim_id": "clm-03247",
   "entity_id": "cautery"
  },
@@ -9722,10 +8334,6 @@
  {
   "claim_id": "clm-03249",
   "entity_id": "gold"
- },
- {
-  "claim_id": "clm-03249",
-  "entity_id": "sciatica"
  },
  {
   "claim_id": "clm-03249",
@@ -9776,10 +8384,6 @@
   "entity_id": "headache"
  },
  {
-  "claim_id": "clm-03268",
-  "entity_id": "melancholia"
- },
- {
   "claim_id": "clm-03269",
   "entity_id": "date_fruit"
  },
@@ -9828,10 +8432,6 @@
   "entity_id": "sahih_muslim"
  },
  {
-  "claim_id": "clm-03275",
-  "entity_id": "toc_192"
- },
- {
   "claim_id": "clm-03276",
   "entity_id": "sunan_ibn_majah"
  },
@@ -9840,20 +8440,12 @@
   "entity_id": "basil"
  },
  {
-  "claim_id": "clm-03280",
-  "entity_id": "toc_192"
- },
- {
   "claim_id": "clm-03283",
   "entity_id": "diarrhea"
  },
  {
   "claim_id": "clm-03283",
   "entity_id": "heart"
- },
- {
-  "claim_id": "clm-03283",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03284",
@@ -9953,10 +8545,6 @@
  },
  {
   "claim_id": "clm-03291",
-  "entity_id": "rutab"
- },
- {
-  "claim_id": "clm-03291",
   "entity_id": "water"
  },
  {
@@ -10010,10 +8598,6 @@
  {
   "claim_id": "clm-03297",
   "entity_id": "pomegranate"
- },
- {
-  "claim_id": "clm-03297",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03297",
@@ -10108,10 +8692,6 @@
   "entity_id": "oil"
  },
  {
-  "claim_id": "clm-03309",
-  "entity_id": "rutab"
- },
- {
   "claim_id": "clm-03310",
   "entity_id": "olive"
  },
@@ -10122,10 +8702,6 @@
  {
   "claim_id": "clm-03312",
   "entity_id": "olive"
- },
- {
-  "claim_id": "clm-03312",
-  "entity_id": "veins"
  },
  {
   "claim_id": "clm-03313",
@@ -10148,10 +8724,6 @@
   "entity_id": "butter"
  },
  {
-  "claim_id": "clm-03314",
-  "entity_id": "rutab"
- },
- {
   "claim_id": "clm-03315",
   "entity_id": "blood"
  },
@@ -10165,19 +8737,11 @@
  },
  {
   "claim_id": "clm-03315",
-  "entity_id": "sciatica"
- },
- {
-  "claim_id": "clm-03315",
   "entity_id": "tumor"
  },
  {
   "claim_id": "clm-03316",
   "entity_id": "cough"
- },
- {
-  "claim_id": "clm-03316",
-  "entity_id": "melancholia"
  },
  {
   "claim_id": "clm-03316",
@@ -10200,14 +8764,6 @@
   "entity_id": "honey"
  },
  {
-  "claim_id": "clm-03317",
-  "entity_id": "snow_water"
- },
- {
-  "claim_id": "clm-03321",
-  "entity_id": "ghee"
- },
- {
   "claim_id": "clm-03322",
   "entity_id": "bladder"
  },
@@ -10222,10 +8778,6 @@
  {
   "claim_id": "clm-03322",
   "entity_id": "kidney"
- },
- {
-  "claim_id": "clm-03322",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03322",
@@ -10317,14 +8869,6 @@
  },
  {
   "claim_id": "clm-03332",
-  "entity_id": "rutab"
- },
- {
-  "claim_id": "clm-03332",
-  "entity_id": "snow_water"
- },
- {
-  "claim_id": "clm-03332",
   "entity_id": "stomach"
  },
  {
@@ -10338,10 +8882,6 @@
  {
   "claim_id": "clm-03334",
   "entity_id": "liver"
- },
- {
-  "claim_id": "clm-03334",
-  "entity_id": "snow_water"
  },
  {
   "claim_id": "clm-03334",
@@ -10358,10 +8898,6 @@
  {
   "claim_id": "clm-03336",
   "entity_id": "ghee"
- },
- {
-  "claim_id": "clm-03336",
-  "entity_id": "melancholia"
  },
  {
   "claim_id": "clm-03340",
@@ -10438,10 +8974,6 @@
  {
   "claim_id": "clm-03351",
   "entity_id": "throat"
- },
- {
-  "claim_id": "clm-03351",
-  "entity_id": "veins"
  },
  {
   "claim_id": "clm-03352",
@@ -10548,10 +9080,6 @@
   "entity_id": "miswak"
  },
  {
-  "claim_id": "clm-03371",
-  "entity_id": "toc_192"
- },
- {
   "claim_id": "clm-03373",
   "entity_id": "miswak"
  },
@@ -10562,10 +9090,6 @@
  {
   "claim_id": "clm-03374",
   "entity_id": "musk"
- },
- {
-  "claim_id": "clm-03374",
-  "entity_id": "toc_192"
  },
  {
   "claim_id": "clm-03375",
@@ -10609,10 +9133,6 @@
  },
  {
   "claim_id": "clm-03381",
-  "entity_id": "ahmad"
- },
- {
-  "claim_id": "clm-03381",
   "entity_id": "nasai"
  },
  {
@@ -10650,10 +9170,6 @@
  {
   "claim_id": "clm-03383",
   "entity_id": "lungs"
- },
- {
-  "claim_id": "clm-03383",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03383",
@@ -10736,10 +9252,6 @@
   "entity_id": "fish"
  },
  {
-  "claim_id": "clm-03391",
-  "entity_id": "rutab"
- },
- {
   "claim_id": "clm-03393",
   "entity_id": "salt"
  },
@@ -10762,10 +9274,6 @@
  {
   "claim_id": "clm-03397",
   "entity_id": "ambergris"
- },
- {
-  "claim_id": "clm-03397",
-  "entity_id": "sea_water"
  },
  {
   "claim_id": "clm-03399",
@@ -10810,10 +9318,6 @@
  {
   "claim_id": "clm-03404",
   "entity_id": "melasma"
- },
- {
-  "claim_id": "clm-03404",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03404",
@@ -10870,14 +9374,6 @@
  {
   "claim_id": "clm-03409",
   "entity_id": "shabram"
- },
- {
-  "claim_id": "clm-03409",
-  "entity_id": "veins"
- },
- {
-  "claim_id": "clm-03410",
-  "entity_id": "melancholia"
  },
  {
   "claim_id": "clm-03411",
@@ -10952,24 +9448,12 @@
   "entity_id": "roasted_meat"
  },
  {
-  "claim_id": "clm-03428",
-  "entity_id": "pleurisy"
- },
- {
-  "claim_id": "clm-03429",
-  "entity_id": "melancholia"
- },
- {
   "claim_id": "clm-03429",
   "entity_id": "mutton"
  },
  {
   "claim_id": "clm-03429",
   "entity_id": "roasted_meat"
- },
- {
-  "claim_id": "clm-03429",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03429",
@@ -11021,15 +9505,7 @@
  },
  {
   "claim_id": "clm-03435",
-  "entity_id": "rutab"
- },
- {
-  "claim_id": "clm-03435",
   "entity_id": "throat"
- },
- {
-  "claim_id": "clm-03436",
-  "entity_id": "aloe"
  },
  {
   "claim_id": "clm-03439",
@@ -11044,60 +9520,12 @@
   "entity_id": "heart"
  },
  {
-  "claim_id": "clm-03444",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-03445",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-03446",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-03447",
-  "entity_id": "aloe"
- },
- {
   "claim_id": "clm-03447",
   "entity_id": "head"
  },
  {
-  "claim_id": "clm-03448",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-03450",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-03452",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-03453",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-03454",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-03455",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-03456",
-  "entity_id": "aloe"
- },
- {
   "claim_id": "clm-03456",
   "entity_id": "heart"
- },
- {
-  "claim_id": "clm-03458",
-  "entity_id": "aloe"
  },
  {
   "claim_id": "clm-03460",
@@ -11114,10 +9542,6 @@
  {
   "claim_id": "clm-03462",
   "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-03462",
-  "entity_id": "toc_192"
  },
  {
   "claim_id": "clm-03464",
@@ -11157,10 +9581,6 @@
  },
  {
   "claim_id": "clm-03466",
-  "entity_id": "snow_water"
- },
- {
-  "claim_id": "clm-03466",
   "entity_id": "stomach"
  },
  {
@@ -11178,10 +9598,6 @@
  {
   "claim_id": "clm-03469",
   "entity_id": "heart"
- },
- {
-  "claim_id": "clm-03470",
-  "entity_id": "bones"
  },
  {
   "claim_id": "clm-03470",
@@ -11236,14 +9652,6 @@
   "entity_id": "tumor"
  },
  {
-  "claim_id": "clm-03486",
-  "entity_id": "toc_192"
- },
- {
-  "claim_id": "clm-03487",
-  "entity_id": "sciatica"
- },
- {
   "claim_id": "clm-03491",
   "entity_id": "fever"
  },
@@ -11254,10 +9662,6 @@
  {
   "claim_id": "clm-03496",
   "entity_id": "clay"
- },
- {
-  "claim_id": "clm-03496",
-  "entity_id": "rose"
  },
  {
   "claim_id": "clm-03497",
@@ -11322,10 +9726,6 @@
  {
   "claim_id": "clm-03508",
   "entity_id": "lungs"
- },
- {
-  "claim_id": "clm-03508",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03508",
@@ -11397,10 +9797,6 @@
  },
  {
   "claim_id": "clm-03521",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-03521",
   "entity_id": "grape"
  },
  {
@@ -11414,10 +9810,6 @@
  {
   "claim_id": "clm-03525",
   "entity_id": "grape"
- },
- {
-  "claim_id": "clm-03527",
-  "entity_id": "ahmad"
  },
  {
   "claim_id": "clm-03528",
@@ -11438,10 +9830,6 @@
  {
   "claim_id": "clm-03528",
   "entity_id": "raisin"
- },
- {
-  "claim_id": "clm-03528",
-  "entity_id": "vomiting"
  },
  {
   "claim_id": "clm-03529",
@@ -11529,23 +9917,11 @@
  },
  {
   "claim_id": "clm-03540",
-  "entity_id": "sea_water"
- },
- {
-  "claim_id": "clm-03540",
   "entity_id": "water"
  },
  {
   "claim_id": "clm-03543",
   "entity_id": "water"
- },
- {
-  "claim_id": "clm-03544",
-  "entity_id": "sea_water"
- },
- {
-  "claim_id": "clm-03545",
-  "entity_id": "sea_water"
  },
  {
   "claim_id": "clm-03547",
@@ -11576,10 +9952,6 @@
   "entity_id": "musk"
  },
  {
-  "claim_id": "clm-03553",
-  "entity_id": "toc_192"
- },
- {
   "claim_id": "clm-03555",
   "entity_id": "gold"
  },
@@ -11592,32 +9964,8 @@
   "entity_id": "musk"
  },
  {
-  "claim_id": "clm-03560",
-  "entity_id": "sea_water"
- },
- {
-  "claim_id": "clm-03561",
-  "entity_id": "sea_water"
- },
- {
-  "claim_id": "clm-03563",
-  "entity_id": "sea_water"
- },
- {
   "claim_id": "clm-03564",
   "entity_id": "al_qanun"
- },
- {
-  "claim_id": "clm-03564",
-  "entity_id": "butter"
- },
- {
-  "claim_id": "clm-03564",
-  "entity_id": "eye"
- },
- {
-  "claim_id": "clm-03564",
-  "entity_id": "sea_water"
  },
  {
   "claim_id": "clm-03565",
@@ -11652,24 +10000,12 @@
   "entity_id": "costus"
  },
  {
-  "claim_id": "clm-03568",
-  "entity_id": "aloe"
- },
- {
-  "claim_id": "clm-03569",
-  "entity_id": "aloe"
- },
- {
   "claim_id": "clm-03569",
   "entity_id": "camphor"
  },
  {
   "claim_id": "clm-03569",
   "entity_id": "muslim"
- },
- {
-  "claim_id": "clm-03570",
-  "entity_id": "aloe"
  },
  {
   "claim_id": "clm-03571",
@@ -11682,10 +10018,6 @@
  {
   "claim_id": "clm-03572",
   "entity_id": "agarwood"
- },
- {
-  "claim_id": "clm-03572",
-  "entity_id": "toc_192"
  },
  {
   "claim_id": "clm-03573",
@@ -11704,16 +10036,8 @@
   "entity_id": "incontinence"
  },
  {
-  "claim_id": "clm-03573",
-  "entity_id": "snow_water"
- },
- {
   "claim_id": "clm-03574",
   "entity_id": "agarwood"
- },
- {
-  "claim_id": "clm-03574",
-  "entity_id": "aloe"
  },
  {
   "claim_id": "clm-03574",
@@ -11722,10 +10046,6 @@
  {
   "claim_id": "clm-03576",
   "entity_id": "lentil"
- },
- {
-  "claim_id": "clm-03576",
-  "entity_id": "rose"
  },
  {
   "claim_id": "clm-03577",
@@ -11754,10 +10074,6 @@
  {
   "claim_id": "clm-03584",
   "entity_id": "blood"
- },
- {
-  "claim_id": "clm-03584",
-  "entity_id": "melancholia"
  },
  {
   "claim_id": "clm-03585",
@@ -11813,10 +10129,6 @@
  },
  {
   "claim_id": "clm-03598",
-  "entity_id": "malik"
- },
- {
-  "claim_id": "clm-03598",
   "entity_id": "rain_water"
  },
  {
@@ -11860,20 +10172,12 @@
   "entity_id": "faghiyah"
  },
  {
-  "claim_id": "clm-03616",
-  "entity_id": "malik"
- },
- {
   "claim_id": "clm-03619",
   "entity_id": "stroke"
  },
  {
   "claim_id": "clm-03620",
   "entity_id": "silver"
- },
- {
-  "claim_id": "clm-03621",
-  "entity_id": "sciatica"
  },
  {
   "claim_id": "clm-03621",
@@ -12033,10 +10337,6 @@
  },
  {
   "claim_id": "clm-03661",
-  "entity_id": "pleurisy"
- },
- {
-  "claim_id": "clm-03661",
   "entity_id": "stomach"
  },
  {
@@ -12085,19 +10385,11 @@
  },
  {
   "claim_id": "clm-03677",
-  "entity_id": "rutab"
- },
- {
-  "claim_id": "clm-03677",
   "entity_id": "sugar_cane"
  },
  {
   "claim_id": "clm-03677",
   "entity_id": "vomiting"
- },
- {
-  "claim_id": "clm-03678",
-  "entity_id": "muslim"
  },
  {
   "claim_id": "clm-03678",
@@ -12110,10 +10402,6 @@
  {
   "claim_id": "clm-03679",
   "entity_id": "throat"
- },
- {
-  "claim_id": "clm-03680",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03681",
@@ -12189,14 +10477,6 @@
  },
  {
   "claim_id": "clm-03694",
-  "entity_id": "ahmad"
- },
- {
-  "claim_id": "clm-03696",
-  "entity_id": "ahmad"
- },
- {
-  "claim_id": "clm-03697",
   "entity_id": "ahmad"
  },
  {
@@ -12293,10 +10573,6 @@
  },
  {
   "claim_id": "clm-03734",
-  "entity_id": "snow_water"
- },
- {
-  "claim_id": "clm-03734",
   "entity_id": "truffle"
  },
  {
@@ -12326,10 +10602,6 @@
  {
   "claim_id": "clm-03742",
   "entity_id": "oil"
- },
- {
-  "claim_id": "clm-03742",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03742",
@@ -12406,10 +10678,6 @@
  {
   "claim_id": "clm-03766",
   "entity_id": "rain_water"
- },
- {
-  "claim_id": "clm-03767",
-  "entity_id": "wajoor"
  },
  {
   "claim_id": "clm-03771",
@@ -12680,10 +10948,6 @@
   "entity_id": "oil"
  },
  {
-  "claim_id": "clm-03826",
-  "entity_id": "throat"
- },
- {
   "claim_id": "clm-03827",
   "entity_id": "date_palm"
  },
@@ -12726,10 +10990,6 @@
  {
   "claim_id": "clm-03832",
   "entity_id": "liver"
- },
- {
-  "claim_id": "clm-03832",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03832",
@@ -12782,10 +11042,6 @@
  {
   "claim_id": "clm-03842",
   "entity_id": "meat"
- },
- {
-  "claim_id": "clm-03843",
-  "entity_id": "sciatica"
  },
  {
   "claim_id": "clm-03844",
@@ -12849,15 +11105,7 @@
  },
  {
   "claim_id": "clm-03856",
-  "entity_id": "melancholia"
- },
- {
-  "claim_id": "clm-03856",
   "entity_id": "mutton"
- },
- {
-  "claim_id": "clm-03856",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03857",
@@ -12928,20 +11176,12 @@
   "entity_id": "blood"
  },
  {
-  "claim_id": "clm-03870",
-  "entity_id": "melancholia"
- },
- {
   "claim_id": "clm-03872",
   "entity_id": "galen"
  },
  {
   "claim_id": "clm-03873",
   "entity_id": "nasai"
- },
- {
-  "claim_id": "clm-03876",
-  "entity_id": "kidney"
  },
  {
   "claim_id": "clm-03876",
@@ -13000,16 +11240,8 @@
   "entity_id": "meat"
  },
  {
-  "claim_id": "clm-03882",
-  "entity_id": "rutab"
- },
- {
   "claim_id": "clm-03883",
   "entity_id": "meat"
- },
- {
-  "claim_id": "clm-03885",
-  "entity_id": "ear"
  },
  {
   "claim_id": "clm-03885",
@@ -13026,10 +11258,6 @@
  {
   "claim_id": "clm-03893",
   "entity_id": "meat"
- },
- {
-  "claim_id": "clm-03893",
-  "entity_id": "melancholia"
  },
  {
   "claim_id": "clm-03893",
@@ -13082,10 +11310,6 @@
  {
   "claim_id": "clm-03920",
   "entity_id": "meat"
- },
- {
-  "claim_id": "clm-03921",
-  "entity_id": "malik"
  },
  {
   "claim_id": "clm-03921",
@@ -13156,10 +11380,6 @@
   "entity_id": "milk"
  },
  {
-  "claim_id": "clm-03945",
-  "entity_id": "rutab"
- },
- {
   "claim_id": "clm-03946",
   "entity_id": "meat"
  },
@@ -13174,10 +11394,6 @@
  {
   "claim_id": "clm-03960",
   "entity_id": "gout"
- },
- {
-  "claim_id": "clm-03960",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03960",
@@ -13210,10 +11426,6 @@
  {
   "claim_id": "clm-03967",
   "entity_id": "meat"
- },
- {
-  "claim_id": "clm-03967",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-03967",
@@ -13276,14 +11488,6 @@
   "entity_id": "pigeon"
  },
  {
-  "claim_id": "clm-03977",
-  "entity_id": "rutab"
- },
- {
-  "claim_id": "clm-03977",
-  "entity_id": "sciatica"
- },
- {
   "claim_id": "clm-03979",
   "entity_id": "pigeon"
  },
@@ -13294,10 +11498,6 @@
  {
   "claim_id": "clm-03980",
   "entity_id": "meat"
- },
- {
-  "claim_id": "clm-03980",
-  "entity_id": "melancholia"
  },
  {
   "claim_id": "clm-03981",
@@ -13346,10 +11546,6 @@
  {
   "claim_id": "clm-03987",
   "entity_id": "piles"
- },
- {
-  "claim_id": "clm-03987",
-  "entity_id": "sciatica"
  },
  {
   "claim_id": "clm-03988",
@@ -13576,10 +11772,6 @@
   "entity_id": "frankincense"
  },
  {
-  "claim_id": "clm-04026",
-  "entity_id": "rose"
- },
- {
   "claim_id": "clm-04027",
   "entity_id": "frankincense"
  },
@@ -13594,10 +11786,6 @@
  {
   "claim_id": "clm-04034",
   "entity_id": "frankincense"
- },
- {
-  "claim_id": "clm-04034",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-04036",
@@ -13649,19 +11837,11 @@
  },
  {
   "claim_id": "clm-04041",
-  "entity_id": "sea_water"
- },
- {
-  "claim_id": "clm-04041",
   "entity_id": "stomach"
  },
  {
   "claim_id": "clm-04041",
   "entity_id": "tongue"
- },
- {
-  "claim_id": "clm-04045",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-04045",
@@ -13676,20 +11856,12 @@
   "entity_id": "nile_water"
  },
  {
-  "claim_id": "clm-04051",
-  "entity_id": "toc_192"
- },
- {
   "claim_id": "clm-04057",
   "entity_id": "nile_water"
  },
  {
   "claim_id": "clm-04059",
   "entity_id": "nile_water"
- },
- {
-  "claim_id": "clm-04060",
-  "entity_id": "snow_water"
  },
  {
   "claim_id": "clm-04060",
@@ -13852,10 +12024,6 @@
   "entity_id": "zamzam"
  },
  {
-  "claim_id": "clm-04103",
-  "entity_id": "muslim"
- },
- {
   "claim_id": "clm-04104",
   "entity_id": "zamzam"
  },
@@ -13868,16 +12036,8 @@
   "entity_id": "zamzam"
  },
  {
-  "claim_id": "clm-04109",
-  "entity_id": "ear"
- },
- {
   "claim_id": "clm-04110",
   "entity_id": "nile_water"
- },
- {
-  "claim_id": "clm-04111",
-  "entity_id": "ear"
  },
  {
   "claim_id": "clm-04111",
@@ -13886,18 +12046,6 @@
  {
   "claim_id": "clm-04112",
   "entity_id": "water"
- },
- {
-  "claim_id": "clm-04113",
-  "entity_id": "sea_water"
- },
- {
-  "claim_id": "clm-04114",
-  "entity_id": "sea_water"
- },
- {
-  "claim_id": "clm-04119",
-  "entity_id": "vomiting"
  },
  {
   "claim_id": "clm-04122",
@@ -13956,10 +12104,6 @@
   "entity_id": "marjoram"
  },
  {
-  "claim_id": "clm-04135",
-  "entity_id": "rose"
- },
- {
   "claim_id": "clm-04138",
   "entity_id": "blood"
  },
@@ -13974,10 +12118,6 @@
  {
   "claim_id": "clm-04138",
   "entity_id": "headache"
- },
- {
-  "claim_id": "clm-04138",
-  "entity_id": "melancholia"
  },
  {
   "claim_id": "clm-04138",
@@ -13998,10 +12138,6 @@
  {
   "claim_id": "clm-04139",
   "entity_id": "fat"
- },
- {
-  "claim_id": "clm-04139",
-  "entity_id": "myrrh"
  },
  {
   "claim_id": "clm-04139",
@@ -14072,10 +12208,6 @@
   "entity_id": "jammar"
  },
  {
-  "claim_id": "clm-04151",
-  "entity_id": "senna"
- },
- {
   "claim_id": "clm-04152",
   "entity_id": "date_palm"
  },
@@ -14100,16 +12232,8 @@
   "entity_id": "camel_animal"
  },
  {
-  "claim_id": "clm-04165",
-  "entity_id": "camel_animal"
- },
- {
   "claim_id": "clm-04169",
   "entity_id": "date_palm"
- },
- {
-  "claim_id": "clm-04169",
-  "entity_id": "rose"
  },
  {
   "claim_id": "clm-04170",
@@ -14152,20 +12276,12 @@
   "entity_id": "headache"
  },
  {
-  "claim_id": "clm-04176",
-  "entity_id": "rutab"
- },
- {
   "claim_id": "clm-04178",
   "entity_id": "head"
  },
  {
   "claim_id": "clm-04178",
   "entity_id": "heart"
- },
- {
-  "claim_id": "clm-04178",
-  "entity_id": "melancholia"
  },
  {
   "claim_id": "clm-04179",
@@ -14182,10 +12298,6 @@
  {
   "claim_id": "clm-04181",
   "entity_id": "lime"
- },
- {
-  "claim_id": "clm-04182",
-  "entity_id": "rose"
  },
  {
   "claim_id": "clm-04183",
@@ -14228,20 +12340,8 @@
   "entity_id": "stomach"
  },
  {
-  "claim_id": "clm-04189",
-  "entity_id": "rutab"
- },
- {
-  "claim_id": "clm-04190",
-  "entity_id": "rutab"
- },
- {
   "claim_id": "clm-04191",
   "entity_id": "chicory"
- },
- {
-  "claim_id": "clm-04191",
-  "entity_id": "rose"
  },
  {
   "claim_id": "clm-04193",
@@ -14294,10 +12394,6 @@
  {
   "claim_id": "clm-04200",
   "entity_id": "liver"
- },
- {
-  "claim_id": "clm-04200",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-04201",
@@ -14441,15 +12537,7 @@
  },
  {
   "claim_id": "clm-04223",
-  "entity_id": "malik"
- },
- {
-  "claim_id": "clm-04223",
   "entity_id": "pumpkin"
- },
- {
-  "claim_id": "clm-04224",
-  "entity_id": "malik"
  },
  {
   "claim_id": "clm-04224",
@@ -14466,10 +12554,6 @@
  {
   "claim_id": "clm-04229",
   "entity_id": "pumpkin"
- },
- {
-  "claim_id": "clm-04229",
-  "entity_id": "rutab"
  },
  {
   "claim_id": "clm-04230",
@@ -14550,10 +12634,6 @@
  {
   "claim_id": "clm-04237",
   "entity_id": "health_preservation"
- },
- {
-  "claim_id": "clm-04237",
-  "entity_id": "kidney"
  },
  {
   "claim_id": "clm-04238",
@@ -14716,16 +12796,8 @@
   "entity_id": "water"
  },
  {
-  "claim_id": "clm-04272",
-  "entity_id": "sciatica"
- },
- {
   "claim_id": "clm-04274",
   "entity_id": "pigeon"
- },
- {
-  "claim_id": "clm-04278",
-  "entity_id": "sciatica"
  },
  {
   "claim_id": "clm-04278",
@@ -14780,10 +12852,6 @@
   "entity_id": "miswak"
  },
  {
-  "claim_id": "clm-04294",
-  "entity_id": "rose"
- },
- {
   "claim_id": "clm-04302",
   "entity_id": "phlebotomy"
  },
@@ -14834,10 +12902,6 @@
  {
   "claim_id": "clm-04315",
   "entity_id": "istifragh"
- },
- {
-  "claim_id": "clm-04315",
-  "entity_id": "snow_water"
  },
  {
   "claim_id": "clm-04318",
@@ -14924,10 +12988,6 @@
   "entity_id": "pigeon"
  },
  {
-  "claim_id": "clm-04329",
-  "entity_id": "grape"
- },
- {
   "claim_id": "clm-04332",
   "entity_id": "sleep"
  },
@@ -14964,19 +13024,7 @@
   "entity_id": "tadawi"
  },
  {
-  "claim_id": "clm-04344",
-  "entity_id": "kidney"
- },
- {
-  "claim_id": "clm-04347",
-  "entity_id": "muslim"
- },
- {
   "claim_id": "clm-04355",
   "entity_id": "ahmad"
- },
- {
-  "claim_id": "clm-04356",
-  "entity_id": "back"
  }
 ]

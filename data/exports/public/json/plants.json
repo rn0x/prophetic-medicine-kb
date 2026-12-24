@@ -200,14 +200,6 @@
   "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Astragalus sarcocolla Dymock (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
-  "entity_id": "myrrh",
-  "scientific_name": "Commiphora spp.",
-  "scientific_name_status": "genus_level",
-  "identification_note": null,
-  "family": null,
-  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_genus — Commiphora Jacq. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
- },
- {
   "entity_id": "mustard",
   "scientific_name": "Sinapis/Brassica spp.",
   "scientific_name_status": "genus_level",
@@ -299,7 +291,7 @@
   "entity_id": "sugar_cane",
   "scientific_name": "Saccharum officinarum",
   "scientific_name_status": "commonly_identified",
-  "identification_note": null,
+  "identification_note": "«القصب» المجرد يطلق في النص على القصب/الأنابيب وغيره؛ يُقصر المطابقة على «قصب السكر».",
   "family": null,
   "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Saccharum officinarum L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
@@ -318,5 +310,13 @@
   "identification_note": null,
   "family": null,
   "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Hordeum vulgare L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
+ },
+ {
+  "entity_id": "rice",
+  "scientific_name": "Pinus spp.",
+  "scientific_name_status": "genus_level",
+  "identification_note": "«الأرز» في هذا الكتاب (ص 410–411) فسّره المؤلف بأنه الصَّنَوْبَر (pine) لا حب الأرز Oryza sativa الشائع اليوم؛ أُصلح التعيين بعد المراجعة.",
+  "family": null,
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_genus — Pinus L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  }
 ]

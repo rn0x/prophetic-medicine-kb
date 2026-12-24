@@ -34,7 +34,13 @@ def main() -> int:
         author = (im.get("author") or "—").replace("|", "/")[:120]
         lic = f"{im.get('license') or '—'} ({im.get('license_url') or '—'})".replace("|", "/")
         lines.append(f"| {im.get('entity_id')} | `{im.get('file_path')}` | {author} | {lic} | {im.get('source_page_url') or '—'} |")
-    lines += ["", f"> صفحة العرض `site/` تستخدم نسخاً مصغّرة (≤760px) من {len([1 for x in imgs if x.get('entity_id')])} صورة مرتبطة بعناصر التصدير العام (219 منها في v0.3.0)، مع نسبة المؤلف والترخيص ورابط المصدر داخل صفحة كل عنصر وجدول `site/attribution/index.html`. الصور الـ21 الإضافية لعناصر معجمية غير واردة في المتن تبقى ضمن الأرشيف الكامل `pmkb-public-images.zip` وهذا الملف.",
+    try:
+        pub_imgs = int(json.loads((ROOT / "data/exports/public/manifest.json").read_text(encoding="utf-8"))
+                       ["table_counts"]["images"])
+    except Exception:  # noqa: BLE001
+        pub_imgs = sum(1 for x in imgs if x.get("entity_id"))
+    extra_imgs = max(0, len(imgs) - pub_imgs)
+    lines += ["", f"> صفحة العرض `site/` تستخدم نسخاً مصغّرة (≤760px) من {pub_imgs} صورة مرتبطة بعناصر التصدير العام، مع نسبة المؤلف والترخيص ورابط المصدر داخل صفحة كل عنصر وجدول `site/attribution/index.html`. الصور الـ{extra_imgs} الإضافية (لعُنصر معجمي بلا إشارة نصية مطابقة أو غير مدرج في النطاق العام) تبقى ضمن الأرشيف الكامل `pmkb-public-images.zip` وهذا الملف.",
               "> ترخيص البيانات المنظمة بإعداد المشروع: CC BY 4.0؛ النص التراثي: الملك العام؛ الصور: بحسب كل ملف كما في الجدول أعلاه.",
               "", "## 2. صور الطبعة (محلية — غير منشورة)", "",
               f"عدد الصور/القطع المحلية: **{len(local)}** (صورة فوتوغرافية كاملة لصفحة الطبعة ص 40 + مرشحات قصّ زخرفية). "

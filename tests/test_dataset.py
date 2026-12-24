@@ -219,7 +219,7 @@ def test_public_passages_have_no_editorial_footnotes():
 def test_public_entity_counters_and_training_are_public_scope():
     ents = {e["entity_id"]: e for e in jl(PUB / "jsonl/entities.jsonl")}
     mentions = jl(PUB / "jsonl/entity_mentions.jsonl")
-    assert len(ents) == 233
+    assert len(ents) == 226
     for removed in ("al_hawi", "chickpea", "sesame_oil", "zad_almaad"):
         assert removed not in ents, f"{removed} was mentioned only in editorial footnotes"
     stats: dict[str, dict[str, int]] = {}
@@ -239,14 +239,14 @@ def test_public_entity_counters_and_training_are_public_scope():
     # public cards use public-scope stats and sources only
     public_passages = {p["passage_id"] for p in jl(PUB / "jsonl/passages.jsonl")}
     cards = jl(PUB / "jsonl/knowledge_cards.jsonl")
-    assert len(cards) == 233 and all(c["release_status"] == "public" for c in cards)
+    assert len(cards) == 226 and all(c["release_status"] == "public" for c in cards)
     for cp in jl(PUB / "jsonl/card_passages.jsonl"):
         assert cp["passage_id"] in public_passages
     # training: every source page and every page-lookup answer stays in 11-598
     tr = ROOT / "data/exports/training"
     items = jl(tr / "qa_all.jsonl")
     stats = json.loads((tr / "stats.json").read_text(encoding="utf-8"))
-    assert len(items) == stats["total"] >= 1400
+    assert len(items) == stats["total"] >= 1300
     for it in items:
         assert 11 <= it["source"]["page"] <= 598, it["id"]
         if it["task_type"] == "entity_pages_lookup":

@@ -4,7 +4,7 @@
 
 - **الدليل الكامل:** [docs/site.md](site.md)
 - **البناء:** `python scripts/build_brand.py && python scripts/build_site.py`
-- **المخرجات:** `site/` (1,606 صفحة + 404 · 219 صورة · 16 ملف تحميل · `sitemap.xml` · `robots.txt` · `manifest.webmanifest` · `llms.txt`).
+- **المخرجات:** `site/` (1,592 صفحة + 404 · 218 صورة · 16 ملف تحميل · `sitemap.xml` · `robots.txt` · `manifest.webmanifest` · `llms.txt`).
 - **النطاق:** يُبنى من `data/exports/public/` و`data/images/external/` و`ATTRIBUTION.md` فقط؛ لا يقرأ البيانات المحلية (الحواشي المفصولة، `data/raw`، `data/knowledge`، `data/database`).
 - **التشغيل المحلي:** `python -m http.server 8000` ثم `http://localhost:8000/site/` (أو افتح `site/index.html` مباشرة).
 - **النشر:** GitHub Pages عبر `.github/workflows/pages.yml` → <https://tibb-nabawi.i8x.net/>.

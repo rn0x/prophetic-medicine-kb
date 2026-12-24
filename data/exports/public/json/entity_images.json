@@ -804,12 +804,6 @@
   "confidence": 0.66
  },
  {
-  "entity_id": "myrrh",
-  "image_id": "img-ext-myrrh",
-  "role": "illustration",
-  "confidence": 0.7
- },
- {
   "entity_id": "nabq",
   "image_id": "img-ext-nabq",
   "role": "illustration",

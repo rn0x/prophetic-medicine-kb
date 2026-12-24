@@ -63,22 +63,22 @@ def test_site_manifest_matches_public_export_and_counts():
     manifest = json.loads((SITE / "manifest.json").read_text(encoding="utf-8"))
     counts = manifest["counts"]
     tc = json.loads((PUB / "manifest.json").read_text(encoding="utf-8"))["table_counts"]
-    assert counts["entities"] == tc["entities"] == 233
-    assert counts["cards"] == tc["knowledge_cards"] == 233
+    assert counts["entities"] == tc["entities"] == 226
+    assert counts["cards"] == tc["knowledge_cards"] == 226
     assert counts["passages"] == tc["passages"] == 636
     assert counts["hadiths"] == tc["hadiths"] == 337
     assert counts["quran"] == tc["quran_references"] == 132
     assert counts["claims"] == tc["claims"] == 4319
     assert counts["safety"] == tc["safety_notes"] == 410
     assert counts["recipes"] == tc["recipes"] == 4
-    assert counts["images"] == tc["images"] == 219
-    assert counts["taxonomy"] == tc["taxonomy_verifications"] == 86
+    assert counts["images"] == tc["images"] == 218
+    assert counts["taxonomy"] == tc["taxonomy_verifications"] == 85
     assert counts["chapters"] == tc["chapters"] == 18
     assert counts["sections"] == tc["sections"] == 284
-    assert counts["relations"] == tc["relations"] == 4575
+    assert counts["relations"] == tc["relations"] == 3917
     assert counts["tables"] == len([t for t in tc if t != "meta"]) == 35
-    assert manifest["pages"] == 1606
-    assert manifest["images"] == 219 and manifest["version"] == "0.3.0"
+    assert manifest["pages"] == 1592
+    assert manifest["images"] == 218 and manifest["version"] == "0.3.0"
     assert manifest["base_url"] == BASE_URL
     # one HTML page per registered page + 404
     assert len(html_files()) == manifest["pages"] + 1
@@ -124,7 +124,7 @@ def test_every_page_has_seo_metadata_and_valid_jsonld():
             assert title not in seen_titles, f"duplicate title: {title} ({rel} vs {seen_titles.get(title)})"
             seen_titles[title] = rel
         checked += 1
-    assert checked == 1607
+    assert checked == 1593
 
 
 def test_no_emoji_and_no_local_or_edition_leaks():
@@ -226,12 +226,12 @@ def test_data_page_search_and_graph_assets():
     js = (SITE / "assets/js/search-data.js").read_text(encoding="utf-8")
     assert js.startswith("window.PMK_SEARCH=")
     data = json.loads(js[len("window.PMK_SEARCH="):].strip().rstrip(";"))
-    assert len(data["entities"]) == 233 and len(data["cards"]) == 233 and len(data["hadiths"]) == 337
+    assert len(data["entities"]) == 226 and len(data["cards"]) == 226 and len(data["hadiths"]) == 337
     assert len(data["quran"]) == 132 and len(data["passages"]) == 636 and len(data["claims"]) == 4319
     assert len(data["recipes"]) == 4
     gjs = (SITE / "assets/js/graph-data.js").read_text(encoding="utf-8")
     gd = json.loads(gjs[len("window.PMK_GRAPH="):].strip().rstrip(";"))
-    assert len(gd["nodes"]) == 233 and len(gd["edges"]) > 1000
+    assert len(gd["nodes"]) == 226 and len(gd["edges"]) > 1000
     assert all(len(e) == 3 and isinstance(e[0], str) for e in gd["edges"][:10])
 
 
@@ -240,9 +240,9 @@ def test_downloads_are_real_archives_and_public_sqlite_is_aligned():
     con = sqlite3.connect(str(dl / "pmkb_public.sqlite"))
     try:
         assert con.execute("PRAGMA integrity_check").fetchone()[0] == "ok"
-        for table, n in {"entities": 233, "knowledge_cards": 233, "passages": 636, "hadiths": 337,
+        for table, n in {"entities": 226, "knowledge_cards": 226, "passages": 636, "hadiths": 337,
                          "quran_references": 132, "claims": 4319, "safety_notes": 410, "recipes": 4,
-                         "images": 219, "taxonomy_verifications": 86, "relations": 4575, "takhrij_hints": 0}.items():
+                         "images": 218, "taxonomy_verifications": 85, "relations": 3917, "takhrij_hints": 0}.items():
             assert con.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0] == n, table
         # no mention/page outside the public scope
         assert con.execute("SELECT COUNT(*) FROM passages WHERE page_number NOT BETWEEN 11 AND 598").fetchone()[0] == 0
@@ -265,7 +265,7 @@ def test_downloads_are_real_archives_and_public_sqlite_is_aligned():
         names = z.namelist()
         assert "jsonl/entities.jsonl" in names and "jsonl/passages.jsonl" in names and "jsonl/hadiths.jsonl" in names
         ent = [json.loads(x) for x in z.read("jsonl/entities.jsonl").decode("utf-8").splitlines() if x.strip()]
-        assert len(ent) == 233
+        assert len(ent) == 226
     with zipfile.ZipFile(dl / "pmkb-public-images.zip") as z:
         names = z.namelist()
         jpgs = [n for n in names if n.lower().endswith(".jpg")]

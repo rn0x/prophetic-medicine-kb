@@ -18,7 +18,8 @@
    "scientific_name": "Nigella sativa",
    "scientific_name_status": "commonly_identified",
    "identification_note": "تعددت أسماؤها في كتب الطب القديم؛ الشونيز اسم فارسي شائع لها.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "fenugreek",
@@ -33,7 +34,8 @@
    "scientific_name": "Trigonella foenum-graecum",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "senna",
@@ -49,7 +51,15 @@
    "scientific_name": "Senna alexandrina",
    "scientific_name_status": "commonly_identified",
    "identification_note": "يُعرف أيضاً بالسنامكي؛ يشمل الجنس أنواعاً عدة.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": {
+    "diacritic_exclude": [
+     "سِنّ"
+    ],
+    "context_exclude": [
+     "(?:اصغر|اكبر)\\s+القوم\\s+سنا"
+    ]
+   }
   },
   {
    "id": "miswak",
@@ -66,7 +76,8 @@
    "scientific_name": "Salvadora persica",
    "scientific_name_status": "commonly_identified",
    "identification_note": "السواك في النص هو عود الأراك غالباً؛ الاسم العلمي يخص الأراك.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "henna",
@@ -80,7 +91,8 @@
    "scientific_name": "Lawsonia inermis",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "ginger",
@@ -94,7 +106,8 @@
    "scientific_name": "Zingiber officinale",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "garlic",
@@ -108,7 +121,8 @@
    "scientific_name": "Allium sativum",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "onion",
@@ -122,7 +136,8 @@
    "scientific_name": "Allium cepa",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "costus",
@@ -140,7 +155,12 @@
    "scientific_name": "Saussurea costus",
    "scientific_name_status": "commonly_identified",
    "identification_note": "القسط أنواع (بحري/هندي)؛ التعيين العلمي المذكور للقسط الهندي الشائع.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": {
+    "diacritic_exclude": [
+     "قِسْط"
+    ]
+   }
   },
   {
    "id": "aloe",
@@ -156,7 +176,15 @@
    "scientific_name": "Aloe spp.",
    "scientific_name_status": "genus_level",
    "identification_note": "«الصبر» في النص قد يعني نبات الصبار/or الصبر بمعنى الاحتمال؛ يحتاج السياق للتمييز.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": {
+    "page_allow": [
+     [
+      479,
+      480
+     ]
+    ]
+   }
   },
   {
    "id": "colocynth",
@@ -171,7 +199,8 @@
    "scientific_name": "Citrullus colocynthis",
    "scientific_name_status": "commonly_identified",
    "identification_note": "نبات سام؛ التحذيرات المتعلقة به مهمة.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "wormwood",
@@ -186,7 +215,8 @@
    "scientific_name": "Artemisia spp.",
    "scientific_name_status": "genus_level",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "saffron",
@@ -200,7 +230,8 @@
    "scientific_name": "Crocus sativus",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "rose",
@@ -215,7 +246,12 @@
    "scientific_name": "Rosa spp.",
    "scientific_name_status": "genus_level",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": {
+    "diacritic_require": [
+     "وَرْد"
+    ]
+   }
   },
   {
    "id": "camphor",
@@ -229,7 +265,8 @@
    "scientific_name": "Cinnamomum camphora",
    "scientific_name_status": "commonly_identified",
    "identification_note": "الكافور مادة بلورية عطرية تُستخرج من شجر الكافور.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "clove",
@@ -243,7 +280,8 @@
    "scientific_name": "Syzygium aromaticum",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "mint",
@@ -257,7 +295,8 @@
    "scientific_name": "Mentha spp.",
    "scientific_name_status": "genus_level",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "marjoram",
@@ -272,7 +311,8 @@
    "scientific_name": "Origanum majorana",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "basil",
@@ -287,7 +327,8 @@
    "scientific_name": "Ocimum spp.",
    "scientific_name_status": "genus_level",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "chicory",
@@ -304,7 +345,8 @@
    "scientific_name": "Cichorium intybus",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "narcissus",
@@ -318,7 +360,8 @@
    "scientific_name": "Narcissus spp.",
    "scientific_name_status": "genus_level",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "idhkhir",
@@ -333,7 +376,8 @@
    "scientific_name": "Cymbopogon spp.",
    "scientific_name_status": "genus_level",
    "identification_note": "نبات عشبي عطري يُشبه الإذخر في الجزيرة العربية.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "wars",
@@ -347,7 +391,8 @@
    "scientific_name": "Flemingia grahamiana",
    "scientific_name_status": "commonly_identified",
    "identification_note": "نبات صبغي أصفر يُستعمل في الطب القديم.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "wasma",
@@ -361,7 +406,8 @@
    "scientific_name": "Indigofera tinctoria",
    "scientific_name_status": "commonly_identified",
    "identification_note": "تُستعمل صبغاً؛ التعيين العلمي شائع ويُحتمل Isatis tinctoria.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "katam",
@@ -375,7 +421,12 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "نبات صبغي لم يُحسم تعيينه العلمي؛ لا يُنسب إلى نوع محدد.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "diacritic_exclude": [
+     "وَكَتَمَ"
+    ]
+   }
   },
   {
    "id": "shabram",
@@ -389,7 +440,8 @@
    "scientific_name": "Euphorbia spp.",
    "scientific_name_status": "uncertain",
    "identification_note": "نبات مسهل قوي/سام؛ التعيين العلمي غير محسوم.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "anzarot",
@@ -404,7 +456,8 @@
    "scientific_name": "Astragalus sarcocolla",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "myrrh",
@@ -413,13 +466,20 @@
    "category_id": "medicinal_herbs",
    "aliases": [
     "المر",
-    "المُرّ",
     "صمغ المر"
    ],
    "scientific_name": "Commiphora spp.",
    "scientific_name_status": "genus_level",
-   "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_note": "التمييز بين «المُرّ» (صمغ المر) و«المَرء» (الشخص) و«المرّ» (الطعم) يحتاج سياقاً؛ لا تُطابق إلا قرائن الصمغ/الدهن الطبي.",
+   "identification_source": "curated_by_project_team",
+   "match_rules": {
+    "diacritic_follow_exclude": [
+     "ء"
+    ],
+    "context_exclude": [
+     "(?:اللوز|لوز)\\s+المر"
+    ]
+   }
   },
   {
    "id": "asafoetida",
@@ -434,7 +494,8 @@
    "scientific_name": "Ferula spp.",
    "scientific_name_status": "genus_level",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "harmal",
@@ -449,7 +510,8 @@
    "scientific_name": "Peganum harmala",
    "scientific_name_status": "commonly_identified",
    "identification_note": "نبات سام عند سوء الاستعمال.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "safflower",
@@ -463,7 +525,8 @@
    "scientific_name": "Carthamus tinctorius",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "lupin",
@@ -477,7 +540,8 @@
    "scientific_name": "Lupinus spp.",
    "scientific_name_status": "genus_level",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "mustard",
@@ -492,7 +556,8 @@
    "scientific_name": "Sinapis/Brassica spp.",
    "scientific_name_status": "genus_level",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "flax",
@@ -508,7 +573,8 @@
    "scientific_name": "Linum usitatissimum",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "black_myrobalan",
@@ -525,7 +591,8 @@
    "scientific_name": "Terminalia chebula",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "terminalia",
@@ -539,7 +606,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "date_palm",
@@ -556,7 +624,12 @@
    "scientific_name": "Phoenix dactylifera",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": {
+    "diacritic_exclude": [
+     "نُخِل"
+    ]
+   }
   },
   {
    "id": "date_fruit",
@@ -571,7 +644,12 @@
    "scientific_name": "Phoenix dactylifera",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": {
+    "diacritic_exclude": [
+     "تُمِر"
+    ]
+   }
   },
   {
    "id": "ajwa",
@@ -586,7 +664,8 @@
    "scientific_name": "Phoenix dactylifera (Ajwa cultivar)",
    "scientific_name_status": "commonly_identified",
    "identification_note": "صنف من تمر المدينة المنورة.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "rutab",
@@ -600,7 +679,12 @@
    "scientific_name": "Phoenix dactylifera",
    "scientific_name_status": "commonly_identified",
    "identification_note": "التمر الطري الناضج.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": {
+    "diacritic_require": [
+     "رُّ?طَب"
+    ]
+   }
   },
   {
    "id": "khalal",
@@ -614,7 +698,8 @@
    "scientific_name": "Phoenix dactylifera",
    "scientific_name_status": "commonly_identified",
    "identification_note": "التمر في طور الخلال.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "bisr",
@@ -628,7 +713,8 @@
    "scientific_name": "Phoenix dactylifera",
    "scientific_name_status": "commonly_identified",
    "identification_note": "التمر قبل نضجه.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "palm_pollen",
@@ -644,7 +730,12 @@
    "scientific_name": "Phoenix dactylifera",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": {
+    "context_exclude": [
+     "طلع\\s+النجم"
+    ]
+   }
   },
   {
    "id": "faghiyah",
@@ -659,7 +750,8 @@
    "scientific_name": "Phoenix dactylifera",
    "scientific_name_status": "commonly_identified",
    "identification_note": "زهر النخل/طلعه عند بعض أهل اللغة.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "jammar",
@@ -674,7 +766,13 @@
    "scientific_name": "Phoenix dactylifera",
    "scientific_name_status": "commonly_identified",
    "identification_note": "قلب النخلة.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": {
+    "context_exclude": [
+     "رمي\\s+الجمار",
+     "يرمي\\s+الجمار"
+    ]
+   }
   },
   {
    "id": "fig",
@@ -688,7 +786,8 @@
    "scientific_name": "Ficus carica",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "olive",
@@ -702,7 +801,8 @@
    "scientific_name": "Olea europaea",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "olive_oil",
@@ -717,7 +817,8 @@
    "scientific_name": "Olea europaea",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "pomegranate",
@@ -731,7 +832,8 @@
    "scientific_name": "Punica granatum",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "quince",
@@ -745,7 +847,8 @@
    "scientific_name": "Cydonia oblonga",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "grape",
@@ -760,7 +863,12 @@
    "scientific_name": "Vitis vinifera",
    "scientific_name_status": "commonly_identified",
    "identification_note": "«الكرم» من أسماء شجر العنب.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": {
+    "diacritic_exclude": [
+     "كَرَم"
+    ]
+   }
   },
   {
    "id": "raisin",
@@ -774,7 +882,8 @@
    "scientific_name": "Vitis vinifera",
    "scientific_name_status": "commonly_identified",
    "identification_note": "العنب المجفف.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "citron",
@@ -789,7 +898,8 @@
    "scientific_name": "Citrus medica",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "watermelon",
@@ -803,7 +913,8 @@
    "scientific_name": "Citrullus lanatus",
    "scientific_name_status": "commonly_identified",
    "identification_note": "الاسم التاريخي قد يشمل البطيخ والشمام؛ الشائع اليوم البطيخ الأحمر.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "cucumber",
@@ -817,7 +928,8 @@
    "scientific_name": "Cucumis sativus",
    "scientific_name_status": "commonly_identified",
    "identification_note": "يُفسر غالباً بالخيار؛ يحتمل Cucumis melo var. flexuosus.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "pumpkin",
@@ -833,7 +945,15 @@
    "scientific_name": "Lagenaria siceraria / Cucurbita pepo",
    "scientific_name_status": "uncertain",
    "identification_note": "اليقطين في التفسير يشمل القرع؛ التعيين النوعي غير محسوم.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": {
+    "diacritic_exclude": [
+     "قَرَعَ"
+    ],
+    "context_exclude": [
+     "قرع\\s+باب"
+    ]
+   }
   },
   {
    "id": "eggplant",
@@ -847,7 +967,8 @@
    "scientific_name": "Solanum melongena",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "chard",
@@ -861,7 +982,8 @@
    "scientific_name": "Beta vulgaris",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "leek",
@@ -875,7 +997,8 @@
    "scientific_name": "Allium ampeloprasum",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "celery",
@@ -889,7 +1012,8 @@
    "scientific_name": "Apium graveolens",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "truffle",
@@ -905,7 +1029,8 @@
    "scientific_name": "Terfezia spp.",
    "scientific_name_status": "genus_level",
    "identification_note": "فطر صحراوي (كمأة)؛ الأنواع متعددة.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "nabq",
@@ -921,7 +1046,8 @@
    "scientific_name": "Ziziphus spina-christi",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "talh",
@@ -937,7 +1063,8 @@
    "scientific_name": "Vachellia spp. (Acacia)",
    "scientific_name_status": "genus_level",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "kabath",
@@ -951,7 +1078,8 @@
    "scientific_name": "Salvadora persica",
    "scientific_name_status": "commonly_identified",
    "identification_note": "ثمر الأراك قبل نضجه.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "sugar_cane",
@@ -959,14 +1087,13 @@
    "type": "plant",
    "category_id": "medicinal_herbs",
    "aliases": [
-    "قصب السكر",
-    "قصب",
-    "القصب"
+    "قصب السكر"
    ],
    "scientific_name": "Saccharum officinarum",
    "scientific_name_status": "commonly_identified",
-   "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_note": "«القصب» المجرد يطلق في النص على القصب/الأنابيب وغيره؛ يُقصر المطابقة على «قصب السكر».",
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "sidr_honey",
@@ -980,7 +1107,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "يُنسب إلى رحيق شجر السدر؛ لم يرد كعنصر مستقل بالضرورة.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "apple",
@@ -994,7 +1122,8 @@
    "scientific_name": "Malus domestica",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "banana",
@@ -1008,7 +1137,8 @@
    "scientific_name": "Musa spp.",
    "scientific_name_status": "genus_level",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "almond",
@@ -1022,7 +1152,8 @@
    "scientific_name": "Prunus dulcis",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "sesame",
@@ -1037,7 +1168,8 @@
    "scientific_name": "Sesamum indicum",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "sesame_oil",
@@ -1052,7 +1184,8 @@
    "scientific_name": "Sesamum indicum",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "walnut",
@@ -1066,7 +1199,12 @@
    "scientific_name": "Juglans regia",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": {
+    "diacritic_exclude": [
+     "جَوَّز"
+    ]
+   }
   },
   {
    "id": "wheat",
@@ -1083,7 +1221,8 @@
    "scientific_name": "Triticum aestivum",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "barley",
@@ -1097,22 +1236,26 @@
    "scientific_name": "Hordeum vulgare",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "rice",
-   "name_ar": "الأرز",
-   "type": "food",
-   "category_id": "grains_legumes",
+   "name_ar": "الأرز (الصنوبر)",
+   "type": "plant",
+   "category_id": "trees_plants_parts",
    "aliases": [
+    "الأرز (الصنوبر)",
     "الأرز",
     "أرز",
-    "الرز"
+    "الصنوبر",
+    "حب الصنوبر"
    ],
-   "scientific_name": "Oryza sativa",
-   "scientific_name_status": "commonly_identified",
-   "identification_note": "في حرف الألف ورد «الأرز» في صفحتين؛ قد تتداخل الإحالة مع شجر الأرز (الصنوبر) عند بعض اللغويين.",
-   "identification_source": "curated_by_project_team"
+   "scientific_name": "Pinus spp.",
+   "scientific_name_status": "genus_level",
+   "identification_note": "«الأرز» في هذا الكتاب (ص 410–411) فسّره المؤلف بأنه الصَّنَوْبَر (pine) لا حب الأرز Oryza sativa الشائع اليوم؛ أُصلح التعيين بعد المراجعة.",
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "lentil",
@@ -1126,7 +1269,8 @@
    "scientific_name": "Lens culinaris",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "chickpea",
@@ -1140,7 +1284,8 @@
    "scientific_name": "Cicer arietinum",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "fava_bean",
@@ -1155,7 +1300,8 @@
    "scientific_name": "Vicia faba",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "bread",
@@ -1169,7 +1315,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "غذاء مركب من دقيق الحبوب (غالباً القمح).",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "tharid",
@@ -1183,7 +1330,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "طعام من خبز مبلول بمرق اللحم.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "talbinah",
@@ -1198,7 +1346,8 @@
    "scientific_name": "Hordeum vulgare",
    "scientific_name_status": "commonly_identified",
    "identification_note": "حساء/عصيدة من دقيق الشعير.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "sawiq",
@@ -1212,7 +1361,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "دقيق الحبوب المحمص (غالباً الشعير أو القمح).",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "vinegar",
@@ -1226,7 +1376,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "خل العنب أو التمر أو غيرهما.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "meat",
@@ -1241,7 +1392,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "لفظ عام يشمل لحوم الأنعام والطيور وغيرها.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "mutton",
@@ -1257,7 +1409,8 @@
    "scientific_name": "Ovis aries",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "goat_meat",
@@ -1272,7 +1425,8 @@
    "scientific_name": "Capra hircus",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "beef",
@@ -1286,7 +1440,8 @@
    "scientific_name": "Bos taurus",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "camel_meat",
@@ -1301,7 +1456,8 @@
    "scientific_name": "Camelus dromedarius",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "chicken",
@@ -1316,7 +1472,8 @@
    "scientific_name": "Gallus gallus domesticus",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "pigeon",
@@ -1331,7 +1488,8 @@
    "scientific_name": "Columba livia",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "fish",
@@ -1347,7 +1505,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "لفظ عام للأسماك.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "locust",
@@ -1361,7 +1520,8 @@
    "scientific_name": "Schistocerca gregaria",
    "scientific_name_status": "commonly_identified",
    "identification_note": "الجراد الصحراوي الشائع في الجزيرة.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "egg",
@@ -1376,7 +1536,12 @@
    "scientific_name": "Gallus gallus domesticus",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": {
+    "diacritic_exclude": [
+     "بَيَّض"
+    ]
+   }
   },
   {
    "id": "milk",
@@ -1392,7 +1557,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "لفظ عام؛ يشمل لبن الأنعام والإبل والبقر والغنم.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "camel_milk",
@@ -1408,7 +1574,8 @@
    "scientific_name": "Camelus dromedarius",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "cheese",
@@ -1422,7 +1589,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "butter",
@@ -1436,7 +1604,12 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "زبد اللبن (الزبدة).",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "diacritic_exclude": [
+     "(?:زَّ|زَ)بَد"
+    ]
+   }
   },
   {
    "id": "ghee",
@@ -1450,7 +1623,12 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "السمن الحيواني (المطبوخ من الزبد).",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "diacritic_exclude": [
+     "سَمِنَ"
+    ]
+   }
   },
   {
    "id": "animal_fat",
@@ -1464,7 +1642,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "دهن الحيوان الجامد.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "roasted_meat",
@@ -1479,7 +1658,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "honey",
@@ -1494,7 +1674,8 @@
    "scientific_name": "Apis mellifera",
    "scientific_name_status": "commonly_identified",
    "identification_note": "النحل منتج العسل لا النبات نفسه.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "royal_jelly",
@@ -1508,7 +1689,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "silk",
@@ -1523,7 +1705,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "خيط تنتجه دودة القز.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "water",
@@ -1538,7 +1721,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "لفظ عام.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "zamzam",
@@ -1552,7 +1736,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "sea_water",
@@ -1561,13 +1746,13 @@
    "category_id": "water",
    "aliases": [
     "ماء البحر",
-    "ماء البحر المالح",
-    "البحر"
+    "ماء البحر المالح"
    ],
    "scientific_name": null,
    "scientific_name_status": null,
-   "identification_note": null,
-   "identification_source": null
+   "identification_note": "البحر المجرد يرد في سياقات السفر/العنبر فلا يُعدّ ماء بحر.",
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "snow_water",
@@ -1578,13 +1763,13 @@
     "ماء الثلج والبرد",
     "ماء الثلج",
     "ماء البرد",
-    "الثلج",
-    "البرد"
+    "الثلج"
    ],
    "scientific_name": null,
    "scientific_name_status": null,
-   "identification_note": null,
-   "identification_source": null
+   "identification_note": "«البرد» المجرد يدل غالباً على البرد/البرودة لا ماء البرد.",
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "well_water",
@@ -1600,7 +1785,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "rain_water",
@@ -1616,7 +1802,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "ماء المطر.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "nile_water",
@@ -1630,7 +1817,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "barley_water",
@@ -1643,7 +1831,8 @@
    "scientific_name": "Hordeum vulgare",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "oil",
@@ -1658,7 +1847,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "لفظ عام؛ كثيراً ما يراد به زيت الزيتون في نصوص الطب القديم.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "fat",
@@ -1673,7 +1863,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "لفظ عام للدهون والزيوت.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "antimony",
@@ -1688,7 +1879,8 @@
    "scientific_name": "Antimony trisulfide (stibnite)",
    "scientific_name_status": "commonly_identified",
    "identification_note": "معدن يُستعمل في الكحل.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "salt",
@@ -1703,7 +1895,8 @@
    "scientific_name": "Sodium chloride",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "silver",
@@ -1717,7 +1910,8 @@
    "scientific_name": "Silver (Ag)",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "gold",
@@ -1731,7 +1925,12 @@
    "scientific_name": "Gold (Au)",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": {
+    "diacritic_exclude": [
+     "ذَهَبَ"
+    ]
+   }
   },
   {
    "id": "clay",
@@ -1745,7 +1944,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "armenian_clay",
@@ -1760,7 +1960,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "طين أحمر معروف في الأدوية القديمة (Armenian bole).",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "lime",
@@ -1775,7 +1976,13 @@
    "scientific_name": "Calcium hydroxide",
    "scientific_name_status": "commonly_identified",
    "identification_note": "مادة كاوية لإزالة الشعر؛ تستدعي حذراً.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": {
+    "diacritic_exclude": [
+     "نَوْرُه",
+     "نُورِه"
+    ]
+   }
   },
   {
    "id": "musk",
@@ -1789,7 +1996,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "مادة عطرية من غدد الحيوان (المسك).",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "ambergris",
@@ -1804,7 +2012,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "مادة عطرية تخرج من البحر (العنبر/Ambergris).",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "agarwood",
@@ -1819,7 +2028,8 @@
    "scientific_name": "Aquilaria spp.",
    "scientific_name_status": "genus_level",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "frankincense",
@@ -1835,7 +2045,8 @@
    "scientific_name": "Boswellia spp.",
    "scientific_name_status": "genus_level",
    "identification_note": "قد يلتبس لفظ اللبان باللبن في بعض المواضع؛ يُراجع السياق.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "dharira",
@@ -1849,7 +2060,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "مسحوق عطري مركب من عدة مواد.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "saffron_subst",
@@ -1862,7 +2074,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "تركيبة دوائية مركبة إن وردت.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "fever",
@@ -1877,7 +2090,12 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "diacritic_require": [
+     "حُم"
+    ]
+   }
   },
   {
    "id": "plague",
@@ -1891,7 +2109,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "smallpox",
@@ -1905,7 +2124,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "measles",
@@ -1919,7 +2139,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "headache",
@@ -1934,7 +2155,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "migraine",
@@ -1949,7 +2171,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "epilepsy",
@@ -1964,7 +2187,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "sciatica",
@@ -1977,8 +2201,13 @@
    ],
    "scientific_name": null,
    "scientific_name_status": null,
-   "identification_note": null,
-   "identification_source": null
+   "identification_note": "«النساء» (الجمع) تظهر بعد التطبيع مطابقة لـ«النسا»؛ تُستبعد بعلامة الهمزة من اللفظ الخام.",
+   "identification_source": null,
+   "match_rules": {
+    "diacritic_follow_exclude": [
+     "ء"
+    ]
+   }
   },
   {
    "id": "stroke",
@@ -1992,7 +2221,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "facial_palsy",
@@ -2006,7 +2236,12 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "diacritic_exclude": [
+     "قُو[َُِ]?ّ"
+    ]
+   }
   },
   {
    "id": "numbness",
@@ -2021,7 +2256,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "gout",
@@ -2035,7 +2271,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "joint_pain",
@@ -2050,7 +2287,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "dropsy",
@@ -2064,7 +2302,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "scabies",
@@ -2078,7 +2317,13 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "diacritic_exclude": [
+     "جُرِّب",
+     "جَرَّب"
+    ]
+   }
   },
   {
    "id": "itching",
@@ -2094,7 +2339,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "pustule",
@@ -2110,7 +2356,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "abscess",
@@ -2125,7 +2372,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "tumor",
@@ -2141,7 +2389,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "wound",
@@ -2157,7 +2406,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "ophthalmia",
@@ -2172,7 +2422,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "udhra",
@@ -2186,7 +2437,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "التهاب الحلق/اللوزتين عند الأطفال في الطب القديم.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "pleurisy",
@@ -2194,13 +2446,13 @@
    "type": "disease",
    "category_id": "respiratory_diseases",
    "aliases": [
-    "ذات الجنب",
-    "الجنب"
+    "ذات الجنب"
    ],
    "scientific_name": null,
    "scientific_name_status": null,
-   "identification_note": null,
-   "identification_source": null
+   "identification_note": "«الجنب» المجرد يعني الجانب/الجنب عضواً فلا يُعدّ ذات الجنب.",
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "cough",
@@ -2215,7 +2467,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "asthma",
@@ -2229,7 +2482,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "tuberculosis",
@@ -2244,7 +2498,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "diarrhea",
@@ -2260,7 +2515,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "constipation",
@@ -2276,7 +2532,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "vomiting",
@@ -2291,7 +2548,16 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "diacritic_exclude": [
+     "أُلْق",
+     "أَلْق"
+    ],
+    "context_exclude": [
+     "اذا\\s+القي\\s+عجم"
+    ]
+   }
   },
   {
    "id": "indigestion",
@@ -2307,7 +2573,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "piles",
@@ -2321,7 +2588,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "fistula",
@@ -2335,7 +2603,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "toothache",
@@ -2352,7 +2621,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "epistaxis",
@@ -2367,7 +2637,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "herpes",
@@ -2382,7 +2653,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "الحزاز/القوباء من الأسماء القديمة للأمراض الجلدية المتنوعة.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "vitiligo",
@@ -2397,7 +2669,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "البرص (البهاق) في الطب القديم؛ ليس الجذام.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "leukoderma",
@@ -2411,7 +2684,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "melasma",
@@ -2425,7 +2699,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "warts",
@@ -2441,7 +2716,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "alopecia",
@@ -2457,7 +2733,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "lice",
@@ -2471,7 +2748,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "obsession",
@@ -2485,7 +2763,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "melancholia",
@@ -2495,13 +2774,13 @@
    "aliases": [
     "الماليخوليا",
     "ماليخوليا",
-    "السوداء",
     "المرض الأسود"
    ],
    "scientific_name": null,
    "scientific_name_status": null,
-   "identification_note": null,
-   "identification_source": null
+   "identification_note": "«السوداء» في النص تعني المِرّة السوداء (أحد الأخلاط) أو اللون، فلا تُطابق كاسم للمرض.",
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "insomnia",
@@ -2516,7 +2795,12 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "diacritic_exclude": [
+     "رَق[َُِ]?ّ"
+    ]
+   }
   },
   {
    "id": "kidney_stones",
@@ -2532,7 +2816,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "dysuria",
@@ -2547,7 +2832,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "incontinence",
@@ -2560,7 +2846,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "diabetes",
@@ -2576,7 +2863,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "المصطلح القديم قد يختلف عن المفهوم الحديث للسكري.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "hijama",
@@ -2592,7 +2880,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "cautery",
@@ -2608,7 +2897,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "phlebotomy",
@@ -2625,7 +2915,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "ruqyah",
@@ -2642,7 +2933,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "dua",
@@ -2657,7 +2949,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "quran_healing",
@@ -2672,7 +2965,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "saoot",
@@ -2688,7 +2982,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "إدخال الدواء إلى الأنف.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "enema",
@@ -2704,7 +2999,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "wajoor",
@@ -2713,13 +3009,13 @@
    "category_id": "other_methods",
    "aliases": [
     "الوجور",
-    "وجور",
-    "اللجور"
+    "وجور"
    ],
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "صب الدواء في الفم من جانبه.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "takhmid",
@@ -2735,7 +3031,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "وضع كمادة ساخنة أو دوائية على العضو.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "natul",
@@ -2750,7 +3047,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "صب ماء ساخن/دواء على العضو.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "tahdeein",
@@ -2765,7 +3063,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "massage",
@@ -2781,7 +3080,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "hima",
@@ -2797,7 +3097,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "fasting",
@@ -2813,7 +3114,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "istifragh",
@@ -2827,7 +3129,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "exercise",
@@ -2844,7 +3147,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "tadawi",
@@ -2860,7 +3164,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "health_preservation",
@@ -2874,7 +3179,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "sleep",
@@ -2889,7 +3195,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "head",
@@ -2903,7 +3210,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "eye",
@@ -2918,7 +3226,34 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "section_title_exclude": [
+     "العائن|المعيون|المعين|المصاب\\s+بالعين|ترد\\s+العين|الاصابه\\s+بالعين"
+    ],
+    "context_exclude": [
+     "الحور\\s+العين",
+     "حرف\\s+العين",
+     "العيون\\s+والابار",
+     "مياه\\s+العيون",
+     "ماء\\s+العيون",
+     "واقعه\\s+عين",
+     "عين\\s+المستنكر",
+     "عين\\s+في\\s+البحر",
+     "تحريم\\s+هذه\\s+العين",
+     "عين\\s+لامه",
+     "عين\\s+لام",
+     "العائن|المعيون",
+     "(?:اصاب|اصابت|اصابه|اصابته|اصابتها|تصيب|تصيبه|تصيبهم|سبقته|سبق|يخاف\\s+عليه|ليرد|ترد|تذهب|يذهب)\\s+(?:ال)?عين",
+     "(?:لا\\s+رقيه\\s+الا\\s+(?:من\\s+|في\\s+)?عين|رقيه\\s+من\\s+العين|من\\s+العين\\s+والحمه|الحمه\\s+والعين|العين\\s+والنمله|العين\\s+والحمه)",
+     "العين\\s+(?:حق|لتدخل|عينان|التي\\s+تصيب|من\\s+الجن|او\\s+عين)",
+     "عين\\s+تصيب",
+     "(?:عين\\s+انسيه|عين\\s+جنيه|عين\\s+الانسان|عين\\s+حاسد|نفس\\s+او\\s+عين|نفس\\s+عين)",
+     "بالعين\\s+والحسد|العين\\s+والحسد|الاصابه\\s+بالعين|اصابه\\s+العين|اصابه\\s+بالعين",
+     "المصاب\\s+بالعين",
+     "عائن\\s+خشيه"
+    ]
+   }
   },
   {
    "id": "heart",
@@ -2933,7 +3268,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "liver",
@@ -2947,7 +3283,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "stomach",
@@ -2961,7 +3298,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "intestines",
@@ -2976,7 +3314,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "kidney",
@@ -2992,7 +3331,16 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "diacritic_exclude": [
+     "كُلِّ"
+    ],
+    "context_exclude": [
+     "الخدران\\s+الكلي",
+     "الوصايا\\s+الكليه"
+    ]
+   }
   },
   {
    "id": "bladder",
@@ -3006,7 +3354,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "uterus",
@@ -3020,7 +3369,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "skin",
@@ -3035,7 +3385,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "teeth",
@@ -3050,7 +3401,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "bones",
@@ -3066,7 +3418,13 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "diacritic_exclude": [
+     "عَظُم",
+     "عِظَم"
+    ]
+   }
   },
   {
    "id": "veins",
@@ -3082,7 +3440,17 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "diacritic_exclude": [
+     "عَرَق"
+    ],
+    "context_exclude": [
+     "عرق\\s+شجره",
+     "لها\\s+عروق\\s+عليها",
+     "عروق\\s+ال[جخ]دام"
+    ]
+   }
   },
   {
    "id": "blood",
@@ -3096,7 +3464,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "lungs",
@@ -3111,7 +3480,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "chest",
@@ -3125,7 +3495,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "nose",
@@ -3139,7 +3510,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "ear",
@@ -3154,7 +3526,12 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "diacritic_require": [
+     "أُذ"
+    ]
+   }
   },
   {
    "id": "tongue",
@@ -3168,7 +3545,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "hair",
@@ -3182,7 +3560,12 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "diacritic_exclude": [
+     "شِعْر"
+    ]
+   }
   },
   {
    "id": "joints",
@@ -3197,7 +3580,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "back",
@@ -3211,7 +3595,18 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "diacritic_exclude": [
+     "ظَهَر"
+    ],
+    "context_exclude": [
+     "ظهر\\s+(?:القدم|قدمه|الكف|اليد|الراس|راسه|سير)",
+     "(?:صلاه|صلي|فرض|وقت|يوم)\\s+الظهر",
+     "مصبح\\s+علي\\s+ظهر",
+     "الجا\\s+الظهر"
+    ]
+   }
   },
   {
    "id": "spleen",
@@ -3225,7 +3620,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "brain",
@@ -3240,7 +3636,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "throat",
@@ -3255,7 +3652,15 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "diacritic_exclude": [
+     "حَلَقَ"
+    ],
+    "context_exclude": [
+     "حلق\\s+(?:ال)?(?:راس|شعر|روس|رووس)"
+    ]
+   }
   },
   {
    "id": "fly",
@@ -3270,7 +3675,8 @@
    "scientific_name": "Musca domestica",
    "scientific_name_status": "commonly_identified",
    "identification_note": "ورد في حديث الذباب؛ لا يُستعمل علاجاً بلا ضوابط.",
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "dabb",
@@ -3285,7 +3691,8 @@
    "scientific_name": "Uromastyx spp.",
    "scientific_name_status": "genus_level",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "frog",
@@ -3300,7 +3707,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "camel_animal",
@@ -3316,7 +3724,12 @@
    "scientific_name": "Camelus dromedarius",
    "scientific_name_status": "commonly_identified",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": {
+    "diacritic_exclude": [
+     "جَمَال"
+    ]
+   }
   },
   {
    "id": "sheep",
@@ -3331,7 +3744,8 @@
    "scientific_name": "Ovis aries / Capra hircus",
    "scientific_name_status": "genus_level",
    "identification_note": null,
-   "identification_source": "curated_by_project_team"
+   "identification_source": "curated_by_project_team",
+   "match_rules": null
   },
   {
    "id": "galen",
@@ -3345,7 +3759,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "طبيب يوناني قديم.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "hippocrates",
@@ -3359,7 +3774,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "طبيب يوناني قديم.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "avicenna",
@@ -3373,7 +3789,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "rhazes",
@@ -3387,7 +3804,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "ibn_masawayh",
@@ -3402,7 +3820,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "ibn_bakhtishu",
@@ -3416,7 +3835,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "dioscorides",
@@ -3430,7 +3850,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "ibn_albitar",
@@ -3444,7 +3865,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "bukhari",
@@ -3458,7 +3880,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "muslim",
@@ -3472,7 +3895,17 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "diacritic_exclude": [
+     "مُسَلَّم"
+    ],
+    "context_require": [
+     "(?:روي|رواه|اخرجه|أخرجه|عند|غير|صحيح|عيب\\s+علي|زاد\\s+غير|الامام|للامام|مع)\\s+مسلم(?:\\s|$|[،.])",
+     "مسلم\\s+(?:في\\s+صحيحه|بن\\s+الحجاج|روي\\s+من\\s+حديثه)",
+     "عيب\\s+علي\\s+مسلم"
+    ]
+   }
   },
   {
    "id": "tirmidhi",
@@ -3486,7 +3919,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "abu_dawud",
@@ -3500,7 +3934,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "nasai",
@@ -3514,7 +3949,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "ibn_majah",
@@ -3528,7 +3964,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "ahmad",
@@ -3543,7 +3980,14 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "context_exclude": [
+     "(?:ابو|ابي|بن)\\s+احمد(?:\\s|$|[،.])",
+     "احمد\\s+بن\\s+(?:الحسين|الحسن|يحيي|يحي|عدي|عدى)",
+     "احمد\\s+(?:الاغذيه|من\\s+الاسود|من\\s+اسود)"
+    ]
+   }
   },
   {
    "id": "malik",
@@ -3558,7 +4002,17 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "context_require": [
+     "(?:روي|رواه|ذكره|ذكر|وحرمه|حرمه|قال|الامام|للامام|مذهب|عند|عن)\\s+(?:الامام\\s+|للامام\\s+)?مالك(?:\\s|$|[،.])",
+     "مالك\\s+(?:في\\s+موطيه|في\\s+الموطا|عن\\s+ابن\\s+شهاب|ايضا|بن\\s+انس)",
+     "مالك\\s+بن\\s+انس"
+    ],
+    "context_exclude": [
+     "(?:انس|كعب|عبد\\s+الله)\\s+بن\\s+مالك"
+    ]
+   }
   },
   {
    "id": "shafii",
@@ -3572,7 +4026,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "abu_hanifa",
@@ -3586,7 +4041,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "sahih_bukhari",
@@ -3600,7 +4056,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "sahih_muslim",
@@ -3614,7 +4071,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "sunen_abi_dawud",
@@ -3628,7 +4086,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "sunan_tirmidhi",
@@ -3642,7 +4101,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "sunan_nasai",
@@ -3656,7 +4116,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "sunan_ibn_majah",
@@ -3670,7 +4131,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "musnad_ahmad",
@@ -3684,7 +4146,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "muwatta",
@@ -3698,7 +4161,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "zad_almaad",
@@ -3712,7 +4176,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": "من مؤلفات ابن قيم الجوزية.",
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   },
   {
    "id": "al_qanun",
@@ -3727,7 +4192,14 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": {
+    "context_require": [
+     "(?:صاحب|كتاب)\\s+القانون(?:\\s|$|[،.])",
+     "القانون\\s+في\\s+الطب",
+     "قانون\\s+ابن\\s+سينا"
+    ]
+   }
   },
   {
    "id": "al_hawi",
@@ -3742,7 +4214,8 @@
    "scientific_name": null,
    "scientific_name_status": null,
    "identification_note": null,
-   "identification_source": null
+   "identification_source": null,
+   "match_rules": null
   }
  ]
 }

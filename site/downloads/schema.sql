@@ -443,6 +443,7 @@ CREATE TABLE IF NOT EXISTS knowledge_cards (
   verification_status TEXT,
   modern_evidence_status TEXT,
   review_flags_json TEXT,
+  benefits_json TEXT,
   release_status TEXT
 );
 

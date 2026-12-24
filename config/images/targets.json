@@ -1157,19 +1157,20 @@
   },
   "rice": {
    "entity_id": "rice",
-   "name_ar": "الأرز",
-   "entity_type": "food",
-   "category_id": "grains_legumes",
-   "scientific_name": "Oryza sativa",
+   "name_ar": "الأرز (الصنوبر)",
+   "entity_type": "plant",
+   "category_id": "trees_plants_parts",
+   "scientific_name": "Pinus spp.",
    "status": "matched_in_text",
-   "inat": "Oryza sativa",
+   "inat": "Pinus",
    "taxon": true,
-   "wiki_en": "Rice",
+   "wiki_en": "Pine",
    "wiki_ar": null,
    "prefer": "wiki",
    "inat_rotate": 0,
    "allow_svg": false,
-   "illustrative": true
+   "illustrative": true,
+   "commons_file": "File:Pinus jeffreyi at Lassen Volcanic National Park.jpg"
   },
   "lentil": {
    "entity_id": "lentil",
@@ -1521,7 +1522,8 @@
    "prefer": "wiki",
    "inat_rotate": 0,
    "allow_svg": true,
-   "illustrative": true
+   "illustrative": true,
+   "commons_file": "File:Stick-of-butter-salted.jpg"
   },
   "ghee": {
    "entity_id": "ghee",
@@ -1683,7 +1685,8 @@
    "prefer": "wiki",
    "inat_rotate": 0,
    "allow_svg": true,
-   "illustrative": true
+   "illustrative": true,
+   "commons_file": "File:Feathery Snow Crystals (2217830221).jpg"
   },
   "well_water": {
    "entity_id": "well_water",
@@ -2726,7 +2729,8 @@
    "prefer": "wiki",
    "inat_rotate": 0,
    "allow_svg": true,
-   "illustrative": true
+   "illustrative": true,
+   "commons_file": "File:Arabic cauterization therapy.JPG"
   },
   "phlebotomy": {
    "entity_id": "phlebotomy",
@@ -3078,7 +3082,8 @@
    "prefer": "wiki",
    "inat_rotate": 0,
    "allow_svg": true,
-   "illustrative": true
+   "illustrative": true,
+   "commons_file": "File:Human skin structure.jpg"
   },
   "teeth": {
    "entity_id": "teeth",
@@ -3190,7 +3195,8 @@
    "prefer": "wiki",
    "inat_rotate": 0,
    "allow_svg": true,
-   "illustrative": true
+   "illustrative": true,
+   "commons_file": "File:3D Medical Animation Nose Top section.jpg"
   },
   "ear": {
    "entity_id": "ear",
@@ -3238,7 +3244,8 @@
    "prefer": "wiki",
    "inat_rotate": 0,
    "allow_svg": true,
-   "illustrative": true
+   "illustrative": true,
+   "commons_file": "File:Brown hair.jpg"
   },
   "joints": {
    "entity_id": "joints",
@@ -3270,7 +3277,8 @@
    "prefer": "wiki",
    "inat_rotate": 0,
    "allow_svg": true,
-   "illustrative": true
+   "illustrative": true,
+   "commons_file": "File:Back Muscles.jpg"
   },
   "spleen": {
    "entity_id": "spleen",

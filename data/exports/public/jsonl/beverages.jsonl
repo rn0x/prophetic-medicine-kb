@@ -1,7 +1,7 @@
 {"entity_id": "water", "notes": "لفظ عام."}
 {"entity_id": "zamzam", "notes": null}
-{"entity_id": "sea_water", "notes": null}
-{"entity_id": "snow_water", "notes": null}
+{"entity_id": "sea_water", "notes": "البحر المجرد يرد في سياقات السفر/العنبر فلا يُعدّ ماء بحر."}
+{"entity_id": "snow_water", "notes": "«البرد» المجرد يدل غالباً على البرد/البرودة لا ماء البرد."}
 {"entity_id": "well_water", "notes": null}
 {"entity_id": "rain_water", "notes": "ماء المطر."}
 {"entity_id": "nile_water", "notes": null}

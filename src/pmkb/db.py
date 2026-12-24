@@ -387,11 +387,12 @@ def build_database(db_path: str = "data/database/pmkb.sqlite", public_only: bool
         if public_only and c["release_status"] != "public":
             continue
         con.execute("""INSERT INTO knowledge_cards(card_id,entity_id,title,category_id,category_name_ar,summary_ar,summary_method,scientific_name,scientific_name_status,mentions,
-                       passage_count,page_count,card_confidence,verification_status,modern_evidence_status,review_flags_json,release_status) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                       passage_count,page_count,card_confidence,verification_status,modern_evidence_status,review_flags_json,benefits_json,release_status) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
                     (c["card_id"], c["entity_id"], c["title"], c.get("category_id"), c.get("category_name_ar"), c.get("summary_ar"),
                      c.get("summary_method"), c.get("scientific_name"), c.get("scientific_name_status"), c.get("mentions"),
                      c.get("passage_count"), c.get("page_count"), c.get("card_confidence"), c.get("verification_status"),
-                     c.get("modern_evidence_status"), json.dumps(c.get("review_flags", []), ensure_ascii=False), c.get("release_status", "public")))
+                     c.get("modern_evidence_status"), json.dumps(c.get("review_flags", []), ensure_ascii=False),
+                     json.dumps(c.get("benefits_in_book", []), ensure_ascii=False), c.get("release_status", "public")))
         for pid in c.get("summary_source_passage_ids", []):
             if pid in passage_ids:
                 con.execute("INSERT OR IGNORE INTO card_passages(card_id,passage_id,role) VALUES (?,?,?)", (c["card_id"], pid, "summary_source"))

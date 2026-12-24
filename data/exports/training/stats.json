@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-24T17:17:40+00:00",
- "total": 1427,
+ "generated_at": "2026-12-24T20:10:04+00:00",
+ "total": 1389,
  "splits": {
-  "train": 1136,
-  "test": 138,
-  "val": 153
+  "train": 1111,
+  "test": 141,
+  "val": 137
  },
  "task_types": {
-  "entity_book_warning": 210,
-  "entity_category": 233,
-  "entity_dosage": 272,
-  "entity_pages_lookup": 233,
-  "entity_summary": 233,
+  "entity_book_warning": 206,
+  "entity_category": 226,
+  "entity_dosage": 259,
+  "entity_pages_lookup": 226,
+  "entity_summary": 226,
   "quran_reference": 116,
   "section_start_page": 130
  },
- "pages_covered": 380,
+ "pages_covered": 369,
  "note": "بيانات مستخرجة حتمياً من سجلات الكتاب (اقتباسات وبحوث صفحات)؛ ليست توليداً لغوياً ولا تتضمن أحكاماً على الأحاديث أو معلومات طبية حديثة."
 }

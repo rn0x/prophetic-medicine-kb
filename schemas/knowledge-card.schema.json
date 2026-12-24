@@ -17,6 +17,21 @@
     "summary_ar": {"type": "string", "description": "اقتباس من جمل المصدر التي تذكر العنصر"},
     "summary_method": {"const": "extractive_from_source_sentences"},
     "summary_source_passage_ids": {"type": "array", "items": {"type": "string"}},
+    "benefits_in_book": {
+      "type": "array",
+      "description": "جمل حرفية من الكتاب ذكرت منفعة للعنصر، مع وسوم الأعضاء/الأمراض المذكورة في الجملة.",
+      "items": {
+        "type": "object",
+        "required": ["text", "passage_id", "page", "targets"],
+        "properties": {
+          "text": {"type": "string"},
+          "passage_id": {"type": "string"},
+          "page": {"type": "integer"},
+          "targets": {"type": "array", "items": {"type": "object", "required": ["name_ar"],
+                       "properties": {"entity_id": {"type": ["string", "null"]}, "name_ar": {"type": "string"}}}}
+        }
+      }
+    },
     "what_the_book_says": {"type": "array", "items": {"type": "object", "required": ["text", "claim_type", "passage_id", "page"]}},
     "usage_methods_in_book": {"type": "array", "items": {"type": "object", "required": ["text", "passage_id", "page"]}},
     "dosage_in_book": {"type": "array", "items": {"type": "object", "required": ["text", "passage_id", "page"]}},

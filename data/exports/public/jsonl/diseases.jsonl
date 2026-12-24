@@ -5,7 +5,7 @@
 {"entity_id": "headache", "category_id": "pain_neuro", "notes": null}
 {"entity_id": "migraine", "category_id": "pain_neuro", "notes": null}
 {"entity_id": "epilepsy", "category_id": "pain_neuro", "notes": null}
-{"entity_id": "sciatica", "category_id": "pain_neuro", "notes": null}
+{"entity_id": "sciatica", "category_id": "pain_neuro", "notes": "«النساء» (الجمع) تظهر بعد التطبيع مطابقة لـ«النسا»؛ تُستبعد بعلامة الهمزة من اللفظ الخام."}
 {"entity_id": "stroke", "category_id": "pain_neuro", "notes": null}
 {"entity_id": "facial_palsy", "category_id": "pain_neuro", "notes": null}
 {"entity_id": "numbness", "category_id": "pain_neuro", "notes": null}
@@ -20,7 +20,7 @@
 {"entity_id": "wound", "category_id": "other_diseases", "notes": null}
 {"entity_id": "ophthalmia", "category_id": "eye_ear_diseases", "notes": null}
 {"entity_id": "udhra", "category_id": "other_diseases", "notes": "التهاب الحلق/اللوزتين عند الأطفال في الطب القديم."}
-{"entity_id": "pleurisy", "category_id": "respiratory_diseases", "notes": null}
+{"entity_id": "pleurisy", "category_id": "respiratory_diseases", "notes": "«الجنب» المجرد يعني الجانب/الجنب عضواً فلا يُعدّ ذات الجنب."}
 {"entity_id": "cough", "category_id": "respiratory_diseases", "notes": null}
 {"entity_id": "asthma", "category_id": "respiratory_diseases", "notes": null}
 {"entity_id": "tuberculosis", "category_id": "respiratory_diseases", "notes": null}
@@ -39,7 +39,7 @@
 {"entity_id": "alopecia", "category_id": "skin_diseases", "notes": null}
 {"entity_id": "lice", "category_id": "skin_diseases", "notes": null}
 {"entity_id": "obsession", "category_id": "mental_psychological", "notes": null}
-{"entity_id": "melancholia", "category_id": "mental_psychological", "notes": null}
+{"entity_id": "melancholia", "category_id": "mental_psychological", "notes": "«السوداء» في النص تعني المِرّة السوداء (أحد الأخلاط) أو اللون، فلا تُطابق كاسم للمرض."}
 {"entity_id": "insomnia", "category_id": "mental_psychological", "notes": null}
 {"entity_id": "kidney_stones", "category_id": "urinary_reproductive", "notes": null}
 {"entity_id": "dysuria", "category_id": "urinary_reproductive", "notes": null}

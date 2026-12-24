@@ -37,7 +37,7 @@
  {
   "entity_id": "sciatica",
   "category_id": "pain_neuro",
-  "notes": null
+  "notes": "«النساء» (الجمع) تظهر بعد التطبيع مطابقة لـ«النسا»؛ تُستبعد بعلامة الهمزة من اللفظ الخام."
  },
  {
   "entity_id": "stroke",
@@ -112,7 +112,7 @@
  {
   "entity_id": "pleurisy",
   "category_id": "respiratory_diseases",
-  "notes": null
+  "notes": "«الجنب» المجرد يعني الجانب/الجنب عضواً فلا يُعدّ ذات الجنب."
  },
  {
   "entity_id": "cough",
@@ -207,7 +207,7 @@
  {
   "entity_id": "melancholia",
   "category_id": "mental_psychological",
-  "notes": null
+  "notes": "«السوداء» في النص تعني المِرّة السوداء (أحد الأخلاط) أو اللون، فلا تُطابق كاسم للمرض."
  },
  {
   "entity_id": "insomnia",

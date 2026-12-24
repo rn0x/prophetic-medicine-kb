@@ -7,8 +7,8 @@
 | المسار | المحتوى |
 |---|---|
 | `index.html` | الصفحة الرئيسية: البطل، الإحصاءات، الأبواب، الأنواع، الأكثر ذكراً، الطبقات، التحميل والأمثلة |
-| `entities/index.html` + `entities/<id>/index.html` | فهرس العناصر (233) وصفحة دائمة لكل عنصر: صورة بنسبها، خلاصة اقتباسية، تحقق علمي، إشارات المتن مع تظليل اللفظ، علاقات، سلامة |
-| `cards/index.html` + `cards/<id>/index.html` | فهرس البطاقات (233) وصفحة لكل بطاقة مع مقاطعها المصدرية |
+| `entities/index.html` + `entities/<id>/index.html` | فهرس العناصر (226) وصفحة دائمة لكل عنصر: صورة بنسبها، خلاصة اقتباسية، تحقق علمي، إشارات المتن مع تظليل اللفظ، علاقات، سلامة |
+| `cards/index.html` + `cards/<id>/index.html` | فهرس البطاقات (226) وصفحة لكل بطاقة مع مقاطعها المصدرية |
 | `chapters/index.html` + `chapters/<id>/index.html` | الفصول (18) وأقسامها ومقاطعها |
 | `hadiths/index.html` + `hadiths/<id>/index.html` | الأحاديث المستخرجة (337) بلا أحكام، مع السياق والبيانات الوصفية |
 | `quran/index.html` + `quran/<id>/index.html` | المراجع القرآنية (132) مع السورة والآية |
@@ -19,7 +19,7 @@
 | `search/index.html` + `assets/js/search-data.js` | بحث فوري في العناصر والبطاقات والأحاديث والآيات والمقاطع والادعاءات والوصفات |
 | `data/index.html` | مركز التحميل (16 ملفاً) وأمثلة SQL / Python / Node.js / Android / RAG / CLI وجداول نموذج البيانات |
 | `about/index.html` | المنهجية والحدود والتراخيص والاستشهاد |
-| `attribution/index.html` | جدول نسب الصور الـ219 وتراخيصها |
+| `attribution/index.html` | جدول نسب الصور الـ218 وتراخيصها |
 | `404.html` · `CNAME` · `sitemap.xml` · `robots.txt` · `manifest.webmanifest` · `llms.txt` | ملفات SEO والـPWA ودليل نماذج اللغة ونطاق GitHub Pages المخصص (`CNAME` مولّد من `base_url`) |
 | `assets/css/site.css` · `assets/js/site.js` | تصميم RTL متجاوب مع وضعين نهاري/ليلي وأيقونات SVG (بلا إيموجي) |
 | `assets/img/<id>.jpg` | نسخ مصغّرة (760px) من الصور الحرة المرخصة |
@@ -62,7 +62,7 @@ python -m http.server 8000
 
 - لكل صفحة: `<title>` فريد، `meta description`، `link rel="canonical"`، Open Graph، Twitter Card، وJSON-LD (`WebSite` + `SearchAction`، `Dataset`، `DefinedTerm`، `CreativeWork`/`Quotation`/`Chapter`، `BreadcrumbList`).
 - لكل معلومة رابط دائم: عنصر، بطاقة، حديث، مرجع قرآني، فصل، وصفة، مقطع؛ والادعاءات تحمل معرّفات مرساة (`#clm-...`) داخل صفحة المقطع، وملاحظات السلامة (`#sft-...`).
-- `sitemap.xml` يضم جميع الصفحات (1,606 صفحة) و`robots.txt` يشير إليه، و`llms.txt` يوجز المحتوى لنماذج اللغة.
+- `sitemap.xml` يضم جميع الصفحات (1,592 صفحة) و`robots.txt` يشير إليه، و`llms.txt` يوجز المحتوى لنماذج اللغة.
 - روابط الصور في `og:image` تستخدم صور العناصر نفسها في صفحات العناصر لمعاينات اجتماعية أفضل.
 
 ## الأصول البصرية

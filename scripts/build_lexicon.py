@@ -49,7 +49,7 @@ E = [
     ("katam", "الكتم", "plant", "medicinal_herbs", "الكتم|كتم", "", "uncertain", "نبات صبغي لم يُحسم تعيينه العلمي؛ لا يُنسب إلى نوع محدد."),
     ("shabram", "الشبرم", "plant", "medicinal_herbs", "الشبرم|شبرم", "Euphorbia spp.", "uncertain", "نبات مسهل قوي/سام؛ التعيين العلمي غير محسوم."),
     ("anzarot", "العنزروت", "plant", "medicinal_herbs", "العنزروت|عنزروت|الأنزروت", "Astragalus sarcocolla", "commonly_identified", ""),
-    ("myrrh", "المر", "plant", "medicinal_herbs", "المر|المُرّ|صمغ المر", "Commiphora spp.", "genus_level", ""),
+    ("myrrh", "المر", "plant", "medicinal_herbs", "المر|صمغ المر", "Commiphora spp.", "genus_level", "التمييز بين «المُرّ» (صمغ المر) و«المَرء» (الشخص) و«المرّ» (الطعم) يحتاج سياقاً؛ لا تُطابق إلا قرائن الصمغ/الدهن الطبي."),
     ("asafoetida", "الحلتيت", "plant", "medicinal_herbs", "الحلتيت|حلتيت|الأنجذان", "Ferula spp.", "genus_level", ""),
     ("harmal", "الحرمل", "plant", "medicinal_herbs", "الحرمل|حرمل|السذاب البري", "Peganum harmala", "commonly_identified", "نبات سام عند سوء الاستعمال."),
     ("safflower", "العصفر", "plant", "medicinal_herbs", "العصفر|عصفر", "Carthamus tinctorius", "commonly_identified", ""),
@@ -87,7 +87,7 @@ E = [
     ("nabq", "النبق", "plant", "medicinal_herbs", "النبق|نبق|ثمر السدر|السدر", "Ziziphus spina-christi", "commonly_identified", ""),
     ("talh", "الطلح", "plant", "trees_plants_parts", "الطلح|طلح|شجر الطلح|السنط", "Vachellia spp. (Acacia)", "genus_level", ""),
     ("kabath", "الكباث", "plant", "trees_plants_parts", "الكباث|كباث", "Salvadora persica", "commonly_identified", "ثمر الأراك قبل نضجه."),
-    ("sugar_cane", "قصب السكر", "plant", "medicinal_herbs", "قصب السكر|قصب|القصب", "Saccharum officinarum", "commonly_identified", ""),
+    ("sugar_cane", "قصب السكر", "plant", "medicinal_herbs", "قصب السكر", "Saccharum officinarum", "commonly_identified", "«القصب» المجرد يطلق في النص على القصب/الأنابيب وغيره؛ يُقصر المطابقة على «قصب السكر»."),
     ("sidr_honey", "عسل السدر", "food", "honey_bee_products", "عسل السدر|عسل سدر", "", "uncertain", "يُنسب إلى رحيق شجر السدر؛ لم يرد كعنصر مستقل بالضرورة."),
     ("apple", "التفاح", "food", "fruits", "التفاح|تفاح", "Malus domestica", "commonly_identified", ""),
     ("banana", "الموز", "food", "fruits", "الموز|موز", "Musa spp.", "genus_level", ""),
@@ -99,7 +99,7 @@ E = [
     # -------------------------------------------------------- grains & dishes
     ("wheat", "القمح", "plant", "grains_legumes", "القمح|قمح|الحنطة|حنطة|بر", "Triticum aestivum", "commonly_identified", ""),
     ("barley", "الشعير", "plant", "grains_legumes", "الشعير|شعير", "Hordeum vulgare", "commonly_identified", ""),
-    ("rice", "الأرز", "food", "grains_legumes", "الأرز|أرز|الرز", "Oryza sativa", "commonly_identified", "في حرف الألف ورد «الأرز» في صفحتين؛ قد تتداخل الإحالة مع شجر الأرز (الصنوبر) عند بعض اللغويين."),
+    ("rice", "الأرز (الصنوبر)", "plant", "trees_plants_parts", "الأرز|أرز|الصنوبر|حب الصنوبر", "Pinus spp.", "genus_level", "«الأرز» في هذا الكتاب (ص 410–411) فسّره المؤلف بأنه الصَّنَوْبَر (pine) لا حب الأرز Oryza sativa الشائع اليوم؛ أُصلح التعيين بعد المراجعة."),
     ("lentil", "العدس", "food", "grains_legumes", "العدس|عدس", "Lens culinaris", "commonly_identified", ""),
     ("chickpea", "الحمص", "food", "grains_legumes", "الحمص|حمص", "Cicer arietinum", "commonly_identified", ""),
     ("fava_bean", "الفول", "food", "grains_legumes", "الفول|فول|الباقلى", "Vicia faba", "commonly_identified", ""),
@@ -132,8 +132,8 @@ E = [
     # -------------------------------------------------------------- beverages
     ("water", "الماء", "beverage", "water", "الماء|ماء|المياه", "", "uncertain", "لفظ عام."),
     ("zamzam", "ماء زمزم", "beverage", "water", "ماء زمزم|زمزم", "", "uncertain", ""),
-    ("sea_water", "ماء البحر", "beverage", "water", "ماء البحر|ماء البحر المالح|البحر", "", "uncertain", ""),
-    ("snow_water", "ماء الثلج والبرد", "beverage", "water", "ماء الثلج والبرد|ماء الثلج|ماء البرد|الثلج|البرد", "", "uncertain", ""),
+    ("sea_water", "ماء البحر", "beverage", "water", "ماء البحر|ماء البحر المالح", "", "uncertain", "البحر المجرد يرد في سياقات السفر/العنبر فلا يُعدّ ماء بحر."),
+    ("snow_water", "ماء الثلج والبرد", "beverage", "water", "ماء الثلج والبرد|ماء الثلج|ماء البرد|الثلج", "", "uncertain", "«البرد» المجرد يدل غالباً على البرد/البرودة لا ماء البرد."),
     ("well_water", "ماء الآبار والقني", "beverage", "water", "ماء الآبار والقني|ماء البئر|ماء الآبار|ماء القني", "", "uncertain", ""),
     ("rain_water", "الغيث", "beverage", "water", "الغيث|ماء المطر|مطر|ماء الغيث", "", "uncertain", "ماء المطر."),
     ("nile_water", "ماء النيل", "beverage", "water", "ماء النيل|النيل", "", "uncertain", ""),
@@ -166,7 +166,7 @@ E = [
     ("headache", "الصداع", "symptom", "pain_neuro", "الصداع|صداع|وجع الرأس", "", "uncertain", ""),
     ("migraine", "الشقيقة", "disease", "pain_neuro", "الشقيقة|شقيقة|الصداع النصفي", "", "uncertain", ""),
     ("epilepsy", "الصرع", "disease", "pain_neuro", "الصرع|صرع|صرع الأخلاط", "", "uncertain", ""),
-    ("sciatica", "عرق النسا", "disease", "pain_neuro", "عرق النسا|النسا|عرق النسا", "", "uncertain", ""),
+    ("sciatica", "عرق النسا", "disease", "pain_neuro", "عرق النسا|النسا", "", "uncertain", "«النساء» (الجمع) تظهر بعد التطبيع مطابقة لـ«النسا»؛ تُستبعد بعلامة الهمزة من اللفظ الخام."),
     ("stroke", "الفالج", "disease", "pain_neuro", "الفالج|فالج", "", "uncertain", ""),
     ("facial_palsy", "اللقوة", "disease", "pain_neuro", "اللقوة|لقوة", "", "uncertain", ""),
     ("numbness", "الخدران", "symptom", "pain_neuro", "الخدران|خدران|الخدر", "", "uncertain", ""),
@@ -181,7 +181,7 @@ E = [
     ("wound", "الجرح", "disease", "other_diseases", "الجرح|جرح|الجروح|جراح", "", "uncertain", ""),
     ("ophthalmia", "الرمد", "disease", "eye_ear_diseases", "الرمد|رمد|التهاب العين", "", "uncertain", ""),
     ("udhra", "العذرة", "disease", "other_diseases", "العذرة|عذرة", "", "uncertain", "التهاب الحلق/اللوزتين عند الأطفال في الطب القديم."),
-    ("pleurisy", "ذات الجنب", "disease", "respiratory_diseases", "ذات الجنب|الجنب|ذات الجنب", "", "uncertain", ""),
+    ("pleurisy", "ذات الجنب", "disease", "respiratory_diseases", "ذات الجنب", "", "uncertain", "«الجنب» المجرد يعني الجانب/الجنب عضواً فلا يُعدّ ذات الجنب."),
     ("cough", "السعال", "symptom", "respiratory_diseases", "السعال|سعال|الكحة", "", "uncertain", ""),
     ("asthma", "الربو", "disease", "respiratory_diseases", "الربو|ربو", "", "uncertain", ""),
     ("tuberculosis", "السل", "disease", "respiratory_diseases", "السل|سل|السل الرئوي", "", "uncertain", ""),
@@ -201,7 +201,7 @@ E = [
     ("alopecia", "تساقط الشعر", "symptom", "skin_diseases", "تساقط الشعر|داء الثعلب|الثعلبة|سقوط الشعر", "", "uncertain", ""),
     ("lice", "القمل", "disease", "skin_diseases", "القمل|قمل", "", "uncertain", ""),
     ("obsession", "الوسواس", "disease", "mental_psychological", "الوسواس|وسواس", "", "uncertain", ""),
-    ("melancholia", "الماليخوليا", "disease", "mental_psychological", "الماليخوليا|ماليخوليا|السوداء|المرض الأسود", "", "uncertain", ""),
+    ("melancholia", "الماليخوليا", "disease", "mental_psychological", "الماليخوليا|ماليخوليا|المرض الأسود", "", "uncertain", "«السوداء» في النص تعني المِرّة السوداء (أحد الأخلاط) أو اللون، فلا تُطابق كاسم للمرض."),
     ("insomnia", "الأرق", "symptom", "mental_psychological", "الأرق|أرق|السهر", "", "uncertain", ""),
     ("kidney_stones", "حصى الكلى", "disease", "urinary_reproductive", "حصى الكلى|حصى الكلية|الحصى|حصاة", "", "uncertain", ""),
     ("dysuria", "عسر البول", "symptom", "urinary_reproductive", "عسر البول|حبس البول|احتباس البول", "", "uncertain", ""),
@@ -217,7 +217,7 @@ E = [
     ("quran_healing", "العلاج بالقرآن", "method", "ruqyah_dua", "العلاج بالقرآن|التداوي بالقرآن|الاستشفاء بالقرآن", "", "uncertain", ""),
     ("saoot", "السعوط", "method", "other_methods", "السعوط|سعوط|السعوطات|الاستعاط", "", "uncertain", "إدخال الدواء إلى الأنف."),
     ("enema", "الحقنة", "method", "manual_surgical", "الحقنة|حقنة|الحقن|الإحقان", "", "uncertain", ""),
-    ("wajoor", "الوجور", "method", "other_methods", "الوجور|وجور|اللجور", "", "uncertain", "صب الدواء في الفم من جانبه."),
+    ("wajoor", "الوجور", "method", "other_methods", "الوجور|وجور", "", "uncertain", "صب الدواء في الفم من جانبه."),
     ("takhmid", "التكميد", "method", "other_methods", "التكميد|تكميد|الكماد|الكمادة", "", "uncertain", "وضع كمادة ساخنة أو دوائية على العضو."),
     ("natul", "النطول", "method", "other_methods", "النطول|نطول|النطولة", "", "uncertain", "صب ماء ساخن/دواء على العضو."),
     ("tahdeein", "التدهين", "method", "other_methods", "التدهين|تدهين|دهن العضو", "", "uncertain", ""),
@@ -299,6 +299,111 @@ E = [
 ]
 
 
+# ---------------------------------------------------------------------------
+# قواعد تمييز السياق للألفاظ المشتركة (homographs)
+# ---------------------------------------------------------------------------
+# تُطبَّق في src/pmkb/extract.py بعد مطابقة المعجم:
+# - context_require / context_exclude: تعابير نمطية على النص المُطبَّع
+#   (normalize_arabic_search: بلا همزات/تشكيل، ة→ه، ى→ي، علامات الترقيم مسافات).
+#   النافذة تشمل ما قبل اللفظ وبعده.
+# - diacritic_require / diacritic_exclude: تعابير على اللفظ الخام المشكول
+#   (تُطبَّق فقط إذا كان اللفظ يحمل تشكيلاً) لتمييز مثل: ظَهَرَ (فعل) / ظَهْر (عضو).
+# - diacritic_follow_exclude: الحرف الأول بعد اللفظ الخام (لتفريق «النسا» عن «النساء»).
+# - page_allow: قائمة نطاقات صفحات [أول، آخر] تُقبل فيها المطابقة فقط (للألفاظ التي
+#   تتكرر بمعنى آخر في مواضع أخرى، مثل «الصبر» = نبات الصبار في ص 479–480).
+RULES: dict[str, dict] = {
+    "back": {
+        "diacritic_exclude": [r"ظَهَر"],
+        "context_exclude": [r"ظهر\s+(?:القدم|قدمه|الكف|اليد|الراس|راسه|سير)", r"(?:صلاه|صلي|فرض|وقت|يوم)\s+الظهر",
+                            r"مصبح\s+علي\s+ظهر", r"الجا\s+الظهر"],
+    },
+    "eye": {
+        "section_title_exclude": [r"العائن|المعيون|المعين|المصاب\s+بالعين|ترد\s+العين|الاصابه\s+بالعين"],
+        "context_exclude": [
+            r"الحور\s+العين", r"حرف\s+العين", r"العيون\s+والابار", r"مياه\s+العيون", r"ماء\s+العيون",
+            r"واقعه\s+عين", r"عين\s+المستنكر", r"عين\s+في\s+البحر", r"تحريم\s+هذه\s+العين", r"عين\s+لامه", r"عين\s+لام",
+            r"العائن|المعيون",
+            r"(?:اصاب|اصابت|اصابه|اصابته|اصابتها|تصيب|تصيبه|تصيبهم|سبقته|سبق|يخاف\s+عليه|ليرد|ترد|تذهب|يذهب)\s+(?:ال)?عين",
+            r"(?:لا\s+رقيه\s+الا\s+(?:من\s+|في\s+)?عين|رقيه\s+من\s+العين|من\s+العين\s+والحمه|الحمه\s+والعين|العين\s+والنمله|العين\s+والحمه)",
+            r"العين\s+(?:حق|لتدخل|عينان|التي\s+تصيب|من\s+الجن|او\s+عين)", r"عين\s+تصيب",
+            r"(?:عين\s+انسيه|عين\s+جنيه|عين\s+الانسان|عين\s+حاسد|نفس\s+او\s+عين|نفس\s+عين)",
+            r"بالعين\s+والحسد|العين\s+والحسد|الاصابه\s+بالعين|اصابه\s+العين|اصابه\s+بالعين",
+            r"المصاب\s+بالعين", r"عائن\s+خشيه",
+        ],
+    },
+    "hair": {"diacritic_exclude": [r"شِعْر"]},
+    "ear": {"diacritic_require": [r"أُذ"]},
+    "throat": {
+        "diacritic_exclude": [r"حَلَقَ"],
+        "context_exclude": [r"حلق\s+(?:ال)?(?:راس|شعر|روس|رووس)"],
+    },
+    "veins": {
+        "diacritic_exclude": [r"عَرَق"],
+        "context_exclude": [r"عرق\s+شجره", r"لها\s+عروق\s+عليها", r"عروق\s+ال[جخ]دام"],
+    },
+    "kidney": {
+        "diacritic_exclude": [r"كُلِّ"],
+        "context_exclude": [r"الخدران\s+الكلي", r"الوصايا\s+الكليه"],
+    },
+    "butter": {"diacritic_exclude": [r"(?:زَّ|زَ)بَد"]},
+    "bones": {"diacritic_exclude": [r"عَظُم", r"عِظَم"]},
+    "egg": {"diacritic_exclude": [r"بَيَّض"]},
+    "fever": {"diacritic_require": [r"حُم"]},
+    "ghee": {"diacritic_exclude": [r"سَمِنَ"]},
+    "gold": {"diacritic_exclude": [r"ذَهَبَ"]},
+    "grape": {"diacritic_exclude": [r"كَرَم"]},
+    "date_fruit": {"diacritic_exclude": [r"تُمِر"]},
+    "date_palm": {"diacritic_exclude": [r"نُخِل"]},
+    "facial_palsy": {"diacritic_exclude": [r"قُو[َُِ]?ّ"]},
+    "pumpkin": {"diacritic_exclude": [r"قَرَعَ"], "context_exclude": [r"قرع\s+باب"]},
+    "vomiting": {"diacritic_exclude": [r"أُلْق", r"أَلْق"], "context_exclude": [r"اذا\s+القي\s+عجم"]},
+    "walnut": {"diacritic_exclude": [r"جَوَّز"]},
+    "camel_animal": {"diacritic_exclude": [r"جَمَال"]},
+    "costus": {"diacritic_exclude": [r"قِسْط"]},
+    "scabies": {"diacritic_exclude": [r"جُرِّب", r"جَرَّب"]},
+    "senna": {"diacritic_exclude": [r"سِنّ"], "context_exclude": [r"(?:اصغر|اكبر)\s+القوم\s+سنا"]},
+    "rose": {"diacritic_require": [r"وَرْد"]},
+    "rutab": {"diacritic_require": [r"رُّ?طَب"]},
+    "insomnia": {"diacritic_exclude": [r"رَق[َُِ]?ّ"]},
+    "lime": {"diacritic_exclude": [r"نَوْرُه", r"نُورِه"]},
+    "katam": {"diacritic_exclude": [r"وَكَتَمَ"]},
+    "jammar": {"context_exclude": [r"رمي\s+الجمار", r"يرمي\s+الجمار"]},
+    "palm_pollen": {"context_exclude": [r"طلع\s+النجم"]},
+    "aloe": {"page_allow": [[479, 480]]},
+    "myrrh": {
+        "diacritic_follow_exclude": [r"ء"],
+        "context_exclude": [r"(?:اللوز|لوز)\s+المر"],
+    },
+    "sciatica": {"diacritic_follow_exclude": [r"ء"]},
+    "muslim": {
+        "diacritic_exclude": [r"مُسَلَّم"],
+        "context_require": [
+            r"(?:روي|رواه|اخرجه|أخرجه|عند|غير|صحيح|عيب\s+علي|زاد\s+غير|الامام|للامام|مع)\s+مسلم(?:\s|$|[،.])",
+            r"مسلم\s+(?:في\s+صحيحه|بن\s+الحجاج|روي\s+من\s+حديثه)",
+            r"عيب\s+علي\s+مسلم",
+        ],
+    },
+    "malik": {
+        "context_require": [
+            r"(?:روي|رواه|ذكره|ذكر|وحرمه|حرمه|قال|الامام|للامام|مذهب|عند|عن)\s+(?:الامام\s+|للامام\s+)?مالك(?:\s|$|[،.])",
+            r"مالك\s+(?:في\s+موطيه|في\s+الموطا|عن\s+ابن\s+شهاب|ايضا|بن\s+انس)",
+            r"مالك\s+بن\s+انس",
+        ],
+        "context_exclude": [r"(?:انس|كعب|عبد\s+الله)\s+بن\s+مالك"],
+    },
+    "ahmad": {
+        "context_exclude": [
+            r"(?:ابو|ابي|بن)\s+احمد(?:\s|$|[،.])",
+            r"احمد\s+بن\s+(?:الحسين|الحسن|يحيي|يحي|عدي|عدى)",
+            r"احمد\s+(?:الاغذيه|من\s+الاسود|من\s+اسود)",
+        ],
+    },
+    "al_qanun": {
+        "context_require": [r"(?:صاحب|كتاب)\s+القانون(?:\s|$|[،.])", r"القانون\s+في\s+الطب", r"قانون\s+ابن\s+سينا"],
+    },
+}
+
+
 def build() -> dict:
     taxonomy = json.loads((ROOT / "config" / "taxonomy" / "taxonomy.json").read_text(encoding="utf-8"))
     cats = {c["id"] for c in taxonomy["categories"]}
@@ -334,6 +439,7 @@ def build() -> dict:
             "scientific_name_status": status if sci else None,
             "identification_note": note or None,
             "identification_source": "curated_by_project_team" if sci else None,
+            "match_rules": RULES.get(eid),
         })
     return {
         "version": "0.1.0",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:34:55+00:00",
+ "generated_at": "2026-12-24T20:16:19+00:00",
  "ok": true,
  "critical_failed": [],
  "checks_passed": 27,
@@ -220,7 +220,7 @@
    "passed": true,
    "critical": true,
    "details": {
-    "public_images": 219
+    "public_images": 218
    }
   },
   {
@@ -230,7 +230,7 @@
    "critical": true,
    "details": {
     "public_takhrij_hints": 0,
-    "public_taxonomy_verifications": 86
+    "public_taxonomy_verifications": 85
    }
   },
   {
@@ -286,7 +286,7 @@
      "results": 5,
      "top": [
       "entity:honey",
-      "card:card-0087",
+      "card:card-0086",
       "passage:psg-00062"
      ]
     },
@@ -303,14 +303,14 @@
      "top": [
       "entity:hima",
       "hadith:hdt-00006",
-      "card:card-0110"
+      "card:card-0109"
      ]
     },
     "عرق النسا": {
      "results": 5,
      "top": [
       "entity:sciatica",
-      "card:card-0117",
+      "card:card-0116",
       "passage:psg-00116"
      ]
     },
@@ -318,15 +318,15 @@
      "results": 5,
      "top": [
       "entity:ginger",
-      "passage:psg-00657",
-      "card:card-0006"
+      "card:card-0006",
+      "passage:psg-00657"
      ]
     },
     "التلبينة": {
      "results": 5,
      "top": [
-      "entity:talbinah",
       "hadith:hdt-00084",
+      "entity:talbinah",
       "passage:psg-00194"
      ]
     }
@@ -339,8 +339,8 @@
   "checks_total": 27,
   "critical_failed": [],
   "passages": 663,
-  "entities_matched": 233,
-  "cards": 233,
+  "entities_matched": 226,
+  "cards": 226,
   "hadiths": 337,
   "claims": 4383,
   "images_publishable": 240

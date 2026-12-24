@@ -44,6 +44,7 @@ A research/educational heritage project that turns a scanned, image-only PDF (61
 4. **External verification of scientific names** via GBIF + iNaturalist + PubChem (the Latin/chemical name is verified; the historical Arabic identification remains a curated estimate).
 5. **240 freely licensed illustrative images** (Wikimedia Commons · iNaturalist · Openverse) with author, license and source URLs.
 6. **Ready exports**: SQLite + FTS5, JSON/JSONL/CSV/Parquet, a RAG corpus, an extractive QA set, and a **fully static SEO site** with permanent URLs for every item.
+7. **Disambiguation & benefits audit**: homograph-aware matching (ظهر/الظهر, عين/العين, صبر/الصَّبِر, نسا/نساء…), a **"Benefits in the book"** panel per entity (138 cards, 390 source-linked benefits), corrected images, and a continuous audit script (`scripts/audit_kb.py`).
 
 <p align="center">
   <img src="docs/assets/architecture.png" alt="Architecture: three layers, pipeline and outputs" width="100%">
@@ -54,12 +55,12 @@ A research/educational heritage project that turns a scanned, image-only PDF (61
 | Area | Numbers |
 |---|---|
 | **Public scope** | pages **11–598** · **636** passages of the author's matn · **18** chapters · **284** sections |
-| **Entities & cards** | **233** entities · **233** extractive cards · **4575** co-mention relations |
+| **Entities & cards** | **226** entities · **226** extractive cards · **3917** co-mention relations |
 | **Knowledge** | **4319** typed sentences · **337** hadith quotations (0 external takhrij · 0 grades) · **132** Quran references · **410** safety notes · **4** written ruqyah formulas |
-| **Name verification** | **98 / 98** Latin/chemical names verified externally (**86** in the public entities) |
-| **Images** | **240** freely licensed images · **219** linked to public entities and shown on the site |
-| **Data** | **35** data tables + `meta` · **596** RAG chunks · **1427** QA items · **382** pages with separated edition footnotes (local only) |
-| **Quality** | **27 / 27** acceptance checks passed · **47** pytest tests · **1,606** static pages · **1280×640** repository social-preview image |
+| **Name verification** | **98 / 98** Latin/chemical names verified externally (**85** in the public entities) |
+| **Images** | **240** freely licensed images · **218** linked to public entities and shown on the site |
+| **Data** | **35** data tables + `meta` · **596** RAG chunks · **1389** QA items · **382** pages with separated edition footnotes (local only) |
+| **Quality** | **27 / 27** acceptance checks passed · **53** pytest tests · **1,592** static pages · **1280×640** repository social-preview image |
 
 > All numbers are computed from the public export (pages 11–598) after the latest build. See [docs/coverage-report.md](docs/coverage-report.md) and [docs/verification-report.md](docs/verification-report.md).
 
@@ -71,7 +72,7 @@ A research/educational heritage project that turns a scanned, image-only PDF (61
 | [JSONL](site/downloads/pmkb-public-jsonl.zip) · [JSON](site/downloads/pmkb-public-json.zip) | Every table as JSONL / JSON |
 | [CSV](site/downloads/pmkb-public-csv.zip) · [Parquet](site/downloads/pmkb-public-parquet.zip) | Same tables for spreadsheets and analytics warehouses |
 | [RAG corpus](site/downloads/pmkb-public-rag.zip) | 596 chunks with page/chapter/entities/claim types |
-| [Training set](site/downloads/pmkb-public-training.zip) | 1427 deterministic extractive QA items (train/val/test + dataset card) |
+| [Training set](site/downloads/pmkb-public-training.zip) | 1389 deterministic extractive QA items (train/val/test + dataset card) |
 | [Images](site/downloads/pmkb-public-images.zip) | 240 images + manifest + `ATTRIBUTION.md` |
 | [Docs & licenses](site/downloads/pmkb-public-docs.zip) | README, attribution, licenses, reports |
 | [Original scanned PDF](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/al-tibb-al-nabawi-original-scan.pdf) | The source scan the project was built from: 617 pages, no text layer — attached to the release as a source reference | PDF · 137 MB |
@@ -130,7 +131,7 @@ More: [examples/README.md](examples/README.md) · [docs/integration.md](docs/int
 
 `site/` is a fully static website (no CDN, no backend) that works from `file://`, any static host, or GitHub Pages:
 
-- **Permanent URL per item:** entities (233), cards (233), hadiths (337), Quran references (132), chapters (18), formulas (4), passages (636); claims and safety notes have stable anchors.
+- **Permanent URL per item:** entities (226), cards (226), hadiths (337), Quran references (132), chapters (18), formulas (4), passages (636); claims and safety notes have stable anchors.
 - **SEO:** unique titles/descriptions, canonical URLs, Open Graph/Twitter cards, JSON-LD (`WebSite` + `SearchAction`, `Dataset`, `DefinedTerm`, `CreativeWork`/`Quotation`/`Chapter`, `BreadcrumbList`), `sitemap.xml`, `robots.txt`, `manifest.webmanifest`, `llms.txt`, `404.html`.
 - **Features:** instant Arabic search page, light/dark themes, responsive RTL layout, consistent line SVG icons (no emoji), interactive canvas knowledge graph, data page with downloads (SQLite and ZIP archives) and usage snippets.
 - **Build:** `python scripts/build_brand.py && python scripts/build_site.py` — reads only `data/exports/public/`.

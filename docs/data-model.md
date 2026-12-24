@@ -6,7 +6,7 @@
 - كل جدول معرفي مربوط بالصفحة/المقطع المصدر.
 - `release_status` = `public` (ص 11–598) أو `edition_restricted` (مقدمات/فهرس/خارج النطاق).
 - **لا تخترع قيماً لحقول فارغة**: `grade`, `grade_by`, `external_url` فارغة لأن التخريج الخارجي لم يُنفَّذ بعد.
-- **التصدير العام والقاعدة العامة والموقع متطابقون** في v0.3.0: **233 عنصراً، 233 بطاقة، 636 مقطعاً، 337 حديثاً، 132 مرجعاً قرآنياً، 4,319 ادعاءً، 410 ملاحظات سلامة، 4 صيغ رقى، 219 صورة، 86 تحقق اسم علمي، 18 فصلاً، 284 قسماً، 4,575 علاقة، 0 تلميحات حواشٍ**.
+- **التصدير العام والقاعدة العامة والموقع متطابقون** في v0.3.0: **226 عنصراً، 226 بطاقة، 636 مقطعاً، 337 حديثاً، 132 مرجعاً قرآنياً، 4,319 ادعاءً، 410 ملاحظات سلامة، 4 صيغ رقى، 218 صورة، 85 تحقق اسم علمي، 18 فصلاً، 284 قسماً، 3,917 علاقة، 0 تلميحات حواشٍ**.
 - **المقاطع لا تحتوي حواشي المحقق التحريرية:** فُصلت في `structure.py` وحُفظت محلياً في `data/processed/footnotes_local.jsonl` (382 صفحة، 101,382 حرفاً).
 - **إحصاءات العناصر العامة محسوبة من إشارات النطاق العام فقط** (mentions/passage_count/page_count/first_page).
 
@@ -20,7 +20,7 @@
 | `passages` | المقاطع النصية المنظّمة من **متن المؤلف** (بلا حواشي المحقق) | `passage_id psg-00001..`, `text`, `text_search`, `order_index` — 636 مقطعاً عاماً من 663 محلياً |
 | `categories` | التصنيف الهرمي | `category_id`, `parent_id`, `entity_types_json` |
 | `entities` | العناصر الموحدة (نبات/غذاء/مرض/طريقة/...) | `entity_id`, `entity_type`, `category_id`, `scientific_name_status` (درجة تعريف المشروع), `mentions` |
-| `taxonomy_verifications` | **التحقق الخارجي من الاسم العلمي/الكيميائي** (GBIF + iNaturalist + PubChem) | `entity_id` PK/FK · `verification_status`, `accepted_name`, `rank`, `family`, `gbif_usage_key`, `gbif_match_type`, `gbif_confidence`, `inat_taxon_id`, `inat_active`, `pubchem_cid`, `molecular_formula`, `molecular_weight`, `sources`, `notes` (98 صفاً محلياً / 86 عاماً) |
+| `taxonomy_verifications` | **التحقق الخارجي من الاسم العلمي/الكيميائي** (GBIF + iNaturalist + PubChem) | `entity_id` PK/FK · `verification_status`, `accepted_name`, `rank`, `family`, `gbif_usage_key`, `gbif_match_type`, `gbif_confidence`, `inat_taxon_id`, `inat_active`, `pubchem_cid`, `molecular_formula`, `molecular_weight`, `sources`, `notes` (98 صفاً محلياً / 85 عاماً) |
 | `takhrij_hints` | **محلي فقط** — تلميحات تخريج حواشي المحقق المستخرجة من OCR | `hint_id`, `hadith_id`, `page_number`, `footnote_marker`, `hint_text`, `grade_hint`, `books_json`, `numbers_json`, `release_status = edition_restricted`. فارغ في القاعدة/التصدير العام (620 صفاً محلياً؛ 206 مرتبطة بحديث) |
 | `entity_aliases` | الأسماء والأسماء البديلة | فريد لكل `alias_search` |
 | `entity_mentions` | ربط العنصر بالمقطع | `entity_id`, `passage_id`, `page_number`, `alias_matched` |
@@ -36,7 +36,7 @@
 | `relations` | علاقات التزامن بين العناصر | `relation_type=co_mentioned`, `weight`, `evidence_passage_id` |
 | `safety_notes` | تحذيرات الكتاب + تنبيهات المشروع | `note_source`: `book_statement` / `project_curation` |
 | `quality_reviews` | قائمة المراجعة البشرية | `issue_type`, `severity`, `status` |
-| `knowledge_cards`, `card_passages` | البطاقات المعرفية ومصادرها | `summary_ar` اقتباسية |
+| `knowledge_cards`, `card_passages` | البطاقات المعرفية ومصادرها | `summary_ar` اقتباسية · `benefits_json` (فوائد ومنافع مقتبسة مع وسوم الأعضاء/الأمراض) |
 | `ocr_pages`, `ocr_quality` | سجلات OCR وتقييم الجودة | `heuristic_quality_score`, `review_priority`, `flags_json` |
 | `search_docs` + `search_fts` | البحث العربي (FTS5) | `body_norm` مطبع؛ المدخل الأصلي في `body` |
 
@@ -61,7 +61,7 @@
 - `knowledge_cards.verification_status = extractive_unreviewed`.
 - `entities.scientific_name_status ∈ {commonly_identified, genus_level, uncertain}` — **درجة تعريف المشروع للاسم العربي التاريخي** (لا تغيّرها نتائج التحقق).
 - `taxonomy_verifications.verification_status`: `verified_accepted` (70) · `verified_genus` (15) · `verified_synonym` (3) · `verified_name_in_use` (2) · `verified_multi_candidate` (3) · `verified_chemical_identity` (5) — تثبت صحة **الاسم اللاتيني/الكيميائي** خارجياً؛ لا تثبت تعيين الاسم العربي على النوع. راجع `docs/taxonomy-verification.md`.
-- `images.publication_status`: `publishable` (ترخيص حر موثق: CC0/PD/CC BY/CC BY-SA) أو `needs_review` (صور الطبعة). 240 صورة قابلة للنشر محلياً (225 ويكيميديا كومنز · 12 iNaturalist · 3 Openverse)، 219 منها مرتبطة بعناصر التصدير العام ومعروضة في الموقع؛ 21 تبقى في الأرشيف الكامل فقط.
+- `images.publication_status`: `publishable` (ترخيص حر موثق: CC0/PD/CC BY/CC BY-SA) أو `needs_review` (صور الطبعة). 240 صورة قابلة للنشر محلياً (225 ويكيميديا كومنز · 12 iNaturalist · 3 Openverse)، 218 منها مرتبطة بعناصر التصدير العام ومعروضة في الموقع؛ 21 تبقى في الأرشيف الكامل فقط.
 - `takhrij_hints.verification_status = editor_footnote_extracted_not_independently_verified` و`release_status = edition_restricted` (محلي فقط؛ لا يُصدَّر ولا يُدمج في `hadiths.grade*`).
 
 ## أمثلة استعلامات

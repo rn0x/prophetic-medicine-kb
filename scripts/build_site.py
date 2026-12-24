@@ -699,6 +699,45 @@ class Site:
                        f'<div class="safety-text">{esc(s["note_text"])}</div><div class="safety-meta">{meta}</div></div></article>')
         return f'<div class="list-stack">{"".join(out)}</div>'
 
+    def card_benefits(self, card: dict[str, Any] | None) -> list[dict[str, Any]]:
+        if not card:
+            return []
+        raw = card.get("benefits_json")
+        if not raw:
+            return []
+        try:
+            data = json.loads(raw) if isinstance(raw, str) else raw
+        except Exception:  # noqa: BLE001
+            return []
+        return data if isinstance(data, list) else []
+
+    def benefits_panel(self, prefix: str, card: dict[str, Any] | None) -> str:
+        benefits = self.card_benefits(card)
+        if not benefits:
+            return ""
+        items = []
+        for i, b in enumerate(benefits, 1):
+            pid = b.get("passage_id")
+            page = b.get("page")
+            tgt_bits = []
+            for t in b.get("targets") or []:
+                tid = t.get("entity_id")
+                label = t.get("name_ar") or ""
+                if tid and tid in self.entity_by_id:
+                    tgt_bits.append(f'<a class="badge badge-brand" href="{prefix}entities/{esc(tid)}/index.html">{esc(label)}</a>')
+                else:
+                    tgt_bits.append(f'<span class="badge badge-muted">{esc(label)}</span>')
+            if pid and pid in self.passage_by_id:
+                src = f'<a class="page-pill" href="{prefix}passages/{esc(pid)}/index.html">{icon("file", 12)} ص {esc(page)}</a>'
+                more = f'<a class="link-btn" href="{prefix}passages/{esc(pid)}/index.html">المقطع كاملاً {icon("arrow-left", 13)}</a>'
+            else:
+                src = f'<span class="page-pill">{icon("file", 12)} ص {esc(page)}</span>'
+                more = ""
+            items.append(f'''<article class="mention-card benefit-item"><div class="mention-top">{src}<span class="badge badge-gold">{icon("spark", 12)} فائدة {i}</span>{"".join(tgt_bits)}{more}</div><div class="mention-text"><p>{esc(b.get("text") or "")}</p></div></article>''')
+        return f'''<section class="panel" id="benefits"><h2 class="panel-title">{icon("spark", 16)} الفوائد والمنافع في الكتاب ({fmt(len(benefits))})</h2>
+<p class="fine" style="margin-bottom:.7rem">جمل مقتبسة حرفياً من متن المؤلف وردت فيها منفعة للعنصر، مع وسوم لما ذكرته الجملة من أعضاء أو أمراض أو «الجسم والبدن» عامة. هي ما ورد في الكتاب وليست توصية طبية حديثة.</p>
+<div class="list-stack">{"".join(items)}</div></section>'''
+
     def claim_card(self, prefix: str, c: dict[str, Any], show_passage: bool = True, anchor: bool = True) -> str:
         ctype = c.get("claim_type") or ""
         label = CLAIM_LABELS.get(ctype, ctype)
@@ -1069,12 +1108,15 @@ LIMIT 8;'''
                 media = f'<figure class="media-card" style="margin:0">{self.entity_img(prefix, eid, eager=True)}<figcaption class="credit">{credit}<br>ليست تحققاً تصنيفياً ولا صورة من الطبعة.</figcaption></figure>'
             else:
                 media = f'<div class="media-card"><div class="media-fallback">{icon(tm["icon"], 58)}</div><div class="credit">لا تتوفر صورة حرة الترخيص لهذا العنصر بعد.</div></div>'
+            benefits_html = self.benefits_panel(prefix, card)
+            benefits_n = len(self.card_benefits(card))
+            toc_entries = [("summary", "الخلاصة الاقتباسية")]
+            if benefits_html:
+                toc_entries.append(("benefits", f"الفوائد والمنافع ({fmt(benefits_n)})"))
+            toc_entries += [("verify", "التعريف والتحقق العلمي"), ("mentions", f"في الكتاب ({fmt(len(mentions))} إشارة)"),
+                            ("related", "علاقات التلازم"), ("safety", "ملاحظات السلامة")]
             toc = f'''<nav class="panel" aria-label="محتويات الصفحة"><h2 class="panel-title">{icon("layers", 16)} في هذه الصفحة</h2><div class="toc-list">
-<a href="#summary"><span class="num">01</span> الخلاصة الاقتباسية</a>
-<a href="#verify"><span class="num">02</span> التعريف والتحقق العلمي</a>
-<a href="#mentions"><span class="num">03</span> في الكتاب ({fmt(len(mentions))} إشارة)</a>
-<a href="#related"><span class="num">04</span> علاقات التلازم</a>
-<a href="#safety"><span class="num">05</span> ملاحظات السلامة</a></div></nav>'''
+{"".join(f'<a href="#{k}"><span class="num">{i + 1:02d}</span> {esc(lbl)}</a>' for i, (k, lbl) in enumerate(toc_entries))}</div></nav>'''
             quick = f'''<div class="panel"><h2 class="panel-title">{icon("info", 16)} بطاقة سريعة</h2><div class="stats-row">
 <span class="stat-pill">{icon("quote", 14)} <b>{fmt(e.get("mentions"))}</b> إشارة</span>
 <span class="stat-pill">{icon("passage", 14)} <b>{fmt(e.get("passage_count"))}</b> مقطعاً</span>
@@ -1131,7 +1173,7 @@ LIMIT 8;'''
                 aside_links.append(f'<a href="{prefix}passages/{esc(first_pid)}/index.html">أول إشارة في المتن <span class="n">ص {esc(self.passage_by_id[first_pid]["page_number"])}</span></a>')
             aside_links_html = f'<div class="panel"><h2 class="panel-title">{icon("link", 16)} روابط ذات صلة</h2><div class="aside-links">{"".join(aside_links)}</div></div>' if aside_links else ""
             body = head + f'''<div class="detail-wrap"><div class="container detail-layout">
-<div class="detail-main">{summary_html}<section class="panel" id="verify"><h2 class="panel-title">{icon("spark", 16)} التعريف والتحقق العلمي</h2>{self.tax_block(e, prefix)}</section>{mentions_html}{related_html}{safety_html}</div>
+<div class="detail-main">{summary_html}{benefits_html}<section class="panel" id="verify"><h2 class="panel-title">{icon("spark", 16)} التعريف والتحقق العلمي</h2>{self.tax_block(e, prefix)}</section>{mentions_html}{related_html}{safety_html}</div>
 <aside class="detail-aside">{media}{quick}{toc}{aside_links_html}</aside>
 </div></div>'''
             sci = e.get("scientific_name")
@@ -1239,6 +1281,7 @@ LIMIT 8;'''
 <section class="panel"><h2 class="panel-title">{icon("quote", 16)} الخلاصة الاقتباسية</h2><div class="quote-block"><p>{esc(c.get("summary_ar") or "")}</p></div>
 <div class="src-line">{self.badge("badge-muted", "استخراج حرفي آلي غير مراجع بشرياً", "info")} طريقة الاستخراج: <code>{esc(c.get("summary_method") or "extractive")}</code></div>
 <div class="notice notice-info" style="margin-top:.7rem">{icon("info", 17)}<div>هذه البطاقة مبنية على جُمل مقتبسة من متن المؤلف كما وردت في الطبعة المصوّرة؛ قد يتخللها خطأ OCR أو اقتطاع للسياق، والمراجعة البشرية الخبيرة مستحسنة قبل الاستشهاد الأكاديمي.</div></div></section>
+{self.benefits_panel(prefix, c)}
 <section class="panel"><h2 class="panel-title">{icon("file", 16)} المقاطع المصدرية ({fmt(len(srcs) + len(rels))})</h2>{'<div class="list-stack">' + src_html + '</div>' if src_html else '<div class="empty-mini">لا توجد مقاطع مصدرية مرتبطة في التصدير العام.</div>'}</section>
 <section class="panel"><h2 class="panel-title">{icon("info", 16)} بيانات البطاقة</h2><div class="info-grid">
 <div class="info-box"><small>معرّف البطاقة</small><b class="mono">{esc(cid)}</b></div>

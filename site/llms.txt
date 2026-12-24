@@ -6,14 +6,14 @@
 
 ## الصفحات الأساسية
 - [الرئيسية](https://tibb-nabawi.i8x.net/): نظرة عامة وإحصاءات وروابط.
-- [العناصر](https://tibb-nabawi.i8x.net/entities/): 233 عنصراً معرفياً (نباتات، أغذية، أمراض، أعضاء، طرق علاج، أعلام، كتب).
-- [البطاقات](https://tibb-nabawi.i8x.net/cards/): 233 بطاقة اقتباسية من متن الكتاب.
+- [العناصر](https://tibb-nabawi.i8x.net/entities/): 226 عنصراً معرفياً (نباتات، أغذية، أمراض، أعضاء، طرق علاج، أعلام، كتب).
+- [البطاقات](https://tibb-nabawi.i8x.net/cards/): 226 بطاقة اقتباسية من متن الكتاب.
 - [الفصول](https://tibb-nabawi.i8x.net/chapters/): 18 فصلاً و284 قسماً و636 مقطعاً.
 - [الأحاديث](https://tibb-nabawi.i8x.net/hadiths/): 337 نصاً حديثياً مستخرجاً (بلا تخريج خارجي أو أحكام).
 - [القرآن](https://tibb-nabawi.i8x.net/quran/): 132 مرجعاً قرآنياً.
 - [ملاحظات السلامة](https://tibb-nabawi.i8x.net/safety/): 410 ملاحظة.
 - [الوصفات والرقى](https://tibb-nabawi.i8x.net/recipes/): 4 صيغة مرشحة.
-- [شبكة الترابط](https://tibb-nabawi.i8x.net/graph/): 4575 علاقة تلازم.
+- [شبكة الترابط](https://tibb-nabawi.i8x.net/graph/): 3917 علاقة تلازم.
 - [البحث](https://tibb-nabawi.i8x.net/search/): بحث فوري في كل المحتوى.
 - [البيانات والتحميل](https://tibb-nabawi.i8x.net/data/): SQLite و JSON/JSONL/CSV/Parquet و RAG و التدريب والصور.
 - [المنهجية والحدود](https://tibb-nabawi.i8x.net/about/): التوثيق العلمي والحقوقي الكامل.

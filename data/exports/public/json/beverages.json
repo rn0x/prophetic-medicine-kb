@@ -9,11 +9,11 @@
  },
  {
   "entity_id": "sea_water",
-  "notes": null
+  "notes": "البحر المجرد يرد في سياقات السفر/العنبر فلا يُعدّ ماء بحر."
  },
  {
   "entity_id": "snow_water",
-  "notes": null
+  "notes": "«البرد» المجرد يدل غالباً على البرد/البرودة لا ماء البرد."
  },
  {
   "entity_id": "well_water",

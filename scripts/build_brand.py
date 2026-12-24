@@ -184,17 +184,17 @@ def data() -> dict:
         return json.loads(m.read_text(encoding="utf-8"))
     cov = ROOT / "data" / "review" / "coverage.json"
     c = json.loads(cov.read_text(encoding="utf-8")) if cov.exists() else {}
-    return {"counts": {"entities": c.get("entities", {}).get("matched_in_text", 233), "cards": c.get("knowledge", {}).get("cards_public", 230),
+    return {"counts": {"entities": c.get("entities", {}).get("matched_in_text", 226), "cards": c.get("knowledge", {}).get("cards_public", 226),
                        "passages": c.get("structure", {}).get("passages_public", 636), "hadiths": c.get("knowledge", {}).get("hadiths", 337),
-                       "quran": 132, "claims": c.get("knowledge", {}).get("claims", 4383), "images": 219, "taxonomy": 86,
-                       "safety": 410, "relations": c.get("knowledge", {}).get("relations", 5055)}}
+                       "quran": 132, "claims": c.get("knowledge", {}).get("claims", 4319), "images": 218, "taxonomy": 85,
+                       "safety": 410, "relations": c.get("knowledge", {}).get("relations", 3917)}}
 
 
 def make_og() -> None:
     c = data()["counts"]
     mark = f'<img src="{_mark_data_uri(320)}" alt="" width="104" height="104" style="display:block;width:104px;height:104px;object-fit:contain">'
-    stats = [("233" if not c.get("entities") else c["entities"], "عنصراً معرفياً"), ("230" if not c.get("cards") else c["cards"], "بطاقة اقتباسية"),
-             (c.get("passages", 636), "مقطعاً من المتن"), (c.get("hadiths", 337), "حديثاً منقولاً"), (c.get("taxonomy", 86), "اسم علمي متحقق")]
+    stats = [("226" if not c.get("entities") else c["entities"], "عنصراً معرفياً"), ("226" if not c.get("cards") else c["cards"], "بطاقة اقتباسية"),
+             (c.get("passages", 636), "مقطعاً من المتن"), (c.get("hadiths", 337), "حديثاً منقولاً"), (c.get("taxonomy", 85), "اسم علمي متحقق")]
     stats_html = "".join(f'<div class="s"><b>{v}</b><span>{l}</span></div>' for v, l in stats)
     html = f"""<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>{font_css()}
 body{{width:1200px;height:630px;background:radial-gradient(60% 70% at 88% 10%, #1e6e56 0%, transparent 60%), radial-gradient(50% 60% at 6% 90%, #263f31 0%, transparent 60%), #0c211b;color:#f5efe2;position:relative;overflow:hidden}}
@@ -243,7 +243,7 @@ h1{{font-family:"Amiri";font-weight:700;font-size:86px;line-height:1.05;margin:0
 .url{{margin-top:6px;font-size:18px;color:#e3bd78;direction:ltr;text-align:left;letter-spacing:.02em}}
 </style></head><body><div class="pat"></div><div class="wrap">
 <div class="right"><div class="mark">{mark}</div><div><div class="eyebrow">موسوعة رقمية عربية مفتوحة المصدر · الإصدار v0.3.0</div><h1>موسوعة الطب النبوي</h1><div class="en">PROPHETIC MEDICINE KNOWLEDGE BASE</div><div class="sub">«الطب النبوي» لابن قيم الجوزية · من النسخة المصوّرة إلى قاعدة معرفة قابلة للبحث والتحليل</div></div></div>
-<div class="left"><div class="row"><span>عناصر معرفية</span><b>{c.get("entities", 233)}</b></div><div class="row"><span>بطاقات اقتباسية</span><b>{c.get("cards", 230)}</b></div><div class="row"><span>مقاطع من متن المؤلف</span><b>{c.get("passages", 636)}</b></div><div class="row"><span>حديثاً منقولاً بلا أحكام</span><b>{c.get("hadiths", 337)}</b></div><div class="row"><span>صورة حرة الترخيص</span><b>{c.get("images", 219)}</b></div><div class="url">github.com/rn0x/prophetic-medicine-kb</div></div>
+<div class="left"><div class="row"><span>عناصر معرفية</span><b>{c.get("entities", 226)}</b></div><div class="row"><span>بطاقات اقتباسية</span><b>{c.get("cards", 226)}</b></div><div class="row"><span>مقاطع من متن المؤلف</span><b>{c.get("passages", 636)}</b></div><div class="row"><span>حديثاً منقولاً بلا أحكام</span><b>{c.get("hadiths", 337)}</b></div><div class="row"><span>صورة حرة الترخيص</span><b>{c.get("images", 218)}</b></div><div class="url">github.com/rn0x/prophetic-medicine-kb</div></div>
 </div></body></html>"""
     shot(html, DOCS_ASSETS / "banner.png", 1280, 420)
 
@@ -259,7 +259,7 @@ def make_architecture() -> None:
     layers = [
         ("01", "النص الخام (OCR)", "Nuqta-Arabic-OCR 0.8B محلياً · 617 صفحة", "file", ["ص 11–598 عام", "مقدمات وفهرس محلية", "صور مسح محلية"]),
         ("02", "النص المنظّم", f"{c.get('chapters', 18)} فصلاً · {c.get('sections', 284)} قسماً · {c.get('passages', 636)} مقطعاً", "layers", ["متن المؤلف فقط", "حواشي المحقق مفصولة", "بحث مطبّع FTS5"]),
-        ("03", "المعرفة المختصرة", f"{c.get('entities', 233)} عنصراً · {c.get('cards', 230)} بطاقة · {c.get('claims', 4383)} جملة", "spark", ["تصنيف حسب القائل", "تحقق أسماء علمية", "مراجعة بشرية مستحسنة"]),
+        ("03", "المعرفة المختصرة", f"{c.get('entities', 226)} عنصراً · {c.get('cards', 226)} بطاقة · {c.get('claims', 4319)} جملة", "spark", ["تصنيف حسب القائل", "تحقق أسماء علمية", "مراجعة بشرية مستحسنة"]),
     ]
     lh = "".join(f"""<div class="layer"><div class="ln">{no}</div><div class="li">{icon_svg(ic, 30)}</div><h3>{title}</h3><div class="lm">{metric}</div><ul>{''.join(f'<li>{x}</li>' for x in bullets)}</ul></div>""" for no, title, metric, ic, bullets in layers)
     steps = [("file", "PDF مصوّر", "617 صفحة"), ("search", "OCR محلي", "Nuqta 0.8B"), ("layers", "بنية ومقاطع", "TOC + OCR"),
@@ -285,7 +285,7 @@ ul{{margin:0;padding:0;list-style:none}} li{{font-size:17px;color:#4c5c53;paddin
 <div class="head"><div><div class="k">كيف تعمل الموسوعة؟</div><h1>ثلاث طبقات وبيانات مفتوحة</h1></div><div class="hs">مخطط معماري مبسّط · الإصدار v0.3.0</div></div>
 <div class="layers">{lh}</div>
 <div class="pipe">{sh}</div>
-<div class="out"><div class="o">{icon_svg("database", 26)}<div><b>SQLite + FTS5</b><small>{c.get("tables", 35)} جدولاً · ص 11–598</small></div></div><div class="o">{icon_svg("layers", 26)}<div><b>JSON · JSONL · CSV · Parquet</b><small>تصديرات متطابقة النطاق</small></div></div><div class="o">{icon_svg("network", 26)}<div><b>RAG · مجموعة تدريب</b><small>مستخرجة حتمياً مع الإسناد</small></div></div><div class="o">{icon_svg("image", 26)}<div><b>{c.get("images", 219)} صورة حرة</b><small>CC0 · PD · CC BY · CC BY-SA</small></div></div></div>
+<div class="out"><div class="o">{icon_svg("database", 26)}<div><b>SQLite + FTS5</b><small>{c.get("tables", 35)} جدولاً · ص 11–598</small></div></div><div class="o">{icon_svg("layers", 26)}<div><b>JSON · JSONL · CSV · Parquet</b><small>تصديرات متطابقة النطاق</small></div></div><div class="o">{icon_svg("network", 26)}<div><b>RAG · مجموعة تدريب</b><small>مستخرجة حتمياً مع الإسناد</small></div></div><div class="o">{icon_svg("image", 26)}<div><b>{c.get("images", 218)} صورة حرة</b><small>CC0 · PD · CC BY · CC BY-SA</small></div></div></div>
 </body></html>"""
     shot(html, DOCS_ASSETS / "architecture.png", 1400, 820)
 
@@ -293,7 +293,7 @@ ul{{margin:0;padding:0;list-style:none}} li{{font-size:17px;color:#4c5c53;paddin
 def make_features() -> None:
     c = data()["counts"]
     feats = [
-        ("leaf", "استكشاف العناصر", f"{c.get('entities', 233)} عنصراً بصفحات دائمة: صور موثقة الترخيص، بطاقة اقتباسية، مقاطع الكتاب، وعلاقات التلازم."),
+        ("leaf", "استكشاف العناصر", f"{c.get('entities', 226)} عنصراً بصفحات دائمة: صور موثقة الترخيص، بطاقة اقتباسية، مقاطع الكتاب، وعلاقات التلازم."),
         ("spark", "تحقق خارجي من الأسماء العلمية", "98 اسماً لاتينياً/كيميائياً عبر GBIF و iNaturalist و PubChem — مع فصل واضح بين صحة الاسم اللاتيني وتعيين الاسم العربي التاريخي."),
         ("layers", "ثلاث طبقات لا تُخلط", "نص خام (OCR) ← نص منظّم للمؤلف ← معرفة مختصرة استخراجية. حواشي المحقق التحريرية مفصولة ومحلية فقط."),
         ("scroll", "أحاديث بلا اختلاق", f"{c.get('hadiths', 337)} نصاً بين «» بلا تخريج خارجي أو أحكام؛ حقول grade* فارغة عمداً والمراجعة موثقة."),
@@ -371,7 +371,7 @@ def make_badges() -> None:
         ("pages", "public pages", f"588 · {c.get('passages', 636)} passages", "#334155"),
         ("ocr", "OCR", "Nuqta 0.8B · local", "#5f4693"),
         ("database", "SQLite", f"FTS5 · {c.get('tables', 35)} tables", "#0f766e"),
-        ("images", "images", f"{c.get('images', 219)} CC · 240 total", "#8c2f39"),
+        ("images", "images", f"{c.get('images', 218)} CC · 240 total", "#8c2f39"),
         ("site", "site", "static · no CDN", "#475569"),
         ("python", "python", "3.10+", "#b45309"),
     ]

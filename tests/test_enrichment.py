@@ -91,7 +91,7 @@ def test_external_image_manifest_quality():
 
 def test_public_images_are_publishable_and_licensed():
     imgs = jl(PUB / "images.jsonl")
-    assert len(imgs) == 219
+    assert len(imgs) == 218
     for im in imgs:
         assert im["publication_status"] == "publishable"
         assert im["license"] and not BAD_LICENSE_RE.search(im["license"]), im["license"]

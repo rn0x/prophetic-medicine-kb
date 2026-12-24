@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-24T18:56:56+00:00",
+ "generated_at": "2026-12-24T20:16:37+00:00",
  "base_url": "https://tibb-nabawi.i8x.net",
  "version": "0.3.0",
  "counts": {
-  "entities": 233,
-  "cards": 233,
+  "entities": 226,
+  "cards": 226,
   "passages": 636,
   "hadiths": 337,
   "quran": 132,
@@ -13,69 +13,69 @@
   "recipes": 4,
   "chapters": 18,
   "sections": 284,
-  "images": 219,
-  "taxonomy": 86,
-  "relations": 4575,
-  "aliases": 402,
+  "images": 218,
+  "taxonomy": 85,
+  "relations": 3917,
+  "aliases": 396,
   "tables": 35
  },
- "pages": 1606,
- "images": 219,
+ "pages": 1592,
+ "images": 218,
  "downloads": [
   {
    "name": "pmkb_public.sqlite",
-   "size": 15298560,
-   "sha256": "48908c6f4c6ef3881847137e4eb77d3850940c5aa48502431910f14bb8cd1ffb"
+   "size": 15282176,
+   "sha256": "00d47f343d54820787525317aade6d958638459606443444159aa130609b4b96"
   },
   {
    "name": "schema.sql",
-   "size": 12527,
-   "sha256": "bab465c6c6775e00b0016eaee6a83b2f16addd8509d27b517b66afe8d891334f"
+   "size": 12549,
+   "sha256": "33f0e7d238f0d17494a662229d05861e76dd541eeb692951a0def0e6f2e6aeee"
   },
   {
    "name": "pmkb-public-jsonl.zip",
-   "size": 2148496,
-   "sha256": "bc707429e0e1170436b9cfd20ee766b73cd5347e793d39db8f18d28677f7ed38"
+   "size": 2160595,
+   "sha256": "95638feee8c377a86c406795bdf4a2ed20962d5e041d67e05f08e214589e3506"
   },
   {
    "name": "pmkb-public-json.zip",
-   "size": 2162518,
-   "sha256": "c713003c2fc2cb2cb16258df99c31c1d7caa3826a441dd50455dbbda040c0f7b"
+   "size": 2173931,
+   "sha256": "f583961680a55859ac7bfd2b9add8a969961aaa0a4fee1c616ae6c7c5097a7a1"
   },
   {
    "name": "pmkb-public-csv.zip",
-   "size": 2035650,
-   "sha256": "5daacef7ffb39d14e8fd552d1f7ace90c404e6452cf0470346837df0d2054283"
+   "size": 2051202,
+   "sha256": "65e50af65214024af7fca59746f2b182a8b5d8ca1669385013e35be93ff7cc32"
   },
   {
    "name": "pmkb-public-parquet.zip",
-   "size": 2141649,
-   "sha256": "f00378b2e8e3affda8494e7ddadf03d5f860898d495a42a65e465b3972e02c97"
+   "size": 2175848,
+   "sha256": "d37121d4272b01500dce5ab8ef6459c1bd28de231a2ba15d708e8a9da93be13c"
   },
   {
    "name": "pmkb-public-rag.zip",
-   "size": 338303,
-   "sha256": "07d1c6ecf6434338aa1c1bf95021b07a49e3c712bb3c87fc320fb5da855a21db"
+   "size": 336571,
+   "sha256": "4ddc48ce2868c633cd70faa1f71169a7d7d03c5d66509565c63b47dfd22f1d14"
   },
   {
    "name": "pmkb-public-training.zip",
-   "size": 255536,
-   "sha256": "ab17b7943aadee22f28c3c9d70b5d79960a8cfcde612c08609278579e66ce193"
+   "size": 242867,
+   "sha256": "16d8ed3cb131bf4cf6b3cf16c06a83f19fe42225fc8800775c303ba0c517bd89"
   },
   {
    "name": "pmkb-public-images.zip",
-   "size": 32608794,
-   "sha256": "df61e3bca69ed1b1c9b9efb3f6f8fe3636c1afbfc4b0ee6b26ae57e1414ba090"
+   "size": 32062022,
+   "sha256": "5e726207c8650ebffdfc6ddb5edf0da35c6afe2bddcde2fad7e7e6be35f14f0c"
   },
   {
    "name": "pmkb-public-docs.zip",
-   "size": 51856,
-   "sha256": "a4630de333cbd4fad1c6d9b5320e03e9c0975ae5052ed2bb11dfff73149a6abd"
+   "size": 52138,
+   "sha256": "14ba3db4937899c4ddb4c4c84259b80f755bcdcf2eb97c624171ba0379244845"
   },
   {
    "name": "ATTRIBUTION.md",
-   "size": 54178,
-   "sha256": "6423edd28b2eaeb14dab235af0b445d5eb4683b0feb668bffca8b14b497fad7f"
+   "size": 54006,
+   "sha256": "57972f7401f425891ec50f3890c70da74558f5a0609224bade1238a869f84dd4"
   },
   {
    "name": "LICENSE-DATA.txt",
@@ -94,18 +94,18 @@
   },
   {
    "name": "coverage-report.md",
-   "size": 10919,
-   "sha256": "06f97dbc2ace26e408258f52d687e4e380b68f621bb4c4a4a68eb441160d31bb"
+   "size": 10918,
+   "sha256": "cfaf52bd5a0d09ced5311ef8b753ae16dea3c2f0e07be5a66bb2f21193d7729a"
   },
   {
    "name": "verification-report.md",
-   "size": 15660,
-   "sha256": "37eaa72f0010deb491a690fe3d9900d523c9d05e52d56a3ef8d9dc0d6f5af9ac"
+   "size": 15705,
+   "sha256": "831ac3ab4187338c0b33ffef00a4ddf6ee8c985874b1ac100f44b7e441a928d3"
   }
  ],
  "files": {
-  "search_data": 3076943,
-  "graph_data": 126355
+  "search_data": 3071084,
+  "graph_data": 110035
  },
  "notes": "Built from data/exports/public only. No emoji, no external CDN, no local-only footnote hints."
 }
