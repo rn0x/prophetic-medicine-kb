@@ -38,13 +38,14 @@ jobs:
           TAG="${GITHUB_REF_NAME}"
           NOTES="docs/release-notes-${TAG}.md"
           if [ ! -f "$NOTES" ]; then NOTES="docs/verification-report.md"; fi
+          TITLE="موسوعة الطب النبوي — ${TAG}"
           if gh release view "$TAG" >/dev/null 2>&1; then
             # Idempotent re-run (e.g. tag moved): refresh generated bundles and notes; extra source assets stay.
             gh release upload "$TAG" dist/* --clobber
-            gh release edit "$TAG" --title "Prophetic Medicine Knowledge Base ${TAG}" --notes-file "$NOTES"
+            gh release edit "$TAG" --title "$TITLE" --notes-file "$NOTES"
           else
             gh release create "$TAG" dist/* \
-              --title "Prophetic Medicine Knowledge Base ${TAG}" \
+              --title "$TITLE" \
               --notes-file "$NOTES" \
               --verify-tag
           fi
