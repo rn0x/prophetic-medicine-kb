@@ -1,0 +1,42 @@
+name: تصحيح بيانات / Data correction
+description: الإبلاغ عن خطأ في نص مستخرج أو تصنيف أو إسناد أو بطاقة معرفية
+title: "[Data]: "
+labels: ["data-quality"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: نوع المشكلة
+      options:
+        - خطأ OCR في نص
+        - خطأ في نسبة قول (مؤلف/حديث/نقل)
+        - خطأ في تصنيف عنصر
+        - خطأ في اسم علمي أو تحقق
+        - خطأ في بطاقة معرفية أو مقدار
+        - خطأ في صورة أو ترخيص
+        - أخرى
+    validations:
+      required: true
+  - type: input
+    id: ref
+    attributes:
+      label: المعرّف
+      description: passage_id أو entity_id أو card_id أو hadith_id
+  - type: input
+    id: page
+    attributes:
+      label: رقم الصفحة في PDF (إن وُجد)
+  - type: textarea
+    id: current
+    attributes:
+      label: النص/القيمة الحالية
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: التصحيح المقترح والدليل
+      description: اذكر الدليل (صورة الصفحة، مصدر التخريج، قاعدة تصنيف نباتية، مرجع طبي) ورابط/تاريخ الاطلاع إن كان خارجياً. لا ترفع صفحات محمية كاملة.
+    validations:
+      required: true

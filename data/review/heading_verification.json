@@ -1,0 +1,151 @@
+{
+ "threshold": 0.62,
+ "total": 310,
+ "unverified_count": 24,
+ "items": [
+  {
+   "id": "ch-014",
+   "title": "فصل محاذير طبية لابن ماسويه",
+   "page": 587,
+   "heading_match_score": 0.423
+  },
+  {
+   "id": "ch-015",
+   "title": "فصل محاذير طبية لابن بختيشوع وبعض الوصايا لغيره",
+   "page": 587,
+   "heading_match_score": 0.443
+  },
+  {
+   "id": "ch-017",
+   "title": "فصل وصايا لجالينوس",
+   "page": 593,
+   "heading_match_score": 0.333
+  },
+  {
+   "id": "ch-020",
+   "title": "الفهرس",
+   "page": 599,
+   "heading_match_score": 0.097
+  },
+  {
+   "id": "ch-002",
+   "title": "أشهر تلاميذه",
+   "page": 7,
+   "heading_match_score": 0.5
+  },
+  {
+   "id": "ch-010",
+   "title": "فصل هديه في علاج الجرح",
+   "page": 72,
+   "heading_match_score": 0.4
+  },
+  {
+   "id": "ch-010",
+   "title": "فصل تتمة الكلام على مواضع الحجامة ونفعها",
+   "page": 85,
+   "heading_match_score": 0.286
+  },
+  {
+   "id": "ch-010",
+   "title": "فصل لا حرج في تناول الإنسان ما يشتهيه عن جوع صادق وكان فيه ضرر ما",
+   "page": 154,
+   "heading_match_score": 0.533
+  },
+  {
+   "id": "ch-010",
+   "title": "الأول طبيب حاذق أعطى الصنعة حقها ولم تجن يده",
+   "page": 206,
+   "heading_match_score": 0.158
+  },
+  {
+   "id": "ch-010",
+   "title": "فصل ما يراعيه الطبيب الحاذق من الأمور",
+   "page": 210,
+   "heading_match_score": 0.571
+  },
+  {
+   "id": "ch-011",
+   "title": "فصل عدم الأكل أو الجمع بين بعض الأطعمة",
+   "page": 326,
+   "heading_match_score": 0.5
+  },
+  {
+   "id": "ch-012",
+   "title": "إثمد",
+   "page": 407,
+   "heading_match_score": 0.075
+  },
+  {
+   "id": "ch-012",
+   "title": "بلح",
+   "page": 414,
+   "heading_match_score": 0.051
+  },
+  {
+   "id": "ch-012",
+   "title": "ثلج",
+   "page": 422,
+   "heading_match_score": 0.051
+  },
+  {
+   "id": "ch-012",
+   "title": "حرف",
+   "page": 430,
+   "heading_match_score": 0.051
+  },
+  {
+   "id": "ch-012",
+   "title": "زبيب",
+   "page": 457,
+   "heading_match_score": 0.075
+  },
+  {
+   "id": "ch-012",
+   "title": "حرف الشين",
+   "page": 471,
+   "heading_match_score": 0.5
+  },
+  {
+   "id": "ch-012",
+   "title": "حرف الغين",
+   "page": 499,
+   "heading_match_score": 0.5
+  },
+  {
+   "id": "ch-012",
+   "title": "غيث",
+   "page": 499,
+   "heading_match_score": 0.051
+  },
+  {
+   "id": "ch-012",
+   "title": "لحم الأرانب",
+   "page": 540,
+   "heading_match_score": 0.135
+  },
+  {
+   "id": "ch-012",
+   "title": "لحم حمار الوحش",
+   "page": 540,
+   "heading_match_score": 0.108
+  },
+  {
+   "id": "ch-012",
+   "title": "لبن الإبل",
+   "page": 555,
+   "heading_match_score": 0.5
+  },
+  {
+   "id": "ch-012",
+   "title": "ماء زمزم",
+   "page": 562,
+   "heading_match_score": 0.5
+  },
+  {
+   "id": "ch-012",
+   "title": "نرجس",
+   "page": 573,
+   "heading_match_score": 0.05
+  }
+ ]
+}

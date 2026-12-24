@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://prophetic-medicine-kb/schemas/hadith.schema.json",
+  "title": "Extracted Hadith (takhrij pending unless documented)",
+  "type": "object",
+  "required": ["hadith_id", "passage_id", "page_number", "hadith_text", "verification_status", "takhrij_status"],
+  "properties": {
+    "hadith_id": {"type": "string", "pattern": "^hdt-\\d{5}$"},
+    "passage_id": {"type": "string"},
+    "page_number": {"type": "integer"},
+    "hadith_text": {"type": "string", "minLength": 15},
+    "matn": {"type": "string"},
+    "narrator": {"type": ["string", "null"]},
+    "source_reference_raw": {"type": ["string", "null"], "description": "ما ذكره الكتاب مثل «رواه البخاري» — ليس تخريجاً خارجياً"},
+    "isnad_or_context_raw": {"type": "string"},
+    "external_source_id": {"type": ["string", "null"]},
+    "external_hadith_number": {"type": ["string", "null"]},
+    "external_url": {"type": ["string", "null"]},
+    "grade": {"type": ["string", "null"]},
+    "grade_by": {"type": ["string", "null"]},
+    "grade_source": {"type": ["string", "null"]},
+    "verification_status": {"enum": ["not_verified_externally", "verified_external_documented", "disputed"]},
+    "takhrij_status": {"enum": ["pending_external_verification", "verified", "not_found"]},
+    "verification_notes": {"type": "string"},
+    "review_flags": {"type": "array", "items": {"type": "string"}},
+    "release_status": {"enum": ["public", "edition_restricted"]}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"verification_status": {"const": "not_verified_externally"}}},
+      "then": {"properties": {"grade": {"type": "null"}, "grade_by": {"type": "null"}, "grade_source": {"type": "null"}, "external_url": {"type": "null"}}}
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{"entity_id": "fever", "category_id": "fever_infections", "notes": null}
+{"entity_id": "plague", "category_id": "fever_infections", "notes": null}
+{"entity_id": "smallpox", "category_id": "fever_infections", "notes": null}
+{"entity_id": "measles", "category_id": "fever_infections", "notes": null}
+{"entity_id": "headache", "category_id": "pain_neuro", "notes": null}
+{"entity_id": "migraine", "category_id": "pain_neuro", "notes": null}
+{"entity_id": "epilepsy", "category_id": "pain_neuro", "notes": null}
+{"entity_id": "sciatica", "category_id": "pain_neuro", "notes": null}
+{"entity_id": "stroke", "category_id": "pain_neuro", "notes": null}
+{"entity_id": "facial_palsy", "category_id": "pain_neuro", "notes": null}
+{"entity_id": "numbness", "category_id": "pain_neuro", "notes": null}
+{"entity_id": "gout", "category_id": "other_diseases", "notes": null}
+{"entity_id": "joint_pain", "category_id": "other_diseases", "notes": null}
+{"entity_id": "dropsy", "category_id": "other_diseases", "notes": null}
+{"entity_id": "scabies", "category_id": "skin_diseases", "notes": null}
+{"entity_id": "itching", "category_id": "skin_diseases", "notes": null}
+{"entity_id": "pustule", "category_id": "skin_diseases", "notes": null}
+{"entity_id": "abscess", "category_id": "skin_diseases", "notes": null}
+{"entity_id": "tumor", "category_id": "other_diseases", "notes": null}
+{"entity_id": "wound", "category_id": "other_diseases", "notes": null}
+{"entity_id": "ophthalmia", "category_id": "eye_ear_diseases", "notes": null}
+{"entity_id": "udhra", "category_id": "other_diseases", "notes": "التهاب الحلق/اللوزتين عند الأطفال في الطب القديم."}
+{"entity_id": "pleurisy", "category_id": "respiratory_diseases", "notes": null}
+{"entity_id": "cough", "category_id": "respiratory_diseases", "notes": null}
+{"entity_id": "asthma", "category_id": "respiratory_diseases", "notes": null}
+{"entity_id": "tuberculosis", "category_id": "respiratory_diseases", "notes": null}
+{"entity_id": "diarrhea", "category_id": "digestive_diseases", "notes": null}
+{"entity_id": "constipation", "category_id": "digestive_diseases", "notes": null}
+{"entity_id": "vomiting", "category_id": "digestive_diseases", "notes": null}
+{"entity_id": "indigestion", "category_id": "digestive_diseases", "notes": null}
+{"entity_id": "piles", "category_id": "digestive_diseases", "notes": null}
+{"entity_id": "fistula", "category_id": "other_diseases", "notes": null}
+{"entity_id": "toothache", "category_id": "other_diseases", "notes": null}
+{"entity_id": "epistaxis", "category_id": "other_diseases", "notes": null}
+{"entity_id": "herpes", "category_id": "skin_diseases", "notes": "الحزاز/القوباء من الأسماء القديمة للأمراض الجلدية المتنوعة."}
+{"entity_id": "vitiligo", "category_id": "skin_diseases", "notes": "البرص (البهاق) في الطب القديم؛ ليس الجذام."}
+{"entity_id": "leukoderma", "category_id": "skin_diseases", "notes": null}
+{"entity_id": "melasma", "category_id": "skin_diseases", "notes": null}
+{"entity_id": "warts", "category_id": "skin_diseases", "notes": null}
+{"entity_id": "alopecia", "category_id": "skin_diseases", "notes": null}
+{"entity_id": "lice", "category_id": "skin_diseases", "notes": null}
+{"entity_id": "obsession", "category_id": "mental_psychological", "notes": null}
+{"entity_id": "melancholia", "category_id": "mental_psychological", "notes": null}
+{"entity_id": "insomnia", "category_id": "mental_psychological", "notes": null}
+{"entity_id": "kidney_stones", "category_id": "urinary_reproductive", "notes": null}
+{"entity_id": "dysuria", "category_id": "urinary_reproductive", "notes": null}
+{"entity_id": "incontinence", "category_id": "urinary_reproductive", "notes": null}
+{"entity_id": "diabetes", "category_id": "urinary_reproductive", "notes": "المصطلح القديم قد يختلف عن المفهوم الحديث للسكري."}

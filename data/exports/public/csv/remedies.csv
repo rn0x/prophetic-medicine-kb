@@ -1,0 +1,21 @@
+entity_id,method_category,notes
+hijama,cupping_hijama,
+cautery,cautery,
+phlebotomy,phlebotomy_bloodletting,
+ruqyah,ruqyah_dua,
+dua,ruqyah_dua,
+quran_healing,ruqyah_dua,
+saoot,other_methods,إدخال الدواء إلى الأنف.
+enema,manual_surgical,
+wajoor,other_methods,صب الدواء في الفم من جانبه.
+takhmid,other_methods,وضع كمادة ساخنة أو دوائية على العضو.
+natul,other_methods,صب ماء ساخن/دواء على العضو.
+tahdeein,other_methods,
+massage,other_methods,
+hima,diet_therapy,
+fasting,diet_therapy,
+istifragh,other_methods,
+exercise,preventive_health,
+tadawi,other_methods,
+health_preservation,preventive_health,
+sleep,preventive_health,

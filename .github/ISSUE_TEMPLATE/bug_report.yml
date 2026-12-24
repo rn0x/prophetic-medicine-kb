@@ -1,0 +1,25 @@
+name: بلاغ خطأ تقني / Bug report
+description: مشكلة في الأدوات أو التصدير أو البحث أو التوثيق
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: وصف المشكلة
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: خطوات إعادة الإنتاج والأوامر
+      render: shell
+  - type: input
+    id: env
+    attributes:
+      label: البيئة (نظام التشغيل، Python، إصدار المشروع)
+  - type: textarea
+    id: logs
+    attributes:
+      label: مخرجات الأخطاء أو التقارير
+      render: text

@@ -1,0 +1,412 @@
+[
+ {
+  "recipe_id": "rcp-00001",
+  "entity_id": "tadawi",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00001",
+  "entity_id": "hima",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00002",
+  "entity_id": "date_fruit",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00002",
+  "entity_id": "sea_water",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00002",
+  "entity_id": "heart",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00002",
+  "entity_id": "dua",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00002",
+  "entity_id": "toc_192",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00003",
+  "entity_id": "abu_dawud",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00003",
+  "entity_id": "ajwa",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00003",
+  "entity_id": "date_fruit",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00003",
+  "entity_id": "toc_192",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00004",
+  "entity_id": "tirmidhi",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00004",
+  "entity_id": "ibn_majah",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00004",
+  "entity_id": "nasai",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00005",
+  "entity_id": "fenugreek",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00005",
+  "entity_id": "date_fruit",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00005",
+  "entity_id": "ajwa",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00005",
+  "entity_id": "rutab",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00005",
+  "entity_id": "throat",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00005",
+  "entity_id": "chest",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00005",
+  "entity_id": "cough",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00005",
+  "entity_id": "asthma",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00005",
+  "entity_id": "piles",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00005",
+  "entity_id": "intestines",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00005",
+  "entity_id": "lungs",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00005",
+  "entity_id": "ghee",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00005",
+  "entity_id": "hair",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00005",
+  "entity_id": "abu_dawud",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00005",
+  "entity_id": "veins",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00005",
+  "entity_id": "head",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00006",
+  "entity_id": "bread",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00006",
+  "entity_id": "wheat",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00006",
+  "entity_id": "milk",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00006",
+  "entity_id": "barley",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00006",
+  "entity_id": "date_palm",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00006",
+  "entity_id": "ghee",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00006",
+  "entity_id": "oil",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00007",
+  "entity_id": "senna",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00007",
+  "entity_id": "honey",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00007",
+  "entity_id": "ghee",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00007",
+  "entity_id": "melancholia",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00007",
+  "entity_id": "date_fruit",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00007",
+  "entity_id": "zad_almaad",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00007",
+  "entity_id": "toc_192",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00008",
+  "entity_id": "aloe",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00009",
+  "entity_id": "water",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00009",
+  "entity_id": "ambergris",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00009",
+  "entity_id": "musk",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00009",
+  "entity_id": "toc_192",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00009",
+  "entity_id": "gold",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00009",
+  "entity_id": "muslim",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00010",
+  "entity_id": "fever",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00010",
+  "entity_id": "ahmad",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00011",
+  "entity_id": "ahmad",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00011",
+  "entity_id": "saffron",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00011",
+  "entity_id": "ruqyah",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00013",
+  "entity_id": "epistaxis",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00013",
+  "entity_id": "water",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00013",
+  "entity_id": "blood",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00013",
+  "entity_id": "herpes",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00013",
+  "entity_id": "zad_almaad",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00014",
+  "entity_id": "fever",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00014",
+  "entity_id": "sciatica",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00014",
+  "entity_id": "tirmidhi",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00014",
+  "entity_id": "veins",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00014",
+  "entity_id": "toothache",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00014",
+  "entity_id": "abscess",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00015",
+  "entity_id": "wheat",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00015",
+  "entity_id": "ahmad",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00015",
+  "entity_id": "date_fruit",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00015",
+  "entity_id": "plague",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00015",
+  "entity_id": "musnad_ahmad",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00015",
+  "entity_id": "bukhari",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00016",
+  "entity_id": "pigeon",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00016",
+  "entity_id": "meat",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00016",
+  "entity_id": "melancholia",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00016",
+  "entity_id": "dropsy",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00016",
+  "entity_id": "ahmad",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00016",
+  "entity_id": "bukhari",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00016",
+  "entity_id": "abu_dawud",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00016",
+  "entity_id": "ibn_majah",
+  "role": "mentioned_in_text"
+ },
+ {
+  "recipe_id": "rcp-00016",
+  "entity_id": "malik",
+  "role": "mentioned_in_text"
+ }
+]

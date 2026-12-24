@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install package (core + exports + tests)
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[core,exports,dev]"
+      - name: Unit tests (normalization, lexicon, agents & skills)
+        run: python -m pytest -q tests/test_normalize.py tests/test_lexicon.py tests/test_agents_skills.py
+      - name: Public dataset sanity (committed exports / RAG / training)
+        run: |
+          python - <<'PY'
+          import json, pathlib, sys
+          root = pathlib.Path('.')
+          ok = True
+          for rel in ['data/exports/public/manifest.json', 'data/exports/rag/manifest.json', 'data/exports/training/stats.json', 'data/knowledge/cards_summary.json', 'data/review/coverage.json', 'docs/coverage-report.md']:
+              p = root / rel
+              print(('OK  ' if p.exists() else 'MISS'), rel)
+              ok &= p.exists()
+          # public passages must stay outside edition front matter / index
+          for line in open('data/exports/public/jsonl/passages.jsonl', encoding='utf-8'):
+              pg = json.loads(line)['page_number']
+              ok &= 11 <= pg <= 598
+          # publishable images must carry license metadata
+          for line in open('data/exports/public/jsonl/images.jsonl', encoding='utf-8'):
+              im = json.loads(line)
+              ok &= im['publication_status'] == 'publishable' and bool(im['license']) and bool(im['source_url'])
+          # hadiths must not contain grades unless externally documented
+          for line in open('data/exports/public/jsonl/hadiths.jsonl', encoding='utf-8'):
+              h = json.loads(line)
+              if h['grade'] or h['grade_by'] or h['external_url']:
+                  ok &= h['verification_status'].startswith('verified_external')
+          print('PUBLIC DATASET SANITY:', 'OK' if ok else 'FAILED')
+          sys.exit(0 if ok else 1)
+          PY
+      - name: Check .opencode catalog matches tests
+        run: |
+          test "$(find .opencode/agents -name '*.md' | wc -l)" -eq 9
+          test "$(find .opencode/skills -name 'SKILL.md' | wc -l)" -eq 20

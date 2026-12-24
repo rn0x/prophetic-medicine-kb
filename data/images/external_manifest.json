@@ -1,0 +1,445 @@
+{
+ "generated_at": "2026-12-24T06:04:42+00:00",
+ "source": "Openverse API (aggregates CC0/PDM/CC BY/CC BY-SA images; primary metadata source)",
+ "source_note": "Wikimedia Commons API returned HTTP 429 (rate limited) at build time; Openverse was used instead and each image records its original provider/source and landing page.",
+ "targets": 54,
+ "downloaded": 8,
+ "errors": [
+  {
+   "entity_id": "onion",
+   "term": "Allium cepa bulb",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Allium+cepa+bulb&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "costus",
+   "term": "Saussurea costus",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Saussurea+costus&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "olive",
+   "term": "Olea europaea fruit",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Olea+europaea+fruit&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "olive_oil",
+   "term": "olive oil bottle",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=olive+oil+bottle&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "date_fruit",
+   "term": "Phoenix dactylifera dates fruit",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Phoenix+dactylifera+dates+fruit&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "honey",
+   "term": "honey jar",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=honey+jar&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "fig",
+   "term": "Ficus carica fruit",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Ficus+carica+fruit&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "pomegranate",
+   "term": "Punica granatum fruit",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Punica+granatum+fruit&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "quince",
+   "term": "Cydonia oblonga fruit",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Cydonia+oblonga+fruit&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "grape",
+   "term": "Vitis vinifera grapes",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Vitis+vinifera+grapes&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "citron",
+   "term": "Citrus medica fruit",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Citrus+medica+fruit&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "watermelon",
+   "term": "Citrullus lanatus fruit",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Citrullus+lanatus+fruit&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "cucumber",
+   "term": "Cucumis sativus fruit",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Cucumis+sativus+fruit&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "eggplant",
+   "term": "Solanum melongena fruit",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Solanum+melongena+fruit&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "barley",
+   "term": "Hordeum vulgare ears",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Hordeum+vulgare+ears&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "wheat",
+   "term": "Triticum aestivum ears",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Triticum+aestivum+ears&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "rice",
+   "term": "Oryza sativa grains",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Oryza+sativa+grains&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "lentil",
+   "term": "Lens culinaris seeds",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Lens+culinaris+seeds&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "chickpea",
+   "term": "Cicer arietinum seeds",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Cicer+arietinum+seeds&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "sesame",
+   "term": "Sesamum indicum seeds",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Sesamum+indicum+seeds&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "almond",
+   "term": "Prunus dulcis almonds",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Prunus+dulcis+almonds&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "walnut",
+   "term": "Juglans regia walnuts",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Juglans+regia+walnuts&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "apple",
+   "term": "Malus domestica fruit",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Malus+domestica+fruit&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "banana",
+   "term": "Musa banana fruit",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Musa+banana+fruit&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "truffle",
+   "term": "Terfezia desert truffle",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Terfezia+desert+truffle&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "saffron",
+   "term": "Crocus sativus saffron",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Crocus+sativus+saffron&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "clove",
+   "term": "Syzygium aromaticum cloves",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Syzygium+aromaticum+cloves&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "camphor",
+   "term": "Cinnamomum camphora tree",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Cinnamomum+camphora+tree&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "mint",
+   "term": "Mentha leaves",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Mentha+leaves&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "marjoram",
+   "term": "Origanum majorana",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Origanum+majorana&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "chicory",
+   "term": "Cichorium intybus",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Cichorium+intybus&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "nabq",
+   "term": "Ziziphus spina-christi fruit",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Ziziphus+spina-christi+fruit&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "agarwood",
+   "term": "Aquilaria malaccensis",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Aquilaria+malaccensis&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "frankincense",
+   "term": "Boswellia sacra resin",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Boswellia+sacra+resin&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "myrrh",
+   "term": "Commiphora myrrha resin",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Commiphora+myrrha+resin&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "flax",
+   "term": "Linum usitatissimum seeds",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Linum+usitatissimum+seeds&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "lupin",
+   "term": "Lupinus albus seeds",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Lupinus+albus+seeds&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "mustard",
+   "term": "Sinapis alba seeds",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Sinapis+alba+seeds&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "sugar_cane",
+   "term": "Saccharum officinarum",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Saccharum+officinarum&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "milk",
+   "term": "glass of milk",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=glass+of+milk&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "egg",
+   "term": "chicken eggs",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=chicken+eggs&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "cheese",
+   "term": "cheese slices",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=cheese+slices&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "fish",
+   "term": "fish food market",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=fish+food+market&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "locust",
+   "term": "Schistocerca gregaria",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Schistocerca+gregaria&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "camel_animal",
+   "term": "Camelus dromedarius",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Camelus+dromedarius&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  },
+  {
+   "entity_id": "palm_pollen",
+   "term": "Phoenix dactylifera pollen",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.openverse.org/v1/images/?q=Phoenix+dactylifera+pollen&license=cc0%2Cpdm%2Cby%2Cby-sa&page_size=12&mature=false"
+  }
+ ],
+ "items": [
+  {
+   "image_id": "img-ext-black_seed",
+   "source_type": "wikimedia_commons",
+   "entity_id": "black_seed",
+   "file_path": "data/images/external/black_seed.jpg",
+   "width": 800,
+   "height": 553,
+   "page_number": null,
+   "bbox": null,
+   "crop_method": null,
+   "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Nigella_sativa_MHNT.BOT.2015.34.22.jpg/960px-Nigella_sativa_MHNT.BOT.2015.34.22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "source_page_url": "https://commons.wikimedia.org/wiki/File:Nigella_sativa_MHNT.BOT.2015.34.22.jpg",
+   "author": "Roger Culos",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "attribution_text": "Nigella sativa MHNT.BOT.2015.34.22 — Roger Culos — CC BY-SA 3.0 — via Wikimedia Commons",
+   "retrieved_at": "2026-12-24T05:55:09+00:00",
+   "scientific_name": "Nigella sativa",
+   "identification_status": "candidate_illustration_not_taxonomically_verified",
+   "verification_notes": "بحث كومنز بكلمة: Nigella sativa seeds. الصورة توضيحية مرشحة للعنصر «الحبة السوداء»؛ لم يُتحقق من الهوية النباتية من قبل مختص تصنيف. يجب إبقاء النسبة والترخيص مع الصورة.",
+   "review_status": "metadata_from_commons_api_identity_unreviewed",
+   "publication_status": "publishable",
+   "confidence": 0.55,
+   "license_raw": "CC BY-SA 3.0",
+   "commons_title": "File:Nigella sativa MHNT.BOT.2015.34.22.jpg",
+   "description": "Nigella sativa, black-cumin, seeds"
+  },
+  {
+   "image_id": "img-ext-fenugreek",
+   "source_type": "openverse",
+   "entity_id": "fenugreek",
+   "file_path": "data/images/external/fenugreek.jpg",
+   "width": 900,
+   "height": 675,
+   "page_number": null,
+   "bbox": null,
+   "crop_method": "resized_to_max_900px",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Trigonella_foenum_graecum-3-bangalore-India.jpg",
+   "source_page_url": "https://commons.wikimedia.org/w/index.php?curid=72263646",
+   "author": "Yercaud-elango",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution_text": "\"Trigonella foenum graecum-3-bangalore-India\" by Yercaud-elango is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/.",
+   "retrieved_at": "2026-12-24T05:56:39+00:00",
+   "scientific_name": "Trigonella foenum-graecum",
+   "identification_status": "candidate_illustration_not_taxonomically_verified",
+   "verification_notes": "بحث Openverse بعبارة: Trigonella foenum-graecum seeds. الصورة توضيحية مرشحة للعنصر «الحلبة» من wikimedia؛ لم يُتحقق من الهوية النباتية من قبل مختص تصنيف. أعد استخدامها مع النسبة والترخيص المذكورين.",
+   "review_status": "metadata_from_openverse_api_identity_unreviewed",
+   "publication_status": "publishable",
+   "confidence": 0.55,
+   "openverse_id": "2de598ef-8fac-43b3-902c-f6e33cbf3aad",
+   "title": "Trigonella foenum graecum-3-bangalore-India",
+   "provider": "wikimedia",
+   "source": "wikimedia",
+   "license_code": "by-sa",
+   "license_version": "4.0",
+   "original_license": "by-sa 4.0",
+   "license_url_api": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "image_id": "img-ext-senna",
+   "source_type": "wikimedia_commons",
+   "entity_id": "senna",
+   "file_path": "data/images/external/senna.jpg",
+   "width": 800,
+   "height": 534,
+   "page_number": null,
+   "bbox": null,
+   "crop_method": null,
+   "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Senna_sp_00978.jpg/960px-Senna_sp_00978.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "source_page_url": "https://commons.wikimedia.org/wiki/File:Senna_sp_00978.jpg",
+   "author": "Vengolis",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution_text": "Senna sp 00978 — Vengolis — CC BY-SA 4.0 — via Wikimedia Commons",
+   "retrieved_at": "2026-12-24T05:55:12+00:00",
+   "scientific_name": "Senna alexandrina",
+   "identification_status": "candidate_illustration_not_taxonomically_verified",
+   "verification_notes": "بحث كومنز بكلمة: Senna alexandrina. الصورة توضيحية مرشحة للعنصر «السنا»؛ لم يُتحقق من الهوية النباتية من قبل مختص تصنيف. يجب إبقاء النسبة والترخيص مع الصورة.",
+   "review_status": "metadata_from_commons_api_identity_unreviewed",
+   "publication_status": "publishable",
+   "confidence": 0.55,
+   "license_raw": "CC BY-SA 4.0",
+   "commons_title": "File:Senna sp 00978.jpg",
+   "description": "Senna alexandrina"
+  },
+  {
+   "image_id": "img-ext-miswak",
+   "source_type": "wikimedia_commons",
+   "entity_id": "miswak",
+   "file_path": "data/images/external/miswak.jpg",
+   "width": 800,
+   "height": 600,
+   "page_number": null,
+   "bbox": null,
+   "crop_method": null,
+   "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Salvadora_persica_kz08.jpg/960px-Salvadora_persica_kz08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "source_page_url": "https://commons.wikimedia.org/wiki/File:Salvadora_persica_kz08.jpg",
+   "author": "Krzysztof Ziarnek, Kenraiz",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution_text": "Salvadora persica kz08 — Krzysztof Ziarnek, Kenraiz — CC BY-SA 4.0 — via Wikimedia Commons",
+   "retrieved_at": "2026-12-24T05:55:14+00:00",
+   "scientific_name": "Salvadora persica",
+   "identification_status": "candidate_illustration_not_taxonomically_verified",
+   "verification_notes": "بحث كومنز بكلمة: Salvadora persica. الصورة توضيحية مرشحة للعنصر «السواك»؛ لم يُتحقق من الهوية النباتية من قبل مختص تصنيف. يجب إبقاء النسبة والترخيص مع الصورة.",
+   "review_status": "metadata_from_commons_api_identity_unreviewed",
+   "publication_status": "publishable",
+   "confidence": 0.55,
+   "license_raw": "CC BY-SA 4.0",
+   "commons_title": "File:Salvadora persica kz08.jpg",
+   "description": "Salvadora persica at Wadi Mujib in Jordan"
+  },
+  {
+   "image_id": "img-ext-henna",
+   "source_type": "openverse",
+   "entity_id": "henna",
+   "file_path": "data/images/external/henna.jpg",
+   "width": 900,
+   "height": 506,
+   "page_number": null,
+   "bbox": null,
+   "crop_method": "resized_to_max_900px",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Lawsonia_inermis_with_fruits_and_flowers_at_Viswanagar_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "source_page_url": "https://commons.wikimedia.org/w/index.php?curid=197002311",
+   "author": "Rajasekhar1961",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution_text": "\"Lawsonia inermis with fruits and flowers at Viswanagar 02\" by Rajasekhar1961 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/.",
+   "retrieved_at": "2026-12-24T05:56:42+00:00",
+   "scientific_name": "Lawsonia inermis",
+   "identification_status": "candidate_illustration_not_taxonomically_verified",
+   "verification_notes": "بحث Openverse بعبارة: Lawsonia inermis leaves. الصورة توضيحية مرشحة للعنصر «الحناء» من wikimedia؛ لم يُتحقق من الهوية النباتية من قبل مختص تصنيف. أعد استخدامها مع النسبة والترخيص المذكورين.",
+   "review_status": "metadata_from_openverse_api_identity_unreviewed",
+   "publication_status": "publishable",
+   "confidence": 0.55,
+   "openverse_id": "faafe3fe-19f9-4fe8-b116-15f3dcf2ac33",
+   "title": "Lawsonia inermis with fruits and flowers at Viswanagar 02",
+   "provider": "wikimedia",
+   "source": "wikimedia",
+   "license_code": "by-sa",
+   "license_version": "4.0",
+   "original_license": "by-sa 4.0",
+   "license_url_api": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "image_id": "img-ext-ginger",
+   "source_type": "openverse",
+   "entity_id": "ginger",
+   "file_path": "data/images/external/ginger.jpg",
+   "width": 900,
+   "height": 506,
+   "page_number": null,
+   "bbox": null,
+   "crop_method": "resized_to_max_900px",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Zingiberales_-_Zingiber_officinale_-_2.jpg",
+   "source_page_url": "https://commons.wikimedia.org/w/index.php?curid=66726901",
+   "author": "Emőke Dénes",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "attribution_text": "\"Zingiberales - Zingiber officinale - 2\" by Emőke Dénes is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/.",
+   "retrieved_at": "2026-12-24T05:56:51+00:00",
+   "scientific_name": "Zingiber officinale",
+   "identification_status": "candidate_illustration_not_taxonomically_verified",
+   "verification_notes": "بحث Openverse بعبارة: Zingiber officinale rhizome. الصورة توضيحية مرشحة للعنصر «الزنجبيل» من wikimedia؛ لم يُتحقق من الهوية النباتية من قبل مختص تصنيف. أعد استخدامها مع النسبة والترخيص المذكورين.",
+   "review_status": "metadata_from_openverse_api_identity_unreviewed",
+   "publication_status": "publishable",
+   "confidence": 0.55,
+   "openverse_id": "3e809584-c0eb-4be4-9743-7f3a4117cfcd",
+   "title": "Zingiberales - Zingiber officinale - 2",
+   "provider": "wikimedia",
+   "source": "wikimedia",
+   "license_code": "by-sa",
+   "license_version": "4.0",
+   "original_license": "by-sa 4.0",
+   "license_url_api": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "image_id": "img-ext-garlic",
+   "source_type": "wikimedia_commons",
+   "entity_id": "garlic",
+   "file_path": "data/images/external/garlic.jpg",
+   "width": 800,
+   "height": 600,
+   "page_number": null,
+   "bbox": null,
+   "crop_method": null,
+   "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Knoblauch_%28Allium_sativum%29-20200621-RM-085344.jpg/960px-Knoblauch_%28Allium_sativum%29-20200621-RM-085344.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "source_page_url": "https://commons.wikimedia.org/wiki/File:Knoblauch_(Allium_sativum)-20200621-RM-085344.jpg",
+   "author": "Ermell",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "attribution_text": "Knoblauch (Allium sativum)-20200621-RM-085344 — Ermell — CC BY-SA 4.0 — via Wikimedia Commons",
+   "retrieved_at": "2026-12-24T05:55:19+00:00",
+   "scientific_name": "Allium sativum",
+   "identification_status": "candidate_illustration_not_taxonomically_verified",
+   "verification_notes": "بحث كومنز بكلمة: Allium sativum. الصورة توضيحية مرشحة للعنصر «الثوم»؛ لم يُتحقق من الهوية النباتية من قبل مختص تصنيف. يجب إبقاء النسبة والترخيص مع الصورة.",
+   "review_status": "metadata_from_commons_api_identity_unreviewed",
+   "publication_status": "publishable",
+   "confidence": 0.55,
+   "license_raw": "CC BY-SA 4.0",
+   "commons_title": "File:Knoblauch (Allium sativum)-20200621-RM-085344.jpg",
+   "description": "Garlic plant. Focus stack of 9 frames."
+  }
+ ]
+}

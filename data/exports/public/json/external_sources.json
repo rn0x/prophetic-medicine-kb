@@ -1,0 +1,101 @@
+[
+ {
+  "source_id": "src-nuqta-model-card",
+  "title": "Nuqta-Arabic-OCR 0.8B — model card and benchmarks (HuggingFace)",
+  "author": "Salah AlHaismawi, Mohamed Saleh Tulib, Ahmed ElSayed Mohamed Ibrahim",
+  "source_type": "ocr_model_card",
+  "url": "https://huggingface.co/SalahALHaismawi/Nuqta-Arabic-OCR-0.8B",
+  "accessed_date": "2026-12-24",
+  "license": "Apache-2.0",
+  "trust_note": "النموذج المستخدم في OCR كامل صفحات الكتاب (نسخة GGUF Q8_0 عبر llama.cpp). الأرقام المعلنة من بطاقة النموذج: CER 0.117 على KITAB-Bench.",
+  "verification_status": "fetched_from_primary_source"
+ },
+ {
+  "source_id": "src-nuqta-paper",
+  "title": "Nuqta OCR: Open Vision-Language Models for Arabic Document OCR with Faithful Diacritics (Tashkeel)",
+  "author": "Nuqta OCR team",
+  "source_type": "paper",
+  "url": "https://arxiv.org/abs/2612.03484",
+  "accessed_date": "2026-12-24",
+  "license": "see paper",
+  "trust_note": "الورقة المشار إليها في بطاقة النموذج؛ لم تُراجع الورقة كاملة، الرابط مأخوذ من البطاقة الرسمية.",
+  "verification_status": "referenced_by_model_card"
+ },
+ {
+  "source_id": "src-nuqta-gguf",
+  "title": "Nuqta-Arabic-OCR 0.8B GGUF (llama.cpp build, Q8_0 + mmproj f16)",
+  "author": "Salah AlHaismawi",
+  "source_type": "ocr_model_weights",
+  "url": "https://huggingface.co/SalahALHaismawi/Nuqta-Arabic-OCR-0.8B-GGUF",
+  "accessed_date": "2026-12-24",
+  "license": "Apache-2.0",
+  "trust_note": "أوزان GGUF المستخدمة محلياً؛ لا تُضمَّن في المستودع.",
+  "verification_status": "fetched_from_primary_source"
+ },
+ {
+  "source_id": "src-kitab-bench",
+  "title": "KITAB-Bench: A Comprehensive Multi-Domain Benchmark for Arabic OCR and Document Understanding",
+  "author": "MBZUAI ORYX",
+  "source_type": "benchmark",
+  "url": "https://github.com/mbzuai-oryx/KITAB-Bench",
+  "accessed_date": "2026-12-24",
+  "license": "see repository",
+  "trust_note": "المعيار الذي استشهدت به بطاقة النموذج لقياس جودة OCR العربي.",
+  "verification_status": "referenced_by_model_card"
+ },
+ {
+  "source_id": "src-llama-cpp",
+  "title": "llama.cpp release b13682 (Windows CUDA 12.4 binaries)",
+  "author": "ggml-org",
+  "source_type": "inference_runtime",
+  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13682",
+  "accessed_date": "2026-12-24",
+  "license": "MIT",
+  "trust_note": "محرك تشغيل النموذج محلياً على RTX 2050 عبر CUDA.",
+  "verification_status": "fetched_from_primary_source"
+ },
+ {
+  "source_id": "src-tesseract-tessdata",
+  "title": "tessdata_best ara.traineddata (Tesseract 5.4)",
+  "author": "tesseract-ocr project",
+  "source_type": "ocr_engine_fallback",
+  "url": "https://github.com/tesseract-ocr/tessdata_best",
+  "accessed_date": "2026-12-24",
+  "license": "Apache-2.0",
+  "trust_note": "استُخدم في اختبارات أولية؛ جودة OCR العربي على هذا الكتاب المصوَّر كانت متدنية مقارنة بـ Nuqta (راجع docs/extraction/ocr-evaluation.md).",
+  "verification_status": "fetched_from_primary_source"
+ },
+ {
+  "source_id": "src-paddleocr-arabic",
+  "title": "arabic_PP-OCRv5_mobile_rec / PaddleOCR Arabic",
+  "author": "PaddlePaddle",
+  "source_type": "ocr_engine_evaluated",
+  "url": "https://huggingface.co/PaddlePaddle/arabic_PP-OCRv5_mobile_rec",
+  "accessed_date": "2026-12-24",
+  "license": "Apache-2.0",
+  "trust_note": "اختُبرت نسخة PaddleOCR 2.10 بلغة ar على صفحة نموذجية؛ وردت النتيجة بترتيب مقلوب وأخطاء كثيرة فلم تُعتمد.",
+  "verification_status": "evaluated_on_sample_page"
+ },
+ {
+  "source_id": "src-opencode-docs",
+  "title": "OpenCode documentation — Agents & Skills (V2)",
+  "author": "OpenCode",
+  "source_type": "documentation",
+  "url": "https://opencode.ai/docs/agents",
+  "accessed_date": "2026-12-24",
+  "license": "see site",
+  "trust_note": "المرجع الذي بُنيت عليه صيغة الوكلاء (.opencode/agents/*.md) والمهارات (.opencode/skills/*/SKILL.md).",
+  "verification_status": "fetched_from_primary_source"
+ },
+ {
+  "source_id": "src-wikimedia-commons",
+  "title": "Wikimedia Commons API (image search, license metadata)",
+  "author": "Wikimedia Commons contributors",
+  "source_type": "image_repository",
+  "url": "https://commons.wikimedia.org/w/api.php",
+  "accessed_date": "2026-12-24",
+  "license": "per-file (recorded in images table)",
+  "trust_note": "مصدر الصور الخارجية إن وُجدت؛ كل صورة تحمل ترخيصها ونسبتها في جدول images وملف ATTRIBUTION.md.",
+  "verification_status": "api_source"
+ }
+]

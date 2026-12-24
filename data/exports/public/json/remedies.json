@@ -1,0 +1,102 @@
+[
+ {
+  "entity_id": "hijama",
+  "method_category": "cupping_hijama",
+  "notes": null
+ },
+ {
+  "entity_id": "cautery",
+  "method_category": "cautery",
+  "notes": null
+ },
+ {
+  "entity_id": "phlebotomy",
+  "method_category": "phlebotomy_bloodletting",
+  "notes": null
+ },
+ {
+  "entity_id": "ruqyah",
+  "method_category": "ruqyah_dua",
+  "notes": null
+ },
+ {
+  "entity_id": "dua",
+  "method_category": "ruqyah_dua",
+  "notes": null
+ },
+ {
+  "entity_id": "quran_healing",
+  "method_category": "ruqyah_dua",
+  "notes": null
+ },
+ {
+  "entity_id": "saoot",
+  "method_category": "other_methods",
+  "notes": "إدخال الدواء إلى الأنف."
+ },
+ {
+  "entity_id": "enema",
+  "method_category": "manual_surgical",
+  "notes": null
+ },
+ {
+  "entity_id": "wajoor",
+  "method_category": "other_methods",
+  "notes": "صب الدواء في الفم من جانبه."
+ },
+ {
+  "entity_id": "takhmid",
+  "method_category": "other_methods",
+  "notes": "وضع كمادة ساخنة أو دوائية على العضو."
+ },
+ {
+  "entity_id": "natul",
+  "method_category": "other_methods",
+  "notes": "صب ماء ساخن/دواء على العضو."
+ },
+ {
+  "entity_id": "tahdeein",
+  "method_category": "other_methods",
+  "notes": null
+ },
+ {
+  "entity_id": "massage",
+  "method_category": "other_methods",
+  "notes": null
+ },
+ {
+  "entity_id": "hima",
+  "method_category": "diet_therapy",
+  "notes": null
+ },
+ {
+  "entity_id": "fasting",
+  "method_category": "diet_therapy",
+  "notes": null
+ },
+ {
+  "entity_id": "istifragh",
+  "method_category": "other_methods",
+  "notes": null
+ },
+ {
+  "entity_id": "exercise",
+  "method_category": "preventive_health",
+  "notes": null
+ },
+ {
+  "entity_id": "tadawi",
+  "method_category": "other_methods",
+  "notes": null
+ },
+ {
+  "entity_id": "health_preservation",
+  "method_category": "preventive_health",
+  "notes": null
+ },
+ {
+  "entity_id": "sleep",
+  "method_category": "preventive_health",
+  "notes": null
+ }
+]

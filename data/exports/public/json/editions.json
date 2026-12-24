@@ -1,0 +1,15 @@
+[
+ {
+  "edition_id": "al-tibb-al-nabawi-pdf-scan",
+  "book_id": "al-tibb-al-nabawi",
+  "title": "الطبعة المصورة قيد المعالجة (617 صفحة)",
+  "publisher": null,
+  "year_text": null,
+  "pages": 617,
+  "format": "PDF مصور (صفحة/صورة JPEG)",
+  "source_file": "الطب النبوي لابن القيم الجوزية - مصور.pdf",
+  "sha256": "58786a432005edfb766ec482a5c7acef3819725b44bac84cb1d936cc3e545c65",
+  "rights_status": "edition_rights_unresolved",
+  "note": "لم تُنشر ملفات PDF الأصلية ضمن المستودع؛ حقوق الطبعة والتحقيق والصور غير محسومة."
+ }
+]

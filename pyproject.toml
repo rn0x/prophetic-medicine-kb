@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prophetic-medicine-kb"
+version = "0.1.0"
+description = "Open-source digital knowledge base of Ibn Qayyim al-Jawziyya's Al-Tibb al-Nabawi (Prophetic Medicine) — Arabic OCR, structured data, SQLite and exports"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Prophetic-Medicine-KB contributors" }]
+keywords = ["arabic", "ocr", "islamic-medicine", "prophetic-medicine", "knowledge-base", "sqlite", "hadith", "heritage"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Natural Language :: Arabic",
+  "Topic :: Text Processing :: Linguistic",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.optional-dependencies]
+core = ["pymupdf>=1.24", "pillow>=10", "numpy>=1.26"]
+images = ["opencv-python-headless>=4.8"]
+exports = ["pyarrow>=14"]
+external-images = ["requests>=2.31"]
+ocr-nuqta = ["pymupdf>=1.24"]  # OCR runs via tools/llama.cpp llama-server + Nuqta GGUF
+dev = ["pytest>=8"]
+
+[project.scripts]
+pmkb = "pmkb.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

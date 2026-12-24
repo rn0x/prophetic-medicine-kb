@@ -1,0 +1,3748 @@
+{
+ "version": "0.1.0",
+ "description": "معجم أولي منسق يدوياً لأسماء العناصر الواردة في الطب النبوي لابن القيم؛ الأسماء العلمية ترشيحات تحتاج تحققاً تصنيفياً خارجياً.",
+ "entity_count": 253,
+ "entities": [
+  {
+   "id": "black_seed",
+   "name_ar": "الحبة السوداء",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "الحبة السوداء",
+    "حبة البركة",
+    "الشونيز",
+    "شونيز",
+    "كمون أسود"
+   ],
+   "scientific_name": "Nigella sativa",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "تعددت أسماؤها في كتب الطب القديم؛ الشونيز اسم فارسي شائع لها.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "fenugreek",
+   "name_ar": "الحلبة",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "الحلبة",
+    "حلبة",
+    "بزر الحلبة"
+   ],
+   "scientific_name": "Trigonella foenum-graecum",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "senna",
+   "name_ar": "السنا",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "السنا",
+    "السنامكي",
+    "سنامكي",
+    "السنا المكي"
+   ],
+   "scientific_name": "Senna alexandrina",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "يُعرف أيضاً بالسنامكي؛ يشمل الجنس أنواعاً عدة.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "miswak",
+   "name_ar": "السواك",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "السواك",
+    "المسواك",
+    "أراك",
+    "عصا الأراك",
+    "عود الأراك"
+   ],
+   "scientific_name": "Salvadora persica",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "السواك في النص هو عود الأراك غالباً؛ الاسم العلمي يخص الأراك.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "henna",
+   "name_ar": "الحناء",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "الحناء",
+    "حناء"
+   ],
+   "scientific_name": "Lawsonia inermis",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "ginger",
+   "name_ar": "الزنجبيل",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "الزنجبيل",
+    "زنجبيل"
+   ],
+   "scientific_name": "Zingiber officinale",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "garlic",
+   "name_ar": "الثوم",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "الثوم",
+    "ثوم"
+   ],
+   "scientific_name": "Allium sativum",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "onion",
+   "name_ar": "البصل",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "البصل",
+    "بصل"
+   ],
+   "scientific_name": "Allium cepa",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "costus",
+   "name_ar": "القسط",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "القسط",
+    "الكست",
+    "قسط بحري",
+    "قسط هندي",
+    "الكست البحري",
+    "قسط وكست"
+   ],
+   "scientific_name": "Saussurea costus",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "القسط أنواع (بحري/هندي)؛ التعيين العلمي المذكور للقسط الهندي الشائع.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "aloe",
+   "name_ar": "الصبر",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "الصبر",
+    "الصبار",
+    "العود الصبر",
+    "الألوة"
+   ],
+   "scientific_name": "Aloe spp.",
+   "scientific_name_status": "genus_level",
+   "identification_note": "«الصبر» في النص قد يعني نبات الصبار/or الصبر بمعنى الاحتمال؛ يحتاج السياق للتمييز.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "colocynth",
+   "name_ar": "الحنظل",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "الحنظل",
+    "حنظل",
+    "الحدج"
+   ],
+   "scientific_name": "Citrullus colocynthis",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "نبات سام؛ التحذيرات المتعلقة به مهمة.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "wormwood",
+   "name_ar": "الشيح",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "الشيح",
+    "شيح",
+    "الأفسنتين"
+   ],
+   "scientific_name": "Artemisia spp.",
+   "scientific_name_status": "genus_level",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "saffron",
+   "name_ar": "الزعفران",
+   "type": "plant",
+   "category_id": "aromatic_plants",
+   "aliases": [
+    "الزعفران",
+    "زعفران"
+   ],
+   "scientific_name": "Crocus sativus",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "rose",
+   "name_ar": "الورد",
+   "type": "plant",
+   "category_id": "aromatic_plants",
+   "aliases": [
+    "الورد",
+    "ورد",
+    "الورد الطائفي"
+   ],
+   "scientific_name": "Rosa spp.",
+   "scientific_name_status": "genus_level",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "camphor",
+   "name_ar": "الكافور",
+   "type": "plant",
+   "category_id": "aromatic_plants",
+   "aliases": [
+    "الكافور",
+    "كافور"
+   ],
+   "scientific_name": "Cinnamomum camphora",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "الكافور مادة بلورية عطرية تُستخرج من شجر الكافور.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "clove",
+   "name_ar": "القرنفل",
+   "type": "plant",
+   "category_id": "aromatic_plants",
+   "aliases": [
+    "القرنفل",
+    "قرنفل"
+   ],
+   "scientific_name": "Syzygium aromaticum",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "mint",
+   "name_ar": "النعناع",
+   "type": "plant",
+   "category_id": "aromatic_plants",
+   "aliases": [
+    "النعناع",
+    "نعناع"
+   ],
+   "scientific_name": "Mentha spp.",
+   "scientific_name_status": "genus_level",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "marjoram",
+   "name_ar": "المرزنجوش",
+   "type": "plant",
+   "category_id": "aromatic_plants",
+   "aliases": [
+    "المرزنجوش",
+    "مرزنجوش",
+    "المردقوش"
+   ],
+   "scientific_name": "Origanum majorana",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "basil",
+   "name_ar": "الريحان",
+   "type": "plant",
+   "category_id": "aromatic_plants",
+   "aliases": [
+    "الريحان",
+    "ريحان",
+    "الحبق"
+   ],
+   "scientific_name": "Ocimum spp.",
+   "scientific_name_status": "genus_level",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "chicory",
+   "name_ar": "الهندبا",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "الهندبا",
+    "هندبا",
+    "الهندباء",
+    "هندباء",
+    "الهندب"
+   ],
+   "scientific_name": "Cichorium intybus",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "narcissus",
+   "name_ar": "النرجس",
+   "type": "plant",
+   "category_id": "aromatic_plants",
+   "aliases": [
+    "النرجس",
+    "نرجس"
+   ],
+   "scientific_name": "Narcissus spp.",
+   "scientific_name_status": "genus_level",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "idhkhir",
+   "name_ar": "الإذخر",
+   "type": "plant",
+   "category_id": "aromatic_plants",
+   "aliases": [
+    "الإذخر",
+    "إذخر",
+    "الأذخر"
+   ],
+   "scientific_name": "Cymbopogon spp.",
+   "scientific_name_status": "genus_level",
+   "identification_note": "نبات عشبي عطري يُشبه الإذخر في الجزيرة العربية.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "wars",
+   "name_ar": "الورس",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "الورس",
+    "ورس"
+   ],
+   "scientific_name": "Flemingia grahamiana",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "نبات صبغي أصفر يُستعمل في الطب القديم.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "wasma",
+   "name_ar": "الوسمة",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "الوسمة",
+    "وسمة"
+   ],
+   "scientific_name": "Indigofera tinctoria",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "تُستعمل صبغاً؛ التعيين العلمي شائع ويُحتمل Isatis tinctoria.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "katam",
+   "name_ar": "الكتم",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "الكتم",
+    "كتم"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "نبات صبغي لم يُحسم تعيينه العلمي؛ لا يُنسب إلى نوع محدد.",
+   "identification_source": null
+  },
+  {
+   "id": "shabram",
+   "name_ar": "الشبرم",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "الشبرم",
+    "شبرم"
+   ],
+   "scientific_name": "Euphorbia spp.",
+   "scientific_name_status": "uncertain",
+   "identification_note": "نبات مسهل قوي/سام؛ التعيين العلمي غير محسوم.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "anzarot",
+   "name_ar": "العنزروت",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "العنزروت",
+    "عنزروت",
+    "الأنزروت"
+   ],
+   "scientific_name": "Astragalus sarcocolla",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "myrrh",
+   "name_ar": "المر",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "المر",
+    "المُرّ",
+    "صمغ المر"
+   ],
+   "scientific_name": "Commiphora spp.",
+   "scientific_name_status": "genus_level",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "asafoetida",
+   "name_ar": "الحلتيت",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "الحلتيت",
+    "حلتيت",
+    "الأنجذان"
+   ],
+   "scientific_name": "Ferula spp.",
+   "scientific_name_status": "genus_level",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "harmal",
+   "name_ar": "الحرمل",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "الحرمل",
+    "حرمل",
+    "السذاب البري"
+   ],
+   "scientific_name": "Peganum harmala",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "نبات سام عند سوء الاستعمال.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "safflower",
+   "name_ar": "العصفر",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "العصفر",
+    "عصفر"
+   ],
+   "scientific_name": "Carthamus tinctorius",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "lupin",
+   "name_ar": "الترمس",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "الترمس",
+    "ترمس"
+   ],
+   "scientific_name": "Lupinus spp.",
+   "scientific_name_status": "genus_level",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "mustard",
+   "name_ar": "الخردل",
+   "type": "plant",
+   "category_id": "condiments_spices",
+   "aliases": [
+    "الخردل",
+    "خردل",
+    "بزر الخردل"
+   ],
+   "scientific_name": "Sinapis/Brassica spp.",
+   "scientific_name_status": "genus_level",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "flax",
+   "name_ar": "الكتان",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "الكتان",
+    "كتان",
+    "بزر الكتان",
+    "زيت الكتان"
+   ],
+   "scientific_name": "Linum usitatissimum",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "black_myrobalan",
+   "name_ar": "الأهليلج",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "الأهليلج",
+    "اهليلج",
+    "الهليلج",
+    "هليلج",
+    "الكابلي"
+   ],
+   "scientific_name": "Terminalia chebula",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "terminalia",
+   "name_ar": "البليلة",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "البليلة",
+    "بليلة"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "date_palm",
+   "name_ar": "النخل",
+   "type": "plant",
+   "category_id": "trees_plants_parts",
+   "aliases": [
+    "النخل",
+    "نخل",
+    "النخلة",
+    "شجر النخل",
+    "نخيل"
+   ],
+   "scientific_name": "Phoenix dactylifera",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "date_fruit",
+   "name_ar": "التمر",
+   "type": "food",
+   "category_id": "fruits",
+   "aliases": [
+    "التمر",
+    "تمر",
+    "تمور"
+   ],
+   "scientific_name": "Phoenix dactylifera",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "ajwa",
+   "name_ar": "العجوة",
+   "type": "food",
+   "category_id": "fruits",
+   "aliases": [
+    "العجوة",
+    "عجوة",
+    "عجوة المدينة"
+   ],
+   "scientific_name": "Phoenix dactylifera (Ajwa cultivar)",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "صنف من تمر المدينة المنورة.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "rutab",
+   "name_ar": "الرطب",
+   "type": "food",
+   "category_id": "fruits",
+   "aliases": [
+    "الرطب",
+    "رطب"
+   ],
+   "scientific_name": "Phoenix dactylifera",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "التمر الطري الناضج.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "khalal",
+   "name_ar": "البلح",
+   "type": "food",
+   "category_id": "fruits",
+   "aliases": [
+    "البلح",
+    "بلح"
+   ],
+   "scientific_name": "Phoenix dactylifera",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "التمر في طور الخلال.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "bisr",
+   "name_ar": "البسر",
+   "type": "food",
+   "category_id": "fruits",
+   "aliases": [
+    "البسر",
+    "بسر"
+   ],
+   "scientific_name": "Phoenix dactylifera",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "التمر قبل نضجه.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "palm_pollen",
+   "name_ar": "الطلع",
+   "type": "plant",
+   "category_id": "trees_plants_parts",
+   "aliases": [
+    "الطلع",
+    "طلع",
+    "طلع النخل",
+    "لقاح النخل"
+   ],
+   "scientific_name": "Phoenix dactylifera",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "faghiyah",
+   "name_ar": "الفاغية",
+   "type": "plant",
+   "category_id": "trees_plants_parts",
+   "aliases": [
+    "الفاغية",
+    "فاغية",
+    "فاغية النخل"
+   ],
+   "scientific_name": "Phoenix dactylifera",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "زهر النخل/طلعه عند بعض أهل اللغة.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "jammar",
+   "name_ar": "الجمار",
+   "type": "food",
+   "category_id": "vegetables",
+   "aliases": [
+    "الجمار",
+    "جمار",
+    "جذل النخل"
+   ],
+   "scientific_name": "Phoenix dactylifera",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "قلب النخلة.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "fig",
+   "name_ar": "التين",
+   "type": "plant",
+   "category_id": "fruits",
+   "aliases": [
+    "التين",
+    "تين"
+   ],
+   "scientific_name": "Ficus carica",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "olive",
+   "name_ar": "الزيتون",
+   "type": "plant",
+   "category_id": "fruits",
+   "aliases": [
+    "الزيتون",
+    "زيتون"
+   ],
+   "scientific_name": "Olea europaea",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "olive_oil",
+   "name_ar": "زيت الزيتون",
+   "type": "oil",
+   "category_id": "plant_oils",
+   "aliases": [
+    "زيت الزيتون",
+    "زيت زيتون",
+    "دهن الزيتون"
+   ],
+   "scientific_name": "Olea europaea",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "pomegranate",
+   "name_ar": "الرمان",
+   "type": "food",
+   "category_id": "fruits",
+   "aliases": [
+    "الرمان",
+    "رمان"
+   ],
+   "scientific_name": "Punica granatum",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "quince",
+   "name_ar": "السفرجل",
+   "type": "food",
+   "category_id": "fruits",
+   "aliases": [
+    "السفرجل",
+    "سفرجل"
+   ],
+   "scientific_name": "Cydonia oblonga",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "grape",
+   "name_ar": "العنب",
+   "type": "food",
+   "category_id": "fruits",
+   "aliases": [
+    "العنب",
+    "عنب",
+    "الكرم"
+   ],
+   "scientific_name": "Vitis vinifera",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "«الكرم» من أسماء شجر العنب.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "raisin",
+   "name_ar": "الزبيب",
+   "type": "food",
+   "category_id": "fruits",
+   "aliases": [
+    "الزبيب",
+    "زبيب"
+   ],
+   "scientific_name": "Vitis vinifera",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "العنب المجفف.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "citron",
+   "name_ar": "الأترج",
+   "type": "plant",
+   "category_id": "fruits",
+   "aliases": [
+    "الأترج",
+    "أترج",
+    "الترنج"
+   ],
+   "scientific_name": "Citrus medica",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "watermelon",
+   "name_ar": "البطيخ",
+   "type": "food",
+   "category_id": "fruits",
+   "aliases": [
+    "البطيخ",
+    "بطيخ"
+   ],
+   "scientific_name": "Citrullus lanatus",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "الاسم التاريخي قد يشمل البطيخ والشمام؛ الشائع اليوم البطيخ الأحمر.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "cucumber",
+   "name_ar": "القثاء",
+   "type": "food",
+   "category_id": "vegetables",
+   "aliases": [
+    "القثاء",
+    "قثاء"
+   ],
+   "scientific_name": "Cucumis sativus",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "يُفسر غالباً بالخيار؛ يحتمل Cucumis melo var. flexuosus.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "pumpkin",
+   "name_ar": "اليقطين",
+   "type": "food",
+   "category_id": "vegetables",
+   "aliases": [
+    "اليقطين",
+    "يقطين",
+    "القرع",
+    "الدباء"
+   ],
+   "scientific_name": "Lagenaria siceraria / Cucurbita pepo",
+   "scientific_name_status": "uncertain",
+   "identification_note": "اليقطين في التفسير يشمل القرع؛ التعيين النوعي غير محسوم.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "eggplant",
+   "name_ar": "الباذنجان",
+   "type": "food",
+   "category_id": "vegetables",
+   "aliases": [
+    "الباذنجان",
+    "باذنجان"
+   ],
+   "scientific_name": "Solanum melongena",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "chard",
+   "name_ar": "السلق",
+   "type": "food",
+   "category_id": "vegetables",
+   "aliases": [
+    "السلق",
+    "سلق"
+   ],
+   "scientific_name": "Beta vulgaris",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "leek",
+   "name_ar": "الكراث",
+   "type": "food",
+   "category_id": "vegetables",
+   "aliases": [
+    "الكراث",
+    "كراث"
+   ],
+   "scientific_name": "Allium ampeloprasum",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "celery",
+   "name_ar": "الكرفس",
+   "type": "food",
+   "category_id": "vegetables",
+   "aliases": [
+    "الكرفس",
+    "كرفس"
+   ],
+   "scientific_name": "Apium graveolens",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "truffle",
+   "name_ar": "الكمأة",
+   "type": "food",
+   "category_id": "vegetables",
+   "aliases": [
+    "الكمأة",
+    "كمأة",
+    "الفقع",
+    "الكمء"
+   ],
+   "scientific_name": "Terfezia spp.",
+   "scientific_name_status": "genus_level",
+   "identification_note": "فطر صحراوي (كمأة)؛ الأنواع متعددة.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "nabq",
+   "name_ar": "النبق",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "النبق",
+    "نبق",
+    "ثمر السدر",
+    "السدر"
+   ],
+   "scientific_name": "Ziziphus spina-christi",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "talh",
+   "name_ar": "الطلح",
+   "type": "plant",
+   "category_id": "trees_plants_parts",
+   "aliases": [
+    "الطلح",
+    "طلح",
+    "شجر الطلح",
+    "السنط"
+   ],
+   "scientific_name": "Vachellia spp. (Acacia)",
+   "scientific_name_status": "genus_level",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "kabath",
+   "name_ar": "الكباث",
+   "type": "plant",
+   "category_id": "trees_plants_parts",
+   "aliases": [
+    "الكباث",
+    "كباث"
+   ],
+   "scientific_name": "Salvadora persica",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "ثمر الأراك قبل نضجه.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "sugar_cane",
+   "name_ar": "قصب السكر",
+   "type": "plant",
+   "category_id": "medicinal_herbs",
+   "aliases": [
+    "قصب السكر",
+    "قصب",
+    "القصب"
+   ],
+   "scientific_name": "Saccharum officinarum",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "sidr_honey",
+   "name_ar": "عسل السدر",
+   "type": "food",
+   "category_id": "honey_bee_products",
+   "aliases": [
+    "عسل السدر",
+    "عسل سدر"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "يُنسب إلى رحيق شجر السدر؛ لم يرد كعنصر مستقل بالضرورة.",
+   "identification_source": null
+  },
+  {
+   "id": "apple",
+   "name_ar": "التفاح",
+   "type": "food",
+   "category_id": "fruits",
+   "aliases": [
+    "التفاح",
+    "تفاح"
+   ],
+   "scientific_name": "Malus domestica",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "banana",
+   "name_ar": "الموز",
+   "type": "food",
+   "category_id": "fruits",
+   "aliases": [
+    "الموز",
+    "موز"
+   ],
+   "scientific_name": "Musa spp.",
+   "scientific_name_status": "genus_level",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "almond",
+   "name_ar": "اللوز",
+   "type": "food",
+   "category_id": "grains_legumes",
+   "aliases": [
+    "اللوز",
+    "لوز"
+   ],
+   "scientific_name": "Prunus dulcis",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "sesame",
+   "name_ar": "السمسم",
+   "type": "food",
+   "category_id": "grains_legumes",
+   "aliases": [
+    "السمسم",
+    "سمسم",
+    "الجلجلان"
+   ],
+   "scientific_name": "Sesamum indicum",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "sesame_oil",
+   "name_ar": "زيت السمسم",
+   "type": "oil",
+   "category_id": "plant_oils",
+   "aliases": [
+    "زيت السمسم",
+    "دهن السمسم",
+    "زيت الجلجلان"
+   ],
+   "scientific_name": "Sesamum indicum",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "walnut",
+   "name_ar": "الجوز",
+   "type": "food",
+   "category_id": "grains_legumes",
+   "aliases": [
+    "الجوز",
+    "جوز"
+   ],
+   "scientific_name": "Juglans regia",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "wheat",
+   "name_ar": "القمح",
+   "type": "plant",
+   "category_id": "grains_legumes",
+   "aliases": [
+    "القمح",
+    "قمح",
+    "الحنطة",
+    "حنطة",
+    "بر"
+   ],
+   "scientific_name": "Triticum aestivum",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "barley",
+   "name_ar": "الشعير",
+   "type": "plant",
+   "category_id": "grains_legumes",
+   "aliases": [
+    "الشعير",
+    "شعير"
+   ],
+   "scientific_name": "Hordeum vulgare",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "rice",
+   "name_ar": "الأرز",
+   "type": "food",
+   "category_id": "grains_legumes",
+   "aliases": [
+    "الأرز",
+    "أرز",
+    "الرز"
+   ],
+   "scientific_name": "Oryza sativa",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "في حرف الألف ورد «الأرز» في صفحتين؛ قد تتداخل الإحالة مع شجر الأرز (الصنوبر) عند بعض اللغويين.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "lentil",
+   "name_ar": "العدس",
+   "type": "food",
+   "category_id": "grains_legumes",
+   "aliases": [
+    "العدس",
+    "عدس"
+   ],
+   "scientific_name": "Lens culinaris",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "chickpea",
+   "name_ar": "الحمص",
+   "type": "food",
+   "category_id": "grains_legumes",
+   "aliases": [
+    "الحمص",
+    "حمص"
+   ],
+   "scientific_name": "Cicer arietinum",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "fava_bean",
+   "name_ar": "الفول",
+   "type": "food",
+   "category_id": "grains_legumes",
+   "aliases": [
+    "الفول",
+    "فول",
+    "الباقلى"
+   ],
+   "scientific_name": "Vicia faba",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "bread",
+   "name_ar": "الخبز",
+   "type": "food",
+   "category_id": "grains_legumes",
+   "aliases": [
+    "الخبز",
+    "خبز"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "غذاء مركب من دقيق الحبوب (غالباً القمح).",
+   "identification_source": null
+  },
+  {
+   "id": "tharid",
+   "name_ar": "الثريد",
+   "type": "food",
+   "category_id": "cooked_dishes",
+   "aliases": [
+    "الثريد",
+    "ثريد"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "طعام من خبز مبلول بمرق اللحم.",
+   "identification_source": null
+  },
+  {
+   "id": "talbinah",
+   "name_ar": "التلبينة",
+   "type": "food",
+   "category_id": "cooked_dishes",
+   "aliases": [
+    "التلبينة",
+    "تلبينة",
+    "التلبين"
+   ],
+   "scientific_name": "Hordeum vulgare",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "حساء/عصيدة من دقيق الشعير.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "sawiq",
+   "name_ar": "السويق",
+   "type": "food",
+   "category_id": "cooked_dishes",
+   "aliases": [
+    "السويق",
+    "سويق"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "دقيق الحبوب المحمص (غالباً الشعير أو القمح).",
+   "identification_source": null
+  },
+  {
+   "id": "vinegar",
+   "name_ar": "الخل",
+   "type": "food",
+   "category_id": "condiments_spices",
+   "aliases": [
+    "الخل",
+    "خل"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "خل العنب أو التمر أو غيرهما.",
+   "identification_source": null
+  },
+  {
+   "id": "meat",
+   "name_ar": "اللحم",
+   "type": "food",
+   "category_id": "meats_poultry",
+   "aliases": [
+    "اللحم",
+    "لحم",
+    "اللحوم"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "لفظ عام يشمل لحوم الأنعام والطيور وغيرها.",
+   "identification_source": null
+  },
+  {
+   "id": "mutton",
+   "name_ar": "لحم الضأن",
+   "type": "food",
+   "category_id": "meats_poultry",
+   "aliases": [
+    "لحم الضأن",
+    "لحم الضان",
+    "الضأن",
+    "لحم الغنم"
+   ],
+   "scientific_name": "Ovis aries",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "goat_meat",
+   "name_ar": "لحم المعز",
+   "type": "food",
+   "category_id": "meats_poultry",
+   "aliases": [
+    "لحم المعز",
+    "المعز",
+    "لحم الماعز"
+   ],
+   "scientific_name": "Capra hircus",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "beef",
+   "name_ar": "لحم البقر",
+   "type": "food",
+   "category_id": "meats_poultry",
+   "aliases": [
+    "لحم البقر",
+    "البقر"
+   ],
+   "scientific_name": "Bos taurus",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "camel_meat",
+   "name_ar": "لحم الإبل",
+   "type": "food",
+   "category_id": "meats_poultry",
+   "aliases": [
+    "لحم الإبل",
+    "لحم الجمل",
+    "لحوم الإبل"
+   ],
+   "scientific_name": "Camelus dromedarius",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "chicken",
+   "name_ar": "لحم الدجاج",
+   "type": "food",
+   "category_id": "meats_poultry",
+   "aliases": [
+    "لحم الدجاج",
+    "الدجاج",
+    "دجاج"
+   ],
+   "scientific_name": "Gallus gallus domesticus",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "pigeon",
+   "name_ar": "لحم الحمام",
+   "type": "food",
+   "category_id": "meats_poultry",
+   "aliases": [
+    "لحم الحمام",
+    "الحمام",
+    "حمام"
+   ],
+   "scientific_name": "Columba livia",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "fish",
+   "name_ar": "السمك",
+   "type": "food",
+   "category_id": "meats_poultry",
+   "aliases": [
+    "السمك",
+    "سمك",
+    "الأسماك",
+    "الحوت"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "لفظ عام للأسماك.",
+   "identification_source": null
+  },
+  {
+   "id": "locust",
+   "name_ar": "الجراد",
+   "type": "food",
+   "category_id": "meats_poultry",
+   "aliases": [
+    "الجراد",
+    "جراد"
+   ],
+   "scientific_name": "Schistocerca gregaria",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "الجراد الصحراوي الشائع في الجزيرة.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "egg",
+   "name_ar": "البيض",
+   "type": "food",
+   "category_id": "dairy_eggs",
+   "aliases": [
+    "البيض",
+    "بيض",
+    "بيض الدجاج"
+   ],
+   "scientific_name": "Gallus gallus domesticus",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "milk",
+   "name_ar": "اللبن",
+   "type": "food",
+   "category_id": "dairy_eggs",
+   "aliases": [
+    "اللبن",
+    "لبن",
+    "الحليب",
+    "حليب"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "لفظ عام؛ يشمل لبن الأنعام والإبل والبقر والغنم.",
+   "identification_source": null
+  },
+  {
+   "id": "camel_milk",
+   "name_ar": "لبن الإبل",
+   "type": "food",
+   "category_id": "dairy_eggs",
+   "aliases": [
+    "لبن الإبل",
+    "لبن اللقاح",
+    "ألبان الإبل",
+    "لبن النوق"
+   ],
+   "scientific_name": "Camelus dromedarius",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "cheese",
+   "name_ar": "الجبن",
+   "type": "food",
+   "category_id": "dairy_eggs",
+   "aliases": [
+    "الجبن",
+    "جبن"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "butter",
+   "name_ar": "الزبد",
+   "type": "food",
+   "category_id": "dairy_eggs",
+   "aliases": [
+    "الزبد",
+    "زبد"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "زبد اللبن (الزبدة).",
+   "identification_source": null
+  },
+  {
+   "id": "ghee",
+   "name_ar": "السمن",
+   "type": "food",
+   "category_id": "dairy_eggs",
+   "aliases": [
+    "السمن",
+    "سمن"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "السمن الحيواني (المطبوخ من الزبد).",
+   "identification_source": null
+  },
+  {
+   "id": "animal_fat",
+   "name_ar": "الشحم",
+   "type": "oil",
+   "category_id": "animal_fats",
+   "aliases": [
+    "الشحم",
+    "شحم"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "دهن الحيوان الجامد.",
+   "identification_source": null
+  },
+  {
+   "id": "roasted_meat",
+   "name_ar": "الشواء",
+   "type": "food",
+   "category_id": "cooked_dishes",
+   "aliases": [
+    "الشواء",
+    "شواء",
+    "المشوي"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "honey",
+   "name_ar": "العسل",
+   "type": "food",
+   "category_id": "honey_bee_products",
+   "aliases": [
+    "العسل",
+    "عسل",
+    "عسل النحل"
+   ],
+   "scientific_name": "Apis mellifera",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "النحل منتج العسل لا النبات نفسه.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "royal_jelly",
+   "name_ar": "غذاء الملكات",
+   "type": "food",
+   "category_id": "honey_bee_products",
+   "aliases": [
+    "غذاء الملكات",
+    "غذاء الملكة"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "silk",
+   "name_ar": "الحرير",
+   "type": "substance",
+   "category_id": "animal_products",
+   "aliases": [
+    "الحرير",
+    "حرير",
+    "الإبريسم"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "خيط تنتجه دودة القز.",
+   "identification_source": null
+  },
+  {
+   "id": "water",
+   "name_ar": "الماء",
+   "type": "beverage",
+   "category_id": "water",
+   "aliases": [
+    "الماء",
+    "ماء",
+    "المياه"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "لفظ عام.",
+   "identification_source": null
+  },
+  {
+   "id": "zamzam",
+   "name_ar": "ماء زمزم",
+   "type": "beverage",
+   "category_id": "water",
+   "aliases": [
+    "ماء زمزم",
+    "زمزم"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "sea_water",
+   "name_ar": "ماء البحر",
+   "type": "beverage",
+   "category_id": "water",
+   "aliases": [
+    "ماء البحر",
+    "ماء البحر المالح",
+    "البحر"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "snow_water",
+   "name_ar": "ماء الثلج والبرد",
+   "type": "beverage",
+   "category_id": "water",
+   "aliases": [
+    "ماء الثلج والبرد",
+    "ماء الثلج",
+    "ماء البرد",
+    "الثلج",
+    "البرد"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "well_water",
+   "name_ar": "ماء الآبار والقني",
+   "type": "beverage",
+   "category_id": "water",
+   "aliases": [
+    "ماء الآبار والقني",
+    "ماء البئر",
+    "ماء الآبار",
+    "ماء القني"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "rain_water",
+   "name_ar": "الغيث",
+   "type": "beverage",
+   "category_id": "water",
+   "aliases": [
+    "الغيث",
+    "ماء المطر",
+    "مطر",
+    "ماء الغيث"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "ماء المطر.",
+   "identification_source": null
+  },
+  {
+   "id": "nile_water",
+   "name_ar": "ماء النيل",
+   "type": "beverage",
+   "category_id": "water",
+   "aliases": [
+    "ماء النيل",
+    "النيل"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "barley_water",
+   "name_ar": "ماء الشعير",
+   "type": "beverage",
+   "category_id": "other_drinks",
+   "aliases": [
+    "ماء الشعير"
+   ],
+   "scientific_name": "Hordeum vulgare",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "oil",
+   "name_ar": "الزيت",
+   "type": "oil",
+   "category_id": "plant_oils",
+   "aliases": [
+    "الزيت",
+    "زيت",
+    "الزيوت"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "لفظ عام؛ كثيراً ما يراد به زيت الزيتون في نصوص الطب القديم.",
+   "identification_source": null
+  },
+  {
+   "id": "fat",
+   "name_ar": "الدهن",
+   "type": "oil",
+   "category_id": "oils_fats",
+   "aliases": [
+    "الدهن",
+    "دهن",
+    "الأدهان"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "لفظ عام للدهون والزيوت.",
+   "identification_source": null
+  },
+  {
+   "id": "antimony",
+   "name_ar": "الإثمد",
+   "type": "mineral",
+   "category_id": "minerals_metals",
+   "aliases": [
+    "الإثمد",
+    "إثمد",
+    "الكحل"
+   ],
+   "scientific_name": "Antimony trisulfide (stibnite)",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "معدن يُستعمل في الكحل.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "salt",
+   "name_ar": "الملح",
+   "type": "mineral",
+   "category_id": "minerals_metals",
+   "aliases": [
+    "الملح",
+    "ملح",
+    "ملح الطعام"
+   ],
+   "scientific_name": "Sodium chloride",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "silver",
+   "name_ar": "الفضة",
+   "type": "mineral",
+   "category_id": "minerals_metals",
+   "aliases": [
+    "الفضة",
+    "فضة"
+   ],
+   "scientific_name": "Silver (Ag)",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "gold",
+   "name_ar": "الذهب",
+   "type": "mineral",
+   "category_id": "minerals_metals",
+   "aliases": [
+    "الذهب",
+    "ذهب"
+   ],
+   "scientific_name": "Gold (Au)",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "clay",
+   "name_ar": "الطين",
+   "type": "substance",
+   "category_id": "other_substances",
+   "aliases": [
+    "الطين",
+    "طين"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "armenian_clay",
+   "name_ar": "الطين الأرمني",
+   "type": "substance",
+   "category_id": "other_substances",
+   "aliases": [
+    "الطين الأرمني",
+    "طين أرمني",
+    "الأرمني"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "طين أحمر معروف في الأدوية القديمة (Armenian bole).",
+   "identification_source": null
+  },
+  {
+   "id": "lime",
+   "name_ar": "النورة",
+   "type": "substance",
+   "category_id": "minerals_metals",
+   "aliases": [
+    "النورة",
+    "نورة",
+    "الكلس"
+   ],
+   "scientific_name": "Calcium hydroxide",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "مادة كاوية لإزالة الشعر؛ تستدعي حذراً.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "musk",
+   "name_ar": "المسك",
+   "type": "substance",
+   "category_id": "animal_products",
+   "aliases": [
+    "المسك",
+    "مسك"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "مادة عطرية من غدد الحيوان (المسك).",
+   "identification_source": null
+  },
+  {
+   "id": "ambergris",
+   "name_ar": "العنبر",
+   "type": "substance",
+   "category_id": "animal_products",
+   "aliases": [
+    "العنبر",
+    "عنبر",
+    "عنبر أشهب"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "مادة عطرية تخرج من البحر (العنبر/Ambergris).",
+   "identification_source": null
+  },
+  {
+   "id": "agarwood",
+   "name_ar": "العود",
+   "type": "substance",
+   "category_id": "aromatic_substances",
+   "aliases": [
+    "العود",
+    "عود",
+    "العود الهندي"
+   ],
+   "scientific_name": "Aquilaria spp.",
+   "scientific_name_status": "genus_level",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "frankincense",
+   "name_ar": "اللبان",
+   "type": "substance",
+   "category_id": "aromatic_substances",
+   "aliases": [
+    "اللبان",
+    "لبان",
+    "اللبان الذكر",
+    "اللبان الكندر"
+   ],
+   "scientific_name": "Boswellia spp.",
+   "scientific_name_status": "genus_level",
+   "identification_note": "قد يلتبس لفظ اللبان باللبن في بعض المواضع؛ يُراجع السياق.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "dharira",
+   "name_ar": "الذريرة",
+   "type": "substance",
+   "category_id": "aromatic_substances",
+   "aliases": [
+    "الذريرة",
+    "ذريرة"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "مسحوق عطري مركب من عدة مواد.",
+   "identification_source": null
+  },
+  {
+   "id": "saffron_subst",
+   "name_ar": "أقراص الذهب",
+   "type": "substance",
+   "category_id": "other_substances",
+   "aliases": [
+    "أقراص الذهب"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "تركيبة دوائية مركبة إن وردت.",
+   "identification_source": null
+  },
+  {
+   "id": "fever",
+   "name_ar": "الحمى",
+   "type": "disease",
+   "category_id": "fever_infections",
+   "aliases": [
+    "الحمى",
+    "حمى",
+    "الحميات"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "plague",
+   "name_ar": "الطاعون",
+   "type": "disease",
+   "category_id": "fever_infections",
+   "aliases": [
+    "الطاعون",
+    "طاعون"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "smallpox",
+   "name_ar": "الجدري",
+   "type": "disease",
+   "category_id": "fever_infections",
+   "aliases": [
+    "الجدري",
+    "جدري"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "measles",
+   "name_ar": "الحصبة",
+   "type": "disease",
+   "category_id": "fever_infections",
+   "aliases": [
+    "الحصبة",
+    "حصبة"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "headache",
+   "name_ar": "الصداع",
+   "type": "symptom",
+   "category_id": "pain_neuro",
+   "aliases": [
+    "الصداع",
+    "صداع",
+    "وجع الرأس"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "migraine",
+   "name_ar": "الشقيقة",
+   "type": "disease",
+   "category_id": "pain_neuro",
+   "aliases": [
+    "الشقيقة",
+    "شقيقة",
+    "الصداع النصفي"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "epilepsy",
+   "name_ar": "الصرع",
+   "type": "disease",
+   "category_id": "pain_neuro",
+   "aliases": [
+    "الصرع",
+    "صرع",
+    "صرع الأخلاط"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "sciatica",
+   "name_ar": "عرق النسا",
+   "type": "disease",
+   "category_id": "pain_neuro",
+   "aliases": [
+    "عرق النسا",
+    "النسا"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "stroke",
+   "name_ar": "الفالج",
+   "type": "disease",
+   "category_id": "pain_neuro",
+   "aliases": [
+    "الفالج",
+    "فالج"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "facial_palsy",
+   "name_ar": "اللقوة",
+   "type": "disease",
+   "category_id": "pain_neuro",
+   "aliases": [
+    "اللقوة",
+    "لقوة"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "numbness",
+   "name_ar": "الخدران",
+   "type": "symptom",
+   "category_id": "pain_neuro",
+   "aliases": [
+    "الخدران",
+    "خدران",
+    "الخدر"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "gout",
+   "name_ar": "النقرس",
+   "type": "disease",
+   "category_id": "other_diseases",
+   "aliases": [
+    "النقرس",
+    "نقرس"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "joint_pain",
+   "name_ar": "وجع المفاصل",
+   "type": "symptom",
+   "category_id": "other_diseases",
+   "aliases": [
+    "وجع المفاصل",
+    "ألم المفاصل",
+    "أوجاع المفاصل"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "dropsy",
+   "name_ar": "الاستسقاء",
+   "type": "disease",
+   "category_id": "other_diseases",
+   "aliases": [
+    "الاستسقاء",
+    "استسقاء"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "scabies",
+   "name_ar": "الجرب",
+   "type": "disease",
+   "category_id": "skin_diseases",
+   "aliases": [
+    "الجرب",
+    "جرب"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "itching",
+   "name_ar": "الحكة",
+   "type": "symptom",
+   "category_id": "skin_diseases",
+   "aliases": [
+    "الحكة",
+    "حكة",
+    "الحك",
+    "حكة الجسم"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "pustule",
+   "name_ar": "البثرة",
+   "type": "symptom",
+   "category_id": "skin_diseases",
+   "aliases": [
+    "البثرة",
+    "بثرة",
+    "البثور",
+    "بثور"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "abscess",
+   "name_ar": "الخراج",
+   "type": "disease",
+   "category_id": "skin_diseases",
+   "aliases": [
+    "الخراج",
+    "خراج",
+    "الخراجات"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "tumor",
+   "name_ar": "الأورام",
+   "type": "disease",
+   "category_id": "other_diseases",
+   "aliases": [
+    "الأورام",
+    "أورام",
+    "الورم",
+    "ورم"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "wound",
+   "name_ar": "الجرح",
+   "type": "disease",
+   "category_id": "other_diseases",
+   "aliases": [
+    "الجرح",
+    "جرح",
+    "الجروح",
+    "جراح"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "ophthalmia",
+   "name_ar": "الرمد",
+   "type": "disease",
+   "category_id": "eye_ear_diseases",
+   "aliases": [
+    "الرمد",
+    "رمد",
+    "التهاب العين"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "udhra",
+   "name_ar": "العذرة",
+   "type": "disease",
+   "category_id": "other_diseases",
+   "aliases": [
+    "العذرة",
+    "عذرة"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "التهاب الحلق/اللوزتين عند الأطفال في الطب القديم.",
+   "identification_source": null
+  },
+  {
+   "id": "pleurisy",
+   "name_ar": "ذات الجنب",
+   "type": "disease",
+   "category_id": "respiratory_diseases",
+   "aliases": [
+    "ذات الجنب",
+    "الجنب"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "cough",
+   "name_ar": "السعال",
+   "type": "symptom",
+   "category_id": "respiratory_diseases",
+   "aliases": [
+    "السعال",
+    "سعال",
+    "الكحة"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "asthma",
+   "name_ar": "الربو",
+   "type": "disease",
+   "category_id": "respiratory_diseases",
+   "aliases": [
+    "الربو",
+    "ربو"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "tuberculosis",
+   "name_ar": "السل",
+   "type": "disease",
+   "category_id": "respiratory_diseases",
+   "aliases": [
+    "السل",
+    "سل",
+    "السل الرئوي"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "diarrhea",
+   "name_ar": "الإسهال",
+   "type": "disease",
+   "category_id": "digestive_diseases",
+   "aliases": [
+    "الإسهال",
+    "إسهال",
+    "استطلاق البطن",
+    "الاستطلاق"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "constipation",
+   "name_ar": "الإمساك",
+   "type": "disease",
+   "category_id": "digestive_diseases",
+   "aliases": [
+    "الإمساك",
+    "إمساك",
+    "يبس الطبع",
+    "اعتياص البطن"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "vomiting",
+   "name_ar": "القيء",
+   "type": "symptom",
+   "category_id": "digestive_diseases",
+   "aliases": [
+    "القيء",
+    "قيء",
+    "الإقياء"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "indigestion",
+   "name_ar": "التخمة",
+   "type": "disease",
+   "category_id": "digestive_diseases",
+   "aliases": [
+    "التخمة",
+    "تخمة",
+    "التخم",
+    "تخم"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "piles",
+   "name_ar": "البواسير",
+   "type": "disease",
+   "category_id": "digestive_diseases",
+   "aliases": [
+    "البواسير",
+    "بواسير"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "fistula",
+   "name_ar": "الناسور",
+   "type": "disease",
+   "category_id": "other_diseases",
+   "aliases": [
+    "الناسور",
+    "ناسور"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "toothache",
+   "name_ar": "وجع الأسنان",
+   "type": "symptom",
+   "category_id": "other_diseases",
+   "aliases": [
+    "وجع الأسنان",
+    "وجع الضرس",
+    "ألم الأسنان",
+    "الضرس",
+    "وجع السن"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "epistaxis",
+   "name_ar": "الرعاف",
+   "type": "symptom",
+   "category_id": "other_diseases",
+   "aliases": [
+    "الرعاف",
+    "رعاف",
+    "نزيف الأنف"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "herpes",
+   "name_ar": "الحزاز",
+   "type": "disease",
+   "category_id": "skin_diseases",
+   "aliases": [
+    "الحزاز",
+    "حزاز",
+    "القوباء"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "الحزاز/القوباء من الأسماء القديمة للأمراض الجلدية المتنوعة.",
+   "identification_source": null
+  },
+  {
+   "id": "vitiligo",
+   "name_ar": "البرص",
+   "type": "disease",
+   "category_id": "skin_diseases",
+   "aliases": [
+    "البرص",
+    "برص",
+    "الوضح"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "البرص (البهاق) في الطب القديم؛ ليس الجذام.",
+   "identification_source": null
+  },
+  {
+   "id": "leukoderma",
+   "name_ar": "البهق",
+   "type": "disease",
+   "category_id": "skin_diseases",
+   "aliases": [
+    "البهق",
+    "بهق"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "melasma",
+   "name_ar": "الكلف",
+   "type": "disease",
+   "category_id": "skin_diseases",
+   "aliases": [
+    "الكلف",
+    "كلف"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "warts",
+   "name_ar": "الثآليل",
+   "type": "disease",
+   "category_id": "skin_diseases",
+   "aliases": [
+    "الثآليل",
+    "ثآليل",
+    "الثؤلول",
+    "ثؤلول"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "alopecia",
+   "name_ar": "تساقط الشعر",
+   "type": "symptom",
+   "category_id": "skin_diseases",
+   "aliases": [
+    "تساقط الشعر",
+    "داء الثعلب",
+    "الثعلبة",
+    "سقوط الشعر"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "lice",
+   "name_ar": "القمل",
+   "type": "disease",
+   "category_id": "skin_diseases",
+   "aliases": [
+    "القمل",
+    "قمل"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "obsession",
+   "name_ar": "الوسواس",
+   "type": "disease",
+   "category_id": "mental_psychological",
+   "aliases": [
+    "الوسواس",
+    "وسواس"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "melancholia",
+   "name_ar": "الماليخوليا",
+   "type": "disease",
+   "category_id": "mental_psychological",
+   "aliases": [
+    "الماليخوليا",
+    "ماليخوليا",
+    "السوداء",
+    "المرض الأسود"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "insomnia",
+   "name_ar": "الأرق",
+   "type": "symptom",
+   "category_id": "mental_psychological",
+   "aliases": [
+    "الأرق",
+    "أرق",
+    "السهر"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "kidney_stones",
+   "name_ar": "حصى الكلى",
+   "type": "disease",
+   "category_id": "urinary_reproductive",
+   "aliases": [
+    "حصى الكلى",
+    "حصى الكلية",
+    "الحصى",
+    "حصاة"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "dysuria",
+   "name_ar": "عسر البول",
+   "type": "symptom",
+   "category_id": "urinary_reproductive",
+   "aliases": [
+    "عسر البول",
+    "حبس البول",
+    "احتباس البول"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "incontinence",
+   "name_ar": "سلس البول",
+   "type": "disease",
+   "category_id": "urinary_reproductive",
+   "aliases": [
+    "سلس البول"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "diabetes",
+   "name_ar": "السكري",
+   "type": "disease",
+   "category_id": "urinary_reproductive",
+   "aliases": [
+    "السكري",
+    "الذيابيطس",
+    "البول السكري",
+    "ذوابة"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "المصطلح القديم قد يختلف عن المفهوم الحديث للسكري.",
+   "identification_source": null
+  },
+  {
+   "id": "hijama",
+   "name_ar": "الحجامة",
+   "type": "method",
+   "category_id": "cupping_hijama",
+   "aliases": [
+    "الحجامة",
+    "حجامة",
+    "المحاجم",
+    "الحجام"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "cautery",
+   "name_ar": "الكي",
+   "type": "method",
+   "category_id": "cautery",
+   "aliases": [
+    "الكي",
+    "كي",
+    "المكواة",
+    "كي النار"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "phlebotomy",
+   "name_ar": "الفصد",
+   "type": "method",
+   "category_id": "phlebotomy_bloodletting",
+   "aliases": [
+    "الفصد",
+    "فصد",
+    "فصد العرق",
+    "قطع العرق",
+    "قطع العروق"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "ruqyah",
+   "name_ar": "الرقية",
+   "type": "method",
+   "category_id": "ruqyah_dua",
+   "aliases": [
+    "الرقية",
+    "رقية",
+    "الرقى",
+    "العوذة",
+    "التعويذ"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "dua",
+   "name_ar": "الدعاء",
+   "type": "method",
+   "category_id": "ruqyah_dua",
+   "aliases": [
+    "الدعاء",
+    "دعاء",
+    "الابتهال"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "quran_healing",
+   "name_ar": "العلاج بالقرآن",
+   "type": "method",
+   "category_id": "ruqyah_dua",
+   "aliases": [
+    "العلاج بالقرآن",
+    "التداوي بالقرآن",
+    "الاستشفاء بالقرآن"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "saoot",
+   "name_ar": "السعوط",
+   "type": "method",
+   "category_id": "other_methods",
+   "aliases": [
+    "السعوط",
+    "سعوط",
+    "السعوطات",
+    "الاستعاط"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "إدخال الدواء إلى الأنف.",
+   "identification_source": null
+  },
+  {
+   "id": "enema",
+   "name_ar": "الحقنة",
+   "type": "method",
+   "category_id": "manual_surgical",
+   "aliases": [
+    "الحقنة",
+    "حقنة",
+    "الحقن",
+    "الإحقان"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "wajoor",
+   "name_ar": "الوجور",
+   "type": "method",
+   "category_id": "other_methods",
+   "aliases": [
+    "الوجور",
+    "وجور",
+    "اللجور"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "صب الدواء في الفم من جانبه.",
+   "identification_source": null
+  },
+  {
+   "id": "takhmid",
+   "name_ar": "التكميد",
+   "type": "method",
+   "category_id": "other_methods",
+   "aliases": [
+    "التكميد",
+    "تكميد",
+    "الكماد",
+    "الكمادة"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "وضع كمادة ساخنة أو دوائية على العضو.",
+   "identification_source": null
+  },
+  {
+   "id": "natul",
+   "name_ar": "النطول",
+   "type": "method",
+   "category_id": "other_methods",
+   "aliases": [
+    "النطول",
+    "نطول",
+    "النطولة"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "صب ماء ساخن/دواء على العضو.",
+   "identification_source": null
+  },
+  {
+   "id": "tahdeein",
+   "name_ar": "التدهين",
+   "type": "method",
+   "category_id": "other_methods",
+   "aliases": [
+    "التدهين",
+    "تدهين",
+    "دهن العضو"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "massage",
+   "name_ar": "التدليك",
+   "type": "method",
+   "category_id": "other_methods",
+   "aliases": [
+    "التدليك",
+    "تدليك",
+    "الدلك",
+    "دلك"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "hima",
+   "name_ar": "الحمية",
+   "type": "method",
+   "category_id": "diet_therapy",
+   "aliases": [
+    "الحمية",
+    "حمية",
+    "الاحتماء",
+    "الحمية الغذائية"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "fasting",
+   "name_ar": "الصوم",
+   "type": "method",
+   "category_id": "diet_therapy",
+   "aliases": [
+    "الصوم",
+    "صوم",
+    "الصيام",
+    "صيام"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "istifragh",
+   "name_ar": "الاستفراغ",
+   "type": "method",
+   "category_id": "other_methods",
+   "aliases": [
+    "الاستفراغ",
+    "استفراغ"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "exercise",
+   "name_ar": "الرياضة والمشي",
+   "type": "method",
+   "category_id": "preventive_health",
+   "aliases": [
+    "الرياضة والمشي",
+    "الرياضة",
+    "رياضة",
+    "المشي",
+    "مشي"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "tadawi",
+   "name_ar": "التداوي",
+   "type": "method",
+   "category_id": "other_methods",
+   "aliases": [
+    "التداوي",
+    "تداوي",
+    "العلاج",
+    "المعالجة"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "health_preservation",
+   "name_ar": "حفظ الصحة",
+   "type": "method",
+   "category_id": "preventive_health",
+   "aliases": [
+    "حفظ الصحة",
+    "الوقاية"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "sleep",
+   "name_ar": "النوم",
+   "type": "method",
+   "category_id": "preventive_health",
+   "aliases": [
+    "النوم",
+    "نوم",
+    "المنام"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "head",
+   "name_ar": "الرأس",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "الرأس",
+    "رأس"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "eye",
+   "name_ar": "العين",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "العين",
+    "عين",
+    "العيون"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "heart",
+   "name_ar": "القلب",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "القلب",
+    "قلب",
+    "الفواد"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "liver",
+   "name_ar": "الكبد",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "الكبد",
+    "كبد"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "stomach",
+   "name_ar": "المعدة",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "المعدة",
+    "معدة"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "intestines",
+   "name_ar": "الأمعاء",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "الأمعاء",
+    "أمعاء",
+    "المعى"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "kidney",
+   "name_ar": "الكلى",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "الكلى",
+    "كلى",
+    "الكلية",
+    "كلية"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "bladder",
+   "name_ar": "المثانة",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "المثانة",
+    "مثانة"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "uterus",
+   "name_ar": "الرحم",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "الرحم",
+    "رحم"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "skin",
+   "name_ar": "الجلد",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "الجلد",
+    "جلد",
+    "البشرة"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "teeth",
+   "name_ar": "الأسنان",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "الأسنان",
+    "أسنان",
+    "السن"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "bones",
+   "name_ar": "العظام",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "العظام",
+    "عظام",
+    "العظم",
+    "عظم"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "veins",
+   "name_ar": "العروق",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "العروق",
+    "عروق",
+    "العرق",
+    "الوريد"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "blood",
+   "name_ar": "الدم",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "الدم",
+    "دم"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "lungs",
+   "name_ar": "الرئة",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "الرئة",
+    "رئة",
+    "الرئتين"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "chest",
+   "name_ar": "الصدر",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "الصدر",
+    "صدر"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "nose",
+   "name_ar": "الأنف",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "الأنف",
+    "أنف"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "ear",
+   "name_ar": "الأذن",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "الأذن",
+    "أذن",
+    "الأذنين"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "tongue",
+   "name_ar": "اللسان",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "اللسان",
+    "لسان"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "hair",
+   "name_ar": "الشعر",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "الشعر",
+    "شعر"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "joints",
+   "name_ar": "المفاصل",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "المفاصل",
+    "مفصل",
+    "المفصل"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "back",
+   "name_ar": "الظهر",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "الظهر",
+    "ظهر"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "spleen",
+   "name_ar": "الطحال",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "الطحال",
+    "طحال"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "brain",
+   "name_ar": "المخ",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "المخ",
+    "مخ",
+    "الدماغ"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "throat",
+   "name_ar": "الحلق",
+   "type": "body_part",
+   "category_id": "body_parts_anatomy",
+   "aliases": [
+    "الحلق",
+    "حلق",
+    "البلعوم"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "fly",
+   "name_ar": "الذباب",
+   "type": "animal",
+   "category_id": "animals_living",
+   "aliases": [
+    "الذباب",
+    "ذباب",
+    "ذبابة"
+   ],
+   "scientific_name": "Musca domestica",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": "ورد في حديث الذباب؛ لا يُستعمل علاجاً بلا ضوابط.",
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "dabb",
+   "name_ar": "الضب",
+   "type": "animal",
+   "category_id": "animals_living",
+   "aliases": [
+    "الضب",
+    "ضب",
+    "الضباب"
+   ],
+   "scientific_name": "Uromastyx spp.",
+   "scientific_name_status": "genus_level",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "frog",
+   "name_ar": "الضفدع",
+   "type": "animal",
+   "category_id": "animals_living",
+   "aliases": [
+    "الضفدع",
+    "ضفدع",
+    "الضفادع"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "camel_animal",
+   "name_ar": "الإبل",
+   "type": "animal",
+   "category_id": "animals_living",
+   "aliases": [
+    "الإبل",
+    "الجمال",
+    "النوق",
+    "الابل"
+   ],
+   "scientific_name": "Camelus dromedarius",
+   "scientific_name_status": "commonly_identified",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "sheep",
+   "name_ar": "الغنم",
+   "type": "animal",
+   "category_id": "animals_living",
+   "aliases": [
+    "الغنم",
+    "غنم",
+    "الأغنام"
+   ],
+   "scientific_name": "Ovis aries / Capra hircus",
+   "scientific_name_status": "genus_level",
+   "identification_note": null,
+   "identification_source": "curated_by_project_team"
+  },
+  {
+   "id": "galen",
+   "name_ar": "جالينوس",
+   "type": "person",
+   "category_id": "people_scholars",
+   "aliases": [
+    "جالينوس",
+    "غالينوس"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "طبيب يوناني قديم.",
+   "identification_source": null
+  },
+  {
+   "id": "hippocrates",
+   "name_ar": "أبقراط",
+   "type": "person",
+   "category_id": "people_scholars",
+   "aliases": [
+    "أبقراط",
+    "بقراط"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "طبيب يوناني قديم.",
+   "identification_source": null
+  },
+  {
+   "id": "avicenna",
+   "name_ar": "ابن سينا",
+   "type": "person",
+   "category_id": "people_scholars",
+   "aliases": [
+    "ابن سينا",
+    "الشيخ الرئيس"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "rhazes",
+   "name_ar": "الرازي",
+   "type": "person",
+   "category_id": "people_scholars",
+   "aliases": [
+    "الرازي",
+    "محمد بن زكريا الرازي"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "ibn_masawayh",
+   "name_ar": "ابن ماسويه",
+   "type": "person",
+   "category_id": "people_scholars",
+   "aliases": [
+    "ابن ماسويه",
+    "ماسويه",
+    "يوحنا بن ماسويه"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "ibn_bakhtishu",
+   "name_ar": "ابن بختيشوع",
+   "type": "person",
+   "category_id": "people_scholars",
+   "aliases": [
+    "ابن بختيشوع",
+    "بختيشوع"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "dioscorides",
+   "name_ar": "ديسقوريدس",
+   "type": "person",
+   "category_id": "people_scholars",
+   "aliases": [
+    "ديسقوريدس",
+    "ديوسقوريدس"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "ibn_albitar",
+   "name_ar": "ابن البيطار",
+   "type": "person",
+   "category_id": "people_scholars",
+   "aliases": [
+    "ابن البيطار",
+    "البيطار"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "bukhari",
+   "name_ar": "البخاري",
+   "type": "person",
+   "category_id": "people_scholars",
+   "aliases": [
+    "البخاري",
+    "محمد بن إسماعيل البخاري"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "muslim",
+   "name_ar": "مسلم",
+   "type": "person",
+   "category_id": "people_scholars",
+   "aliases": [
+    "مسلم",
+    "مسلم بن الحجاج"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "tirmidhi",
+   "name_ar": "الترمذي",
+   "type": "person",
+   "category_id": "people_scholars",
+   "aliases": [
+    "الترمذي",
+    "أبو عيسى الترمذي"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "abu_dawud",
+   "name_ar": "أبو داود",
+   "type": "person",
+   "category_id": "people_scholars",
+   "aliases": [
+    "أبو داود",
+    "أبو داود السجستاني"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "nasai",
+   "name_ar": "النسائي",
+   "type": "person",
+   "category_id": "people_scholars",
+   "aliases": [
+    "النسائي",
+    "أحمد بن شعيب النسائي"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "ibn_majah",
+   "name_ar": "ابن ماجه",
+   "type": "person",
+   "category_id": "people_scholars",
+   "aliases": [
+    "ابن ماجه",
+    "ابن ماجة"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "ahmad",
+   "name_ar": "الإمام أحمد",
+   "type": "person",
+   "category_id": "people_scholars",
+   "aliases": [
+    "الإمام أحمد",
+    "أحمد بن حنبل",
+    "أحمد"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "malik",
+   "name_ar": "مالك",
+   "type": "person",
+   "category_id": "people_scholars",
+   "aliases": [
+    "مالك",
+    "مالك بن أنس",
+    "الإمام مالك"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "shafii",
+   "name_ar": "الشافعي",
+   "type": "person",
+   "category_id": "people_scholars",
+   "aliases": [
+    "الشافعي",
+    "محمد بن إدريس الشافعي"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "abu_hanifa",
+   "name_ar": "أبو حنيفة",
+   "type": "person",
+   "category_id": "people_scholars",
+   "aliases": [
+    "أبو حنيفة",
+    "النعمان بن ثابت"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "sahih_bukhari",
+   "name_ar": "صحيح البخاري",
+   "type": "book",
+   "category_id": "books_sources",
+   "aliases": [
+    "صحيح البخاري",
+    "كتاب البخاري"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "sahih_muslim",
+   "name_ar": "صحيح مسلم",
+   "type": "book",
+   "category_id": "books_sources",
+   "aliases": [
+    "صحيح مسلم",
+    "كتاب مسلم"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "sunen_abi_dawud",
+   "name_ar": "سنن أبي داود",
+   "type": "book",
+   "category_id": "books_sources",
+   "aliases": [
+    "سنن أبي داود",
+    "سنن أبي داوود"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "sunan_tirmidhi",
+   "name_ar": "سنن الترمذي",
+   "type": "book",
+   "category_id": "books_sources",
+   "aliases": [
+    "سنن الترمذي",
+    "جامع الترمذي"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "sunan_nasai",
+   "name_ar": "سنن النسائي",
+   "type": "book",
+   "category_id": "books_sources",
+   "aliases": [
+    "سنن النسائي",
+    "المجتبى"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "sunan_ibn_majah",
+   "name_ar": "سنن ابن ماجه",
+   "type": "book",
+   "category_id": "books_sources",
+   "aliases": [
+    "سنن ابن ماجه",
+    "سنن ابن ماجة"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "musnad_ahmad",
+   "name_ar": "مسند أحمد",
+   "type": "book",
+   "category_id": "books_sources",
+   "aliases": [
+    "مسند أحمد",
+    "مسند الإمام أحمد"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "muwatta",
+   "name_ar": "موطأ مالك",
+   "type": "book",
+   "category_id": "books_sources",
+   "aliases": [
+    "موطأ مالك",
+    "الموطأ"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "zad_almaad",
+   "name_ar": "زاد المعاد",
+   "type": "book",
+   "category_id": "books_sources",
+   "aliases": [
+    "زاد المعاد",
+    "زاد المعاد في هدي خير العباد"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": "من مؤلفات ابن قيم الجوزية.",
+   "identification_source": null
+  },
+  {
+   "id": "al_qanun",
+   "name_ar": "القانون في الطب",
+   "type": "book",
+   "category_id": "books_sources",
+   "aliases": [
+    "القانون في الطب",
+    "قانون ابن سينا",
+    "القانون"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  },
+  {
+   "id": "al_hawi",
+   "name_ar": "الحاوي",
+   "type": "book",
+   "category_id": "books_sources",
+   "aliases": [
+    "الحاوي",
+    "الحاوي الكبير",
+    "حاوي الرازي"
+   ],
+   "scientific_name": null,
+   "scientific_name_status": null,
+   "identification_note": null,
+   "identification_source": null
+  }
+ ]
+}

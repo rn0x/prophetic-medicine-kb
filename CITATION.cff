@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "إذا استخدمت هذه الموسوعة أو بنيت عليها بحثاً، فشارك بالاستشهاد بها."
+title: "Prophetic-Medicine-Knowledge-Base: Open-source digital knowledge base of Ibn Qayyim al-Jawziyya's Al-Tibb al-Nabawi"
+type: dataset
+authors:
+  - name: "Prophetic-Medicine-KB contributors"
+version: 0.1.0
+date-released: "2026-12-24"
+license: "MIT (code) / CC0-1.0 for public-domain author text (data) / per-file for images"
+url: "https://github.com/<org>/prophetic-medicine-kb"
+keywords:
+  - Arabic OCR
+  - Prophetic Medicine
+  - Ibn Qayyim al-Jawziyya
+  - Islamic medical heritage
+  - SQLite knowledge base
+  - Arabic NLP
+  - RAG corpus
+references:
+  - type: software
+    title: "Nuqta-Arabic-OCR 0.8B (GGUF Q8_0) and Arabic OCR evaluation"
+    authors:
+      - family-names: AlHaismawi
+        given-names: Salah
+    license: Apache-2.0
+    url: "https://huggingface.co/SalahALHaismawi/Nuqta-Arabic-OCR-0.8B"
+preferred-citation:
+  type: dataset
+  title: "Prophetic-Medicine-Knowledge-Base (v0.1.0): extracted text, knowledge cards, SQLite database and RAG/training datasets from Al-Tibb al-Nabawi"
+  authors:
+    - name: "Prophetic-Medicine-KB contributors"
+  year: 2026
+  version: 0.1.0

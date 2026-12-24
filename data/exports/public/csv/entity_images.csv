@@ -1,0 +1,8 @@
+entity_id,image_id,role,confidence
+black_seed,img-ext-black_seed,illustration,0.55
+fenugreek,img-ext-fenugreek,illustration,0.55
+senna,img-ext-senna,illustration,0.55
+miswak,img-ext-miswak,illustration,0.55
+henna,img-ext-henna,illustration,0.55
+ginger,img-ext-ginger,illustration,0.55
+garlic,img-ext-garlic,illustration,0.55

@@ -1,0 +1,1495 @@
+review_id,target_type,target_id,page_number,issue_type,severity,description,status,created_at
+qrv-00001,page,1,1,ocr_quality,high,flags=short_text; heuristic_score=0.672,open,2026-12-24T06:38:35+00:00
+qrv-00002,page,2,2,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.65,open,2026-12-24T06:38:35+00:00
+qrv-00003,page,3,3,ocr_quality,high,"flags=low_arabic_ratio,long_vs_neighbors; heuristic_score=0.65",open,2026-12-24T06:38:35+00:00
+qrv-00004,page,4,4,ocr_quality,high,"flags=short_vs_neighbors,replacement_chars; heuristic_score=0.622",open,2026-12-24T06:38:35+00:00
+qrv-00005,page,10,10,ocr_quality,high,"flags=short_text,short_vs_neighbors; heuristic_score=0.563",open,2026-12-24T06:38:35+00:00
+qrv-00006,page,23,23,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.724,open,2026-12-24T06:38:35+00:00
+qrv-00007,page,28,28,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.679,open,2026-12-24T06:38:35+00:00
+qrv-00008,page,30,30,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.613,open,2026-12-24T06:38:35+00:00
+qrv-00009,page,39,39,ocr_quality,high,"flags=short_text,short_vs_neighbors; heuristic_score=0.584",open,2026-12-24T06:38:35+00:00
+qrv-00010,page,40,40,ocr_quality,high,"flags=ocr_error,short_text,short_vs_neighbors; heuristic_score=0.0",open,2026-12-24T06:38:35+00:00
+qrv-00011,page,51,51,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.748,open,2026-12-24T06:38:35+00:00
+qrv-00012,page,56,56,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.741,open,2026-12-24T06:38:35+00:00
+qrv-00013,page,63,63,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.677,open,2026-12-24T06:38:35+00:00
+qrv-00014,page,72,72,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.739,open,2026-12-24T06:38:35+00:00
+qrv-00015,page,84,84,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.731,open,2026-12-24T06:38:35+00:00
+qrv-00016,page,97,97,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.737,open,2026-12-24T06:38:35+00:00
+qrv-00017,page,150,150,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.745,open,2026-12-24T06:38:35+00:00
+qrv-00018,page,167,167,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.708,open,2026-12-24T06:38:35+00:00
+qrv-00019,page,213,213,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.739,open,2026-12-24T06:38:35+00:00
+qrv-00020,page,237,237,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.596,open,2026-12-24T06:38:35+00:00
+qrv-00021,page,238,238,ocr_quality,high,"flags=short_text,low_arabic_ratio,short_vs_neighbors; heuristic_score=0.236",open,2026-12-24T06:38:35+00:00
+qrv-00022,page,239,239,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.742,open,2026-12-24T06:38:35+00:00
+qrv-00023,page,249,249,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.728,open,2026-12-24T06:38:35+00:00
+qrv-00024,page,274,274,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.714,open,2026-12-24T06:38:35+00:00
+qrv-00025,page,279,279,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.665,open,2026-12-24T06:38:35+00:00
+qrv-00026,page,282,282,ocr_quality,high,"flags=low_arabic_ratio,short_vs_neighbors; heuristic_score=0.241",open,2026-12-24T06:38:35+00:00
+qrv-00027,page,301,301,ocr_quality,medium,flags=replacement_chars; heuristic_score=0.858,open,2026-12-24T06:38:35+00:00
+qrv-00028,page,309,309,ocr_quality,medium,flags=replacement_chars; heuristic_score=1.0,open,2026-12-24T06:38:35+00:00
+qrv-00029,page,310,310,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.636,open,2026-12-24T06:38:35+00:00
+qrv-00030,page,311,311,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.747,open,2026-12-24T06:38:35+00:00
+qrv-00031,page,333,333,ocr_quality,high,"flags=low_arabic_ratio,short_vs_neighbors; heuristic_score=0.245",open,2026-12-24T06:38:35+00:00
+qrv-00032,page,335,335,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.725,open,2026-12-24T06:38:35+00:00
+qrv-00033,page,339,339,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.709,open,2026-12-24T06:38:35+00:00
+qrv-00034,page,358,358,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.685,open,2026-12-24T06:38:35+00:00
+qrv-00035,page,362,362,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.716,open,2026-12-24T06:38:35+00:00
+qrv-00036,page,380,380,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.751,open,2026-12-24T06:38:35+00:00
+qrv-00037,page,385,385,ocr_quality,medium,flags=replacement_chars; heuristic_score=0.859,open,2026-12-24T06:38:35+00:00
+qrv-00038,page,392,392,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.73,open,2026-12-24T06:38:35+00:00
+qrv-00039,page,401,401,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.713,open,2026-12-24T06:38:35+00:00
+qrv-00040,page,405,405,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.598,open,2026-12-24T06:38:35+00:00
+qrv-00041,page,406,406,ocr_quality,high,"flags=low_arabic_ratio,short_vs_neighbors; heuristic_score=0.3",open,2026-12-24T06:38:35+00:00
+qrv-00042,page,412,412,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.672,open,2026-12-24T06:38:35+00:00
+qrv-00043,page,444,444,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.747,open,2026-12-24T06:38:35+00:00
+qrv-00044,page,460,460,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.748,open,2026-12-24T06:38:35+00:00
+qrv-00045,page,540,540,ocr_quality,high,"flags=low_arabic_ratio,short_vs_neighbors; heuristic_score=0.257",open,2026-12-24T06:38:35+00:00
+qrv-00046,page,559,559,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.72,open,2026-12-24T06:38:35+00:00
+qrv-00047,page,592,592,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.73,open,2026-12-24T06:38:35+00:00
+qrv-00048,page,599,599,ocr_quality,high,flags=short_vs_neighbors; heuristic_score=0.684,open,2026-12-24T06:38:35+00:00
+qrv-00049,page,614,614,ocr_quality,high,"flags=ocr_error,short_text; heuristic_score=0.0",open,2026-12-24T06:38:35+00:00
+qrv-00050,page,615,615,ocr_quality,high,"flags=ocr_error,short_text; heuristic_score=0.0",open,2026-12-24T06:38:35+00:00
+qrv-00051,page,616,616,ocr_quality,high,"flags=ocr_error,short_text; heuristic_score=0.0",open,2026-12-24T06:38:35+00:00
+qrv-00052,heading,ch-014,587,heading_not_matched_in_ocr,low,title=فصل محاذير طبية لابن ماسويه score=0.423,open,2026-12-24T06:38:35+00:00
+qrv-00053,heading,ch-015,587,heading_not_matched_in_ocr,low,title=فصل محاذير طبية لابن بختيشوع وبعض الوصايا لغيره score=0.443,open,2026-12-24T06:38:35+00:00
+qrv-00054,heading,ch-017,593,heading_not_matched_in_ocr,low,title=فصل وصايا لجالينوس score=0.333,open,2026-12-24T06:38:35+00:00
+qrv-00055,heading,ch-020,599,heading_not_matched_in_ocr,low,title=الفهرس score=0.097,open,2026-12-24T06:38:35+00:00
+qrv-00056,heading,ch-002,7,heading_not_matched_in_ocr,low,title=أشهر تلاميذه score=0.5,open,2026-12-24T06:38:35+00:00
+qrv-00057,heading,ch-010,72,heading_not_matched_in_ocr,low,title=فصل هديه في علاج الجرح score=0.4,open,2026-12-24T06:38:35+00:00
+qrv-00058,heading,ch-010,85,heading_not_matched_in_ocr,low,title=فصل تتمة الكلام على مواضع الحجامة ونفعها score=0.286,open,2026-12-24T06:38:35+00:00
+qrv-00059,heading,ch-010,154,heading_not_matched_in_ocr,low,title=فصل لا حرج في تناول الإنسان ما يشتهيه عن جوع صادق وكان فيه ضرر ما score=0.533,open,2026-12-24T06:38:35+00:00
+qrv-00060,heading,ch-010,206,heading_not_matched_in_ocr,low,title=الأول طبيب حاذق أعطى الصنعة حقها ولم تجن يده score=0.158,open,2026-12-24T06:38:35+00:00
+qrv-00061,heading,ch-010,210,heading_not_matched_in_ocr,low,title=فصل ما يراعيه الطبيب الحاذق من الأمور score=0.571,open,2026-12-24T06:38:35+00:00
+qrv-00062,heading,ch-011,326,heading_not_matched_in_ocr,low,title=فصل عدم الأكل أو الجمع بين بعض الأطعمة score=0.5,open,2026-12-24T06:38:35+00:00
+qrv-00063,heading,ch-012,407,heading_not_matched_in_ocr,low,title=إثمد score=0.075,open,2026-12-24T06:38:35+00:00
+qrv-00064,heading,ch-012,414,heading_not_matched_in_ocr,low,title=بلح score=0.051,open,2026-12-24T06:38:35+00:00
+qrv-00065,heading,ch-012,422,heading_not_matched_in_ocr,low,title=ثلج score=0.051,open,2026-12-24T06:38:35+00:00
+qrv-00066,heading,ch-012,430,heading_not_matched_in_ocr,low,title=حرف score=0.051,open,2026-12-24T06:38:35+00:00
+qrv-00067,heading,ch-012,457,heading_not_matched_in_ocr,low,title=زبيب score=0.075,open,2026-12-24T06:38:35+00:00
+qrv-00068,heading,ch-012,471,heading_not_matched_in_ocr,low,title=حرف الشين score=0.5,open,2026-12-24T06:38:35+00:00
+qrv-00069,heading,ch-012,499,heading_not_matched_in_ocr,low,title=حرف الغين score=0.5,open,2026-12-24T06:38:35+00:00
+qrv-00070,heading,ch-012,499,heading_not_matched_in_ocr,low,title=غيث score=0.051,open,2026-12-24T06:38:35+00:00
+qrv-00071,heading,ch-012,540,heading_not_matched_in_ocr,low,title=لحم الأرانب score=0.135,open,2026-12-24T06:38:35+00:00
+qrv-00072,heading,ch-012,540,heading_not_matched_in_ocr,low,title=لحم حمار الوحش score=0.108,open,2026-12-24T06:38:35+00:00
+qrv-00073,heading,ch-012,555,heading_not_matched_in_ocr,low,title=لبن الإبل score=0.5,open,2026-12-24T06:38:35+00:00
+qrv-00074,heading,ch-012,562,heading_not_matched_in_ocr,low,title=ماء زمزم score=0.5,open,2026-12-24T06:38:35+00:00
+qrv-00075,heading,ch-012,573,heading_not_matched_in_ocr,low,title=نرجس score=0.05,open,2026-12-24T06:38:35+00:00
+qrv-00076,hadith,hdt-00001,23,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00077,hadith,hdt-00002,23,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00078,hadith,hdt-00003,29,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00079,hadith,hdt-00004,31,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00080,hadith,hdt-00005,31,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00081,hadith,hdt-00006,31,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00082,hadith,hdt-00007,31,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00083,hadith,hdt-00008,34,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00084,hadith,hdt-00009,41,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00085,hadith,hdt-00010,41,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00086,hadith,hdt-00011,46,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00087,hadith,hdt-00012,48,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00088,hadith,hdt-00013,48,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00089,hadith,hdt-00014,48,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00090,hadith,hdt-00015,49,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00091,hadith,hdt-00016,49,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00092,hadith,hdt-00017,49,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00093,hadith,hdt-00018,53,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00094,hadith,hdt-00019,55,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00095,hadith,hdt-00020,57,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00096,hadith,hdt-00021,57,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00097,hadith,hdt-00022,58,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00098,hadith,hdt-00023,59,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00099,hadith,hdt-00024,59,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00100,hadith,hdt-00025,59,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00101,hadith,hdt-00026,65,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00102,hadith,hdt-00027,66,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00103,hadith,hdt-00028,67,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00104,hadith,hdt-00029,68,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00105,hadith,hdt-00030,68,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00106,hadith,hdt-00031,74,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00107,hadith,hdt-00032,76,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00108,hadith,hdt-00033,77,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00109,hadith,hdt-00034,77,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00110,hadith,hdt-00035,77,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00111,hadith,hdt-00036,78,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00112,hadith,hdt-00037,78,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00113,hadith,hdt-00038,78,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00114,hadith,hdt-00039,78,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00115,hadith,hdt-00040,78,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00116,hadith,hdt-00041,80,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00117,hadith,hdt-00042,80,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00118,hadith,hdt-00043,80,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00119,hadith,hdt-00044,82,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00120,hadith,hdt-00045,83,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00121,hadith,hdt-00046,83,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00122,hadith,hdt-00047,83,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00123,hadith,hdt-00048,86,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00124,hadith,hdt-00049,87,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00125,hadith,hdt-00050,89,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00126,hadith,hdt-00051,90,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00127,hadith,hdt-00052,90,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00128,hadith,hdt-00053,94,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00129,hadith,hdt-00054,95,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00130,hadith,hdt-00055,95,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00131,hadith,hdt-00056,97,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00132,hadith,hdt-00057,99,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00133,hadith,hdt-00058,104,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00134,hadith,hdt-00059,107,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00135,hadith,hdt-00060,107,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00136,hadith,hdt-00061,107,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00137,hadith,hdt-00062,107,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00138,hadith,hdt-00063,108,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00139,hadith,hdt-00064,117,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00140,hadith,hdt-00065,117,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00141,hadith,hdt-00066,117,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00142,hadith,hdt-00067,118,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00143,hadith,hdt-00068,121,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00144,hadith,hdt-00069,121,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00145,hadith,hdt-00070,121,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00146,hadith,hdt-00071,121,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00147,hadith,hdt-00072,123,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00148,hadith,hdt-00073,132,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00149,hadith,hdt-00074,134,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00150,hadith,hdt-00075,136,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00151,hadith,hdt-00076,137,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00152,hadith,hdt-00077,137,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00153,hadith,hdt-00078,140,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00154,hadith,hdt-00079,141,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00155,hadith,hdt-00080,141,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00156,hadith,hdt-00081,143,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00157,hadith,hdt-00082,143,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00158,hadith,hdt-00083,143,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00159,hadith,hdt-00084,144,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00160,hadith,hdt-00085,151,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00161,hadith,hdt-00086,151,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00162,hadith,hdt-00087,151,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00163,hadith,hdt-00088,151,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00164,hadith,hdt-00089,152,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00165,hadith,hdt-00090,154,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00166,hadith,hdt-00091,154,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00167,hadith,hdt-00092,159,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00168,hadith,hdt-00093,160,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00169,hadith,hdt-00094,161,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00170,hadith,hdt-00095,163,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00171,hadith,hdt-00096,163,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00172,hadith,hdt-00097,166,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00173,hadith,hdt-00098,166,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00174,hadith,hdt-00099,168,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00175,hadith,hdt-00100,171,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00176,hadith,hdt-00101,176,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00177,hadith,hdt-00102,176,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00178,hadith,hdt-00103,177,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00179,hadith,hdt-00104,177,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00180,hadith,hdt-00105,178,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00181,hadith,hdt-00106,180,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00182,hadith,hdt-00107,189,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00183,hadith,hdt-00108,196,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00184,hadith,hdt-00109,197,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00185,hadith,hdt-00110,197,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00186,hadith,hdt-00111,197,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00187,hadith,hdt-00112,197,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00188,hadith,hdt-00113,198,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00189,hadith,hdt-00114,198,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00190,hadith,hdt-00115,200,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00191,hadith,hdt-00116,218,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00192,hadith,hdt-00117,218,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00193,hadith,hdt-00118,218,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00194,hadith,hdt-00119,219,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00195,hadith,hdt-00120,219,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00196,hadith,hdt-00121,219,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00197,hadith,hdt-00122,221,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00198,hadith,hdt-00123,221,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00199,hadith,hdt-00124,222,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00200,hadith,hdt-00125,222,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00201,hadith,hdt-00126,222,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00202,hadith,hdt-00127,223,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00203,hadith,hdt-00128,226,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00204,hadith,hdt-00129,227,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00205,hadith,hdt-00130,228,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00206,hadith,hdt-00131,228,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00207,hadith,hdt-00132,228,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00208,hadith,hdt-00133,228,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00209,hadith,hdt-00134,232,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00210,hadith,hdt-00135,235,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00211,hadith,hdt-00136,239,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00212,hadith,hdt-00137,240,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00213,hadith,hdt-00138,240,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00214,hadith,hdt-00139,241,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00215,hadith,hdt-00140,241,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00216,hadith,hdt-00141,244,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00217,hadith,hdt-00142,246,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00218,hadith,hdt-00143,246,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00219,hadith,hdt-00144,250,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00220,hadith,hdt-00145,256,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00221,hadith,hdt-00146,258,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00222,hadith,hdt-00147,258,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00223,hadith,hdt-00148,259,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00224,hadith,hdt-00149,259,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00225,hadith,hdt-00150,259,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00226,hadith,hdt-00151,260,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00227,hadith,hdt-00152,260,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00228,hadith,hdt-00153,261,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00229,hadith,hdt-00154,266,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00230,hadith,hdt-00155,268,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00231,hadith,hdt-00156,269,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00232,hadith,hdt-00157,269,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00233,hadith,hdt-00158,270,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00234,hadith,hdt-00159,270,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00235,hadith,hdt-00160,271,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00236,hadith,hdt-00161,272,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00237,hadith,hdt-00162,273,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00238,hadith,hdt-00163,275,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00239,hadith,hdt-00164,278,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00240,hadith,hdt-00165,278,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00241,hadith,hdt-00166,280,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00242,hadith,hdt-00167,284,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00243,hadith,hdt-00168,284,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00244,hadith,hdt-00169,286,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00245,hadith,hdt-00170,290,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00246,hadith,hdt-00171,290,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00247,hadith,hdt-00172,290,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00248,hadith,hdt-00173,290,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00249,hadith,hdt-00174,291,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00250,hadith,hdt-00175,291,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00251,hadith,hdt-00176,292,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00252,hadith,hdt-00177,292,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00253,hadith,hdt-00178,292,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00254,hadith,hdt-00179,292,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00255,hadith,hdt-00180,292,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00256,hadith,hdt-00181,293,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00257,hadith,hdt-00182,293,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00258,hadith,hdt-00183,293,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00259,hadith,hdt-00184,300,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00260,hadith,hdt-00185,301,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00261,hadith,hdt-00186,301,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00262,hadith,hdt-00187,307,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00263,hadith,hdt-00188,309,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00264,hadith,hdt-00189,309,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00265,hadith,hdt-00190,311,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00266,hadith,hdt-00191,311,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00267,hadith,hdt-00192,315,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00268,hadith,hdt-00193,315,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00269,hadith,hdt-00194,315,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00270,hadith,hdt-00195,316,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00271,hadith,hdt-00196,316,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00272,hadith,hdt-00197,317,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00273,hadith,hdt-00198,317,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00274,hadith,hdt-00199,317,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00275,hadith,hdt-00200,317,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00276,hadith,hdt-00201,319,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00277,hadith,hdt-00202,323,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00278,hadith,hdt-00203,331,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00279,hadith,hdt-00204,331,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00280,hadith,hdt-00205,336,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00281,hadith,hdt-00206,336,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00282,hadith,hdt-00207,338,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00283,hadith,hdt-00208,338,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00284,hadith,hdt-00209,340,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00285,hadith,hdt-00210,342,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00286,hadith,hdt-00211,342,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00287,hadith,hdt-00212,345,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00288,hadith,hdt-00213,352,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00289,hadith,hdt-00214,352,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00290,hadith,hdt-00215,354,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00291,hadith,hdt-00216,354,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00292,hadith,hdt-00217,361,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00293,hadith,hdt-00218,364,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00294,hadith,hdt-00219,365,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00295,hadith,hdt-00220,366,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00296,hadith,hdt-00221,366,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00297,hadith,hdt-00222,366,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00298,hadith,hdt-00223,366,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00299,hadith,hdt-00224,366,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00300,hadith,hdt-00225,367,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00301,hadith,hdt-00226,368,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00302,hadith,hdt-00227,368,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00303,hadith,hdt-00228,370,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00304,hadith,hdt-00229,372,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00305,hadith,hdt-00230,373,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00306,hadith,hdt-00231,373,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00307,hadith,hdt-00232,373,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00308,hadith,hdt-00233,374,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00309,hadith,hdt-00234,374,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00310,hadith,hdt-00235,374,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00311,hadith,hdt-00236,374,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00312,hadith,hdt-00237,375,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00313,hadith,hdt-00238,375,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00314,hadith,hdt-00239,375,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00315,hadith,hdt-00240,376,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00316,hadith,hdt-00241,376,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00317,hadith,hdt-00242,382,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00318,hadith,hdt-00243,384,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00319,hadith,hdt-00244,384,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00320,hadith,hdt-00245,387,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00321,hadith,hdt-00246,387,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00322,hadith,hdt-00247,388,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00323,hadith,hdt-00248,388,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00324,hadith,hdt-00249,391,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00325,hadith,hdt-00250,391,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00326,hadith,hdt-00251,395,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00327,hadith,hdt-00252,399,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00328,hadith,hdt-00253,400,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00329,hadith,hdt-00254,400,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00330,hadith,hdt-00255,400,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00331,hadith,hdt-00256,403,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00332,hadith,hdt-00257,408,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00333,hadith,hdt-00258,410,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00334,hadith,hdt-00259,410,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00335,hadith,hdt-00260,411,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00336,hadith,hdt-00261,413,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00337,hadith,hdt-00262,414,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00338,hadith,hdt-00263,414,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00339,hadith,hdt-00264,415,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00340,hadith,hdt-00265,418,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00341,hadith,hdt-00266,419,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00342,hadith,hdt-00267,419,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00343,hadith,hdt-00268,421,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00344,hadith,hdt-00269,422,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00345,hadith,hdt-00270,423,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00346,hadith,hdt-00271,424,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00347,hadith,hdt-00272,425,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00348,hadith,hdt-00273,427,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00349,hadith,hdt-00274,431,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00350,hadith,hdt-00275,433,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00351,hadith,hdt-00276,435,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00352,hadith,hdt-00277,435,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00353,hadith,hdt-00278,435,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00354,hadith,hdt-00279,435,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00355,hadith,hdt-00280,436,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00356,hadith,hdt-00281,438,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00357,hadith,hdt-00282,438,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00358,hadith,hdt-00283,441,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00359,hadith,hdt-00284,442,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00360,hadith,hdt-00285,442,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00361,hadith,hdt-00286,446,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00362,hadith,hdt-00287,448,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00363,hadith,hdt-00288,449,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00364,hadith,hdt-00289,450,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00365,hadith,hdt-00290,450,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00366,hadith,hdt-00291,452,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00367,hadith,hdt-00292,452,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00368,hadith,hdt-00293,455,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00369,hadith,hdt-00294,455,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00370,hadith,hdt-00295,457,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00371,hadith,hdt-00296,457,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00372,hadith,hdt-00297,461,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00373,hadith,hdt-00298,461,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00374,hadith,hdt-00299,463,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00375,hadith,hdt-00300,463,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00376,hadith,hdt-00301,467,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00377,hadith,hdt-00302,469,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00378,hadith,hdt-00303,469,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00379,hadith,hdt-00304,471,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00380,hadith,hdt-00305,472,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00381,hadith,hdt-00306,474,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00382,hadith,hdt-00307,477,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00383,hadith,hdt-00308,479,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00384,hadith,hdt-00309,479,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00385,hadith,hdt-00310,479,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00386,hadith,hdt-00311,482,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00387,hadith,hdt-00312,482,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00388,hadith,hdt-00313,484,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00389,hadith,hdt-00314,485,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00390,hadith,hdt-00315,487,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00391,hadith,hdt-00316,487,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00392,hadith,hdt-00317,491,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00393,hadith,hdt-00318,491,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00394,hadith,hdt-00319,493,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00395,hadith,hdt-00320,496,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00396,hadith,hdt-00321,496,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00397,hadith,hdt-00322,500,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00398,hadith,hdt-00323,501,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00399,hadith,hdt-00324,503,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00400,hadith,hdt-00325,505,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00401,hadith,hdt-00326,505,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00402,hadith,hdt-00327,508,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00403,hadith,hdt-00328,509,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00404,hadith,hdt-00329,509,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00405,hadith,hdt-00330,511,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00406,hadith,hdt-00331,516,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00407,hadith,hdt-00332,517,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00408,hadith,hdt-00333,519,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00409,hadith,hdt-00334,521,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00410,hadith,hdt-00335,521,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00411,hadith,hdt-00336,522,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00412,hadith,hdt-00337,523,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00413,hadith,hdt-00338,524,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00414,hadith,hdt-00339,525,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00415,hadith,hdt-00340,525,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00416,hadith,hdt-00341,525,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00417,hadith,hdt-00342,526,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00418,hadith,hdt-00343,527,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00419,hadith,hdt-00344,527,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00420,hadith,hdt-00345,527,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00421,hadith,hdt-00346,529,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00422,hadith,hdt-00347,529,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00423,hadith,hdt-00348,531,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00424,hadith,hdt-00349,531,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00425,hadith,hdt-00350,531,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00426,hadith,hdt-00351,532,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00427,hadith,hdt-00352,534,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00428,hadith,hdt-00353,535,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00429,hadith,hdt-00354,538,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00430,hadith,hdt-00355,541,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00431,hadith,hdt-00356,542,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00432,hadith,hdt-00357,543,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00433,hadith,hdt-00358,546,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00434,hadith,hdt-00359,546,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00435,hadith,hdt-00360,547,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00436,hadith,hdt-00361,548,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00437,hadith,hdt-00362,549,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00438,hadith,hdt-00363,550,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00439,hadith,hdt-00364,550,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00440,hadith,hdt-00365,552,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00441,hadith,hdt-00366,555,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00442,hadith,hdt-00367,555,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00443,hadith,hdt-00368,561,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00444,hadith,hdt-00369,563,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00445,hadith,hdt-00370,565,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00446,hadith,hdt-00371,566,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00447,hadith,hdt-00372,568,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00448,hadith,hdt-00373,568,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00449,hadith,hdt-00374,569,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00450,hadith,hdt-00375,569,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00451,hadith,hdt-00376,569,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00452,hadith,hdt-00377,570,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00453,hadith,hdt-00378,572,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00454,hadith,hdt-00379,574,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00455,hadith,hdt-00380,574,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00456,hadith,hdt-00381,575,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00457,hadith,hdt-00382,576,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00458,hadith,hdt-00383,576,takhrij_pending,medium,الحديث مستخرج آلياً ولم يُخرَّج خارجياً؛ الحكم والدرجة فارغان.,open,2026-12-24T06:38:35+00:00
+qrv-00459,claim,clm-00020,5,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00460,claim,clm-00023,6,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00461,claim,clm-00029,6,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00462,claim,clm-00030,7,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00463,claim,clm-00043,7,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00464,claim,clm-00095,16,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00465,claim,clm-00103,17,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00466,claim,clm-00104,17,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00467,claim,clm-00109,17,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00468,claim,clm-00119,18,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00469,claim,clm-00126,19,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00470,claim,clm-00127,19,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00471,claim,clm-00128,19,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00472,claim,clm-00144,21,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00473,claim,clm-00153,23,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00474,claim,clm-00159,24,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00475,claim,clm-00160,24,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00476,claim,clm-00161,24,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00477,claim,clm-00164,24,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00478,claim,clm-00166,24,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00479,claim,clm-00167,24,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00480,claim,clm-00168,24,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00481,claim,clm-00169,24,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00482,claim,clm-00170,24,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00483,claim,clm-00242,32,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00484,claim,clm-00272,36,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00485,claim,clm-00275,36,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00486,claim,clm-00276,36,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00487,claim,clm-00278,36,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00488,claim,clm-00293,41,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00489,claim,clm-00298,42,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00490,claim,clm-00307,42,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00491,claim,clm-00320,44,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00492,claim,clm-00323,44,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00493,claim,clm-00324,44,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00494,claim,clm-00325,44,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00495,claim,clm-00326,44,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00496,claim,clm-00334,45,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00497,claim,clm-00336,45,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00498,claim,clm-00339,45,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00499,claim,clm-00341,46,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00500,claim,clm-00345,46,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00501,claim,clm-00348,46,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00502,claim,clm-00349,46,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00503,claim,clm-00352,47,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00504,claim,clm-00353,47,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00505,claim,clm-00357,47,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00506,claim,clm-00361,47,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00507,claim,clm-00362,47,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00508,claim,clm-00378,49,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00509,claim,clm-00385,49,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00510,claim,clm-00386,49,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00511,claim,clm-00388,49,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00512,claim,clm-00391,49,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00513,claim,clm-00392,49,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00514,claim,clm-00393,50,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00515,claim,clm-00401,50,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00516,claim,clm-00402,50,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00517,claim,clm-00403,50,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00518,claim,clm-00406,51,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00519,claim,clm-00407,51,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00520,claim,clm-00419,53,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00521,claim,clm-00420,53,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00522,claim,clm-00422,53,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00523,claim,clm-00423,54,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00524,claim,clm-00430,54,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00525,claim,clm-00432,54,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00526,claim,clm-00445,56,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00527,claim,clm-00446,56,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00528,claim,clm-00453,57,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00529,claim,clm-00455,57,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00530,claim,clm-00459,58,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00531,claim,clm-00468,58,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00532,claim,clm-00469,58,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00533,claim,clm-00474,59,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00534,claim,clm-00475,59,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00535,claim,clm-00480,59,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00536,claim,clm-00481,59,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00537,claim,clm-00483,59,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00538,claim,clm-00492,60,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00539,claim,clm-00503,61,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00540,claim,clm-00504,61,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00541,claim,clm-00506,61,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00542,claim,clm-00509,62,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00543,claim,clm-00515,62,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00544,claim,clm-00516,62,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00545,claim,clm-00517,62,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00546,claim,clm-00520,64,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00547,claim,clm-00541,66,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00548,claim,clm-00545,66,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00549,claim,clm-00549,66,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00550,claim,clm-00551,66,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00551,claim,clm-00552,66,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00552,claim,clm-00572,68,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00553,claim,clm-00577,68,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00554,claim,clm-00585,69,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00555,claim,clm-00586,69,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00556,claim,clm-00589,69,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00557,claim,clm-00590,70,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00558,claim,clm-00593,70,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00559,claim,clm-00597,70,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00560,claim,clm-00599,71,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00561,claim,clm-00612,73,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00562,claim,clm-00622,74,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00563,claim,clm-00626,75,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00564,claim,clm-00644,77,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00565,claim,clm-00646,77,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00566,claim,clm-00647,77,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00567,claim,clm-00648,77,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00568,claim,clm-00651,78,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00569,claim,clm-00652,78,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00570,claim,clm-00655,78,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00571,claim,clm-00656,78,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00572,claim,clm-00662,78,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00573,claim,clm-00672,80,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00574,claim,clm-00675,80,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00575,claim,clm-00676,80,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00576,claim,clm-00677,80,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00577,claim,clm-00681,80,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00578,claim,clm-00682,80,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00579,claim,clm-00683,80,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00580,claim,clm-00694,81,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00581,claim,clm-00695,81,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00582,claim,clm-00696,81,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00583,claim,clm-00697,81,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00584,claim,clm-00698,81,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00585,claim,clm-00699,82,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00586,claim,clm-00704,82,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00587,claim,clm-00705,82,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00588,claim,clm-00707,82,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00589,claim,clm-00710,83,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00590,claim,clm-00712,83,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00591,claim,clm-00718,83,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00592,claim,clm-00719,83,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00593,claim,clm-00722,84,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00594,claim,clm-00726,86,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00595,claim,clm-00728,86,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00596,claim,clm-00730,86,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00597,claim,clm-00732,86,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00598,claim,clm-00734,86,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00599,claim,clm-00735,87,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00600,claim,clm-00738,87,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00601,claim,clm-00739,87,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00602,claim,clm-00742,87,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00603,claim,clm-00748,88,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00604,claim,clm-00752,88,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00605,claim,clm-00753,89,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00606,claim,clm-00757,89,claim_type_low_confidence,low,flags=mixed_quotation_in_sentence,open,2026-12-24T06:38:35+00:00
+qrv-00607,claim,clm-00759,89,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00608,claim,clm-00760,89,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00609,claim,clm-00761,89,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00610,claim,clm-00765,90,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00611,claim,clm-00769,90,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00612,claim,clm-00771,90,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00613,claim,clm-00772,90,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00614,claim,clm-00773,90,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00615,claim,clm-00778,91,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00616,claim,clm-00782,92,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00617,claim,clm-00785,92,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00618,claim,clm-00794,92,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00619,claim,clm-00806,94,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00620,claim,clm-00809,94,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00621,claim,clm-00812,95,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00622,claim,clm-00813,95,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00623,claim,clm-00826,95,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00624,claim,clm-00833,96,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00625,claim,clm-00838,96,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00626,claim,clm-00840,96,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00627,claim,clm-00843,96,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00628,claim,clm-00865,99,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00629,claim,clm-00869,99,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00630,claim,clm-00870,99,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00631,claim,clm-00905,104,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00632,claim,clm-00906,104,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00633,claim,clm-00907,104,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00634,claim,clm-00928,107,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00635,claim,clm-00929,107,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00636,claim,clm-00931,108,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00637,claim,clm-00932,108,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00638,claim,clm-00935,108,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00639,claim,clm-00940,108,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00640,claim,clm-00941,108,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00641,claim,clm-00971,110,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00642,claim,clm-00973,110,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00643,claim,clm-00974,110,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00644,claim,clm-00992,112,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00645,claim,clm-00999,113,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00646,claim,clm-01004,114,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00647,claim,clm-01012,115,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00648,claim,clm-01032,117,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00649,claim,clm-01033,117,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00650,claim,clm-01035,117,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00651,claim,clm-01037,117,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00652,claim,clm-01044,118,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00653,claim,clm-01045,118,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00654,claim,clm-01049,119,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00655,claim,clm-01052,119,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00656,claim,clm-01063,120,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00657,claim,clm-01064,120,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00658,claim,clm-01071,121,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00659,claim,clm-01075,121,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00660,claim,clm-01077,121,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00661,claim,clm-01078,121,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00662,claim,clm-01080,122,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00663,claim,clm-01084,122,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00664,claim,clm-01086,122,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00665,claim,clm-01100,123,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00666,claim,clm-01135,127,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00667,claim,clm-01137,127,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00668,claim,clm-01156,129,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00669,claim,clm-01158,129,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00670,claim,clm-01178,132,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00671,claim,clm-01183,133,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00672,claim,clm-01186,133,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00673,claim,clm-01201,136,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00674,claim,clm-01202,136,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00675,claim,clm-01207,137,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00676,claim,clm-01213,137,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00677,claim,clm-01215,137,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00678,claim,clm-01216,138,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00679,claim,clm-01217,138,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00680,claim,clm-01220,138,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00681,claim,clm-01225,139,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00682,claim,clm-01228,139,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00683,claim,clm-01233,140,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00684,claim,clm-01236,140,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00685,claim,clm-01237,140,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00686,claim,clm-01263,143,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00687,claim,clm-01269,143,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00688,claim,clm-01270,143,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00689,claim,clm-01316,149,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00690,claim,clm-01317,149,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00691,claim,clm-01330,151,claim_type_low_confidence,low,flags=mixed_quotation_in_sentence,open,2026-12-24T06:38:35+00:00
+qrv-00692,claim,clm-01331,151,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00693,claim,clm-01339,151,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00694,claim,clm-01340,151,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00695,claim,clm-01341,151,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00696,claim,clm-01342,151,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00697,claim,clm-01343,151,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00698,claim,clm-01344,152,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00699,claim,clm-01352,152,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00700,claim,clm-01353,152,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00701,claim,clm-01354,152,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00702,claim,clm-01355,152,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00703,claim,clm-01365,154,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00704,claim,clm-01368,154,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00705,claim,clm-01375,155,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00706,claim,clm-01376,155,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00707,claim,clm-01383,156,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00708,claim,clm-01384,156,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00709,claim,clm-01395,158,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00710,claim,clm-01399,159,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00711,claim,clm-01400,159,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00712,claim,clm-01401,159,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00713,claim,clm-01402,159,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00714,claim,clm-01403,159,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00715,claim,clm-01410,160,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00716,claim,clm-01413,161,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00717,claim,clm-01415,161,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00718,claim,clm-01418,161,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00719,claim,clm-01420,161,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00720,claim,clm-01421,161,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00721,claim,clm-01430,163,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00722,claim,clm-01431,163,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00723,claim,clm-01432,163,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00724,claim,clm-01445,164,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00725,claim,clm-01454,166,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00726,claim,clm-01456,166,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00727,claim,clm-01459,167,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00728,claim,clm-01465,168,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00729,claim,clm-01466,168,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00730,claim,clm-01468,168,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00731,claim,clm-01469,168,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00732,claim,clm-01479,169,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00733,claim,clm-01492,171,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00734,claim,clm-01493,171,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00735,claim,clm-01503,173,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00736,claim,clm-01507,174,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00737,claim,clm-01529,177,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00738,claim,clm-01536,177,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00739,claim,clm-01537,177,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00740,claim,clm-01538,177,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00741,claim,clm-01539,177,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00742,claim,clm-01547,179,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00743,claim,clm-01556,180,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00744,claim,clm-01564,181,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00745,claim,clm-01565,181,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00746,claim,clm-01566,181,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00747,claim,clm-01578,184,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00748,claim,clm-01580,184,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00749,claim,clm-01583,185,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00750,claim,clm-01588,185,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00751,claim,clm-01597,187,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00752,claim,clm-01603,189,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00753,claim,clm-01607,189,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00754,claim,clm-01608,189,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00755,claim,clm-01611,190,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00756,claim,clm-01621,190,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00757,claim,clm-01622,190,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00758,claim,clm-01623,190,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00759,claim,clm-01625,190,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00760,claim,clm-01676,196,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00761,claim,clm-01680,196,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00762,claim,clm-01691,197,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00763,claim,clm-01693,197,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00764,claim,clm-01694,197,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00765,claim,clm-01695,197,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00766,claim,clm-01698,198,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00767,claim,clm-01703,198,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00768,claim,clm-01705,198,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00769,claim,clm-01706,198,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00770,claim,clm-01710,199,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00771,claim,clm-01712,199,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00772,claim,clm-01713,199,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00773,claim,clm-01721,200,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00774,claim,clm-01729,201,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00775,claim,clm-01730,201,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00776,claim,clm-01745,202,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00777,claim,clm-01747,202,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00778,claim,clm-01759,203,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00779,claim,clm-01761,203,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00780,claim,clm-01762,203,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00781,claim,clm-01768,204,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00782,claim,clm-01769,204,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00783,claim,clm-01790,207,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00784,claim,clm-01904,218,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00785,claim,clm-01905,218,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00786,claim,clm-01906,218,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00787,claim,clm-01907,218,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00788,claim,clm-01908,218,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00789,claim,clm-01909,218,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00790,claim,clm-01918,219,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00791,claim,clm-01919,219,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00792,claim,clm-01920,219,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00793,claim,clm-01921,219,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00794,claim,clm-01928,220,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00795,claim,clm-01929,220,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00796,claim,clm-01933,221,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00797,claim,clm-01940,221,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00798,claim,clm-01944,222,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00799,claim,clm-01946,222,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00800,claim,clm-01947,222,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00801,claim,clm-01948,222,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00802,claim,clm-01950,222,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00803,claim,clm-01952,222,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00804,claim,clm-01961,222,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00805,claim,clm-01978,224,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00806,claim,clm-02008,226,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00807,claim,clm-02014,226,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00808,claim,clm-02019,226,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00809,claim,clm-02021,226,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00810,claim,clm-02022,226,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00811,claim,clm-02025,227,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00812,claim,clm-02027,227,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00813,claim,clm-02028,227,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00814,claim,clm-02029,227,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00815,claim,clm-02031,227,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00816,claim,clm-02034,228,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00817,claim,clm-02038,228,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00818,claim,clm-02039,228,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00819,claim,clm-02049,228,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00820,claim,clm-02050,228,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00821,claim,clm-02051,228,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00822,claim,clm-02052,228,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00823,claim,clm-02072,230,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00824,claim,clm-02107,235,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00825,claim,clm-02111,235,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00826,claim,clm-02112,235,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00827,claim,clm-02114,235,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00828,claim,clm-02116,235,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00829,claim,clm-02119,235,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00830,claim,clm-02146,240,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00831,claim,clm-02147,240,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00832,claim,clm-02150,240,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00833,claim,clm-02151,240,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00834,claim,clm-02152,240,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00835,claim,clm-02153,241,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00836,claim,clm-02165,241,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00837,claim,clm-02166,241,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00838,claim,clm-02167,241,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00839,claim,clm-02168,241,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00840,claim,clm-02169,241,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00841,claim,clm-02172,242,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00842,claim,clm-02174,242,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00843,claim,clm-02180,242,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00844,claim,clm-02181,242,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00845,claim,clm-02184,242,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00846,claim,clm-02204,246,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00847,claim,clm-02209,246,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00848,claim,clm-02210,246,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00849,claim,clm-02211,246,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00850,claim,clm-02214,247,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00851,claim,clm-02217,247,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00852,claim,clm-02218,247,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00853,claim,clm-02220,247,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00854,claim,clm-02221,247,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00855,claim,clm-02223,247,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00856,claim,clm-02224,247,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00857,claim,clm-02225,247,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00858,claim,clm-02227,248,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00859,claim,clm-02228,248,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00860,claim,clm-02229,248,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00861,claim,clm-02230,248,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00862,claim,clm-02231,248,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00863,claim,clm-02232,248,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00864,claim,clm-02233,248,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00865,claim,clm-02241,250,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00866,claim,clm-02243,250,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00867,claim,clm-02255,253,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00868,claim,clm-02269,255,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00869,claim,clm-02271,255,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00870,claim,clm-02273,255,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00871,claim,clm-02274,255,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00872,claim,clm-02275,255,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00873,claim,clm-02286,256,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00874,claim,clm-02298,258,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00875,claim,clm-02299,258,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00876,claim,clm-02301,259,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00877,claim,clm-02306,259,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00878,claim,clm-02311,259,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00879,claim,clm-02312,259,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00880,claim,clm-02313,259,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00881,claim,clm-02328,261,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00882,claim,clm-02331,262,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00883,claim,clm-02358,266,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00884,claim,clm-02359,266,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00885,claim,clm-02360,266,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00886,claim,clm-02361,266,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00887,claim,clm-02364,267,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00888,claim,clm-02365,267,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00889,claim,clm-02366,267,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00890,claim,clm-02373,268,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00891,claim,clm-02376,268,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00892,claim,clm-02384,269,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00893,claim,clm-02385,269,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00894,claim,clm-02387,270,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00895,claim,clm-02392,270,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00896,claim,clm-02395,270,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00897,claim,clm-02396,270,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00898,claim,clm-02405,271,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00899,claim,clm-02406,272,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00900,claim,clm-02409,272,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00901,claim,clm-02411,272,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00902,claim,clm-02412,272,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00903,claim,clm-02413,272,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00904,claim,clm-02418,273,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00905,claim,clm-02419,273,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00906,claim,clm-02420,273,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00907,claim,clm-02421,274,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00908,claim,clm-02422,274,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00909,claim,clm-02423,274,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00910,claim,clm-02424,274,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00911,claim,clm-02433,276,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00912,claim,clm-02460,280,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00913,claim,clm-02461,280,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00914,claim,clm-02490,284,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00915,claim,clm-02491,284,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00916,claim,clm-02492,284,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00917,claim,clm-02510,285,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00918,claim,clm-02518,286,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00919,claim,clm-02525,286,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00920,claim,clm-02526,286,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00921,claim,clm-02549,288,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00922,claim,clm-02550,289,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00923,claim,clm-02557,289,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00924,claim,clm-02563,290,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00925,claim,clm-02564,290,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00926,claim,clm-02565,290,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00927,claim,clm-02566,290,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00928,claim,clm-02572,291,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00929,claim,clm-02573,291,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00930,claim,clm-02574,291,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00931,claim,clm-02575,291,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00932,claim,clm-02576,291,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00933,claim,clm-02577,291,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00934,claim,clm-02578,291,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00935,claim,clm-02579,291,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00936,claim,clm-02591,292,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00937,claim,clm-02592,292,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00938,claim,clm-02593,292,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00939,claim,clm-02594,292,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00940,claim,clm-02600,293,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00941,claim,clm-02604,293,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00942,claim,clm-02606,293,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00943,claim,clm-02607,293,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00944,claim,clm-02609,293,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00945,claim,clm-02610,293,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00946,claim,clm-02611,293,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00947,claim,clm-02615,293,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00948,claim,clm-02622,294,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00949,claim,clm-02661,299,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00950,claim,clm-02662,299,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00951,claim,clm-02665,299,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00952,claim,clm-02674,300,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00953,claim,clm-02675,300,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00954,claim,clm-02677,300,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00955,claim,clm-02685,301,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00956,claim,clm-02687,301,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00957,claim,clm-02688,302,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00958,claim,clm-02692,302,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00959,claim,clm-02723,305,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00960,claim,clm-02737,307,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00961,claim,clm-02739,307,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00962,claim,clm-02741,308,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00963,claim,clm-02743,308,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00964,claim,clm-02745,309,claim_type_low_confidence,low,flags=mixed_quotation_in_sentence,open,2026-12-24T06:38:35+00:00
+qrv-00965,claim,clm-02749,309,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00966,claim,clm-02751,309,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00967,claim,clm-02752,309,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00968,claim,clm-02758,311,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00969,claim,clm-02759,311,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00970,claim,clm-02783,315,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-00971,claim,clm-02784,315,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00972,claim,clm-02786,315,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00973,claim,clm-02788,315,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00974,claim,clm-02790,315,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00975,claim,clm-02797,316,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00976,claim,clm-02798,316,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00977,claim,clm-02799,316,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00978,claim,clm-02800,316,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00979,claim,clm-02801,316,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00980,claim,clm-02802,316,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00981,claim,clm-02803,316,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00982,claim,clm-02805,316,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00983,claim,clm-02808,317,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00984,claim,clm-02813,317,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00985,claim,clm-02816,317,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00986,claim,clm-02817,317,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00987,claim,clm-02818,317,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00988,claim,clm-02819,317,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00989,claim,clm-02820,317,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00990,claim,clm-02846,320,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00991,claim,clm-02848,320,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00992,claim,clm-02851,320,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00993,claim,clm-02853,321,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00994,claim,clm-02856,321,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00995,claim,clm-02857,321,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00996,claim,clm-02858,321,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00997,claim,clm-02859,321,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00998,claim,clm-02863,322,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-00999,claim,clm-02871,322,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01000,claim,clm-02873,323,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01001,claim,clm-02878,323,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01002,claim,clm-02879,323,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01003,claim,clm-02880,323,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01004,claim,clm-02882,323,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01005,claim,clm-02887,324,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01006,claim,clm-02912,327,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01007,claim,clm-02913,327,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01008,claim,clm-02923,327,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01009,claim,clm-02925,327,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01010,claim,clm-02952,331,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01011,claim,clm-02954,331,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01012,claim,clm-02955,331,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01013,claim,clm-02992,336,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01014,claim,clm-03002,337,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01015,claim,clm-03009,338,claim_type_low_confidence,low,flags=mixed_quotation_in_sentence,open,2026-12-24T06:38:35+00:00
+qrv-01016,claim,clm-03016,338,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01017,claim,clm-03017,338,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01018,claim,clm-03018,338,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01019,claim,clm-03032,340,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01020,claim,clm-03048,342,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01021,claim,clm-03058,343,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01022,claim,clm-03069,344,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01023,claim,clm-03081,345,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01024,claim,clm-03082,345,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01025,claim,clm-03129,352,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01026,claim,clm-03132,352,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01027,claim,clm-03133,352,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01028,claim,clm-03136,352,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01029,claim,clm-03163,354,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01030,claim,clm-03164,354,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01031,claim,clm-03165,354,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01032,claim,clm-03166,354,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01033,claim,clm-03175,355,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01034,claim,clm-03188,356,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01035,claim,clm-03246,364,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01036,claim,clm-03247,364,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01037,claim,clm-03248,365,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01038,claim,clm-03258,365,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01039,claim,clm-03261,365,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01040,claim,clm-03262,365,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01041,claim,clm-03271,366,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01042,claim,clm-03275,366,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01043,claim,clm-03279,366,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01044,claim,clm-03280,366,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01045,claim,clm-03283,366,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01046,claim,clm-03286,367,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01047,claim,clm-03290,367,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01048,claim,clm-03291,367,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01049,claim,clm-03295,367,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01050,claim,clm-03297,367,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01051,claim,clm-03299,367,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01052,claim,clm-03300,367,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01053,claim,clm-03301,367,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01054,claim,clm-03304,368,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01055,claim,clm-03309,368,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01056,claim,clm-03310,368,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01057,claim,clm-03323,370,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01058,claim,clm-03350,372,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01059,claim,clm-03358,372,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01060,claim,clm-03359,373,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01061,claim,clm-03366,373,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01062,claim,clm-03367,373,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01063,claim,clm-03369,373,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01064,claim,clm-03370,373,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01065,claim,clm-03373,373,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01066,claim,clm-03374,373,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01067,claim,clm-03375,373,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01068,claim,clm-03376,374,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01069,claim,clm-03380,374,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01070,claim,clm-03383,374,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01071,claim,clm-03386,374,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01072,claim,clm-03387,374,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01073,claim,clm-03388,374,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01074,claim,clm-03389,375,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01075,claim,clm-03392,375,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01076,claim,clm-03397,375,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01077,claim,clm-03399,375,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01078,claim,clm-03400,375,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01079,claim,clm-03401,375,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01080,claim,clm-03405,376,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01081,claim,clm-03409,376,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01082,claim,clm-03410,376,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01083,claim,clm-03411,376,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01084,claim,clm-03412,376,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01085,claim,clm-03413,376,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01086,claim,clm-03418,377,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01087,claim,clm-03425,377,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01088,claim,clm-03426,377,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01089,claim,clm-03486,383,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01090,claim,clm-03495,384,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01091,claim,clm-03514,387,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01092,claim,clm-03516,387,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01093,claim,clm-03517,387,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01094,claim,clm-03523,388,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01095,claim,clm-03528,388,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01096,claim,clm-03529,388,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01097,claim,clm-03560,391,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01098,claim,clm-03562,391,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01099,claim,clm-03563,391,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01100,claim,clm-03565,392,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-01101,claim,clm-03594,395,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01102,claim,clm-03595,395,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01103,claim,clm-03596,395,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01104,claim,clm-03597,396,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01105,claim,clm-03602,396,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01106,claim,clm-03605,396,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01107,claim,clm-03606,396,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01108,claim,clm-03615,397,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01109,claim,clm-03617,397,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01110,claim,clm-03618,397,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01111,claim,clm-03620,398,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01112,claim,clm-03623,398,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-01113,claim,clm-03644,400,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01114,claim,clm-03645,400,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01115,claim,clm-03647,400,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01116,claim,clm-03649,400,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01117,claim,clm-03650,400,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01118,claim,clm-03652,400,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01119,claim,clm-03653,400,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01120,claim,clm-03655,400,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01121,claim,clm-03660,402,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01122,claim,clm-03662,402,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01123,claim,clm-03663,402,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01124,claim,clm-03664,402,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01125,claim,clm-03665,402,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01126,claim,clm-03671,403,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01127,claim,clm-03672,403,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01128,claim,clm-03674,403,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01129,claim,clm-03676,404,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01130,claim,clm-03678,404,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01131,claim,clm-03679,404,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01132,claim,clm-03681,404,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01133,claim,clm-03682,404,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01134,claim,clm-03683,404,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01135,claim,clm-03684,404,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01136,claim,clm-03685,404,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01137,claim,clm-03686,404,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01138,claim,clm-03688,404,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01139,claim,clm-03700,408,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01140,claim,clm-03717,409,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01141,claim,clm-03725,410,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01142,claim,clm-03726,410,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01143,claim,clm-03731,411,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01144,claim,clm-03740,413,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01145,claim,clm-03745,414,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01146,claim,clm-03750,414,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01147,claim,clm-03751,414,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01148,claim,clm-03756,415,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01149,claim,clm-03760,416,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01150,claim,clm-03763,416,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01151,claim,clm-03768,416,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01152,claim,clm-03770,417,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01153,claim,clm-03775,417,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01154,claim,clm-03783,418,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01155,claim,clm-03785,418,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01156,claim,clm-03787,418,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01157,claim,clm-03789,419,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01158,claim,clm-03793,419,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01159,claim,clm-03795,419,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01160,claim,clm-03809,421,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01161,claim,clm-03817,421,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01162,claim,clm-03819,422,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01163,claim,clm-03823,422,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-01164,claim,clm-03832,423,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01165,claim,clm-03852,425,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01166,claim,clm-03860,426,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01167,claim,clm-03874,428,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01168,claim,clm-03883,428,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01169,claim,clm-03892,429,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01170,claim,clm-03894,429,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01171,claim,clm-03903,430,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01172,claim,clm-03904,431,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-01173,claim,clm-03905,431,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-01174,claim,clm-03908,431,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01175,claim,clm-03910,431,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01176,claim,clm-03911,431,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01177,claim,clm-03937,434,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01178,claim,clm-03938,434,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01179,claim,clm-03939,434,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01180,claim,clm-03940,434,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01181,claim,clm-03949,436,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01182,claim,clm-03959,436,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01183,claim,clm-03960,436,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01184,claim,clm-03961,436,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01185,claim,clm-03963,436,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01186,claim,clm-03964,436,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01187,claim,clm-03977,438,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01188,claim,clm-03984,438,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01189,claim,clm-03992,439,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01190,claim,clm-03993,439,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01191,claim,clm-03996,440,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01192,claim,clm-03998,440,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01193,claim,clm-03999,440,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01194,claim,clm-04002,440,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01195,claim,clm-04004,440,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01196,claim,clm-04008,441,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01197,claim,clm-04009,441,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01198,claim,clm-04010,441,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01199,claim,clm-04012,441,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01200,claim,clm-04022,442,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01201,claim,clm-04023,442,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01202,claim,clm-04024,442,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01203,claim,clm-04031,443,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01204,claim,clm-04032,443,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01205,claim,clm-04042,445,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01206,claim,clm-04052,446,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01207,claim,clm-04053,446,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01208,claim,clm-04063,447,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01209,claim,clm-04064,447,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01210,claim,clm-04071,448,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01211,claim,clm-04081,449,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01212,claim,clm-04086,450,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01213,claim,clm-04088,450,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01214,claim,clm-04089,450,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01215,claim,clm-04102,452,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01216,claim,clm-04103,452,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01217,claim,clm-04104,452,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01218,claim,clm-04105,452,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01219,claim,clm-04106,452,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01220,claim,clm-04108,453,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01221,claim,clm-04111,453,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01222,claim,clm-04118,454,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01223,claim,clm-04120,455,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-01224,claim,clm-04126,455,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01225,claim,clm-04135,457,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01226,claim,clm-04136,457,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01227,claim,clm-04140,457,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01228,claim,clm-04141,457,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01229,claim,clm-04146,458,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01230,claim,clm-04154,459,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01231,claim,clm-04163,460,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01232,claim,clm-04170,461,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01233,claim,clm-04171,461,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01234,claim,clm-04172,461,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01235,claim,clm-04173,461,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01236,claim,clm-04178,462,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01237,claim,clm-04190,463,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01238,claim,clm-04195,464,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01239,claim,clm-04197,464,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01240,claim,clm-04207,465,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01241,claim,clm-04208,465,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01242,claim,clm-04209,465,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01243,claim,clm-04210,465,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01244,claim,clm-04219,466,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01245,claim,clm-04220,466,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01246,claim,clm-04221,466,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01247,claim,clm-04225,467,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01248,claim,clm-04227,467,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01249,claim,clm-04228,467,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01250,claim,clm-04229,467,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01251,claim,clm-04230,467,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01252,claim,clm-04231,467,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01253,claim,clm-04250,469,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01254,claim,clm-04251,469,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01255,claim,clm-04259,471,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01256,claim,clm-04260,471,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01257,claim,clm-04270,472,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01258,claim,clm-04271,472,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01259,claim,clm-04272,472,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01260,claim,clm-04274,473,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01261,claim,clm-04275,473,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01262,claim,clm-04286,474,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01263,claim,clm-04287,474,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01264,claim,clm-04288,474,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01265,claim,clm-04289,474,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01266,claim,clm-04290,474,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01267,claim,clm-04294,475,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01268,claim,clm-04297,475,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01269,claim,clm-04298,475,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01270,claim,clm-04302,475,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01271,claim,clm-04307,476,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01272,claim,clm-04308,476,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01273,claim,clm-04312,477,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01274,claim,clm-04313,477,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01275,claim,clm-04314,477,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01276,claim,clm-04315,477,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01277,claim,clm-04316,477,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01278,claim,clm-04324,478,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01279,claim,clm-04335,479,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01280,claim,clm-04336,479,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01281,claim,clm-04338,479,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01282,claim,clm-04354,482,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01283,claim,clm-04360,483,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01284,claim,clm-04363,483,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01285,claim,clm-04364,483,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01286,claim,clm-04366,484,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01287,claim,clm-04369,484,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01288,claim,clm-04381,485,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01289,claim,clm-04382,485,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01290,claim,clm-04383,485,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01291,claim,clm-04384,485,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01292,claim,clm-04392,486,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01293,claim,clm-04399,487,claim_type_low_confidence,low,flags=mixed_quotation_in_sentence,open,2026-12-24T06:38:35+00:00
+qrv-01294,claim,clm-04411,489,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01295,claim,clm-04412,489,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01296,claim,clm-04422,491,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01297,claim,clm-04425,491,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01298,claim,clm-04426,491,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01299,claim,clm-04427,491,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01300,claim,clm-04431,492,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-01301,claim,clm-04444,493,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-01302,claim,clm-04445,493,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01303,claim,clm-04448,493,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-01304,claim,clm-04458,494,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01305,claim,clm-04464,495,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01306,claim,clm-04473,496,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01307,claim,clm-04474,496,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01308,claim,clm-04476,496,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01309,claim,clm-04477,496,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01310,claim,clm-04478,496,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01311,claim,clm-04479,496,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01312,claim,clm-04494,498,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01313,claim,clm-04497,498,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01314,claim,clm-04498,498,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01315,claim,clm-04524,503,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01316,claim,clm-04531,503,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01317,claim,clm-04532,503,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01318,claim,clm-04533,503,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01319,claim,clm-04538,504,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01320,claim,clm-04546,504,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01321,claim,clm-04548,504,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01322,claim,clm-04556,505,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01323,claim,clm-04558,505,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01324,claim,clm-04596,509,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01325,claim,clm-04604,510,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01326,claim,clm-04605,510,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01327,claim,clm-04630,514,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-01328,claim,clm-04632,514,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-01329,claim,clm-04649,515,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01330,claim,clm-04657,517,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-01331,claim,clm-04658,517,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01332,claim,clm-04659,517,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01333,claim,clm-04667,517,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01334,claim,clm-04668,517,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01335,claim,clm-04669,518,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01336,claim,clm-04681,519,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-01337,claim,clm-04682,519,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01338,claim,clm-04685,519,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01339,claim,clm-04702,521,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01340,claim,clm-04704,521,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01341,claim,clm-04705,521,claim_type_low_confidence,low,flags=mixed_quotation_in_sentence,open,2026-12-24T06:38:35+00:00
+qrv-01342,claim,clm-04735,524,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01343,claim,clm-04736,524,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01344,claim,clm-04737,524,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01345,claim,clm-04738,524,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01346,claim,clm-04745,525,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01347,claim,clm-04746,525,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01348,claim,clm-04750,525,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01349,claim,clm-04753,526,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01350,claim,clm-04760,526,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01351,claim,clm-04762,526,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01352,claim,clm-04764,526,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01353,claim,clm-04772,527,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01354,claim,clm-04773,527,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01355,claim,clm-04779,528,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01356,claim,clm-04789,529,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01357,claim,clm-04795,529,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01358,claim,clm-04796,529,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01359,claim,clm-04805,531,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01360,claim,clm-04808,531,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01361,claim,clm-04809,531,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01362,claim,clm-04810,531,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01363,claim,clm-04811,531,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01364,claim,clm-04816,532,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01365,claim,clm-04818,532,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01366,claim,clm-04824,532,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01367,claim,clm-04825,532,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01368,claim,clm-04826,532,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01369,claim,clm-04838,534,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01370,claim,clm-04846,534,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01371,claim,clm-04847,534,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01372,claim,clm-04855,535,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01373,claim,clm-04856,535,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01374,claim,clm-04864,536,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01375,claim,clm-04891,538,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01376,claim,clm-04908,541,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01377,claim,clm-04916,541,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01378,claim,clm-04918,541,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01379,claim,clm-04920,541,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01380,claim,clm-04929,542,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01381,claim,clm-04935,542,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01382,claim,clm-04936,542,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01383,claim,clm-04938,543,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01384,claim,clm-04950,543,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01385,claim,clm-04951,543,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01386,claim,clm-04968,545,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01387,claim,clm-04969,545,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01388,claim,clm-04973,546,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01389,claim,clm-04976,546,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01390,claim,clm-04977,546,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01391,claim,clm-04981,547,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01392,claim,clm-04982,547,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01393,claim,clm-04983,547,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01394,claim,clm-04984,547,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01395,claim,clm-04988,548,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01396,claim,clm-04991,548,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01397,claim,clm-04992,548,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01398,claim,clm-04998,549,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01399,claim,clm-05002,549,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01400,claim,clm-05006,550,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01401,claim,clm-05007,550,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01402,claim,clm-05008,550,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01403,claim,clm-05013,551,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01404,claim,clm-05018,551,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01405,claim,clm-05020,551,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01406,claim,clm-05021,551,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01407,claim,clm-05022,552,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01408,claim,clm-05033,552,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01409,claim,clm-05037,553,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01410,claim,clm-05048,554,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01411,claim,clm-05051,554,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01412,claim,clm-05052,554,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01413,claim,clm-05066,555,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01414,claim,clm-05067,555,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01415,claim,clm-05068,555,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01416,claim,clm-05091,558,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01417,claim,clm-05099,559,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01418,claim,clm-05125,561,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01419,claim,clm-05136,562,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01420,claim,clm-05137,562,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01421,claim,clm-05139,563,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01422,claim,clm-05141,563,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01423,claim,clm-05145,563,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01424,claim,clm-05146,563,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01425,claim,clm-05147,563,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01426,claim,clm-05148,563,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01427,claim,clm-05149,563,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01428,claim,clm-05151,564,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01429,claim,clm-05159,565,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-01430,claim,clm-05160,565,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01431,claim,clm-05170,565,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01432,claim,clm-05171,565,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01433,claim,clm-05178,566,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01434,claim,clm-05187,567,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01435,claim,clm-05188,567,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01436,claim,clm-05189,567,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01437,claim,clm-05191,568,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01438,claim,clm-05193,568,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01439,claim,clm-05194,568,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01440,claim,clm-05196,568,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01441,claim,clm-05198,568,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01442,claim,clm-05200,568,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01443,claim,clm-05201,568,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01444,claim,clm-05202,569,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01445,claim,clm-05207,569,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01446,claim,clm-05208,569,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01447,claim,clm-05209,569,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01448,claim,clm-05210,569,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01449,claim,clm-05221,571,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-01450,claim,clm-05237,572,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01451,claim,clm-05238,572,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01452,claim,clm-05244,573,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01453,claim,clm-05245,573,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01454,claim,clm-05248,574,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01455,claim,clm-05256,574,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01456,claim,clm-05258,574,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01457,claim,clm-05259,575,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01458,claim,clm-05260,575,claim_type_low_confidence,low,flags=,open,2026-12-24T06:38:35+00:00
+qrv-01459,claim,clm-05264,575,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01460,claim,clm-05265,575,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01461,claim,clm-05269,576,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01462,claim,clm-05270,576,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01463,claim,clm-05271,576,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01464,claim,clm-05272,576,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01465,claim,clm-05273,576,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01466,claim,clm-05274,576,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01467,claim,clm-05275,577,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01468,claim,clm-05283,577,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01469,claim,clm-05284,577,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01470,claim,clm-05294,579,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01471,claim,clm-05295,579,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01472,claim,clm-05296,579,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01473,claim,clm-05317,582,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01474,claim,clm-05318,582,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01475,claim,clm-05325,583,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01476,claim,clm-05326,583,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01477,claim,clm-05327,583,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01478,claim,clm-05332,584,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01479,claim,clm-05334,585,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01480,claim,clm-05344,585,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01481,claim,clm-05392,589,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01482,claim,clm-05463,598,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01483,claim,clm-05464,598,claim_type_low_confidence,low,flags=attribution_unclear,open,2026-12-24T06:38:35+00:00
+qrv-01484,recipe,rcp-00001,19,recipe_candidate_needs_review,medium,اقتُرح بقواعد الكلمات المفتاحية (مقدار + فعل تحضير)؛ يحتاج مراجعة بشرية,open,2026-12-24T06:38:35+00:00
+qrv-01485,recipe,rcp-00002,21,recipe_candidate_needs_review,medium,اقتُرح بقواعد الكلمات المفتاحية (مقدار + فعل تحضير)؛ يحتاج مراجعة بشرية,open,2026-12-24T06:38:35+00:00
+qrv-01486,recipe,rcp-00003,140,recipe_candidate_needs_review,medium,اقتُرح بقواعد الكلمات المفتاحية (مقدار + فعل تحضير)؛ يحتاج مراجعة بشرية,open,2026-12-24T06:38:35+00:00
+qrv-01487,recipe,rcp-00004,242,recipe_candidate_needs_review,medium,اقتُرح بقواعد الكلمات المفتاحية (مقدار + فعل تحضير)؛ يحتاج مراجعة بشرية,open,2026-12-24T06:38:35+00:00
+qrv-01488,recipe,rcp-00005,433,recipe_candidate_needs_review,medium,اقتُرح بقواعد الكلمات المفتاحية (مقدار + فعل تحضير)؛ يحتاج مراجعة بشرية,open,2026-12-24T06:38:35+00:00
+qrv-01489,recipe,rcp-00006,437,recipe_candidate_needs_review,medium,اقتُرح بقواعد الكلمات المفتاحية (مقدار + فعل تحضير)؛ يحتاج مراجعة بشرية,open,2026-12-24T06:38:35+00:00
+qrv-01490,recipe,rcp-00007,460,recipe_candidate_needs_review,medium,اقتُرح بقواعد الكلمات المفتاحية (مقدار + فعل تحضير)؛ يحتاج مراجعة بشرية,open,2026-12-24T06:38:35+00:00
+qrv-01491,recipe,rcp-00008,478,recipe_candidate_needs_review,medium,اقتُرح بقواعد الكلمات المفتاحية (مقدار + فعل تحضير)؛ يحتاج مراجعة بشرية,open,2026-12-24T06:38:35+00:00
+qrv-01492,recipe,rcp-00009,493,recipe_candidate_needs_review,medium,اقتُرح بقواعد الكلمات المفتاحية (مقدار + فعل تحضير)؛ يحتاج مراجعة بشرية,open,2026-12-24T06:38:35+00:00
+qrv-01493,recipe,rcp-00015,521,recipe_candidate_needs_review,medium,اقتُرح بقواعد الكلمات المفتاحية (مقدار + فعل تحضير)؛ يحتاج مراجعة بشرية,open,2026-12-24T06:38:35+00:00
+qrv-01494,recipe,rcp-00016,548,recipe_candidate_needs_review,medium,اقتُرح بقواعد الكلمات المفتاحية (مقدار + فعل تحضير)؛ يحتاج مراجعة بشرية,open,2026-12-24T06:38:35+00:00

@@ -1,0 +1,134 @@
+quran_ref_id,book_id,passage_id,page_number,verse_text,reference_raw,surah_name,surah_number,ayah,verification_status,classification_method,release_status
+qrn-00004,al-tibb-al-nabawi,psg-00013,12,وَلْيَقُولَ الَّذِينَ فِي قُلُوبِهِم مَرَضٌ وَالْكَٰفِرُونَ مَاذَا أَرَادَ اللَّهُ بِهَٰذَا مَثَلًا,المدثر: ٣١,المدثر,74,31,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00005,al-tibb-al-nabawi,psg-00013,12,وَإِذَا دُعُوْاْ إِلَى اللَّهِ وَرَسُولِهِ، لِيَحْكُمَ بَيْنَهُمْ إِذَا فَرِيقٌ مِنْهُم مُّعْرِضُونَ,,,,,reference_needs_review,bracket_and_span_parser_v1,public
+qrn-00006,al-tibb-al-nabawi,psg-00013,12,يَنِسَاهَ ٱلنَّبِيّ لَسْتُنَّ كَأَحَدࣲ مِّنَ ٱلنِّسَاءِ إِنِ ٱتَّقَيْتُنَّ فَلَا تَخْضَعْنَ بِٱلْقَوْلِ فَيَطْمَعَ ٱلَّذِى فِي قَلْبِهِ مَرَضٌ,الأحزاب: ٣٢,الأحزاب,33,32,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00007,al-tibb-al-nabawi,psg-00014,13,لَيْسَ عَلَى الْأَعْمَى حَجٍّ وَلَا عَلَى الْأَعْرَجِ حَجٍّ وَلَا عَلَى الْمَرِيضِ حَجٍّ,النور: ٦١,النور,24,61,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00008,al-tibb-al-nabawi,psg-00014,13,فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَى سَفَرٍ فَعِدَّةٌ مِنْ أَيَّامٍ أُخَرَ,البقرة: ١٨٤,البقرة,2,184,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00009,al-tibb-al-nabawi,psg-00015,14,فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ بِهِ أَذًى مِن رَأْسِهِ، فَفِدْيَةٌ مِن صِيَامٍ أَوْ صَدَقَةٍ أَوْ شُكٍ,البقرة: ١٩٦,البقرة,2,196,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00010,al-tibb-al-nabawi,psg-00016,14,وَإِن كُنْتُم مَّرْجَىَ أَوْ عَلَى سَفَرٍ أَوْ جَاءَ أَحَدٌ مِنكُم مِّنَ الْغَائِطِ أَوْ لَمَسْتُمُ النِّسَاءَ فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا,النساء: ٤٣,النساء,4,43,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00011,al-tibb-al-nabawi,psg-00029,25,تُدَمِّرُ كُلَّ شَيْءٍ بِأَمْرِيَهَا,الأحقاف: ٢٥,الأحقاف,46,25,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00012,al-tibb-al-nabawi,psg-00033,27,لَوْ شَاءَ اللَّهُ مَا أَشْرَكْنَا وَلَا ءَابَآؤُنَا,الأنعام:١٤٨,الأنعام,6,148,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00013,al-tibb-al-nabawi,psg-00033,27,لَوْ شَاءَ اللَّهُ مَا عَبَدْنَا مِن دُونِهِ مِن شَيْءٍ نَحْنُ وَلَا ءَابَآؤُنَا,النحل:٣٥,النحل,16,35,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00014,al-tibb-al-nabawi,psg-00072,56,يَخْرُجُ مِنْ بُطُونِهَا شَرَابٌ مُخْتَلِفٌ أَلْوَنُهُ، فِيهِ شِفَاءٌ لِلنَّاسِ,النحل:٦٩,النحل,16,69,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00015,al-tibb-al-nabawi,psg-00072,56,فِيهِ,,,,,reference_needs_review,bracket_and_span_parser_v1,public
+qrn-00016,al-tibb-al-nabawi,psg-00081,62,وَفُسِّرَ بِطُلُوعِ الشُّرَيَّا، وَفُسِّرَ بِطُلُوعِ النَّبَاتِ زَمَنَ الرَّبِيعِ، وَمِنْهُ: ﴿وَالنَّجَمُ وَالشَّجَرُ يَسْجُدَانِ,الرحمن: ٦,الرحمن,55,6,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00017,al-tibb-al-nabawi,psg-00122,100,أَفَصَبْتُمْ أَنَّمَا خَلَقْنَاكُمْ عَبَثًا وَأَنَّكُمْ إِلَيْنَا لَا تُرْجَعُونَ,المؤمنون:١١٥,المؤمنون,23,115,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00018,al-tibb-al-nabawi,psg-00137,113,خَالِصَةً لَكَ مِن دُونِ الْمُؤْمِنِينَ,الأحزاب: ٥٠,الأحزاب,33,50,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00019,al-tibb-al-nabawi,psg-00171,143,سَخَّرَهَا عَلَيْهِمْ سَبْعَ لَيَالٍ وَثَمَنِينَةَ أَيَادٍ حُسُومًا,الحاقة: ٧,الحاقة,69,7,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00020,al-tibb-al-nabawi,psg-00172,144,مَثَلُ الَّذِينَ يُنفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ كَمَثَلِ حَبَّةٍ أَثْبَتَتْ سَبْعَ سَنَابِلَ فِي كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ وَاللَّهُ يُصَِفُ لِمَن يَشَاءُ وَاللَّهُ وَاسِعٌ عَلِيمٌ,البقرة: ٢٦١,البقرة,2,261,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00021,al-tibb-al-nabawi,psg-00172,144,وَقَالَ الْمَلِكُ إِنِّي أَرَى سَبْعَ بَقَرَاتٍ سِمَانٍ يَأْكُلُهُنَّ سَبْعٌ عِجَافٌ وَسَبْعَ سُنْبُلَاتٍ خُصْرٍ وَأُخَرَ يَابِسَاتٍ,يوسف: ٤٣,يوسف,12,43,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00022,al-tibb-al-nabawi,psg-00172,144,قَالَ تَزْرَعُونَ سَبْعَ سِنِينَ دَابًّا فَمَا حَصَدتُّمْ فَذَرُوهُ فِي سُنْبُلِهِ إِلَّا قَلِيلًا مِمَّا تَأْكُلُونَ,يوسف: ٤٧,يوسف,12,47,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00023,al-tibb-al-nabawi,psg-00215,182,أَفَكُلَّمَا جَاءَكُمْ رَسُولٌ بِمَا لَا نَهْوَى أَنفُسُكُمُ اسْتَكْبَرْتُمْ فَفَرِيقًا كَذَّبْتُمْ وَفَرِيقًا نَقْتُلُونَ,البقرة:٨٧,البقرة,2,87,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00024,al-tibb-al-nabawi,psg-00215,182,كَذَّبْتُمْ,,,,,reference_needs_review,bracket_and_span_parser_v1,public
+qrn-00025,al-tibb-al-nabawi,psg-00215,182,نَقْتُلُونَ,,,,,reference_needs_review,bracket_and_span_parser_v1,public
+qrn-00026,al-tibb-al-nabawi,psg-00264,229,فَبِظُلْمٍ مِنَ الَّذِينَ هَادُوا حَرَّمْنَا عَلَيْهِمْ طَيِّبَاتٍ أُحِلَّتْ لَهُمْ,النساء: ١٦٠,النساء,4,160,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00027,al-tibb-al-nabawi,psg-00270,234,مَا كَانَ لِبَشَرٍ أَنْ يُؤْتِيَهُ اللَّهُ الْكِتَابَ وَالْحُكْمَ وَالنُّبُوَّةَ ثُمَّ يَقُولَ لِلنَّاسِ كُونُوا عِبَادًا لِي مِن دُونِ اللَّهِ وَلَكِنْ كُونُوا رَبَّتِهِنَ بِمَا كُنْتُمْ تَعْلَمُونَ الْكِتَابَ وَبِمَا كُنْتُمْ تَدْرُسُونَ ٧٩ وَلَا يَأْمُرْكُمْ أَنْ تَتَّخِذُوا الْمَلَئِكَةَ وَالنَّبِيِّينَ أَرْبَابًا أَيَّامُكُمْ بِالْكَفْرِ بَعْدَ إِذْ أَنْتُمْ مُسْلِمُونَ,آل عمران: ٧٩ - ٨٠,آل عمران,3,79,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00028,al-tibb-al-nabawi,psg-00272,235,وَادْخُلُوا الْبَابَ سُجَدًا,البقرة:٥٨,البقرة,2,58,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00029,al-tibb-al-nabawi,psg-00273,236,تَاللَّهِ إِن كُنَّا لَفِي ضَلَٰلٍ مُّبِينٍ,,,,,reference_needs_review,bracket_and_span_parser_v1,public
+qrn-00030,al-tibb-al-nabawi,psg-00273,236,وَمِنَ النَّاسِ مَن يَتَّخِذُ مِن دُونِ اللَّهِ أَندَادًا يُحِبُّونَهُمْ كَحُبِّ اللَّهِ,,,,,reference_needs_review,bracket_and_span_parser_v1,public
+qrn-00031,al-tibb-al-nabawi,psg-00283,244,وَإِن يَكَادُ الَّذِينَ كَفَرُوا لَيَزْلُفُونَكَ بِأَبْصَرِهِمْ لَمَّا سَمِعُوا الذِكْرَ,القلم: ٥١,القلم,68,51,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00032,al-tibb-al-nabawi,psg-00284,245,قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ ١ مِن شَرِّ مَا خَلَقَ ٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣ وَمِن شَرِّ ٱلتَّفَثَثَتِ فِي ٱلْعُقَدِ ٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ,الفلق: ١-٥,الفلق,113,1,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00033,al-tibb-al-nabawi,psg-00298,257,فَٱرْجِعِ الْبَصَرَ هَلْ تَرَى مِن فُطُورٍ,,,,,reference_needs_review,bracket_and_span_parser_v1,public
+qrn-00034,al-tibb-al-nabawi,psg-00301,260,الْحَمْدُ لِلَّهِ نَبِّ الْمَلَمِينَ,,,,,reference_needs_review,bracket_and_span_parser_v1,public
+qrn-00035,al-tibb-al-nabawi,psg-00302,261,وَنُنَزِّلُ مِنَ الْقُرْءَانِ مَا هُوَ شِفَاءٌ وَرَحْمَةٌ لِّلْمُؤْمِنِينَ,الإسراء: ٨٢,الإسراء,17,82,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00036,al-tibb-al-nabawi,psg-00302,261,وَعَدَ اللَّهُ الَّذِينَ ءَامَنُوا وَعَمِلُوا الصَّٰلِحَاتِ مِنْهُم مَّغْفِرَةً وَأَجْرًا عَظِيمًا,,,,,reference_needs_review,bracket_and_span_parser_v1,public
+qrn-00037,al-tibb-al-nabawi,psg-00305,263,إِيَّاكَ تَعْبُدُ وَإِيَّاكَ نَسْتَعِين,الفاتحة: ٥,الفاتحة,1,5,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00038,al-tibb-al-nabawi,psg-00307,265,وَمِن شَرِّ النَّفَّثَثِ فِي الْعُقَدِ,القلق: ٤,القلق,,4,reference_needs_review,bracket_and_span_parser_v1,public
+qrn-00039,al-tibb-al-nabawi,psg-00309,266,قُلْ هُوَ اللَّهُ أَحَدٌ,الإخلاص: ١,الإخلاص,112,1,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00040,al-tibb-al-nabawi,psg-00312,269,قُلْ هُوَ اللَّهُ أَحَدٌ,الإخلاص:١,الإخلاص,112,1,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00041,al-tibb-al-nabawi,psg-00324,280,وَبَشِّرِ الصَّٰبِرِينَ,,,,,reference_needs_review,bracket_and_span_parser_v1,public
+qrn-00042,al-tibb-al-nabawi,psg-00340,293,وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ,البقرة: ٤٥,البقرة,2,45,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00043,al-tibb-al-nabawi,psg-00348,300,وَإِلَهُكُمْ إِلَهٌ وَاحِدٌ لَآ إِلَهَ إِلَّا هُوَ الرَّحْمَنُ الرَّحِيمُ,البقرة: ١٦٣,البقرة,2,163,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00044,al-tibb-al-nabawi,psg-00348,300,الَمَ (١) اللهَ لَآ إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ,آل عمران: ١ - ٢,آل عمران,3,1,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00045,al-tibb-al-nabawi,psg-00351,302,إِنِّي أَشْهِدُ اللَّهَ وَاشْهَدُوَا أَنِّي بَرِئٌ مِمَّا تُشْرِكُونَ (٥٤) مِن دُونِهِ، فَكِيدُونِي جَمِيعًا ثُمَّ لَا تُنظِرُونِ (٥٥) إِنِّي تَوَكَّلْتُ عَلَى اللَّهِ رَبِّي وَرَبِّكُمْ مَا مِن دَابَّةٍ إِلَّا هُوَ ءَاخِذُ بِنَاصِيَتِهَآ إِنَّ رَبِّي عَلَى صِرَاطٍ مُسْتَقِيمٍ,هود: ٥٤- ٥٦,هود,11,54,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00046,al-tibb-al-nabawi,psg-00352,303,مَا مِن دَابَّةٍ إِلَّا هُوَ ءَاخِذٌ يَناصِيَهَا,هود: ٥٦,هود,11,56,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00047,al-tibb-al-nabawi,psg-00352,303,إِنَّ رَبِّي عَلَى صِرَٰطٍ مُّسْتَقِيمٍ,هود: ٥٦,هود,11,56,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00048,al-tibb-al-nabawi,psg-00358,308,فَتِلُوهُمْ يُعَذِّبْهُمُ اللَّهُ بِأَيْدِيكُمْ وَيُخْزِهِمْ وَيَنصُرَكُمْ عَلَيْهِمْ وَيَشْفِ صُدُورَ قَوْمٍ مُؤْمِنِينَ,التوبة: ١٤- ١٥,التوبة,9,14,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00049,al-tibb-al-nabawi,psg-00363,313,وَكُلُوا وَاشْرَبُوا وَلَا تُسْرِفُوا,الأعراف: ٣١,الأعراف,7,31,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00050,al-tibb-al-nabawi,psg-00382,329,وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ,الأنبياء: ٣٠,الأنبياء,21,30,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00051,al-tibb-al-nabawi,psg-00390,337,فَكُلُوهُ هَنِيئَامَ يَدًا,النساء: ٤,النساء,4,4,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00052,al-tibb-al-nabawi,psg-00413,356,فَإِنْ حَاجُّوكَ فَقُلْ أَسْلَمْتُ وَجْهِيَ لِلَّهِ وَمَنِ أَتَّبَعَنِ,آل عمران: ٢٠,آل عمران,3,20,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00053,al-tibb-al-nabawi,psg-00414,357,وَإِن يَمَسَّكَ اللَّهُ بِضُرٍّ فَلَا كَاشِفَ لَهُ، إِلَّا هُوَ,الأنعام: ١٧,الأنعام,6,17,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00054,al-tibb-al-nabawi,psg-00414,357,قُلْ مَن ذَا الَّذِي يَعْصِمُكُم مِّنَ اللَّهِ إِنْ أَرَادَ بِكُمْ سُوٓءًا أَوْ أَرَادَ بِكُمْ رَحْمَةً,الأحزاب: ١٧,الأحزاب,33,17,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00055,al-tibb-al-nabawi,psg-00428,370,الرِّجَالُ قَوَّامُونَ عَلَى النِّسَاءِ,النساء: ٣٤,النساء,4,34,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00056,al-tibb-al-nabawi,psg-00429,371,هُنَّ يَاسٌ لَكُمْ وَأَنْتُمْ لِيَاسٌ لَهُنَّ,البقرة:١٨٧,البقرة,2,187,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00057,al-tibb-al-nabawi,psg-00430,372,نِسَاؤُكُمْ حَرْثٌ لَكُمْ فَاتُوا حَرْثَكُمْ أَنَّى شِئْتُمْ,البقرة: ٢٢٣,البقرة,2,223,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00058,al-tibb-al-nabawi,psg-00430,372,نِسَاؤُكُمْ حَرْثٌ لَكُمْ فَاتُوا حَرْثَكُمْ أَنَّى شِئْتُمْ,البقرة: ٢٢٣,البقرة,2,223,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00059,al-tibb-al-nabawi,psg-00432,374,نِسَاؤُكُمْ حَرْثٌ,البقرة: ٢٢٣,البقرة,2,223,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00060,al-tibb-al-nabawi,psg-00433,375,نِسَاؤُكُمْ حَرِّثْ لَكُمْ فَأْتُوا حَرَّثَكُمْ أَنَّى شِئْتُمْ,البقرة:٢٢٣,البقرة,2,223,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00061,al-tibb-al-nabawi,psg-00436,377,فَأْتُوهُنَّ مِنْ حَيْثُ أَمَرَكُمُ اللهُ,البقرة: ٢٢٢,البقرة,2,222,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00062,al-tibb-al-nabawi,psg-00436,377,فَأْتُوهُنَّ مِنْ حَيْثُ أَمَرَكُمُ اللهُ,البقرة: ٢٢٢,البقرة,2,222,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00063,al-tibb-al-nabawi,psg-00436,377,مِنْ حَيْثُ أَمَرَكُمُ اللهُ,,,,,reference_needs_review,bracket_and_span_parser_v1,public
+qrn-00064,al-tibb-al-nabawi,psg-00436,377,فَأْتُوا حَرَّكَكُمْ أَنَّى شِئْتُمْ,البقرة: ٢٢٣,البقرة,2,223,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00065,al-tibb-al-nabawi,psg-00436,377,أَنَّى شِئْتُمْ,,,,,reference_needs_review,bracket_and_span_parser_v1,public
+qrn-00066,al-tibb-al-nabawi,psg-00438,378,فَأْتُوا حَرَّكُمْ,البقرة: ٢٢٣,البقرة,2,223,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00067,al-tibb-al-nabawi,psg-00444,382,وَجَاءَ أَهْلُ الْمَدِينَةِ يَسْتَبْشِرُونَ ٧٥ قَالَ إِنَّ هَٰٓؤُلَاءِ ضَيْفِي فَلَا نَفْضَحُونِ ٧٦ وَأَلْقُواْ ٱللَّهَ وَلَا تُخْزُونِ ٧٧ قَالُوٓا۟ أَوَلَمْ نَتَهَكَ عَنِ الْعَٰلَمِينَ ٧٨ قَالَ هَٰٓؤُلَاءِ بَنَاتِ إِن كُنتُمْ فَٰعِلِينَ ٧٩ لَعَمْرُكَ إِنَّهُمْ لَفِى سَكْرَتِهِمْ يَعْمَهُونَ ٨٠ فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ,الحجر: ٦٧-٧٣,الحجر,15,67,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00068,al-tibb-al-nabawi,psg-00445,383,آمْسِكْ عَلَيْكَ زَوْجَكَ وَآتَى ٱللَّهَ,الأحزاب:٣٧,الأحزاب,33,37,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00069,al-tibb-al-nabawi,psg-00446,384,وَحَلَلٍ أَبْنَايِكُمُ الَّذِينَ مِنْ أَصْلَيْكُمْ,النساء: ٢٣,النساء,4,23,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00070,al-tibb-al-nabawi,psg-00446,384,مَا كَانَ مُحَمَّدٌ أَبَا آَحَدٍ مِّن رِجَالِكُمْ,الأحزاب: ٤٠,الأحزاب,33,40,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00071,al-tibb-al-nabawi,psg-00446,384,وَمَا جَعَلَ أَدْعِيَاءَكُمْ أَبْنَاءَكُمْ ذَلِكُمْ قَوْلُكُم بِأَفْوَاهِكُمْ,الأحزاب: ٤,الأحزاب,33,4,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00072,al-tibb-al-nabawi,psg-00447,385,كَذَلِكَ لِنَصْرِفَ عَنْهُ السُّو�َ وَالْفَحْشَاءَ إِنَّهُ مِنْ عِبَادِنَا الْمُخْلَصِينَ,يوسف: ٢٤,يوسف,12,24,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00073,al-tibb-al-nabawi,psg-00447,385,وَأَصَبَحَ فُؤَادُ أُمِّ مُوسَى فَدِيًّا إِن كَادَتْ لَنُبْدِي بِهِ,القصص: ١٠,القصص,28,10,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00074,al-tibb-al-nabawi,psg-00448,386,هُوَ الَّذِي خَلَقَكُم مِّن نَّفْسٍ وَاحِدَةٍ وَجَعَلَ مِنْهَا زَوْجَهَا لِيَسْكَنَ إِلَيْهَا,الأعراف:١٨٩,الأعراف,7,189,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00075,al-tibb-al-nabawi,psg-00450,388,اَحْشُرُوا الَّذِينَ ظَلَمُوا وَأَزْوَٰجَهُمْ وَمَا كَانُوا يَعْبُدُونَ (١٢) مِن دُونِ اللَّهِ فَآهْدُوهُمْ إِلَى صِرَٰطِ الْجَحِيمِ,الصافات: ٢٢-٢٣,الصافات,37,22,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00076,al-tibb-al-nabawi,psg-00450,388,وَإِذَا النَّفُوسُ زُوِّجَتْ,التكوير: ٧,التكوير,81,7,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00077,al-tibb-al-nabawi,psg-00455,392,يُرِيدُ اللَّهُ أَن يُخَفِّفَ عَنكُمْ وَخُلِقَ الْإِنسَانُ ضَعِيفًا,النساء: ٢٨,النساء,4,28,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00078,al-tibb-al-nabawi,psg-00491,424,أَتَسْتَبْدِلُونَ الَّذِي هُوَ أَدْنَى بِالَّذِي هُوَ خَيْرٌ,البقرة: ٦١,البقرة,2,61,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00079,al-tibb-al-nabawi,psg-00495,428,تُدَمِّرُكُلَّ شَيْءٍ بِآمْرَتِهَا,الأحقاف: ٢٥,الأحقاف,46,25,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00080,al-tibb-al-nabawi,psg-00515,446,زُيِّنَ لِلنَّاسِ حُبُّ الشَّهَوَاتِ مِنَ النِّسَاءِ وَالْبَنِينَ وَالْقَنَطِيرِ الْمُقَنَطَرَةِ مِنَ الذَّهَبِ وَالْفِضَّةِ وَالْخَيْلِ الْمُسَوَّمَةِ وَالْأَنْعَمِ وَالْحَرْثِ,آل عمران: ١٤,آل عمران,3,14,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00081,al-tibb-al-nabawi,psg-00517,448,وَهُزِّيَ إِلَيْكِ بِمِنْعِ النَّخْلَةِ شَنَقِطْ عَلَيْكِ رُطَبًا جَنِيًّا,مريم: ٢٥-٢٦,مريم,19,25,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00082,al-tibb-al-nabawi,psg-00518,449,فَأَمَّا إِن كَانَ مِنَ الْمُقَرَّبِينَ,,,,,reference_needs_review,bracket_and_span_parser_v1,public
+qrn-00083,al-tibb-al-nabawi,psg-00518,449,وَالْحَبُّ ذُو الْعَصْفِ وَالرَّيْحَانُ,الرحمن: ١٢,الرحمن,55,12,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00084,al-tibb-al-nabawi,psg-00522,452,فِيمَا فَٰكِهَةً وَنَخْلٌ وَرُمَّانٌ,الرحمن: ٦٨,الرحمن,55,68,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00085,al-tibb-al-nabawi,psg-00525,455,يُوقَدُ مِن شَجَرَةٍ مُبَٰرَكَةٍ زَيْتُونَةٍ لَا شَرَفِيَّةٍ وَلَا عَرَبِيَّةٍ يَكَادُ زَيْتُهَا يُضِيءُ وَلَوْ لَمْ تَمْسَسْهُ نَارٌ,النور: ٣٥,النور,24,35,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00086,al-tibb-al-nabawi,psg-00528,458,وَيُسْقَوْنَ فِيهَا كَأْسًا كَانَ مِزَاجُهَا زَنَجِيلًا,الإنسان: ١٧,الإنسان,76,17,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00087,al-tibb-al-nabawi,psg-00545,473,فَمَا لَيثَ أَن جَاءَ بِعِجْلٍ حَنِيذٍ,هود: ٦٩,هود,11,69,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00088,al-tibb-al-nabawi,psg-00548,476,وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى الْخَٰشِعِينَ,البقرة: ٤٥,البقرة,2,45,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00089,al-tibb-al-nabawi,psg-00548,476,يَاأَيُّهَا الَّذِينَ ءَامَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ إِنَّ اللَّهَ مَعَ الصَّٰبِرِينَ,البقرة: ١٥٣,البقرة,2,153,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00090,al-tibb-al-nabawi,psg-00548,476,وَأْمُرْ أَهْلَكَ بِالصَّلَاةِ وَاصْطَبِرْ عَلَيْهَا لَا نَسْأَلُكَ رِزْقًا نَّحْنُ نَرْزُقُكَ وَالْعَٰقِبَةُ لِلنَّقَوَى,طه: ١٣٢,طه,20,132,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00091,al-tibb-al-nabawi,psg-00551,478,إِنَّ فِي ذَلِكَ لَآيَاتٍ لِكُلِّ صَبَّارٍ شُكُورٍ,إبراهيم: ٥,إبراهيم,14,5,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00092,al-tibb-al-nabawi,psg-00552,478,وَلَئِن صَبَرْتُمْ لَهُوَ خَيْرٌ لِلصَّدِِّينَ,النحل:١٢٦,النحل,16,126,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00093,al-tibb-al-nabawi,psg-00553,479,يَاأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱصْبِرُواْ وَصَابِرُواْ وَرَابِطُواْ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمْ تُفْلِحُونَ,آل عمران: ٢٠٠,آل عمران,3,200,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00094,al-tibb-al-nabawi,psg-00555,481,يَاأَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَذَّقُونَ,البقرة: ١٨٣,البقرة,2,183,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00095,al-tibb-al-nabawi,psg-00559,485,إِذَا دُعِيْتُمْ فَادْخُلُوا فَإِذَا طَعِمْتُمْ فَانْتَشِرُوا وَلَا مُسْتَئِنِسِينَ لِحَدِيثٍ إِنَّ ذَلِكُمْ كَانَ يُؤْذِي الَّتِيَّ فَيَسْتَحْيِ. مِنكُمْ وَاللَّهُ لَا يَسْتَحْيِ. مِنَ الْحَقِّ,الأحزاب: ٥٣,الأحزاب,33,53,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00096,al-tibb-al-nabawi,psg-00560,486,وَطَلْحٍ مَنْضُورٍ,الواقعة: ٢٩,الواقعة,56,29,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00097,al-tibb-al-nabawi,psg-00561,487,وَالنَّخْلَ بَاسِقَاتٍ لَهَا...,,,,,reference_needs_review,bracket_and_span_parser_v1,public
+qrn-00098,al-tibb-al-nabawi,psg-00561,487,وَنَخْلِ طَلْعُهَا هَضِيمٌ,الشعراء:١٤٨,الشعراء,26,148,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00099,al-tibb-al-nabawi,psg-00565,490,أَيَوَدُّ أَحَدُكُمْ أَن تَكُونَ لَهُ جَنَّةٌ مِن نَّخِيلٍ وَأَعْنَابٍ,البقرة: ٢٦٦,البقرة,2,266,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00100,al-tibb-al-nabawi,psg-00565,490,وَجَنَّتٍ مِنْ أَعْنَابٍ وَالزَّيْتُونَ وَالرُّمَّانَ,الأنعام: ٩٩,الأنعام,6,99,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00101,al-tibb-al-nabawi,psg-00565,490,وَجَنَّتٌ مِنْ أَعْنَبٍ وَزَرْعٍ وَنَخِيلٌ صِنْوَانٌ وَغَيْرُ صِنْوَانٍ,الرعد: ٤,الرعد,13,4,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00102,al-tibb-al-nabawi,psg-00565,490,يُنْبِتُ لَكُمْ بِهِ الزَّرْعَ وَالزَّيْتُونَ وَالنَّخِيلَ وَالْأَعْنَبَ,النحل: ١١,النحل,16,11,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00103,al-tibb-al-nabawi,psg-00565,490,وَمِن ثَمَرَتِ النَّخِيلِ وَالْأَغْنَبِ نَتَّخِذُونَ مِنْهُ سَكَرًا وَرِزْقًا حَسَنًا,النحل: ٦٧,النحل,16,67,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00104,al-tibb-al-nabawi,psg-00565,490,أَوْ تَكُونَ لَكَ جَنَّةٌ مِن نَّخِيلٍ وَعِنَبٍ,الإسراء: ٩١,الإسراء,17,91,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00105,al-tibb-al-nabawi,psg-00565,490,فَأَنْشَأْنَا لَكُمْ بِهِ جَنَّتٍ مِن نَّخِيلٍ وَأَعْنَبٍ,المؤمنون: ١٩,المؤمنون,23,19,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00106,al-tibb-al-nabawi,psg-00565,490,جَعَلْنَا لِأَحَدِهِمَا جَنَّتَيْنِ مِنْ أَعْنَبٍ وَحَفَفْنَاهُمَا بِنَخْلٍ,الكهف: ٣٢,الكهف,18,32,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00107,al-tibb-al-nabawi,psg-00565,490,وَجَعَلْنَا فِيهَا جَنَّتٍ مِن نَّخِيلٍ وَأَعْنَبٍ,يس: ٣٤,يس,36,34,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00108,al-tibb-al-nabawi,psg-00565,490,حَدَايِقَ وَأَعْنَابًا,النبأ: ٣٢,النبأ,78,32,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00109,al-tibb-al-nabawi,psg-00565,490,وَعِنَاوَقَضَابًا,عبس: ٢٨,عبس,80,28,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00110,al-tibb-al-nabawi,psg-00584,507,وَنُنَزِّلُ مِنَ ٱلْقُرْءَانِ مَا هُوَ شِفَاءٌ وَرَحْمَةٌ لِّلْمُؤْمِنِينَ,الإسراء: ٨٢,الإسراء,17,82,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00111,al-tibb-al-nabawi,psg-00584,507,مِنَ,,,,,reference_needs_review,bracket_and_span_parser_v1,public
+qrn-00112,al-tibb-al-nabawi,psg-00584,507,إِنَّا إِنَا ٱلنَّاسُ قَدْ جَاءَ فَكُمْ مَوْعِظَةٌ مِّن رَّبِّكُمْ وَشِفَاءٌ لِمَا فِي ٱلصُّدُورِ,يونس: ٥٧,يونس,10,57,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00113,al-tibb-al-nabawi,psg-00585,508,أَوَلَمْ يَكْفِهِمْ أَنَّا أَنزَلْنَا عَلَيْكَ الْكِتَابَ يُتْلَى عَلَيْهِمْ,العنكبوت: ٥١,العنكبوت,29,51,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00114,al-tibb-al-nabawi,psg-00590,513,قُلْنَا يَٰنَارُ كُونِي بَرْدًا وَسَلَٰمًا عَلَىٰ إِبْرَٰهِيمَ ٦١ وَأَرَادُوا۟ بِهِۦ كَيْدࣰا فَجَعَلْنَٰهُمُ ٱلْأَخْسَرِينَ,الأنبياء: ٦٩-٧٠,الأنبياء,21,69,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00115,al-tibb-al-nabawi,psg-00591,514,أَنَّهُمْ يَوْمَ يَرَوْنَ مَا يُوعَدُونَ لَمْ يَلْبَثُوْ إِلَّا سَاعَةً مِنْ تَهَارِ بَلَاحٌ,الأحقاف: ٣٥,الأحقاف,46,35,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00116,al-tibb-al-nabawi,psg-00591,514,أَنَّهُمْ يَوْمَ يَرَوْنَهَا لَمْ يَلْبَثُوْ إِلَّا عَشِيَةً أَوْ ضُحَهَا,النازعات: ٤٦,النازعات,79,46,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00117,al-tibb-al-nabawi,psg-00593,515,إِذَا السَّمَاءُ آنَشَقَّتْ (١) وَأَنَِتْ لِرَبِّهَا وَحُقَّتْ (٢) وَإِذَا الْأَرْضُ مُدَّتْ (٣) وَأَلْقَتْ مَا فِيهَا وَتَحَلَّتْ,الانشقاق: ١ - ٤,الانشقاق,84,1,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00118,al-tibb-al-nabawi,psg-00593,515,وَقِيلَ يَتَأَرَضُ الْبَلْعِي مَاءَكِ وَيَنَسَمَاءُ أَقْلِعِي وَغِيضَ الْمَاءُ وَقُضِيَ الْأَمْرُ,هود: ٤٤,هود,11,44,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00119,al-tibb-al-nabawi,psg-00593,515,يَمْحُوا اللَّهُ مَا يَشَاءُ وَيُثْبِتُ وَعِنْدَهُ، أُمُّ الْكِتَابِ,الرعد: ٣٩,الرعد,13,39,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00120,al-tibb-al-nabawi,psg-00593,515,فَأَصَابَهَآ إِعْصَارٌ فِيهِ نَارٌ فَاحْتَرَقَتْ,البقرة: ٢٦٦,البقرة,2,266,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00121,al-tibb-al-nabawi,psg-00594,516,قُلْ هُوَ الَّذِي أَنشَأَكُمْ وَجَعَلَ لَكُمُ السَّمْعَ وَالْأَبْصَارَ وَالْأَفَِْةَۖ قَلِيلًا مَا تَشْكُرُونَ,الملك:٢٣,الملك,67,23,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00122,al-tibb-al-nabawi,psg-00594,516,وَلَهُ مَا سَكَنَ فِي الْيَلِ وَالنَّهَارِۚ وَهُوَ السَّمِيعُ الْعَلِيمُ,الأنعام:١٣,الأنعام,6,13,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00123,al-tibb-al-nabawi,psg-00594,516,وَيَسَْٔلُونَكَ عَنِ الْجِبَالِ فَقُلْ يَنسِفُهَا رَبِّى نَسْفًا,,,,,reference_needs_review,bracket_and_span_parser_v1,public
+qrn-00124,al-tibb-al-nabawi,psg-00600,520,طَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِيمَا كَسَبَتْ أَيْدِي النَّاسِ,الروم: ٤١,الروم,30,41,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00125,al-tibb-al-nabawi,psg-00612,531,وَأَمَدَدْنَٰهُم بِفَٰكِهَةٍ وَلَحْمٍ مِمَّا يَشْتَهُونَ,الطور: ٢٢,الطور,52,22,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00126,al-tibb-al-nabawi,psg-00612,531,وَلَحْمِ طَيْرٍ مِمَّا يَشْتَهُونَ,الواقعة: ٢١,الواقعة,56,21,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00127,al-tibb-al-nabawi,psg-00618,537,لِتَرْكَبُوهَا,النحل: ٨,النحل,16,8,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00128,al-tibb-al-nabawi,psg-00624,543,وَلَحْمٍ طَيْرٍ مِمَّا يَشْتَهُونَ,الواقعة: ٢١,الواقعة,56,21,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00129,al-tibb-al-nabawi,psg-00632,551,وَإِنَّ لَكُمْ فِي الْأَنْعَامِ لَعِبْرَةٌ شُتَقِيكُمْ مِمَّا فِي بُطُونِهِ مِنْ بَيْنِ فَرَثٍ وَدَمٍ لَبَّنَا خَالِصًا سَآئِعًا لِلشَّدِرِينَ,النحل: ٦٦,النحل,16,66,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00130,al-tibb-al-nabawi,psg-00632,551,فِيهَا أَنْهَرٌ مِنْ مَآءٍ غَيْرِ ءَاسِنٍ وَأَنْهَرٌ مِنْ لَبَنٍ لَمْ يَتَغَيَّرْ طَعْمُهُ,محمد: ١٥,محمد,47,15,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00131,al-tibb-al-nabawi,psg-00653,570,وَمِنَ النَّخْلِ مِن طَلْمِهَا قِنَوَانٌ دَانِيَةٌ وَجَنَّتٍ مِنْ أَعْنَابٍ,الأنعام: ٩٩,الأنعام,6,99,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00132,al-tibb-al-nabawi,psg-00653,570,وَالنَّخْلَ وَالزَّرْعَ مُخْلِفًا أُكُلُهُ,الأنعام: ١٤١,الأنعام,6,141,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00133,al-tibb-al-nabawi,psg-00653,570,وَحَفَفَتْهَا بِنَخْلٍ وَجَعَلْنَا بَيْنَهُمَا زَرْعًا,الكهف: ٣٢,الكهف,18,32,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00134,al-tibb-al-nabawi,psg-00655,572,وَهُوَ رَبِّ إِلَيْكِ بِمِئَةِ الْخَلَةِ شَنَفِطْ عَلَيْكِ رُطَبًا جَنِيًّا,مريم: ٢٥,مريم,19,25,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00135,al-tibb-al-nabawi,psg-00664,581,وَأَبْنَتَا عَلَيْهِ شَجَرَةً مِنْ يَقْطِينٍ,الصافات: ١٤٦,الصافات,37,146,reference_parsed_unverified,bracket_and_span_parser_v1,public
+qrn-00136,al-tibb-al-nabawi,psg-00664,581,شَجَرَةً مِنْ يَقْطِينٍ,الصافات: ١٤٦,الصافات,37,146,reference_parsed_unverified,bracket_and_span_parser_v1,public

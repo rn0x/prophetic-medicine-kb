@@ -1,0 +1,19 @@
+{
+ "generated_at": "2026-12-24T06:39:19+00:00",
+ "book_id": "al-tibb-al-nabawi",
+ "chunks_total": 652,
+ "chunks_public": 625,
+ "chunks_restricted_local_only": 27,
+ "chunk_integrity": {
+  "open_quote_chunks_after_merge": 15,
+  "open_quran_chunks_after_merge": 12,
+  "note": "المقاطع المدمجة تحمل merged_from",
+  "merged_chunks": 0
+ },
+ "mean_chars": 1229.0,
+ "embedding": {
+  "required": false,
+  "optional_script": "scripts/build_embeddings.py",
+  "model_suggested": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+ }
+}

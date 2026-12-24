@@ -1,0 +1,51 @@
+{"entity_id": "date_fruit", "food_group": "الفواكه", "notes": null}
+{"entity_id": "ajwa", "food_group": "الفواكه", "notes": "صنف من تمر المدينة المنورة."}
+{"entity_id": "rutab", "food_group": "الفواكه", "notes": "التمر الطري الناضج."}
+{"entity_id": "khalal", "food_group": "الفواكه", "notes": "التمر في طور الخلال."}
+{"entity_id": "bisr", "food_group": "الفواكه", "notes": "التمر قبل نضجه."}
+{"entity_id": "jammar", "food_group": "الخضروات", "notes": "قلب النخلة."}
+{"entity_id": "pomegranate", "food_group": "الفواكه", "notes": null}
+{"entity_id": "quince", "food_group": "الفواكه", "notes": null}
+{"entity_id": "grape", "food_group": "الفواكه", "notes": "«الكرم» من أسماء شجر العنب."}
+{"entity_id": "raisin", "food_group": "الفواكه", "notes": "العنب المجفف."}
+{"entity_id": "watermelon", "food_group": "الفواكه", "notes": "الاسم التاريخي قد يشمل البطيخ والشمام؛ الشائع اليوم البطيخ الأحمر."}
+{"entity_id": "cucumber", "food_group": "الخضروات", "notes": "يُفسر غالباً بالخيار؛ يحتمل Cucumis melo var. flexuosus."}
+{"entity_id": "pumpkin", "food_group": "الخضروات", "notes": "اليقطين في التفسير يشمل القرع؛ التعيين النوعي غير محسوم."}
+{"entity_id": "eggplant", "food_group": "الخضروات", "notes": null}
+{"entity_id": "chard", "food_group": "الخضروات", "notes": null}
+{"entity_id": "leek", "food_group": "الخضروات", "notes": null}
+{"entity_id": "celery", "food_group": "الخضروات", "notes": null}
+{"entity_id": "truffle", "food_group": "الخضروات", "notes": "فطر صحراوي (كمأة)؛ الأنواع متعددة."}
+{"entity_id": "sidr_honey", "food_group": "العسل ومنتجات النحل", "notes": "يُنسب إلى رحيق شجر السدر؛ لم يرد كعنصر مستقل بالضرورة."}
+{"entity_id": "apple", "food_group": "الفواكه", "notes": null}
+{"entity_id": "banana", "food_group": "الفواكه", "notes": null}
+{"entity_id": "almond", "food_group": "الحبوب والبقول", "notes": null}
+{"entity_id": "sesame", "food_group": "الحبوب والبقول", "notes": null}
+{"entity_id": "walnut", "food_group": "الحبوب والبقول", "notes": null}
+{"entity_id": "rice", "food_group": "الحبوب والبقول", "notes": "في حرف الألف ورد «الأرز» في صفحتين؛ قد تتداخل الإحالة مع شجر الأرز (الصنوبر) عند بعض اللغويين."}
+{"entity_id": "lentil", "food_group": "الحبوب والبقول", "notes": null}
+{"entity_id": "chickpea", "food_group": "الحبوب والبقول", "notes": null}
+{"entity_id": "fava_bean", "food_group": "الحبوب والبقول", "notes": null}
+{"entity_id": "bread", "food_group": "الحبوب والبقول", "notes": "غذاء مركب من دقيق الحبوب (غالباً القمح)."}
+{"entity_id": "tharid", "food_group": "الأطعمة المركبة والأطباق", "notes": "طعام من خبز مبلول بمرق اللحم."}
+{"entity_id": "talbinah", "food_group": "الأطعمة المركبة والأطباق", "notes": "حساء/عصيدة من دقيق الشعير."}
+{"entity_id": "sawiq", "food_group": "الأطعمة المركبة والأطباق", "notes": "دقيق الحبوب المحمص (غالباً الشعير أو القمح)."}
+{"entity_id": "vinegar", "food_group": "التوابل والمواد المنكهة", "notes": "خل العنب أو التمر أو غيرهما."}
+{"entity_id": "meat", "food_group": "اللحوم والطيور", "notes": "لفظ عام يشمل لحوم الأنعام والطيور وغيرها."}
+{"entity_id": "mutton", "food_group": "اللحوم والطيور", "notes": null}
+{"entity_id": "goat_meat", "food_group": "اللحوم والطيور", "notes": null}
+{"entity_id": "beef", "food_group": "اللحوم والطيور", "notes": null}
+{"entity_id": "camel_meat", "food_group": "اللحوم والطيور", "notes": null}
+{"entity_id": "chicken", "food_group": "اللحوم والطيور", "notes": null}
+{"entity_id": "pigeon", "food_group": "اللحوم والطيور", "notes": null}
+{"entity_id": "fish", "food_group": "اللحوم والطيور", "notes": "لفظ عام للأسماك."}
+{"entity_id": "locust", "food_group": "اللحوم والطيور", "notes": "الجراد الصحراوي الشائع في الجزيرة."}
+{"entity_id": "egg", "food_group": "الألبان والبيض", "notes": null}
+{"entity_id": "milk", "food_group": "الألبان والبيض", "notes": "لفظ عام؛ يشمل لبن الأنعام والإبل والبقر والغنم."}
+{"entity_id": "camel_milk", "food_group": "الألبان والبيض", "notes": null}
+{"entity_id": "cheese", "food_group": "الألبان والبيض", "notes": null}
+{"entity_id": "butter", "food_group": "الألبان والبيض", "notes": "زبد اللبن (الزبدة)."}
+{"entity_id": "ghee", "food_group": "الألبان والبيض", "notes": "السمن الحيواني (المطبوخ من الزبد)."}
+{"entity_id": "roasted_meat", "food_group": "الأطعمة المركبة والأطباق", "notes": null}
+{"entity_id": "honey", "food_group": "العسل ومنتجات النحل", "notes": "النحل منتج العسل لا النبات نفسه."}
+{"entity_id": "royal_jelly", "food_group": "العسل ومنتجات النحل", "notes": null}

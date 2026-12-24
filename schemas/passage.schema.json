@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://prophetic-medicine-kb/schemas/passage.schema.json",
+  "title": "Passage",
+  "type": "object",
+  "required": ["passage_id", "page_number", "text", "text_search", "release_status"],
+  "properties": {
+    "passage_id": {"type": "string", "pattern": "^psg-\\d{5}$"},
+    "book_id": {"type": "string"},
+    "page_number": {"type": "integer", "minimum": 1, "maximum": 617},
+    "printed_page_number": {"type": ["integer", "null"]},
+    "chapter_id": {"type": ["string", "null"]},
+    "section_id": {"type": ["string", "null"]},
+    "order_index": {"type": "integer"},
+    "text": {"type": "string", "minLength": 1, "description": "النص المنظّم مع التشكيل كما ورد"},
+    "text_search": {"type": "string", "description": "نص مطبع للبحث فقط"},
+    "n_chars": {"type": "integer"},
+    "n_words": {"type": "integer"},
+    "has_tashkeel": {"type": "boolean"},
+    "release_status": {"enum": ["public", "edition_restricted"]}
+  }
+}

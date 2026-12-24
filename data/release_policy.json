@@ -1,0 +1,34 @@
+{
+  "version": "0.1.0",
+  "summary": "سياسة النشر العام للمستودع: ما يُدرج في GitHub وما يبقى محلياً فقط بسبب حقوق الطبعة أو عدم اكتمال المراجعة.",
+  "public": {
+    "pages": [11, 598],
+    "rationale": "نص «الطب النبوي» لابن قيم الجوزية (توفي 751هـ) في الملك العام. الصفحات 11-598 تغطي متن الكتاب.",
+    "entities": "العناصر الموسومة release_status=public",
+    "knowledge_cards": "البطاقات ضمن الصفحات 11-598",
+    "passages": "المقاطع ضمن الصفحات 11-598",
+    "images": "صور Wikimedia Commons ذات ترخيص حر (CC0/PD/CC BY/CC BY-SA) مع بيانات النسبة الكاملة فقط",
+    "exports": "data/exports/public/",
+    "rag": "data/exports/rag/corpus_public.jsonl",
+    "training": "data/exports/training/ (المصدر صفحات 11-598)",
+    "database": "data/exports/public/pmkb_public.sqlite إن وُجد، أو يُبنى بالأمر build-db مع التصدير العام"
+  },
+  "local_only_not_for_public_repo": {
+    "edition_front_matter": {"pages": [1, 10], "reason": "مقدمة المحقق/الناشر وترجمة المصنف وعملي في الكتاب: حقوق الطبعة/التحقيق غير محسومة"},
+    "edition_index": {"pages": [599, 617], "reason": "فهرس الطبعة"},
+    "edition_footnotes": {"reason": "الحواشي التي أضافها المحقق داخل الصفحات قد تكون محمية؛ تظهر ضمن OCR للنطاق العام ويجب تنقيتها قبل أي نشر تجاري للطبعة"},
+    "book_scan_images": {"reason": "صور وزخارف الطبعة الحديثة وحقوقها غير محسومة (publication_status=needs_review)"},
+    "original_pdf": {"reason": "لا يُرفع ملف PDF الأصلي إلى المستودع"},
+    "raw_ocr_and_all_exports": {"paths": ["data/raw/", "data/exports/all/", "data/database/pmkb.sqlite"], "reason": "تضم صفحات الطبعة المحمية؛ تبقى محلية"},
+    "ocr_model_weights": {"paths": ["tools/models/", "tools/llama.cpp/", "tools/venv312/"], "reason": "ملفات ضخمة/أدوات محلية غير مرفوعة"}
+  },
+  "unresolved_rights_policy": "عند عدم حسم الحقوق: يبقى المحتوى محلياً وموسوماً، ولا يُحذف من القاعدة المحلية، ولا يُنشر في GitHub حتى مراجعة حقوقية.",
+  "third_party_rights": {
+    "author_text": "public domain (author died 751 AH / 1350 CE)",
+    "edition_typography_scan": "unresolved — do not publish",
+    "editor_notes_intro": "unresolved — do not publish",
+    "external_commons_images": "per-file license recorded in images table and ATTRIBUTION.md",
+    "code": "MIT (LICENSE-CODE)"
+  },
+  "data_license_note": "بيانات النص المستخرج من متن المؤلف (الملك العام) متاحة بموجب CC0 1.0 / Public Domain Dedication حيث ينطبق؛ أما عناصر الطبعة المحمية والصور غير المرخصة فلا تشملها هذه الإتاحة. راجع LICENSE-DATA."
+}

@@ -1,0 +1,21 @@
+{
+ "generated_at": "2026-12-24T06:38:38+00:00",
+ "total": 1527,
+ "splits": {
+  "train": 1212,
+  "test": 148,
+  "val": 167
+ },
+ "task_types": {
+  "entity_book_warning": 219,
+  "entity_category": 232,
+  "entity_dosage": 357,
+  "entity_pages_lookup": 232,
+  "entity_summary": 232,
+  "entity_usage": 8,
+  "quran_reference": 117,
+  "section_start_page": 130
+ },
+ "pages_covered": 386,
+ "note": "بيانات مستخرجة حتمياً من سجلات الكتاب (اقتباسات وبحوث صفحات)؛ ليست توليداً لغوياً ولا تتضمن أحكاماً على الأحاديث أو معلومات طبية حديثة."
+}

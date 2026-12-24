@@ -1,0 +1,277 @@
+{
+ "generated_at": "2026-12-24T06:43:42+00:00",
+ "ok": true,
+ "critical_failed": [],
+ "checks_passed": 20,
+ "checks_total": 21,
+ "checks": [
+  {
+   "id": "db_exists",
+   "description": "ملف قاعدة البيانات موجود",
+   "passed": true,
+   "critical": true,
+   "details": null
+  },
+  {
+   "id": "sqlite_integrity",
+   "description": "سلامة ملف SQLite (integrity_check)",
+   "passed": true,
+   "critical": true,
+   "details": "ok"
+  },
+  {
+   "id": "foreign_keys",
+   "description": "لا توجد انتهاكات للمفاتيح الأجنبية",
+   "passed": true,
+   "critical": true,
+   "details": []
+  },
+  {
+   "id": "required_tables",
+   "description": "جميع الجداول المطلوبة موجودة",
+   "passed": true,
+   "critical": true,
+   "details": []
+  },
+  {
+   "id": "all_pages_present",
+   "description": "جميع صفحات PDF مسجلة في جدول pages",
+   "passed": true,
+   "critical": true,
+   "details": {
+    "pages": 617
+   }
+  },
+  {
+   "id": "all_pages_have_ocr_record",
+   "description": "لكل صفحة سجل OCR أو نص",
+   "passed": true,
+   "critical": true,
+   "details": {
+    "ocr_records": 617,
+    "pages": 617
+   }
+  },
+  {
+   "id": "ocr_errors_reviewed",
+   "description": "لا صفحات فشل OCR دون تسجيل",
+   "passed": false,
+   "critical": false,
+   "details": {
+    "failed": 4
+   }
+  },
+  {
+   "id": "no_orphans",
+   "description": "لا سجلات يتيمة في العلاقات الأساسية",
+   "passed": true,
+   "critical": true,
+   "details": {
+    "passages_without_page": 0,
+    "mentions_without_entity": 0,
+    "mentions_without_passage": 0,
+    "claims_without_passage": 0,
+    "hadiths_without_passage": 0,
+    "quran_without_passage": 0,
+    "cards_without_entity": 0,
+    "cards_without_sources": 0,
+    "recipes_without_passage": 0
+   }
+  },
+  {
+   "id": "no_duplicates",
+   "description": "لا تكرار في المقاطع أو أسماء العناصر أو الأسماء البديلة",
+   "passed": true,
+   "critical": true,
+   "details": {
+    "duplicate_passages": 0,
+    "duplicate_entity_names": 0,
+    "duplicate_aliases": 0
+   }
+  },
+  {
+   "id": "claims_have_source",
+   "description": "كل ادعاء مرتبط بصفحة ومقطع مصدر",
+   "passed": true,
+   "critical": true,
+   "details": {
+    "claims_without_source": 0
+   }
+  },
+  {
+   "id": "claims_verbatim_in_passage",
+   "description": "نص كل ادعاء مأخوذ حرفياً من مقطعه المصدر",
+   "passed": true,
+   "critical": false,
+   "details": {
+    "claims_not_verbatim": 0
+   }
+  },
+  {
+   "id": "hadiths_have_text",
+   "description": "كل حديث مستخرج يحتوي نصاً",
+   "passed": true,
+   "critical": true,
+   "details": {
+    "empty": 0
+   }
+  },
+  {
+   "id": "no_fabricated_takhrij",
+   "description": "لم تُنسب أحكام أو تخريج خارجي غير متحقق (الحقول فارغة)",
+   "passed": true,
+   "critical": true,
+   "details": {
+    "graded": 0
+   }
+  },
+  {
+   "id": "modern_evidence_separated",
+   "description": "حالة الدليل الحديث منفصلة وافتراضها not_reviewed",
+   "passed": true,
+   "critical": false,
+   "details": {
+    "non_default": 0
+   }
+  },
+  {
+   "id": "scientific_names_flagged",
+   "description": "كل اسم علمي يحمل حالة تحقق (غير مؤكدة افتراضياً)",
+   "passed": true,
+   "critical": true,
+   "details": {
+    "bad": 0
+   }
+  },
+  {
+   "id": "images_publishable_have_license",
+   "description": "كل صورة قابلة للنشر تحمل مصدراً وترخيصاً ونسبة",
+   "passed": true,
+   "critical": true,
+   "details": {
+    "publishable": 7,
+    "violations": 0,
+    "total_images": 68
+   }
+  },
+  {
+   "id": "image_files_exist",
+   "description": "ملفات الصور القابلة للنشر موجودة",
+   "passed": true,
+   "critical": true,
+   "details": {
+    "missing": 0
+   }
+  },
+  {
+   "id": "public_export_scope",
+   "description": "التصدير العام لا يتضمن مقدمات الطبعة أو الفهرس (1-10، 599-617)",
+   "passed": true,
+   "critical": true,
+   "details": {
+    "public_passages": 672,
+    "out_of_scope": 0
+   }
+  },
+  {
+   "id": "public_images_licensed",
+   "description": "التصدير العام لا يتضمن صوراً غير مرخصة",
+   "passed": true,
+   "critical": true,
+   "details": {
+    "public_images": 7
+   }
+  },
+  {
+   "id": "json_valid",
+   "description": "ملفات JSON صالحة",
+   "passed": true,
+   "critical": true,
+   "details": []
+  },
+  {
+   "id": "arabic_search_works",
+   "description": "البحث العربي يعمل (تطبيع الهمزات والتاء المربوطة والألف المقصورة)",
+   "passed": true,
+   "critical": true,
+   "details": {
+    "الحبة السوداء": {
+     "results": 5,
+     "top": [
+      "entity:black_seed",
+      "card:card-0001",
+      "passage:psg-00494"
+     ]
+    },
+    "الحبه السوداء": {
+     "results": 5,
+     "top": [
+      "entity:black_seed",
+      "card:card-0001",
+      "passage:psg-00494"
+     ]
+    },
+    "العسل": {
+     "results": 5,
+     "top": [
+      "entity:honey",
+      "card:card-0089",
+      "passage:psg-00069"
+     ]
+    },
+    "الحجامة": {
+     "results": 5,
+     "top": [
+      "entity:hijama",
+      "entity:phlebotomy",
+      "passage:psg-00099"
+     ]
+    },
+    "الحمى": {
+     "results": 5,
+     "top": [
+      "entity:hima",
+      "card:card-0112",
+      "hadith:hdt-00009"
+     ]
+    },
+    "عرق النسا": {
+     "results": 5,
+     "top": [
+      "entity:sciatica",
+      "card:card-0119",
+      "passage:psg-00127"
+     ]
+    },
+    "زنجبيل": {
+     "results": 5,
+     "top": [
+      "entity:ginger",
+      "card:card-0006",
+      "passage:psg-00693"
+     ]
+    },
+    "التلبينة": {
+     "results": 5,
+     "top": [
+      "entity:talbinah",
+      "hadith:hdt-00101",
+      "passage:psg-00208"
+     ]
+    }
+   }
+  }
+ ],
+ "summary": {
+  "ok": true,
+  "checks_passed": 20,
+  "checks_total": 21,
+  "critical_failed": [],
+  "passages": 699,
+  "entities_matched": 237,
+  "cards": 237,
+  "hadiths": 383,
+  "claims": 5485,
+  "images_publishable": 7
+ }
+}

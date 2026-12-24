@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://prophetic-medicine-kb/schemas/entity.schema.json",
+  "title": "Entity",
+  "type": "object",
+  "required": ["entity_id", "name_ar", "entity_type", "category_id", "aliases", "mentions"],
+  "properties": {
+    "entity_id": {"type": "string"},
+    "name_ar": {"type": "string"},
+    "entity_type": {"enum": ["plant", "food", "beverage", "oil", "substance", "mineral", "animal_product", "animal", "disease", "symptom", "method", "recipe", "body_part", "person", "book", "topic", "other"]},
+    "category_id": {"type": "string"},
+    "aliases": {"type": "array", "items": {"type": "string"}},
+    "scientific_name": {"type": ["string", "null"]},
+    "scientific_name_status": {"enum": ["commonly_identified", "genus_level", "uncertain", null]},
+    "identification_note": {"type": ["string", "null"]},
+    "mentions": {"type": "integer", "minimum": 0},
+    "passage_count": {"type": "integer", "minimum": 0},
+    "page_count": {"type": "integer", "minimum": 0},
+    "pages": {"type": "array", "items": {"type": "integer"}},
+    "toc_section_id": {"type": ["string", "null"]},
+    "has_dedicated_section": {"type": "boolean"},
+    "status": {"enum": ["matched_in_text", "toc_item_only", "lexicon_only"]},
+    "release_status": {"enum": ["public", "edition_restricted"]}
+  }
+}

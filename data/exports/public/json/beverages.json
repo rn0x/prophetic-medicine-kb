@@ -1,0 +1,34 @@
+[
+ {
+  "entity_id": "water",
+  "notes": "لفظ عام."
+ },
+ {
+  "entity_id": "zamzam",
+  "notes": null
+ },
+ {
+  "entity_id": "sea_water",
+  "notes": null
+ },
+ {
+  "entity_id": "snow_water",
+  "notes": null
+ },
+ {
+  "entity_id": "well_water",
+  "notes": null
+ },
+ {
+  "entity_id": "rain_water",
+  "notes": "ماء المطر."
+ },
+ {
+  "entity_id": "nile_water",
+  "notes": null
+ },
+ {
+  "entity_id": "barley_water",
+  "notes": null
+ }
+]

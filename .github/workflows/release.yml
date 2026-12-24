@@ -1,0 +1,37 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[core,exports,dev]"
+      - name: Run unit tests
+        run: python -m pytest -q tests/test_normalize.py tests/test_lexicon.py tests/test_agents_skills.py
+      - name: Pack public dataset archive
+        run: |
+          mkdir -p dist
+          tar -czf "dist/prophetic-medicine-kb-public-${{ github.ref_name }}.tar.gz" \
+            data/exports/public data/exports/rag/corpus_public.jsonl data/exports/rag/manifest.json \
+            data/exports/training docs/coverage-report.md data/release_policy.json LICENSE-DATA ATTRIBUTION.md
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" "dist/prophetic-medicine-kb-public-${{ github.ref_name }}.tar.gz" \
+            --title "Prophetic-Medicine-KB ${GITHUB_REF_NAME}" \
+            --notes-file "docs/release-notes-v0.1.0.md"

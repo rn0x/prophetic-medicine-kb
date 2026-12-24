@@ -1,0 +1,92 @@
+{
+  "pipeline_version": "0.1.0",
+  "paths": {
+    "input_book_config": "config/book.json",
+    "raw_dir": "data/raw",
+    "ocr_dir": "data/raw/ocr",
+    "processed_dir": "data/processed",
+    "knowledge_dir": "data/knowledge",
+    "database_dir": "data/database",
+    "exports_dir": "data/exports",
+    "images_dir": "data/images",
+    "review_dir": "data/review",
+    "embeddings_dir": "data/embeddings"
+  },
+  "pdf": {
+    "min_text_layer_chars": 40,
+    "render_dpi": 200,
+    "extract_embedded_images": true
+  },
+  "ocr": {
+    "engine": "nuqta",
+    "fallback_engine": "paddle",
+    "nuqta": {
+      "model_name": "SalahALHaismawi/Nuqta-Arabic-OCR-0.8B-GGUF (Q8_0 + mmproj f16)",
+      "server_exe": "tools/llama.cpp/llama-server.exe",
+      "model": "tools/models/nuqta/nuqta-ocr-0.8b-Q8_0.gguf",
+      "mmproj": "tools/models/nuqta/nuqta-ocr-0.8b-mmproj-f16.gguf",
+      "port": 8091,
+      "ctx": 32768,
+      "parallel": 4,
+      "image_max_tokens": 4096,
+      "max_tokens": 4096,
+      "gpu_layers": 99,
+      "timeout_s": 300,
+      "note": "نموذج OCR عربي مفتوح (Apache-2.0) يعمل محلياً عبر llama.cpp؛ راجع THIRD_PARTY_NOTICES.md"
+    },
+    "paddle": {
+      "python": "tools/venv312/Scripts/python.exe",
+      "worker": "src/pmkb/ocr_paddle_worker.py",
+      "lang": "ar",
+      "use_angle_cls": true,
+      "det_limit_side_len": 1600,
+      "drop_score": 0.5,
+      "batch_pages": 1
+    },
+    "tesseract": {
+      "binary": "C:/Program Files/Tesseract-OCR/tesseract.exe",
+      "tessdata_dir": "tools/tessdata",
+      "lang": "ara",
+      "psm": 3,
+      "oem": 1,
+      "upscale": 1.5,
+      "config": ["preserve_interword_spaces=1"]
+    },
+    "workers": 4,
+    "resume": true,
+    "retry_failed": 1,
+    "page_render_scale": 1.0
+  },
+  "quality": {
+    "ocr_flag_below_mean_conf": 0.80,
+    "ocr_flag_arabic_ratio_below": 0.45,
+    "ocr_flag_chars_below": 120,
+    "ocr_review_below_mean_conf": 0.70,
+    "severe_review_below_mean_conf": 0.55,
+    "min_passage_chars": 40,
+    "max_passage_chars": 1800,
+    "heading_match_fuzzy_min": 0.62
+  },
+  "segmentation": {
+    "min_line_chars": 2,
+    "merge_short_lines": true,
+    "max_paragraphs_per_passage": 3
+  },
+  "extraction": {
+    "min_entity_alias_len": 3,
+    "max_entities_per_passage": 12,
+    "claim_min_chars": 25,
+    "hadith_min_chars": 20,
+    "quran_min_chars": 10
+  },
+  "release": {
+    "public_pages": [11, 598],
+    "exclude_edition_front_matter": true,
+    "exclude_unlicensed_images": true
+  },
+  "embeddings": {
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "enabled_by_default": false,
+    "note": "اختياري؛ يتطلب sentence-transformers وtorch (غير مضمّنين)."
+  }
+}
