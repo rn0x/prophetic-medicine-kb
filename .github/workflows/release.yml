@@ -22,14 +22,11 @@ jobs:
           pip install -e ".[core,exports,dev]"
       - name: Run test suite
         run: python -m pytest -q
-      - name: Build release bundle (source snapshot + public datasets)
+      - name: Build release bundle (public datasets only)
         run: |
           mkdir -p dist
-          git archive --format=tar.gz --prefix="prophetic-medicine-kb-${GITHUB_REF_NAME}/" -o "dist/prophetic-medicine-kb-${GITHUB_REF_NAME}-source.tar.gz" HEAD
           cp site/downloads/pmkb_public.sqlite dist/
           cp site/downloads/pmkb-public-*.zip dist/
-          cp ATTRIBUTION.md LICENSE LICENSE-DATA CITATION.cff README.md README_EN.md dist/
-          (cd dist && sha256sum * > SHA256SUMS.txt)
           ls -lh dist
       - name: Create or update GitHub release
         env:

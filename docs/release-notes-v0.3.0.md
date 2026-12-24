@@ -20,7 +20,7 @@
 | [pmkb-public-rag.zip](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/pmkb-public-rag.zip) | مجموعة RAG (596 مقطعاً) | 338 KB |
 | [pmkb-public-training.zip](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/pmkb-public-training.zip) | مجموعة التدريب (1,427 مثالاً) | 256 KB |
 | [pmkb-public-images.zip](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/pmkb-public-images.zip) | 240 صورة حرة + بيانات النسب والتراخيص | 32.6 MB |
-| [prophetic-medicine-kb-v0.3.0-source.tar.gz](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/prophetic-medicine-kb-v0.3.0-source.tar.gz) | الكود المصدري كاملاً | 122 MB |
+| [pmkb-public-docs.zip](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/pmkb-public-docs.zip) | الوثائق والتراخيص والنسب والتقارير | 52 KB |
 
 ## التراخيص والحدود
 - الكود **MIT** · البيانات المنظمة **CC BY 4.0** · النص التراثي **ملك عام** · الصور بحسب كل ملف · PDF الأصلي مرجع للمصدر لا يغطيه ترخيص CC BY 4.0.
