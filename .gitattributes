@@ -1,0 +1,19 @@
+# Keep downloaded files byte-identical to the manifest (no EOL conversion)
+site/downloads/* -text
+site/assets/brand/* -text
+site/assets/fonts/*.woff2 binary
+site/assets/img/* binary
+data/exports/public/pmkb_public.sqlite binary
+data/images/external/*.jpg binary
+docs/assets/**/*.png binary
+docs/assets/**/*.svg -text
+site_src/brand/* binary
+site_src/fonts/*.woff2 binary
+*.sqlite binary
+*.zip binary
+*.parquet binary
+*.woff2 binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
