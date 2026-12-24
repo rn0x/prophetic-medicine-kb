@@ -25,10 +25,14 @@
 - **بحث فوري عربي** (تطبيع الهمزات والتشكيل والتاء المربوطة) في `search/`، فلاتر فورية للفهارس، شبكة ترابط تفاعلية، وضع نهاري/ليلي، وتصميم RTL متجاوب.
 - **بلا إيموجي:** مجموعة أيقونات SVG خطية متسقة (24px) مولّدة من `scripts/site_icons.py`، وشعار جديد بسيط (طاء + بذرة/ورقة) وأصول علامة كاملة (`favicon`، `og-image`، `logo-lockup`).
 - **تحميل مباشر:** 16 ملفاً في `site/downloads/` (SQLite، JSON/JSONL/CSV/Parquet ZIP، RAG، التدريب، الصور، الوثائق) مع أحجام وبصمات SHA-256، وصفحة `data/` بأمثلة SQL · Python · Node.js · Android · RAG · CLI.
+- **نطاق مخصص:** `https://tibb-nabawi.i8x.net` — يُولَّد `site/CNAME` من `base_url`، وتُبنى جميع روابط `canonical`/`og:url`/`sitemap.xml`/`robots.txt`/`llms.txt` على النطاق.
+- **إصلاح عرض الأقواس والتحيات:** أُعيد بناء خطوط Amiri/Plex من TTFs الأصلية لتشمل القوسين `(` و`)` معاً، فلم يعد `(١).` يُعرض بقوسين متشابهين؛ وأُضيف مقتطف `Noto Naskh Arabic` صغير (`unicode-range` محدود) لعرض أيقونات التحية `﵀–﵄` و`﷿`.
+- **شعار جديد:** الشعار المعتمد (قوس محراب + أوراق + هاون + كتاب) مع أيقونات تطبيق و`favicon` مضغوط و`og-image`، ويُحمَّل الشعار في الصفحات كملف PNG مخزّن بدل تضمين SVG في كل صفحة.
+- **الوسوم:** شارتا `release downloads` (عدد تنزيلات الإصدارات) و`release` في README.
 - **بلا CDN وبلا اعتماد على خادم:** يعمل من `file://` وعلى GitHub Pages؛ `.github/workflows/pages.yml` ينشر `site/` تلقائياً.
 
 ### 4. README والهوية والتوثيق
-- **README.md عربي جديد** بصور مولّدة (لافتة، معمارية، مزايا، تحقق، لقطة الموقع)، شارات محلية، أيقونات خطية، جداول تنزيل، أمثلة بعدة لغات، وروابط واضحة — و**README_EN.md** إنجليزي. حُذف `README_AR.md` ونُقلت ملفات `README` الداخلية إلى ملفات مسطحة (`docs/data-model.md`، `docs/extraction.md`، `docs/integration.md`، `docs/site.md`، `examples/README.md`) لتقليل التشتيت.
+- **README.md عربي جديد** (مع شارتَي `release downloads` و`release`) بصور مولّدة (لافتة، معمارية، مزايا، تحقق، لقطة الموقع)، شارات محلية، أيقونات خطية، جداول تنزيل، أمثلة بعدة لغات، وروابط واضحة — و**README_EN.md** إنجليزي. حُذف `README_AR.md` ونُقلت ملفات `README` الداخلية إلى ملفات مسطحة (`docs/data-model.md`، `docs/extraction.md`، `docs/integration.md`، `docs/site.md`، `examples/README.md`) لتقليل التشتيت.
 - **تراخيص أوضح:** الكود **MIT** · النص التراثي **ملك عام** · البيانات المنظمة بإعداد المشروع **CC BY 4.0** · الصور بحسب كل ملف · الخطوط SIL OFL 1.1. حُدّث `LICENSE-DATA` و`CITATION.cff` و`data/release_policy.json`.
 - `scripts/build_brand.py` يولّد الأصول البصرية والشارات والأيقونات محلياً (Chrome headless)؛ `scripts/build_site.py` يولّد الموقع؛ `scripts/fill_readmes.py` يملأ رموز الإحصاءات من البيانات الفعلية.
 - تقارير جديدة: `docs/verification-report.md`، `docs/site.md`، وتحديث `AGENTS.md` وسير عمل CI/الإصدار.

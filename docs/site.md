@@ -20,11 +20,11 @@
 | `data/index.html` | مركز التحميل (16 ملفاً) وأمثلة SQL / Python / Node.js / Android / RAG / CLI وجداول نموذج البيانات |
 | `about/index.html` | المنهجية والحدود والتراخيص والاستشهاد |
 | `attribution/index.html` | جدول نسب الصور الـ219 وتراخيصها |
-| `404.html` · `sitemap.xml` · `robots.txt` · `manifest.webmanifest` · `llms.txt` | ملفات SEO والـPWA ودليل نماذج اللغة |
+| `404.html` · `CNAME` · `sitemap.xml` · `robots.txt` · `manifest.webmanifest` · `llms.txt` | ملفات SEO والـPWA ودليل نماذج اللغة ونطاق GitHub Pages المخصص (`CNAME` مولّد من `base_url`) |
 | `assets/css/site.css` · `assets/js/site.js` | تصميم RTL متجاوب مع وضعين نهاري/ليلي وأيقونات SVG (بلا إيموجي) |
 | `assets/img/<id>.jpg` | نسخ مصغّرة (760px) من الصور الحرة المرخصة |
-| `assets/fonts/` | Amiri و IBM Plex Sans Arabic (SIL OFL 1.1) — `LICENSE-NOTICE.md` |
-| `assets/brand/` | الشعار (SVG/PNG)، الأيقونات، `favicon.ico`، `og-image.png` |
+| `assets/fonts/` | Amiri و IBM Plex Sans Arabic وNoto Naskh Arabic (مقتطف أيقونات التحية) — SIL OFL 1.1 — `LICENSE-NOTICE.md` |
+| `assets/brand/` | الشعار (`logo-mark.svg` الأصلي + `logo-mark.png` المستخدم في الصفحات)، `favicon.svg` المضغوط، `favicon.ico`، أيقونات التطبيق، `og-image.png` |
 | `downloads/` | SQLite، وأرشيفات ZIP للتصديرات والصور والوثائق + SHA-256 |
 | `manifest.json` | بيان بناء الموقع (الإحصاءات والأحجام والبصمات) |
 
@@ -53,7 +53,8 @@ python -m http.server 8000
 ## النشر على GitHub Pages
 
 - ملف `.github/workflows/pages.yml` يرفع `site/` تلقائياً عند الدفع إلى `main` عبر `actions/upload-pages-artifact` + `actions/deploy-pages`.
-- إن أردت استضافة الموقع على نطاق آخر أو مستودع مختلف، عدّل `base_url` في `config/site.json` (أو مرّر `SITE_BASE_URL` عند البناء) ثم أعد البناء. الروابط الداخلية نسبية، و`canonical`/`sitemap`/`robots` تستخدم `base_url`.
+- **النطاق المخصص:** `base_url` في `config/site.json` هو `https://tibb-nabawi.i8x.net`، ويولّد `build_site.py` الملف `site/CNAME` تلقائياً من المضيف. في إعدادات DNS للنطاق `i8x.net` أضف سجلاً: `CNAME` · الاسم `tibb-nabawi` · الهدف `rn0x.github.io` (وضع DNS only إن كان النطاق على Cloudflare). في GitHub: `Settings → Pages → Custom domain: tibb-nabawi.i8x.net` ثم `Enforce HTTPS` بعد إصدار الشهادة.
+- إن أردت استضافة الموقع على نطاق آخر أو مستودع مختلف، عدّل `base_url` (أو مرّر `SITE_BASE_URL` عند البناء) ثم أعد البناء؛ يُحدَّث `CNAME` و`canonical` و`sitemap.xml` و`robots.txt` و`llms.txt` وJSON-LD معاً. الروابط الداخلية نسبية.
 - ملف `.nojekyll` موجود داخل `site/` حتى لا يتجاوز Jekyll أي مسار.
 
 ## SEO والروابط الدائمة
@@ -65,6 +66,7 @@ python -m http.server 8000
 
 ## الأصول البصرية
 
-- الشعار: علامة هندسية بسيطة تجمع حرف «الطاء» وبذرة/ورقة داخل مربع زمردي مستدير، بخط Amiri للكلمة والذهب للتفاصيل: `site_src/brand/logo-mark.svg`.
+- الشعار: قوس محراب أخضر يحتضن أوراقاً طبية خضراء وهاوناً ذهبياً وكتاباً مفتوحاً، على خلفية شفافة: `site_src/brand/logo-mark.svg` (الشعار المعتمد كما قدّمه صاحب المشروع). يولّد `scripts/build_brand.py` منه: `logo-mark.png` (المستخدم في الصفحات)، `favicon.svg` المضغوط (يضم صورة 64px بدل الـSVG الكامل)، `favicon.ico`، أيقونات التطبيق 192/512 و`apple-touch-icon` (على بلاطة كريمية بمنطقة آمنة)، `logo-lockup.png`، `og-image.png` (1200×630) و`docs/assets/social-preview.png` (1280×640 للمستودع).
 - الأيقونات: مجموعة SVG خطية متسقة (24px، سماكة 1.7) في `scripts/site_icons.py` — لا إيموجي في أي صفحة.
+- الخطوط: مقتطفات WOFF2 مبنية من TTFs الأصلية لـAmiri وIBM Plex Sans Arabic تشمل Arabic + Latin الأساسي **والقوسين `(` و`)` معاً** (ضروري لانعكاس bidi الصحيح في RTL)، إضافة إلى `pmkb-honorifics.woff2` (Noto Naskh Arabic، `unicode-range: U+FD40-FD45, U+FDFF`) لأيقونات التحية التي لا يحويها Amiri. التفاصيل في `site_src/fonts/LICENSE-NOTICE.md`.
 - الصور التوضيحية للـREADME: `docs/assets/banner.png`، `architecture.png`، `features.png`، `verification.png`، `logo.png`، `site-preview.png`، `social-preview.png`.

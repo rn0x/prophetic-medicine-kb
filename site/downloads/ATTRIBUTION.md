@@ -264,6 +264,7 @@
 |---|---|---|---|
 | Amiri (Regular/Bold) | Khaled Hosny / Amiri Project Authors | SIL OFL 1.1 | https://github.com/aliftype/amiri |
 | IBM Plex Sans Arabic (Regular/SemiBold) | IBM Corp. | SIL OFL 1.1 | https://github.com/IBM/plex |
+| Noto Naskh Arabic (subset: honorific ligatures U+FD40–FD45, U+FDFF) | The Noto Project Authors | SIL OFL 1.1 | https://github.com/notofonts/arabic |
 
 التفاصيل في `site/assets/fonts/LICENSE-NOTICE.md`؛ الخطوط ليست جزءاً من البيانات.
 

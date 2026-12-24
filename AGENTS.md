@@ -16,8 +16,8 @@
 | `config/` | `site.json` (base_url/repo)، `book.json`، `pipeline/pipeline.json` (يشمل `ocr.nuqta.preprocess`)، `taxonomy/{taxonomy,lexicon}.json`، `sources/sources.json`، `images/targets.json` |
 | `src/pmkb/` | `pdf_inspect, ocr, quality, structure, extract, knowledge, images, db, export, rag, training, search, validate, pipeline, cli, config, normalize` |
 | `scripts/` | `verify_taxonomy.py`, `enrich_images.py`, `extract_takhrij_hints.py`, `build_attribution.py`, `build_brand.py`, `build_site.py`, `site_icons.py`, `fill_readmes.py`, `build_embeddings.py`, `run_pipeline.py`, `build_lexicon.py` |
-| `site_src/` | مصادر الموقع: `css/site.css`, `js/site.js`, `fonts/` (Amiri + IBM Plex Sans Arabic SIL OFL)، `brand/` (الشعار والأيقونات المولّدة) |
-| `site/` | **مولّد بالكامل** (لا تحرّره يدوياً): الصفحات، `assets/{css,js,img,fonts,brand}`, `downloads/`, `data/` → `data/index.html`, `manifest.json`, `sitemap.xml`, `robots.txt`, `manifest.webmanifest`, `llms.txt`, `404.html` |
+| `site_src/` | مصادر الموقع: `css/site.css`, `js/site.js`, `fonts/` (Amiri + IBM Plex Sans Arabic + Noto Naskh Arabic لأيقونات التحية — SIL OFL)، `brand/` (الشعار الأصلي `logo-mark.svg` والأصول المولّدة: `logo-mark.png`، `favicon.svg`، الأيقونات، `og-image`) |
+| `site/` | **مولّد بالكامل** (لا تحرّره يدوياً): الصفحات، `assets/{css,js,img,fonts,brand}`, `downloads/`, `data/` → `data/index.html`, `manifest.json`, `sitemap.xml`, `robots.txt`, `manifest.webmanifest`, `llms.txt`, `404.html`, `CNAME` (`tibb-nabawi.i8x.net`) |
 | `schemas/` | مخطط SQLite (35 جدول بيانات + `meta` + FTS5) ومخططات JSON |
 | `data/raw/`, `data/processed/`, `data/knowledge/`, `data/database/`, `data/exports/all/`, `data/images/book/` | **محلية فقط** (مستبعدة من Git) |
 | `data/exports/public/` | التصدير العام المتتبع (JSON/JSONL/CSV/Parquet + `pmkb_public.sqlite` + `manifest.json` + `schema.sql`) |
@@ -59,7 +59,7 @@ python scripts/build_attribution.py    # ATTRIBUTION.md
 python scripts/build_brand.py          # الشعار + og-image + صور README + الشارات + الأيقونات (Chrome headless)
 python scripts/build_site.py           # موقع ثابت كامل في site/ (من data/exports/public فقط)
 python scripts/fill_readmes.py         # تعبئة رموز الإحصاءات في README.md / README_EN.md / release notes
-python -m pytest -q                    # الاختبارات (46)
+python -m pytest -q                    # الاختبارات (47)
 ```
 
 ### إعادة البناء الكامل بعد أي تعديل بيانات
@@ -98,5 +98,6 @@ python -m pytest -q                    # الاختبارات (46)
 - **الأسماء العلمية:** 98/98 متحقق منها خارجياً؛ 86 في النطاق العام؛ التعريف التاريخي للاسم العربي تقدير المشروع.
 - **الصور:** 240 حرة (225 كومنز · 12 iNaturalist · 3 Openverse)؛ 219 على الموقع/التصدير العام و21 في الأرشيف الكامل فقط؛ `ibn_bakhtishu` بلا صورة (429).
 - **المراجعة:** مراجعة آلية مساعدة موثقة (2026-12-24) وليست مراجعة بشرية خبيرة؛ راجع `docs/verification-report.md`.
-- **الموقع:** 1,606 صفحة + 404، 16 ملف تحميل، بحث فوري، شبكة تفاعلية، JSON-LD/Sitemap/OG، بلا إيموجي وبلا CDN.
-- **النشر:** GitHub Pages عبر `.github/workflows/pages.yml`؛ الإصدارات عبر `.github/workflows/release.yml`؛ القناة `main` والوسم `v0.3.0`.
+- **الموقع:** 1,606 صفحة + 404، 16 ملف تحميل، بحث فوري، شبكة تفاعلية، JSON-LD/Sitemap/OG، بلا إيموجي وبلا CDN، على النطاق المخصص `tibb-nabawi.i8x.net` (`CNAME` مولّد من `base_url`).
+- **النشر:** GitHub Pages على النطاق المخصص `tibb-nabawi.i8x.net` عبر `.github/workflows/pages.yml` (يلزم سجل DNS: `CNAME tibb-nabawi → rn0x.github.io`)؛ الإصدارات عبر `.github/workflows/release.yml`؛ القناة `main` والوسم `v0.3.0`.
+- **الخطوط والعرض:** حُدّثت خطوط Amiri/Plex لتشمل القوسين `(` و`)` معاً (إصلاح انعكاس الأقواس في النص العربي RTL)، وأُضيف `pmkb-honorifics.woff2` (Noto Naskh Arabic، نطاق محدود) لأيقونات التحية `﵀–﵄` و`﷿` التي لا يحويها Amiri.

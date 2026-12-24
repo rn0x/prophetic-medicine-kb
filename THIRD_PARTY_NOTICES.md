@@ -43,11 +43,12 @@ All other external image candidates (rate-limited or license-rejected) are recor
 
 | Font | Copyright | License | Source |
 |---|---|---|---|
-| Amiri (Regular, Bold) | © 2010–2025 Khaled Hosny / Amiri Project Authors | **SIL OFL 1.1** | https://github.com/aliftype/amiri · https://fontsource.org/fonts/amiri |
-| IBM Plex Sans Arabic (Regular, SemiBold) | © 2017 IBM Corp. | **SIL OFL 1.1** | https://github.com/IBM/plex · https://fontsource.org/fonts/ibm-plex-sans-arabic |
+| Amiri (Regular, Bold) — project WOFF2 subset | © 2010–2025 Khaled Hosny / Amiri Project Authors | **SIL OFL 1.1** | https://github.com/aliftype/amiri · https://github.com/google/fonts/tree/main/ofl/amiri |
+| IBM Plex Sans Arabic (Regular, SemiBold) — project WOFF2 subset | © 2017 IBM Corp. | **SIL OFL 1.1** | https://github.com/IBM/plex · https://github.com/google/fonts/tree/main/ofl/ibmplexsansarabic |
+| Noto Naskh Arabic (subset: honorific ligatures U+FD40–FD45, U+FDFF only) | © 2014–2025 The Noto Project Authors | **SIL OFL 1.1** | https://github.com/notofonts/arabic · https://github.com/google/fonts/tree/main/ofl/notonaskharabic |
 
-The fonts are self-hosted WOFF2 Arabic subsets obtained via Fontsource and are not part of the
-dataset; see `site/assets/fonts/LICENSE-NOTICE.md`.
+The fonts are self-hosted WOFF2 Arabic subsets built from the upstream regular/bold TTFs and are
+not part of the dataset; see `site/assets/fonts/LICENSE-NOTICE.md`.
 
 ## 4. Important notes
 

@@ -16,18 +16,20 @@
   <img src="docs/assets/badges/database.svg" alt="SQLite FTS5">
   <img src="docs/assets/badges/images.svg" alt="Freely licensed images">
   <img src="docs/assets/badges/site.svg" alt="Static site, no CDN">
+  <a href="https://github.com/rn0x/prophetic-medicine-kb/releases"><img src="https://img.shields.io/github/downloads/rn0x/prophetic-medicine-kb/total?style=flat-square&amp;label=release%20downloads&amp;color=0e4a38" alt="Total release downloads from GitHub Releases"></a>
+  <a href="https://github.com/rn0x/prophetic-medicine-kb/releases/latest"><img src="https://img.shields.io/github/v/release/rn0x/prophetic-medicine-kb?style=flat-square&amp;label=release&amp;color=9c6f22" alt="Latest release"></a>
 </p>
 
 <p align="center">
   <a href="README.md"><strong>العربية</strong></a> ·
-  <a href="https://rn0x.github.io/prophetic-medicine-kb/"><strong>Static website</strong></a> ·
+  <a href="https://tibb-nabawi.i8x.net/"><strong>Static website</strong></a> ·
   <a href="https://github.com/rn0x/prophetic-medicine-kb/releases/latest"><strong>Releases & downloads</strong></a> ·
   <a href="docs/verification-report.md"><strong>Verification report</strong></a> ·
   <a href="docs/coverage-report.md"><strong>Coverage report</strong></a>
 </p>
 
 <p align="center">
-  <a href="https://rn0x.github.io/prophetic-medicine-kb/"><img src="docs/assets/site-preview.png" alt="The static showcase site" width="100%"></a>
+  <a href="https://tibb-nabawi.i8x.net/"><img src="docs/assets/site-preview.png" alt="The static showcase site" width="100%"></a>
 </p>
 
 ---
@@ -57,7 +59,7 @@ A research/educational heritage project that turns a scanned, image-only PDF (61
 | **Name verification** | **98 / 98** Latin/chemical names verified externally (**86** in the public entities) |
 | **Images** | **240** freely licensed images · **219** linked to public entities and shown on the site |
 | **Data** | **35** data tables + `meta` · **596** RAG chunks · **1427** QA items · **382** pages with separated edition footnotes (local only) |
-| **Quality** | **27 / 27** acceptance checks passed · **46** pytest tests · **1,606** static pages |
+| **Quality** | **27 / 27** acceptance checks passed · **47** pytest tests · **1,606** static pages · **1280×640** repository social-preview image |
 
 > All numbers are computed from the public export (pages 11–598) after the latest build. See [docs/coverage-report.md](docs/coverage-report.md) and [docs/verification-report.md](docs/verification-report.md).
 
@@ -74,7 +76,7 @@ A research/educational heritage project that turns a scanned, image-only PDF (61
 | [Docs & licenses](site/downloads/pmkb-public-docs.zip) | README, attribution, licenses, reports |
 
 - All files are also listed with sizes and SHA-256 checksums on the site's data page: [site/data/index.html](site/data/index.html), together with copy-ready **SQL · Python · Node.js · Android (Kotlin) · RAG · CLI** examples.
-- Release archives: [GitHub Releases](https://github.com/rn0x/prophetic-medicine-kb/releases/latest).
+- Release archives: [GitHub Releases](https://github.com/rn0x/prophetic-medicine-kb/releases/latest); the live count of release downloads is shown in the `release downloads` badge at the top.
 - **Scope:** the public-domain author text only (pp. 11–598). Edition front matter (1–10), the index (599–617), editor footnotes, scan images and the source PDF are **not** published.
 
 ## <img src="docs/assets/icons/terminal.svg" width="22" height="22" alt=""> Quick start
@@ -131,7 +133,7 @@ More: [examples/README.md](examples/README.md) · [docs/integration.md](docs/int
 - **SEO:** unique titles/descriptions, canonical URLs, Open Graph/Twitter cards, JSON-LD (`WebSite` + `SearchAction`, `Dataset`, `DefinedTerm`, `CreativeWork`/`Quotation`/`Chapter`, `BreadcrumbList`), `sitemap.xml`, `robots.txt`, `manifest.webmanifest`, `llms.txt`, `404.html`.
 - **Features:** instant Arabic search page, light/dark themes, responsive RTL layout, consistent line SVG icons (no emoji), interactive canvas knowledge graph, data page with downloads (SQLite and ZIP archives) and usage snippets.
 - **Build:** `python scripts/build_brand.py && python scripts/build_site.py` — reads only `data/exports/public/`.
-- **Deploy:** `.github/workflows/pages.yml` publishes `site/` to GitHub Pages: <https://rn0x.github.io/prophetic-medicine-kb/>.
+- **Deploy (custom domain):** `.github/workflows/pages.yml` publishes `site/` to GitHub Pages at `tibb-nabawi.i8x.net`; the `CNAME` file is generated in `site/` from `base_url`. DNS setup: a `CNAME` record named `tibb-nabawi` pointing to `rn0x.github.io` (DNS only if the zone is on Cloudflare), then enable `Enforce HTTPS`. URL: <https://tibb-nabawi.i8x.net/>.
 - Full guide: [docs/site.md](docs/site.md).
 
 ## <img src="docs/assets/icons/spark.svg" width="22" height="22" alt=""> Methodology, verification & review
@@ -157,7 +159,7 @@ More: [examples/README.md](examples/README.md) · [docs/integration.md](docs/int
 | **Author's heritage text** (pp. 11–598) | **Public Domain** (author died 751 AH / 1350 CE) | [LICENSE-DATA](LICENSE-DATA) |
 | **Project-created structured data** (entities, cards, claims, relations, verification metadata, RAG/training) | **CC BY 4.0** | [LICENSE-DATA](LICENSE-DATA) |
 | **External images** | **CC0 / Public Domain / CC BY / CC BY-SA** per file with attribution | [ATTRIBUTION.md](ATTRIBUTION.md) |
-| **Fonts** (Amiri · IBM Plex Sans Arabic) | **SIL OFL 1.1** | [LICENSE-NOTICE.md](site/assets/fonts/LICENSE-NOTICE.md) |
+| **Fonts** (Amiri · IBM Plex Sans Arabic · Noto Naskh Arabic for honorific ligatures) | **SIL OFL 1.1** | [LICENSE-NOTICE.md](site/assets/fonts/LICENSE-NOTICE.md) |
 | **Edition matter** (front matter 1–10, index 599–617, editor footnotes, scan images, PDF) | unresolved rights — **local only, not published** | [data/release_policy.json](data/release_policy.json) |
 
 ## <img src="docs/assets/icons/alert.svg" width="22" height="22" alt=""> Known limitations

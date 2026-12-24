@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T17:31:51+00:00",
- "base_url": "https://rn0x.github.io/prophetic-medicine-kb",
+ "generated_at": "2026-12-24T18:13:25+00:00",
+ "base_url": "https://tibb-nabawi.i8x.net",
  "version": "0.3.0",
  "counts": {
   "entities": 233,
@@ -64,18 +64,18 @@
   },
   {
    "name": "pmkb-public-images.zip",
-   "size": 32608730,
-   "sha256": "213e66a72a5f2d2c86b8ed0b64232ada5c11ebc94457c25c2d13f99d0d01818a"
+   "size": 32608794,
+   "sha256": "df61e3bca69ed1b1c9b9efb3f6f8fe3636c1afbfc4b0ee6b26ae57e1414ba090"
   },
   {
    "name": "pmkb-public-docs.zip",
-   "size": 49862,
-   "sha256": "0ed79a8f5adc8b259094292e8c7d7a3109cb274f8bb0d9a2e9c2a229d7dc2c91"
+   "size": 51094,
+   "sha256": "a655b0b65ee5c50f249d23bc8c3c1eb6f6d221c4dc11091755fe862fb03f4e08"
   },
   {
    "name": "ATTRIBUTION.md",
-   "size": 54025,
-   "sha256": "26efb392b5a4a966389706747f7e041f2ed0174588e0802435051d633371be00"
+   "size": 54178,
+   "sha256": "6423edd28b2eaeb14dab235af0b445d5eb4683b0feb668bffca8b14b497fad7f"
   },
   {
    "name": "LICENSE-DATA.txt",
@@ -89,18 +89,18 @@
   },
   {
    "name": "CITATION.cff",
-   "size": 2691,
-   "sha256": "90d6cec1069c2efad1d6af64159291d2f409ce39b93c872aa87e3572c0d8ef38"
+   "size": 2674,
+   "sha256": "2520b4c2878da8af6270e5a998cc4f2739352ad6fa8d3d13f25a9b6db2c2170e"
   },
   {
    "name": "coverage-report.md",
    "size": 10919,
-   "sha256": "27d466aa6bf1340375ecc1b0937ab6ec2dac8fd9da73f21fc9d91a78c330000d"
+   "sha256": "06f97dbc2ace26e408258f52d687e4e380b68f621bb4c4a4a68eb441160d31bb"
   },
   {
    "name": "verification-report.md",
-   "size": 14287,
-   "sha256": "e71ab6a70af5e090824b87bb5e0f865c877467153dbf1ee6ae0666baf926b15a"
+   "size": 15446,
+   "sha256": "23a4e0ed0da2cdf9f0cc6be7f2193c1d7494856007db123df9aade5e3a2894f0"
   }
  ],
  "files": {

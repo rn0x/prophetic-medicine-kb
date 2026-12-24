@@ -11,13 +11,18 @@ Run before scripts/build_site.py (so site/assets/brand gets the PNG/SVG files).
 """
 from __future__ import annotations
 
+import base64
+import io
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "site_src"
@@ -26,6 +31,11 @@ FONTS = SRC / "fonts"
 DOCS_ASSETS = ROOT / "docs" / "assets"
 BADGES = DOCS_ASSETS / "badges"
 TMP = ROOT / "build_tmp" / "brand"
+
+_SITE_CFG = json.loads((ROOT / "config" / "site.json").read_text(encoding="utf-8")) if (ROOT / "config" / "site.json").exists() else {}
+BASE_URL = (_SITE_CFG.get("base_url") or "https://tibb-nabawi.i8x.net").rstrip("/")
+SITE_HOST = BASE_URL.split("://", 1)[-1].rstrip("/")
+REPO_SLUG = (_SITE_CFG.get("repo_url") or "https://github.com/rn0x/prophetic-medicine-kb").split("github.com/", 1)[-1].strip("/")
 
 CHROME_CANDIDATES = [
     os.environ.get("CHROME_BIN", ""),
@@ -57,9 +67,10 @@ def font_css() -> str:
 @font-face {{ font-family: "Amiri"; src: url("{font_url('amiri-400.woff2')}") format("woff2"); font-weight: 400; }}
 @font-face {{ font-family: "Plex"; src: url("{font_url('plex-arabic-600.woff2')}") format("woff2"); font-weight: 600; }}
 @font-face {{ font-family: "Plex"; src: url("{font_url('plex-arabic-400.woff2')}") format("woff2"); font-weight: 400; }}
+@font-face {{ font-family: "PMKB Honorifics"; src: url("{font_url('pmkb-honorifics.woff2')}") format("woff2"); font-weight: 400 700; unicode-range: U+FD40-FD45, U+FDFF; }}
 * {{ box-sizing: border-box; }} html, body {{ margin: 0; padding: 0; }}
-body {{ font-family: "Plex", "Segoe UI", Tahoma, sans-serif; direction: rtl; }}
-.display {{ font-family: "Amiri", serif; }}
+body {{ font-family: "Plex", "PMKB Honorifics", "Segoe UI", Tahoma, sans-serif; direction: rtl; }}
+.display {{ font-family: "Amiri", "PMKB Honorifics", serif; }}
 """
 
 
@@ -79,36 +90,82 @@ def shot(html: str, out: Path, width: int, height: int, transparent: bool = Fals
     print(f"rendered {out.relative_to(ROOT)} ({out.stat().st_size // 1024} KB)")
 
 
-def png_from_svg(svg_path: Path, out: Path, size: int, transparent: bool = True) -> None:
-    svg = svg_path.read_text(encoding="utf-8")
-    html = f"""<!doctype html><html><head><meta charset="utf-8"><style>html,body{{margin:0;padding:0;background:transparent}}
-svg{{display:block;width:{size}px;height:{size}px}}</style></head><body>{svg}</body></html>"""
-    shot(html, out, size, size, transparent=transparent)
+def _svg_mark_png_source() -> Path:
+    """Pixel source for the logo mark: extract an embedded raster (data:image/png;base64,...)
+    from logo-mark.svg when present (keeps the supplied artwork pixel-exact), else rasterise the SVG."""
+    svg_path = BRAND / "logo-mark.svg"
+    txt = svg_path.read_text(encoding="utf-8")
+    m = re.search(r"data:image/(?:png|jpe?g);base64,([A-Za-z0-9+/=\s]+)", txt)
+    out = TMP / "logo-mark-source.png"
+    if m:
+        raw = base64.b64decode(re.sub(r"\s+", "", m.group(1)))
+        Image.open(io.BytesIO(raw)).convert("RGBA").save(out)
+    else:
+        png_from_svg(svg_path, out, 1024)
+    return out
+
+
+def _trimmed_mark():
+    """Square transparent crop of the logo mark (trimmed transparent margins)."""
+    im = Image.open(_svg_mark_png_source()).convert("RGBA")
+    bbox = im.getchannel("A").getbbox() or im.getbbox()
+    if bbox:
+        im = im.crop(bbox)
+    side = max(im.size)
+    sq = Image.new("RGBA", (side, side), (0, 0, 0, 0))
+    sq.paste(im, ((side - im.width) // 2, (side - im.height) // 2), im)
+    return sq
+
+
+def _mark_canvas(size: int, pad: float = 0.0, bg: tuple[int, int, int, int] | None = None):
+    mark = _trimmed_mark()
+    canvas = Image.new("RGBA", (size, size), bg or (0, 0, 0, 0))
+    inner = max(1, int(round(size * (1 - 2 * pad))))
+    mark = mark.resize((inner, inner), Image.LANCZOS)
+    off = (size - inner) // 2
+    canvas.alpha_composite(mark, (off, off))
+    return canvas
+
+
+def _mark_data_uri(size: int, pad: float = 0.0) -> str:
+    buf = io.BytesIO()
+    _mark_canvas(size, pad).save(buf, "PNG", optimize=True)
+    return "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode("ascii")
+
+
+def _save_mark_png(out: Path, size: int, pad: float = 0.0, bg: tuple[int, int, int, int] | None = None) -> None:
+    _mark_canvas(size, pad, bg).save(out, "PNG", optimize=True)
 
 
 def make_icons() -> None:
-    mark = BRAND / "logo-mark.svg"
-    (BRAND / "favicon.svg").write_text(mark.read_text(encoding="utf-8"), encoding="utf-8")
-    for name, size in (("icon-512.png", 512), ("icon-192.png", 192), ("apple-touch-icon.png", 180),
-                       ("favicon-32.png", 32), ("favicon-16.png", 16)):
-        png_from_svg(mark, BRAND / name, size)
+    # Web mark + favicons (transparent); app icons on a soft cream tile (safe zone respected for maskable)
+    _save_mark_png(BRAND / "logo-mark.png", 512, pad=0.02)
+    _save_mark_png(BRAND / "favicon-32.png", 32, pad=0.02)
+    _save_mark_png(BRAND / "favicon-16.png", 16, pad=0.0)
+    for name, size in (("icon-512.png", 512), ("icon-192.png", 192), ("apple-touch-icon.png", 180)):
+        _save_mark_png(BRAND / name, size, pad=0.13, bg=(247, 243, 234, 255))
+    # compact SVG favicon: embeds a 64px PNG instead of the full 1254px artwork
+    fav = _mark_data_uri(64, pad=0.02)
+    (BRAND / "favicon.svg").write_text(
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="موسوعة الطب النبوي">'
+        f'<title>موسوعة الطب النبوي</title><image width="64" height="64" href="{fav}"/></svg>\n', encoding="utf-8")
     try:
-        from PIL import Image
         ico = Image.open(BRAND / "favicon-32.png").convert("RGBA")
         ico.save(BRAND / "favicon.ico", sizes=[(16, 16), (32, 32), (48, 48)])
         print("wrote favicon.ico")
     except Exception as exc:  # noqa: BLE001
         print("favicon.ico skipped:", exc)
+    print("wrote logo-mark.png, favicon.svg and app icons from the supplied logo")
 
 
 def lockup_html(dark: bool = False) -> str:
-    mark = (BRAND / "logo-mark.svg").read_text(encoding="utf-8")
+    mark = f'<img src="{_mark_data_uri(360)}" alt="" width="208" height="208" style="display:block;width:208px;height:208px;object-fit:contain">'
     fg = "#f4efe3" if dark else "#15251d"
     sub = "#d9c7a3" if dark else "#6b766e"
     return f"""<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>{font_css()}
 html,body{{background:transparent}} .wrap{{width:1120px;height:260px;display:flex;align-items:center;gap:38px;padding:0 16px}}
-.mark{{width:208px;height:208px;flex:0 0 auto}} .mark svg{{width:208px;height:208px;display:block}}
-.t{{display:flex;flex-direction:column;gap:6px}} .ar{{font-family:"Amiri";font-weight:700;font-size:104px;line-height:1.05;color:{fg};white-space:nowrap}}
+.mark{{width:208px;height:208px;flex:0 0 auto}} .mark img{{display:block;width:208px;height:208px;object-fit:contain}}
+.t{{display:flex;flex-direction:column;gap:6px}} .ar{{font-family:"Amiri","PMKB Honorifics";font-weight:700;font-size:104px;line-height:1.05;color:{fg};white-space:nowrap}}
 .en{{font-weight:600;font-size:29px;letter-spacing:.02em;color:{sub};direction:ltr;text-align:right}}
 .tag{{font-size:22px;color:{sub};margin-top:4px}}</style></head><body>
 <div class="wrap"><div class="mark">{mark}</div><div class="t"><div class="ar">موسوعة الطب النبوي</div><div class="en">PROPHETIC MEDICINE KNOWLEDGE BASE</div><div class="tag">قاعدة معرفة رقمية مفتوحة المصدر · ابن قيم الجوزية</div></div></div>
@@ -135,7 +192,7 @@ def data() -> dict:
 
 def make_og() -> None:
     c = data()["counts"]
-    mark = (BRAND / "logo-mark.svg").read_text(encoding="utf-8")
+    mark = f'<img src="{_mark_data_uri(320)}" alt="" width="104" height="104" style="display:block;width:104px;height:104px;object-fit:contain">'
     stats = [("233" if not c.get("entities") else c["entities"], "عنصراً معرفياً"), ("230" if not c.get("cards") else c["cards"], "بطاقة اقتباسية"),
              (c.get("passages", 636), "مقطعاً من المتن"), (c.get("hadiths", 337), "حديثاً منقولاً"), (c.get("taxonomy", 86), "اسم علمي متحقق")]
     stats_html = "".join(f'<div class="s"><b>{v}</b><span>{l}</span></div>' for v, l in stats)
@@ -158,20 +215,26 @@ body{{width:1200px;height:630px;background:radial-gradient(60% 70% at 88% 10%, #
 <div class="top"><div style="width:104px;height:104px">{mark}</div><div><div class="eyebrow">موسوعة رقمية مفتوحة المصدر · الإصدار v0.3.0</div><h1>موسوعة الطب النبوي</h1><div class="en">PROPHETIC MEDICINE KNOWLEDGE BASE · IBN QAYYIM AL-JAWZIYYA</div></div></div>
 <div class="mid"><p>من النسخة المصوّرة لكتاب «الطب النبوي» إلى قاعدة معرفة عربية: عناصر وبطاقات وأحاديث ومراجع قرآنية وصور موثقة الترخيص — بيانات مفتوحة للبحث والتحليل والذكاء الاصطناعي.</p>
 <div class="chips"><span class="chip">{c.get("passages", 636)} مقطعاً من متن المؤلف</span><span class="chip">OCR عربي محلي</span><span class="chip">تحقق خارجي من الأسماء العلمية</span><span class="chip">SQLite · JSON · Parquet · RAG</span></div></div>
-<div class="bottom"><div class="stats">{stats_html}</div><div class="url">rn0x.github.io/prophetic-medicine-kb</div></div>
+<div class="bottom"><div class="stats">{stats_html}</div><div class="url">{SITE_HOST}</div></div>
 </body></html>"""
     shot(html, BRAND / "og-image.png", 1200, 630)
-    shutil.copyfile(BRAND / "og-image.png", DOCS_ASSETS / "social-preview.png")
+    # GitHub recommends 1280x640 for repository social previews: scale and centre-crop the 1200x630 card.
+    og = Image.open(BRAND / "og-image.png").convert("RGB")
+    w = 1280
+    h = round(og.height * w / og.width)
+    og = og.resize((w, h), Image.LANCZOS)
+    top = max(0, (h - 640) // 2)
+    og.crop((0, top, w, top + 640)).save(DOCS_ASSETS / "social-preview.png", "PNG", optimize=True)
 
 
 def make_banner() -> None:
     c = data()["counts"]
-    mark = (BRAND / "logo-mark.svg").read_text(encoding="utf-8")
+    mark = f'<img src="{_mark_data_uri(320)}" alt="" width="150" height="150" style="display:block;width:150px;height:150px;object-fit:contain">'
     html = f"""<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>{font_css()}
 body{{width:1280px;height:420px;background:radial-gradient(55% 80% at 90% 10%, #1c6a53, transparent 60%), radial-gradient(40% 60% at 0% 100%, #24412f, transparent 60%), #0c211b;color:#f5efe2;position:relative;overflow:hidden}}
 .pat{{position:absolute;inset:0;opacity:.55;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23e3bd78' stroke-opacity='.13' stroke-width='1'%3E%3Cpath d='M48 8l9 22 22-9-9 22 22 9-22 9 9 22-22-9-9 22-9-22-22 9 9-22-22-9 22-9-9-22 22 9z'/%3E%3Ccircle cx='48' cy='48' r='10'/%3E%3C/g%3E%3C/svg%3E");mask-image:linear-gradient(270deg,#000,transparent 62%)}}
 .wrap{{position:relative;height:100%;display:flex;align-items:center;justify-content:space-between;padding:0 64px}}
-.right{{display:flex;align-items:center;gap:30px}} .mark{{width:150px;height:150px}} .mark svg{{width:150px;height:150px}}
+.right{{display:flex;align-items:center;gap:30px}} .mark{{width:150px;height:150px}} .mark img{{display:block;width:150px;height:150px;object-fit:contain}}
 h1{{font-family:"Amiri";font-weight:700;font-size:86px;line-height:1.05;margin:0}} .eyebrow{{font-size:21px;color:#e3bd78;margin-bottom:8px}}
 .en{{font-size:19px;letter-spacing:.15em;color:#b9c9bf;direction:ltr;text-align:right;margin-top:8px}} .sub{{font-size:24px;color:#e9e2d2;margin-top:10px}}
 .left{{display:flex;flex-direction:column;gap:10px;min-width:300px}}
@@ -250,7 +313,7 @@ h3{{font-family:"Amiri";font-size:31px;margin:0 0 6px}} p{{margin:0;font-size:17
 .bar b{{color:#f0d391;font-weight:600}} .bar span{{color:#d7e2da}}
 </style></head><body><div class="pat"></div><div class="k">ماذا يقدّم المشروع؟</div><h1>موسوعة الطب النبوي الرقمية</h1>
 <div class="grid">{fh}</div>
-<div class="bar"><span><b>MIT</b> للكود · <b>CC BY 4.0</b> للبيانات المنظمة · <b>الملك العام</b> للنص التراثي · الصور بحسب كل ملف</span><span>rn0x.github.io/prophetic-medicine-kb</span></div>
+<div class="bar"><span><b>MIT</b> للكود · <b>CC BY 4.0</b> للبيانات المنظمة · <b>الملك العام</b> للنص التراثي · الصور بحسب كل ملف</span><span>{SITE_HOST}</span></div>
 </body></html>"""
     shot(html, DOCS_ASSETS / "features.png", 1400, 820)
 

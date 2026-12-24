@@ -16,18 +16,20 @@
   <img src="docs/assets/badges/database.svg" alt="SQLite FTS5">
   <img src="docs/assets/badges/images.svg" alt="صور حرة الترخيص">
   <img src="docs/assets/badges/site.svg" alt="موقع ثابت بلا CDN">
+  <a href="https://github.com/rn0x/prophetic-medicine-kb/releases"><img src="https://img.shields.io/github/downloads/rn0x/prophetic-medicine-kb/total?style=flat-square&amp;label=release%20downloads&amp;color=0e4a38" alt="إجمالي تنزيلات الإصدارات من GitHub Releases"></a>
+  <a href="https://github.com/rn0x/prophetic-medicine-kb/releases/latest"><img src="https://img.shields.io/github/v/release/rn0x/prophetic-medicine-kb?style=flat-square&amp;label=release&amp;color=9c6f22" alt="أحدث إصدار"></a>
 </p>
 
 <p align="center">
   <a href="README_EN.md"><strong>English</strong></a> ·
-  <a href="https://rn0x.github.io/prophetic-medicine-kb/"><strong>الموقع الثابت</strong></a> ·
+  <a href="https://tibb-nabawi.i8x.net/"><strong>الموقع الثابت</strong></a> ·
   <a href="https://github.com/rn0x/prophetic-medicine-kb/releases/latest"><strong>الإصدارات والتنزيل</strong></a> ·
   <a href="docs/verification-report.md"><strong>تقرير التحقق</strong></a> ·
   <a href="docs/coverage-report.md"><strong>تقرير التغطية</strong></a>
 </p>
 
 <p align="center">
-  <a href="https://rn0x.github.io/prophetic-medicine-kb/"><img src="docs/assets/site-preview.png" alt="لقطة من الموقع الثابت لموسوعة الطب النبوي" width="100%"></a>
+  <a href="https://tibb-nabawi.i8x.net/"><img src="docs/assets/site-preview.png" alt="لقطة من الموقع الثابت لموسوعة الطب النبوي" width="100%"></a>
 </p>
 
 ---
@@ -57,7 +59,7 @@
 | **التحقق العلمي** | **98 / 98** اسماً لاتينياً/كيميائياً متحققاً خارجياً (منها **86** في العناصر العامة) |
 | **الصور** | **240** صورة حرة الترخيص · **219** مرتبطة بالعناصر العامة ومعروضة في الموقع |
 | **البيانات** | **35** جدول بيانات + `meta` · **596** مقطع RAG · **1427** مثال تدريب · **382** صفحة فُصلت حواشيها محلياً |
-| **الجودة** | **27 / 27** فحص قبول ناجح · **46** اختبار pytest · **1,606** صفحة موقع ثابت |
+| **الجودة** | **27 / 27** فحص قبول ناجح · **47** اختبار pytest · **1,606** صفحة موقع ثابت · **1280×640** صورة مشاركة للمستودع |
 
 > جميع الأرقام محسوبة من التصدير العام (صفحات 11–598) بعد آخر بناء. راجع [docs/coverage-report.md](docs/coverage-report.md) و[docs/verification-report.md](docs/verification-report.md).
 
@@ -74,7 +76,7 @@
 | [الوثائق والتراخيص](site/downloads/pmkb-public-docs.zip) | README والنسب والتراخيص والتقارير | ZIP |
 
 - كل الملفات متاحة أيضاً في صفحة التحميل [site/data/index.html](site/data/index.html) ومع أحجام وبصمات SHA-256، ومعها أمثلة **SQL · Python · Node.js · Android (Kotlin) · RAG · CLI**.
-- الإصدار الحالي وأرشيفاته الكاملة على [GitHub Releases](https://github.com/rn0x/prophetic-medicine-kb/releases/latest).
+- الإصدار الحالي وأرشيفاته الكاملة على [GitHub Releases](https://github.com/rn0x/prophetic-medicine-kb/releases/latest)، وعدد تنزيلات الإصدارات يظهر حياً في شارة `release downloads` أعلى الصفحة.
 - **نطاق الملفات:** النص التراثي للمؤلف (ص 11–598) فقط. لا تشمل مقدمات الطبعة (1–10)، ولا الفهرس (599–617)، ولا حواشي المحقق التحريرية، ولا صور المسح، ولا الملف الأصلي.
 
 ## <img src="docs/assets/icons/terminal.svg" width="22" height="22" alt=""> بدء سريع
@@ -181,7 +183,7 @@ db.close()
 - **بحث فوري عربي** يتجاهل التشكيل والهمزات والتاء المربوطة والألف المقصورة، في صفحة [search](site/search/index.html)، مع روابط قابلة للمشاركة (`?q=...&kind=...`).
 - **تجربة:** وضع نهاري/ليلي، تصميم RTL متجاوب، أيقونات SVG خطية متسقة (بلا أي إيموجي)، شبكة ترابط تفاعلية على Canvas، وفلاتر فورية للفهارس.
 - **بناء الموقع:** `python scripts/build_brand.py && python scripts/build_site.py` — يقرأ `data/exports/public/` فقط ولا يلمس البيانات المحلية.
-- **GitHub Pages:** `.github/workflows/pages.yml` ينشر `site/` تلقائياً. العنوان الافتراضي: <https://rn0x.github.io/prophetic-medicine-kb/>.
+- **GitHub Pages على النطاق المخصص:** `.github/workflows/pages.yml` ينشر `site/` تلقائياً على `tibb-nabawi.i8x.net`، وملف `CNAME` يُولَّد داخل `site/` من `base_url`. إعداد DNS المطلوب: سجل `CNAME` للاسم `tibb-nabawi` يشير إلى `rn0x.github.io` (وضع DNS only إن كان النطاق على Cloudflare)، ثم `Enforce HTTPS`. العنوان: <https://tibb-nabawi.i8x.net/>.
 - الدليل الكامل: [docs/site.md](docs/site.md).
 
 ## <img src="docs/assets/icons/spark.svg" width="22" height="22" alt=""> المنهجية والتحقق والمراجعة
@@ -218,7 +220,7 @@ db.close()
 | **النص التراثي** لمتن المؤلف (ص 11–598) | **الملك العام (Public Domain)** — المؤلف توفي 751هـ/1350م | [LICENSE-DATA](LICENSE-DATA) |
 | **البيانات المنظمة** (عناصر، بطاقات، ادعاءات، علاقات، تحقق، RAG، تدريب) | **CC BY 4.0** — استخدام تجاري وتعديل وتوزيع مع النسب | [LICENSE-DATA](LICENSE-DATA) |
 | **الصور الخارجية** | **CC0 / Public Domain / CC BY / CC BY-SA** لكل ملف على حدة مع النسب | [ATTRIBUTION.md](ATTRIBUTION.md) |
-| **الخطوط** (Amiri · IBM Plex Sans Arabic) | **SIL OFL 1.1** | [LICENSE-NOTICE.md](site/assets/fonts/LICENSE-NOTICE.md) |
+| **الخطوط** (Amiri · IBM Plex Sans Arabic · Noto Naskh Arabic لأيقونات التحية) | **SIL OFL 1.1** | [LICENSE-NOTICE.md](site/assets/fonts/LICENSE-NOTICE.md) |
 | **مواد الطبعة** (مقدمات 1–10، فهرس 599–617، حواشي المحقق، صور المسح، PDF) | غير محسومة الحقوق — **محلية فقط وغير منشورة** | [data/release_policy.json](data/release_policy.json) |
 
 **النسب المقترح للبيانات:** «موسوعة الطب النبوي — Prophetic-Medicine-KB contributors (2026)، الإصدار 0.3.0، https://github.com/rn0x/prophetic-medicine-kb، رخصة البيانات CC BY 4.0. المصدر: الطب النبوي لابن قيم الجوزية (الملك العام).»

@@ -33,7 +33,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterable
-from urllib.parse import quote
+from urllib.parse import quote, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
@@ -210,7 +210,7 @@ class Site:
         cfgp = ROOT / "config" / "site.json"
         self.cfg = json.loads(cfgp.read_text(encoding="utf-8")) if cfgp.exists() else {}
         self.base = (os.environ.get("SITE_BASE_URL") or os.environ.get("PMKB_SITE_BASE_URL")
-                     or self.cfg.get("base_url") or "https://rn0x.github.io/prophetic-medicine-kb").rstrip("/")
+                     or self.cfg.get("base_url") or "https://tibb-nabawi.i8x.net").rstrip("/")
         self.repo = (self.cfg.get("repo_url") or "https://github.com/rn0x/prophetic-medicine-kb").rstrip("/")
         self.version = config.VERSION
         self.build_date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
@@ -464,14 +464,11 @@ class Site:
         nav = "".join(
             f'<a href="{prefix}{href}"{" class=\"is-active\"" if active == key else ""}>{label}</a>'
             for key, label, href in nav_items)
-        logomark = (SRC / "brand" / "logo-mark.svg").read_text(encoding="utf-8")
-        logomark = re.sub(r'width="[^"]*"|height="[^"]*"', "", logomark, count=1)
-        logomark = logomark.replace("<svg ", '<svg width="38" height="38" ', 1)
         header = f'''
 <header class="site-header" id="siteHeader">
   <div class="container header-inner">
     <a class="brand" href="{prefix}index.html" aria-label="موسوعة الطب النبوي — الصفحة الرئيسية">
-      <span class="brand-mark">{logomark}</span>
+      <span class="brand-mark"><img src="{prefix}assets/brand/logo-mark.png" alt="" width="42" height="42" decoding="async"></span>
       <span class="brand-text"><strong>موسوعة الطب النبوي</strong><small>Prophetic Medicine Knowledge Base</small></span>
     </a>
     <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">{nav}</nav>
@@ -488,7 +485,7 @@ class Site:
 <footer class="site-footer">
   <div class="container footer-grid">
     <div>
-      <div class="brand footer-brand"><span class="brand-mark">{logomark}</span><span class="brand-text"><strong>موسوعة الطب النبوي</strong><small>Prophetic Medicine Knowledge Base</small></span></div>
+      <div class="brand footer-brand"><span class="brand-mark"><img src="{prefix}assets/brand/logo-mark.png" alt="" width="42" height="42" loading="lazy" decoding="async"></span><span class="brand-text"><strong>موسوعة الطب النبوي</strong><small>Prophetic Medicine Knowledge Base</small></span></div>
       <p class="footer-desc">قاعدة معرفة رقمية مفتوحة المصدر تحوّل «الطب النبوي» لابن قيم الجوزية إلى بيانات عربية منظّمة قابلة للبحث والتحليل والذكاء الاصطناعي، مع توثيق المنشأ وفصل الحقوق وبيان الحدود العلمية.</p>
     </div>
     <div>
@@ -738,8 +735,7 @@ class Site:
         ]
         hp = "".join(f'<div class="hp-item"><span class="ic">{icon(ic, 16)}</span><div><b>{fmt(n)}</b><small>{esc(lbl)}</small></div></div>'
                      for _, n, lbl, ic in hero_stats)
-        logomark = (SRC / "brand" / "logo-mark.svg").read_text(encoding="utf-8")
-        logomark = logomark.replace("<svg ", '<svg width="52" height="52" ', 1)
+        logomark = '<img src="assets/brand/logo-mark.png" alt="" width="48" height="48" decoding="async">'
         hero = f'''
 <section class="hero">
   <div class="hero-pattern" aria-hidden="true"></div>
@@ -2038,8 +2034,7 @@ python -m http.server 8000
 <div class="cta-row" style="justify-content:center"><a class="btn btn-primary" href="index.html">{icon("home", 17)} الصفحة الرئيسية</a><a class="btn btn-ghost" href="search/index.html">{icon("search", 17)} البحث الشامل</a><a class="btn btn-soft" href="entities/index.html">{icon("leaf", 17)} العناصر</a></div>
 </div></section>'''
         # 404 is served by GitHub Pages at arbitrary URL depths, so link from the site's base path.
-        base_path = "/" + self.base.split("://", 1)[-1].split("/", 1)[-1].strip("/")
-        base_path = "" if base_path == "/" else base_path
+        base_path = urlparse(self.base).path.rstrip("/")  # "" for a custom root domain, "/repo" for project Pages
         body_abs = (body.replace('href="index.html"', f'href="{base_path}/index.html"')
                         .replace('href="search/index.html"', f'href="{base_path}/search/index.html"')
                         .replace('href="entities/index.html"', f'href="{base_path}/entities/index.html"'))
@@ -2051,6 +2046,10 @@ python -m http.server 8000
     # ---- sitemap, robots, manifest, llms.txt ----
     def write_meta_files(self) -> None:
         self.downloads = getattr(self, "downloads", [])
+        # GitHub Pages custom domain (and any static host that reads CNAME); derived from base_url.
+        host = urlparse(self.base).hostname or ""
+        if host:
+            self.write("CNAME", host + "\n")
         urls = []
         for p in self.pages:
             urls.append(f'  <url><loc>{html.escape(self.clean_url(p["path"]))}</loc><lastmod>{self.build_date}</lastmod>'

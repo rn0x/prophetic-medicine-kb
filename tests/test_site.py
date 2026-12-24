@@ -34,12 +34,12 @@ def html_files() -> list[Path]:
 
 def test_site_files_present_and_self_contained():
     required = [
-        "index.html", "404.html", ".nojekyll", "robots.txt", "sitemap.xml", "manifest.webmanifest", "llms.txt",
+        "index.html", "404.html", "CNAME", ".nojekyll", "robots.txt", "sitemap.xml", "manifest.webmanifest", "llms.txt",
         "assets/css/site.css", "assets/js/site.js", "assets/js/search-data.js", "assets/js/graph-data.js",
-        "assets/brand/logo-mark.svg", "assets/brand/favicon.svg", "assets/brand/favicon.ico", "assets/brand/icon-512.png",
-        "assets/brand/icon-192.png", "assets/brand/apple-touch-icon.png", "assets/brand/og-image.png",
+        "assets/brand/logo-mark.svg", "assets/brand/logo-mark.png", "assets/brand/favicon.svg", "assets/brand/favicon.ico",
+        "assets/brand/icon-512.png", "assets/brand/icon-192.png", "assets/brand/apple-touch-icon.png", "assets/brand/og-image.png",
         "assets/fonts/amiri-400.woff2", "assets/fonts/amiri-700.woff2", "assets/fonts/plex-arabic-400.woff2",
-        "assets/fonts/plex-arabic-600.woff2", "assets/fonts/LICENSE-NOTICE.md",
+        "assets/fonts/plex-arabic-600.woff2", "assets/fonts/pmkb-honorifics.woff2", "assets/fonts/LICENSE-NOTICE.md",
         "downloads/pmkb_public.sqlite", "downloads/pmkb-public-jsonl.zip", "downloads/pmkb-public-parquet.zip",
         "downloads/pmkb-public-rag.zip", "downloads/pmkb-public-images.zip",
         "entities/index.html", "cards/index.html", "chapters/index.html", "hadiths/index.html", "quran/index.html",
@@ -279,9 +279,39 @@ def test_downloads_are_real_archives_and_public_sqlite_is_aligned():
         assert "qa_all.jsonl" in z.namelist() and "DATASET_CARD.md" in z.namelist()
 
 
+def test_custom_domain_cname_and_site_domain_seo():
+    from urllib.parse import urlparse
+    host = urlparse(BASE_URL).hostname
+    assert (SITE / "CNAME").read_text(encoding="utf-8").strip() == host, "CNAME must match the base_url host"
+    assert not urlparse(BASE_URL).path.strip("/"), "custom-domain site lives at the domain root"
+    robots = (SITE / "robots.txt").read_text(encoding="utf-8")
+    assert f"Sitemap: {BASE_URL}/sitemap.xml" in robots
+    sitemap = (SITE / "sitemap.xml").read_text(encoding="utf-8")
+    assert all(u.split("/")[2] == host for u in re.findall(r"<loc>([^<]+)</loc>", sitemap))
+    assert "github.io" not in sitemap
+    llms = (SITE / "llms.txt").read_text(encoding="utf-8")
+    assert f"({BASE_URL}/" in llms and "github.io" not in llms
+    # 404 on a root custom domain must link to root-absolute paths (never to /<host>/...)
+    nf = (SITE / "404.html").read_text(encoding="utf-8")
+    assert 'href="/index.html"' in nf and f'href="/{host}' not in nf
+    # logo is served as a cached image asset, never inlined into pages; icons stay small
+    assert (SITE / "assets/brand/logo-mark.png").stat().st_size < 200_000
+    assert (SITE / "assets/brand/icon-512.png").stat().st_size < 120_000
+    assert (SITE / "assets/brand/favicon.svg").stat().st_size < 20_000
+    for p in html_files():
+        text = p.read_text(encoding="utf-8")
+        # the original 673 KB logo SVG (a raster wrapped in <image>) must never be inlined into pages
+        assert "data:image/png;base64,iVBOR" not in text, f"raster logo inlined into {p.relative_to(SITE)}"
+        assert "xlink:href=\"data:image" not in text, f"logo SVG inlined into {p.relative_to(SITE)}"
+    assert (SITE / "index.html").stat().st_size < 120_000
+    assert (SITE / "cards/index.html").stat().st_size < 600_000
+    assert "PMKB Honorifics" in (SITE / "assets/css/site.css").read_text(encoding="utf-8")
+
+
 def test_social_and_brand_assets_correct_size():
     from PIL import Image
     assert Image.open(SITE / "assets/brand/og-image.png").size == (1200, 630)
+    assert Image.open(ROOT / "docs/assets/social-preview.png").size == (1280, 640)
     assert Image.open(SITE / "assets/brand/icon-512.png").size == (512, 512)
     assert Image.open(SITE / "assets/brand/icon-192.png").size == (192, 192)
     assert Image.open(SITE / "assets/brand/apple-touch-icon.png").size == (180, 180)

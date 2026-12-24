@@ -8,9 +8,14 @@
 @font-face { font-family: "IBM Plex Sans Arabic"; src: url("../fonts/plex-arabic-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "IBM Plex Sans Arabic"; src: url("../fonts/plex-arabic-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
 
+/* Amiri + IBM Plex Sans Arabic cover Arabic and basic punctuation (including both parentheses,
+   so bidi mirroring of "(...)" works correctly). PMKB Honorifics adds the Arabic ligature
+   honorifics (U+FD40-FD45, U+FDFF) that Amiri does not ship, via unicode-range only. */
+@font-face { font-family: "PMKB Honorifics"; src: url("../fonts/pmkb-honorifics.woff2") format("woff2"); font-weight: 400 700; font-style: normal; font-display: swap; unicode-range: U+FD40-FD45, U+FDFF; }
+
 :root {
-  --font-body: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, "Noto Sans Arabic", system-ui, sans-serif;
-  --font-display: "Amiri", "Noto Naskh Arabic", "Traditional Arabic", "Segoe UI", serif;
+  --font-body: "IBM Plex Sans Arabic", "PMKB Honorifics", "Segoe UI", Tahoma, "Noto Sans Arabic", system-ui, sans-serif;
+  --font-display: "Amiri", "PMKB Honorifics", "Noto Naskh Arabic", "Traditional Arabic", "Segoe UI", serif;
 
   --bg: #f7f3ea;
   --bg-2: #efe9dc;
@@ -156,8 +161,10 @@ kbd { font-family: ui-monospace, Consolas, monospace; font-size: 0.7rem; padding
 .site-header.is-scrolled { border-bottom-color: var(--line); box-shadow: 0 8px 28px -24px rgba(10, 30, 20, 0.55); background: color-mix(in srgb, var(--bg) 94%, transparent); }
 .header-inner { display: flex; align-items: center; gap: 1.3rem; }
 .brand { display: inline-flex; align-items: center; gap: 0.68rem; color: var(--brand); flex-shrink: 0; }
-.brand-mark { display: grid; place-items: center; }
+.brand-mark { display: grid; place-items: center; width: 42px; height: 42px; flex: 0 0 auto; }
 .brand-mark svg { display: block; }
+.brand-mark img { display: block; width: 100%; height: 100%; object-fit: contain; }
+[data-theme="dark"] .brand-mark { background: #f1f3ea; border-radius: 11px; padding: 3px; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.28; }
 .brand-text strong { font-family: var(--font-display); font-size: 1.24rem; color: var(--ink); font-weight: 700; }
 .brand-text small { font-size: 0.66rem; color: var(--muted); letter-spacing: 0.01em; }
@@ -192,8 +199,9 @@ kbd { font-family: ui-monospace, Consolas, monospace; font-size: 0.7rem; padding
 .hero-panel { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 1.4rem; box-shadow: var(--shadow-md); }
 .hero-panel::before { content: ""; position: absolute; inset: 12px -12px -12px 12px; border: 1px solid var(--gold-2); border-radius: var(--radius-lg); z-index: -1; opacity: 0.55; }
 .hp-head { display: flex; align-items: center; gap: 0.8rem; padding-bottom: 1rem; border-bottom: 1px solid var(--line); margin-bottom: 0.9rem; }
-.hp-head .hp-logo { width: 52px; height: 52px; border-radius: 14px; overflow: hidden; background: #0e4a38; display: grid; place-items: center; flex-shrink: 0; }
+.hp-head .hp-logo { width: 56px; height: 56px; border-radius: 15px; overflow: hidden; background: var(--surface-3); border: 1px solid var(--line); display: grid; place-items: center; flex-shrink: 0; padding: 4px; }
 .hp-head .hp-logo svg { width: 52px; height: 52px; }
+.hp-head .hp-logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .hp-head h2 { font-size: 1.35rem; }
 .hp-head small { color: var(--muted); font-size: 0.74rem; display: block; }
 .hp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.55rem; }
