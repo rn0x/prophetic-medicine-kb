@@ -1,35 +1,92 @@
 {
- "generated_at": "2026-12-24T00:00:00+00:00",
- "method": "فحص صفحات المصدر التي أعاد فيها OCR نصاً فارغاً + سجلات الجودة + قصّ الصور؛ القرار: قبول «لا نص» مع توثيق السبب.",
+ "generated_at": "2026-12-24T16:09:49+00:00",
+ "method": "مراجعة آلية مساعدة (OpenCode agent): مقارنة نصوص OCR بصور صفحات PDF من الملف المصدر، وفحص التكرار والكثافة اللونية/الحبرية، وإعادة OCR مع معالجة مسبقة للصفحات المتضررة. ليست مراجعة بشرية خبيرة.",
  "items": [
   {
    "page": 40,
    "decision": "accepted_no_text",
    "category": "photo_plate",
    "reason": "صفحة لوحة فوتوغرافية ملونة كاملة (بلا نص مطبوع)؛ قُصّت ضمن تحليل صور الكتاب (book_scan_photo) وهي محلية فقط لحقوق الطبعة.",
-   "evidence": ["data/raw/ocr/p0040.json", "data/images/book/p0040_plate.jpg"]
+   "evidence": [
+    "data/raw/ocr/p0040.json",
+    "data/images/book/p0040_plate.jpg"
+   ]
   },
   {
    "page": 614,
    "decision": "accepted_no_text",
    "category": "blank_or_faded_scan",
    "reason": "صفحة باهتة/بيضاء في نهاية الفهرس تحوي أثر طباعة خلفية غير مقروء في دقة المسح (448×659)؛ لا يوجد نص قابل للاستخراج، وليست ضمن نطاق النشر العام.",
-   "evidence": ["data/raw/ocr/p0614.json"]
+   "evidence": [
+    "data/raw/ocr/p0614.json"
+   ]
   },
   {
    "page": 615,
    "decision": "accepted_no_text",
    "category": "blank_or_faded_scan",
    "reason": "صفحة باهتة/بيضاء في نهاية الفهرس تحوي أثر طباعة خلفية غير مقروء؛ لا يوجد نص قابل للاستخراج، وليست ضمن نطاق النشر العام.",
-   "evidence": ["data/raw/ocr/p0615.json"]
+   "evidence": [
+    "data/raw/ocr/p0615.json"
+   ]
   },
   {
    "page": 616,
    "decision": "accepted_no_text",
    "category": "blank_or_faded_scan",
    "reason": "صفحة باهتة/بيضاء في نهاية الفهرس تحوي أثر طباعة خلفية غير مقروء؛ لا يوجد نص قابل للاستخراج، وليست ضمن نطاق النشر العام.",
-   "evidence": ["data/raw/ocr/p0616.json"]
+   "evidence": [
+    "data/raw/ocr/p0616.json"
+   ]
+  },
+  {
+   "page": 238,
+   "decision": "accepted_no_text",
+   "category": "faded_ghost_scan",
+   "reason": "صفحة شبه بيضاء تحوي طبعة شبحية باهتة جداً (حبر < 1% من المساحة) غير قابلة للقراءة في دقة المسح؛ النص السابق من OCR («المتوسط الحسابي ١٠٠٠…») هلوسة تكرارية رُفضت. استُبعدت من المقاطع.",
+   "evidence": [
+    "data/raw/ocr/p0238.json",
+    "صورة صفحة PDF 238"
+   ],
+   "reviewer": "ai_assisted_visual_check",
+   "reviewed_at": "2026-12-24T16:09:49+00:00"
+  },
+  {
+   "page": 406,
+   "decision": "accepted_no_text",
+   "category": "faded_ghost_scan",
+   "reason": "صفحة شبه بيضاء تحوي طبعة شبحية باهتة جداً (حبر < 1%) غير قابلة للقراءة؛ النص السابق («وذلك في ١٩٨٠/١٠/١٦…») هلوسة رُفضت. استُبعدت من المقاطع.",
+   "evidence": [
+    "data/raw/ocr/p0406.json",
+    "صورة صفحة PDF 406"
+   ],
+   "reviewer": "ai_assisted_visual_check",
+   "reviewed_at": "2026-12-24T16:09:49+00:00"
   }
  ],
- "not_accepted_note": "الصفحة 238 باهتة وأعادت نصاً غير موثوق (50 حرفاً) وهي باقية في أولوية المراجعة العالية ولم تُقبل كـ«لا نص»."
+ "not_accepted_note": "لا توجد الآن صفحات عالية الأولوية غير محسومة: 238 و406 (شبح باهت) و40 (لوحة فوتوغرافية) و614–616 (بيضاء/باهتة) قُبلت كـ«لا نص»، و282/333/540 أُعيد OCR لها بمعالجة مسبقة. تبقى الصفحات القصيرة طبيعياً (عناوين فصول/فواصل صفحات) موثقة في data/review/ocr_review_text_audit.json.",
+ "reocr_items": [
+  {
+   "page": 282,
+   "result": "reocr_preprocessed+mask",
+   "chars_before": 133,
+   "chars_after": 1311,
+   "fix": "تدرّج رمادي + موازنة تباين + إخفاء اللوحة الزخرفية أعلى الصفحة (0–44%)؛ تصحيح الآية يدوياً في data/review/text_corrections.json.",
+   "note": "الصورة الزخرفية نقش «وَبَشِّرِ الصَّابِرِينَ»."
+  },
+  {
+   "page": 333,
+   "result": "reocr_preprocessed",
+   "chars_before": 141,
+   "chars_after": 850,
+   "fix": "تدرّج رمادي + موازنة تباين؛ استُعيد المتن الكامل ومعه الحاشية (تفصلها مرحلة structure)."
+  },
+  {
+   "page": 540,
+   "result": "reocr_preprocessed",
+   "chars_before": 209,
+   "chars_after": 777,
+   "fix": "تدرّج رمادي + موازنة تباين؛ استُعيد المتن الكامل ومعه الحاشية (تفصلها مرحلة structure)."
+  }
+ ]
 }

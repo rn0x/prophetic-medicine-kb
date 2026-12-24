@@ -1,57 +1,57 @@
 {
-  "project": {
-    "name": "Prophetic-Medicine-Knowledge-Base",
-    "name_ar": "موسوعة الطب النبوي الرقمية",
-    "slug": "prophetic-medicine-kb",
-    "version": "0.2.0",
-    "license_code": "MIT",
-    "license_data": "See LICENSE-DATA and data/release_policy.json"
+ "project": {
+  "name": "Prophetic-Medicine-Knowledge-Base",
+  "name_ar": "موسوعة الطب النبوي الرقمية",
+  "slug": "prophetic-medicine-kb",
+  "version": "0.3.0",
+  "license_code": "MIT",
+  "license_data": "See LICENSE-DATA and data/release_policy.json"
+ },
+ "book": {
+  "id": "al-tibb-al-nabawi",
+  "title_ar": "الطب النبوي",
+  "title_en": "Prophetic Medicine (Al-Tibb al-Nabawi)",
+  "author_ar": "أبو عبد الله محمد بن أبي بكر بن أيوب بن سعد شمس الدين ابن قيم الجوزية",
+  "author_short_ar": "ابن قيم الجوزية",
+  "author_en": "Ibn Qayyim al-Jawziyya (d. 751 AH / 1350 CE)",
+  "language": "ar",
+  "direction": "rtl",
+  "source_pdf": {
+   "path": "../الطب النبوي لابن القيم الجوزية - مصور.pdf",
+   "sha256": "58786a432005edfb766ec482a5c7acef3819725b44bac84cb1d936cc3e545c65",
+   "pages": 617,
+   "text_layer": false,
+   "note": "نسخة مصورة (سكان) من طبعة حديثة ذات ترقيم صفحات 1-617؛ لا تحتوي طبقة نصية."
   },
-  "book": {
-    "id": "al-tibb-al-nabawi",
-    "title_ar": "الطب النبوي",
-    "title_en": "Prophetic Medicine (Al-Tibb al-Nabawi)",
-    "author_ar": "أبو عبد الله محمد بن أبي بكر بن أيوب بن سعد شمس الدين ابن قيم الجوزية",
-    "author_short_ar": "ابن قيم الجوزية",
-    "author_en": "Ibn Qayyim al-Jawziyya (d. 751 AH / 1350 CE)",
-    "language": "ar",
-    "direction": "rtl",
-    "source_pdf": {
-      "path": "../الطب النبوي لابن القيم الجوزية - مصور.pdf",
-      "sha256": "58786a432005edfb766ec482a5c7acef3819725b44bac84cb1d936cc3e545c65",
-      "pages": 617,
-      "text_layer": false,
-      "note": "نسخة مصورة (سكان) من طبعة حديثة ذات ترقيم صفحات 1-617؛ لا تحتوي طبقة نصية."
-    },
-    "inputs_glob": [
-      "../*.pdf",
-      "data/input/*.pdf"
-    ],
-    "rights": {
-      "author_text": "public_domain (author died 751 AH / 1350 CE)",
-      "edition_front_matter": "edition_dependent_do_not_publish",
-      "edition_notes_and_toc": "edition_dependent_review_required",
-      "scan_images": "edition_dependent_do_not_publish",
-      "front_matter_pages": [
-        1,
-        10
-      ],
-      "index_pages": [
-        599,
-        617
-      ],
-      "main_text_pages": [
-        11,
-        598
-      ]
-    }
-  },
-  "second_source": {
-    "id": "mukhtasar-al-tibb-al-nabawi",
-    "title_ar": "كتاب مختصر الطب النبوي",
-    "path": "../كتاب مختصر الطب النبوي.pdf",
-    "pages": 82,
-    "status": "detected_separate_book_not_merged",
-    "note": "كتاب مختلف (مختصر من زاد المعاد، طبعة 1441هـ/2020م) وليس طبعة من نفس الكتاب؛ لا يُدمج مع الكتاب الأساسي."
+  "inputs_glob": [
+   "../*.pdf",
+   "data/input/*.pdf"
+  ],
+  "rights": {
+   "author_text": "public_domain (author died 751 AH / 1350 CE)",
+   "edition_front_matter": "edition_dependent_do_not_publish",
+   "edition_notes_and_toc": "edition_dependent_review_required",
+   "scan_images": "edition_dependent_do_not_publish",
+   "front_matter_pages": [
+    1,
+    10
+   ],
+   "index_pages": [
+    599,
+    617
+   ],
+   "main_text_pages": [
+    11,
+    598
+   ]
   }
+ },
+ "second_source": {
+  "id": "mukhtasar-al-tibb-al-nabawi",
+  "title_ar": "كتاب مختصر الطب النبوي",
+  "path": "../كتاب مختصر الطب النبوي.pdf",
+  "pages": 82,
+  "status": "detected_separate_book_not_merged",
+  "note": "كتاب مختلف (مختصر من زاد المعاد، طبعة 1441هـ/2020م) وليس طبعة من نفس الكتاب؛ لا يُدمج مع الكتاب الأساسي."
+ }
 }

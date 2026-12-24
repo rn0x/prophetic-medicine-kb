@@ -22,7 +22,6 @@
 {"entity_id": "walnut", "food_group": "الحبوب والبقول", "notes": null}
 {"entity_id": "rice", "food_group": "الحبوب والبقول", "notes": "في حرف الألف ورد «الأرز» في صفحتين؛ قد تتداخل الإحالة مع شجر الأرز (الصنوبر) عند بعض اللغويين."}
 {"entity_id": "lentil", "food_group": "الحبوب والبقول", "notes": null}
-{"entity_id": "chickpea", "food_group": "الحبوب والبقول", "notes": null}
 {"entity_id": "bread", "food_group": "الحبوب والبقول", "notes": "غذاء مركب من دقيق الحبوب (غالباً القمح)."}
 {"entity_id": "tharid", "food_group": "الأطعمة المركبة والأطباق", "notes": "طعام من خبز مبلول بمرق اللحم."}
 {"entity_id": "talbinah", "food_group": "الأطعمة المركبة والأطباق", "notes": "حساء/عصيدة من دقيق الشعير."}

@@ -1,238 +1,234 @@
 entity_id,name_ar,entity_type,category_id,scientific_name,scientific_name_status,identification_note,identification_source,mentions,passage_count,page_count,first_page,toc_section_id,has_dedicated_section,status,release_status
-black_seed,الحبة السوداء,plant,medicinal_herbs,Nigella sativa,commonly_identified,تعددت أسماؤها في كتب الطب القديم؛ الشونيز اسم فارسي شائع لها.,curated_by_project_team,11,6,6,427,sec-147,1,matched_in_text,public
-fenugreek,الحلبة,plant,medicinal_herbs,Trigonella foenum-graecum,commonly_identified,,curated_by_project_team,7,4,4,433,sec-150,1,matched_in_text,public
-senna,السنا,plant,medicinal_herbs,Senna alexandrina,commonly_identified,يُعرف أيضاً بالسنامكي؛ يشمل الجنس أنواعاً عدة.,curated_by_project_team,15,10,9,107,sec-171,1,matched_in_text,public
-miswak,السواك,plant,medicinal_herbs,Salvadora persica,commonly_identified,السواك في النص هو عود الأراك غالباً؛ الاسم العلمي يخص الأراك.,curated_by_project_team,22,9,8,292,sec-173,1,matched_in_text,public
-henna,الحناء,plant,medicinal_herbs,Lawsonia inermis,commonly_identified,,curated_by_project_team,27,16,16,123,sec-146,1,matched_in_text,public
-ginger,الزنجبيل,plant,medicinal_herbs,Zingiber officinale,commonly_identified,,curated_by_project_team,11,9,9,141,sec-169,1,matched_in_text,public
-garlic,الثوم,plant,medicinal_herbs,Allium sativum,commonly_identified,,curated_by_project_team,7,6,6,92,sec-140,1,matched_in_text,public
-onion,البصل,plant,medicinal_herbs,Allium cepa,commonly_identified,,curated_by_project_team,12,9,9,92,sec-132,1,matched_in_text,public
-costus,القسط,plant,medicinal_herbs,Saussurea costus,commonly_identified,القسط أنواع (بحري/هندي)؛ التعيين العلمي المذكور للقسط الهندي الشائع.,curated_by_project_team,18,10,10,120,sec-212,1,matched_in_text,public
-aloe,الصبر,plant,medicinal_herbs,Aloe spp.,genus_level,«الصبر» في النص قد يعني نبات الصبار/or الصبر بمعنى الاحتمال؛ يحتاج السياق للتمييز.,curated_by_project_team,51,21,20,64,sec-185,1,matched_in_text,public
+black_seed,الحبة السوداء,plant,medicinal_herbs,Nigella sativa,commonly_identified,تعددت أسماؤها في كتب الطب القديم؛ الشونيز اسم فارسي شائع لها.,curated_by_project_team,9,4,4,427,sec-147,1,matched_in_text,public
+fenugreek,الحلبة,plant,medicinal_herbs,Trigonella foenum-graecum,commonly_identified,,curated_by_project_team,6,3,3,433,sec-150,1,matched_in_text,public
+senna,السنا,plant,medicinal_herbs,Senna alexandrina,commonly_identified,يُعرف أيضاً بالسنامكي؛ يشمل الجنس أنواعاً عدة.,curated_by_project_team,13,9,8,107,sec-171,1,matched_in_text,public
+miswak,السواك,plant,medicinal_herbs,Salvadora persica,commonly_identified,السواك في النص هو عود الأراك غالباً؛ الاسم العلمي يخص الأراك.,curated_by_project_team,20,7,7,292,sec-173,1,matched_in_text,public
+henna,الحناء,plant,medicinal_herbs,Lawsonia inermis,commonly_identified,,curated_by_project_team,24,14,14,123,sec-146,1,matched_in_text,public
+ginger,الزنجبيل,plant,medicinal_herbs,Zingiber officinale,commonly_identified,,curated_by_project_team,10,8,8,141,sec-169,1,matched_in_text,public
+garlic,الثوم,plant,medicinal_herbs,Allium sativum,commonly_identified,,curated_by_project_team,6,5,5,92,sec-140,1,matched_in_text,public
+onion,البصل,plant,medicinal_herbs,Allium cepa,commonly_identified,,curated_by_project_team,11,8,8,92,sec-132,1,matched_in_text,public
+costus,القسط,plant,medicinal_herbs,Saussurea costus,commonly_identified,القسط أنواع (بحري/هندي)؛ التعيين العلمي المذكور للقسط الهندي الشائع.,curated_by_project_team,17,9,9,120,sec-212,1,matched_in_text,public
+aloe,الصبر,plant,medicinal_herbs,Aloe spp.,genus_level,«الصبر» في النص قد يعني نبات الصبار/or الصبر بمعنى الاحتمال؛ يحتاج السياق للتمييز.,curated_by_project_team,50,21,20,64,sec-185,1,matched_in_text,public
 colocynth,الحنظل,plant,medicinal_herbs,Citrullus colocynthis,commonly_identified,نبات سام؛ التحذيرات المتعلقة به مهمة.,curated_by_project_team,1,1,1,429,,0,matched_in_text,public
 wormwood,الشيح,plant,medicinal_herbs,Artemisia spp.,genus_level,,curated_by_project_team,3,3,3,69,,0,matched_in_text,public
 saffron,الزعفران,plant,aromatic_plants,Crocus sativus,commonly_identified,,curated_by_project_team,3,3,3,428,,0,matched_in_text,public
-rose,الورد,plant,aromatic_plants,Rosa spp.,genus_level,,curated_by_project_team,33,30,30,31,,0,matched_in_text,public
+rose,الورد,plant,aromatic_plants,Rosa spp.,genus_level,,curated_by_project_team,32,29,29,31,,0,matched_in_text,public
 camphor,الكافور,plant,aromatic_plants,Cinnamomum camphora,commonly_identified,الكافور مادة بلورية عطرية تُستخرج من شجر الكافور.,curated_by_project_team,3,3,3,428,,0,matched_in_text,public
-marjoram,المرزنجوش,plant,aromatic_plants,Origanum majorana,commonly_identified,,curated_by_project_team,3,2,2,567,sec-277,1,matched_in_text,public
-basil,الريحان,plant,aromatic_plants,Ocimum spp.,genus_level,,curated_by_project_team,14,8,8,399,sec-163,1,matched_in_text,public
-chicory,الهندبا,plant,medicinal_herbs,Cichorium intybus,commonly_identified,,curated_by_project_team,5,3,3,576,sec-285,1,matched_in_text,public
-narcissus,النرجس,plant,aromatic_plants,Narcissus spp.,genus_level,,curated_by_project_team,3,2,2,573,sec-281,1,matched_in_text,public
-idhkhir,الإذخر,plant,aromatic_plants,Cymbopogon spp.,genus_level,نبات عشبي عطري يُشبه الإذخر في الجزيرة العربية.,curated_by_project_team,6,4,4,69,sec-126,1,matched_in_text,public
-wars,الورس,plant,medicinal_herbs,Flemingia grahamiana,commonly_identified,نبات صبغي أصفر يُستعمل في الطب القديم.,curated_by_project_team,7,4,4,121,sec-287,1,matched_in_text,public
-wasma,الوسمة,plant,medicinal_herbs,Indigofera tinctoria,commonly_identified,تُستعمل صبغاً؛ التعيين العلمي شائع ويُحتمل Isatis tinctoria.,curated_by_project_team,7,4,4,525,sec-288,1,matched_in_text,public
-katam,الكتم,plant,medicinal_herbs,,,نبات صبغي لم يُحسم تعيينه العلمي؛ لا يُنسب إلى نوع محدد.,,15,5,5,396,sec-229,1,matched_in_text,public
-shabram,الشبرم,plant,medicinal_herbs,Euphorbia spp.,uncertain,نبات مسهل قوي/سام؛ التعيين العلمي غير محسوم.,curated_by_project_team,7,5,5,107,sec-179,1,matched_in_text,public
+marjoram,المرزنجوش,plant,aromatic_plants,Origanum majorana,commonly_identified,,curated_by_project_team,2,1,1,567,sec-277,1,matched_in_text,public
+basil,الريحان,plant,aromatic_plants,Ocimum spp.,genus_level,,curated_by_project_team,13,7,7,399,sec-163,1,matched_in_text,public
+chicory,الهندبا,plant,medicinal_herbs,Cichorium intybus,commonly_identified,,curated_by_project_team,4,2,2,576,sec-285,1,matched_in_text,public
+narcissus,النرجس,plant,aromatic_plants,Narcissus spp.,genus_level,,curated_by_project_team,2,1,1,573,sec-281,1,matched_in_text,public
+idhkhir,الإذخر,plant,aromatic_plants,Cymbopogon spp.,genus_level,نبات عشبي عطري يُشبه الإذخر في الجزيرة العربية.,curated_by_project_team,5,3,3,69,sec-126,1,matched_in_text,public
+wars,الورس,plant,medicinal_herbs,Flemingia grahamiana,commonly_identified,نبات صبغي أصفر يُستعمل في الطب القديم.,curated_by_project_team,6,3,3,121,sec-287,1,matched_in_text,public
+wasma,الوسمة,plant,medicinal_herbs,Indigofera tinctoria,commonly_identified,تُستعمل صبغاً؛ التعيين العلمي شائع ويُحتمل Isatis tinctoria.,curated_by_project_team,6,3,3,525,sec-288,1,matched_in_text,public
+katam,الكتم,plant,medicinal_herbs,,,نبات صبغي لم يُحسم تعيينه العلمي؛ لا يُنسب إلى نوع محدد.,,14,4,4,396,sec-229,1,matched_in_text,public
+shabram,الشبرم,plant,medicinal_herbs,Euphorbia spp.,uncertain,نبات مسهل قوي/سام؛ التعيين العلمي غير محسوم.,curated_by_project_team,6,4,4,107,sec-179,1,matched_in_text,public
 anzarot,العنزروت,plant,medicinal_herbs,Astragalus sarcocolla,commonly_identified,,curated_by_project_team,2,2,2,428,,0,matched_in_text,public
-myrrh,المر,plant,medicinal_herbs,Commiphora spp.,genus_level,,curated_by_project_team,4,3,3,201,,0,matched_in_text,public
+myrrh,المر,plant,medicinal_herbs,Commiphora spp.,genus_level,,curated_by_project_team,3,3,3,201,,0,matched_in_text,public
 mustard,الخردل,plant,condiments_spices,Sinapis/Brassica spp.,genus_level,,curated_by_project_team,6,4,4,427,,0,matched_in_text,public
 flax,الكتان,plant,medicinal_herbs,Linum usitatissimum,commonly_identified,,curated_by_project_team,5,4,4,114,,0,matched_in_text,public
-date_palm,النخل,plant,trees_plants_parts,Phoenix dactylifera,commonly_identified,,curated_by_project_team,30,16,16,148,sec-280,1,matched_in_text,public
-date_fruit,التمر,food,fruits,Phoenix dactylifera,commonly_identified,,curated_by_project_team,54,31,31,21,sec-135,1,matched_in_text,public
-ajwa,العجوة,food,fruits,Phoenix dactylifera (Ajwa cultivar),commonly_identified,صنف من تمر المدينة المنورة.,curated_by_project_team,10,5,5,140,sec-199,1,matched_in_text,public
-rutab,الرطب,food,fruits,Phoenix dactylifera,commonly_identified,التمر الطري الناضج.,curated_by_project_team,81,62,62,17,sec-162,1,matched_in_text,public
-khalal,البلح,food,fruits,Phoenix dactylifera,commonly_identified,التمر في طور الخلال.,curated_by_project_team,9,4,4,414,sec-129,1,matched_in_text,public
-bisr,البسر,food,fruits,Phoenix dactylifera,commonly_identified,التمر قبل نضجه.,curated_by_project_team,8,6,6,414,sec-130,1,matched_in_text,public
-palm_pollen,الطلع,plant,trees_plants_parts,Phoenix dactylifera,commonly_identified,,curated_by_project_team,8,5,5,61,sec-195,1,matched_in_text,public
-faghiyah,الفاغية,plant,trees_plants_parts,Phoenix dactylifera,commonly_identified,زهر النخل/طلعه عند بعض أهل اللغة.,curated_by_project_team,4,2,2,503,sec-207,1,matched_in_text,public
-jammar,الجمار,food,vegetables,Phoenix dactylifera,commonly_identified,قلب النخلة.,curated_by_project_team,8,5,5,143,sec-143,1,matched_in_text,public
-fig,التين,plant,fruits,Ficus carica,commonly_identified,,curated_by_project_team,9,7,7,420,sec-136,1,matched_in_text,public
+date_palm,النخل,plant,trees_plants_parts,Phoenix dactylifera,commonly_identified,,curated_by_project_team,26,12,12,148,sec-280,1,matched_in_text,public
+date_fruit,التمر,food,fruits,Phoenix dactylifera,commonly_identified,,curated_by_project_team,52,29,29,21,sec-135,1,matched_in_text,public
+ajwa,العجوة,food,fruits,Phoenix dactylifera (Ajwa cultivar),commonly_identified,صنف من تمر المدينة المنورة.,curated_by_project_team,8,4,4,140,sec-199,1,matched_in_text,public
+rutab,الرطب,food,fruits,Phoenix dactylifera,commonly_identified,التمر الطري الناضج.,curated_by_project_team,79,60,60,17,sec-162,1,matched_in_text,public
+khalal,البلح,food,fruits,Phoenix dactylifera,commonly_identified,التمر في طور الخلال.,curated_by_project_team,8,3,3,414,sec-129,1,matched_in_text,public
+bisr,البسر,food,fruits,Phoenix dactylifera,commonly_identified,التمر قبل نضجه.,curated_by_project_team,6,4,4,414,sec-130,1,matched_in_text,public
+palm_pollen,الطلع,plant,trees_plants_parts,Phoenix dactylifera,commonly_identified,,curated_by_project_team,6,3,3,61,sec-195,1,matched_in_text,public
+faghiyah,الفاغية,plant,trees_plants_parts,Phoenix dactylifera,commonly_identified,زهر النخل/طلعه عند بعض أهل اللغة.,curated_by_project_team,3,1,1,503,sec-207,1,matched_in_text,public
+jammar,الجمار,food,vegetables,Phoenix dactylifera,commonly_identified,قلب النخلة.,curated_by_project_team,6,4,4,143,sec-143,1,matched_in_text,public
+fig,التين,plant,fruits,Ficus carica,commonly_identified,,curated_by_project_team,8,6,6,420,sec-136,1,matched_in_text,public
 olive,الزيتون,plant,fruits,Olea europaea,commonly_identified,,curated_by_project_team,8,5,5,440,,0,matched_in_text,public
-pomegranate,الرمان,food,fruits,Punica granatum,commonly_identified,,curated_by_project_team,18,9,8,411,sec-164,1,matched_in_text,public
-quince,السفرجل,food,fruits,Cydonia oblonga,commonly_identified,,curated_by_project_team,4,3,3,461,sec-172,1,matched_in_text,public
-grape,العنب,food,fruits,Vitis vinifera,commonly_identified,«الكرم» من أسماء شجر العنب.,curated_by_project_team,32,18,17,148,sec-197,1,matched_in_text,public
-raisin,الزبيب,food,fruits,Vitis vinifera,commonly_identified,العنب المجفف.,curated_by_project_team,7,7,7,109,sec-168,1,matched_in_text,public
-citron,الأترج,plant,fruits,Citrus medica,commonly_identified,,curated_by_project_team,4,3,3,408,sec-123,1,matched_in_text,public
-watermelon,البطيخ,food,fruits,Citrullus lanatus,commonly_identified,الاسم التاريخي قد يشمل البطيخ والشمام؛ الشائع اليوم البطيخ الأحمر.,curated_by_project_team,8,6,6,318,sec-128,1,matched_in_text,public
-cucumber,القثاء,food,vegetables,Cucumis sativus,commonly_identified,يُفسر غالباً بالخيار؛ يحتمل Cucumis melo var. flexuosus.,curated_by_project_team,13,10,10,52,sec-211,1,matched_in_text,public
-pumpkin,اليقطين,food,vegetables,Lagenaria siceraria / Cucurbita pepo,uncertain,اليقطين في التفسير يشمل القرع؛ التعيين النوعي غير محسوم.,curated_by_project_team,27,12,12,52,sec-290,1,matched_in_text,public
-eggplant,الباذنجان,food,vegetables,Solanum melongena,commonly_identified,,curated_by_project_team,7,5,5,52,sec-133,1,matched_in_text,public
-chard,السلق,food,vegetables,Beta vulgaris,commonly_identified,,curated_by_project_team,6,5,5,153,sec-176,1,matched_in_text,public
-leek,الكراث,food,vegetables,Allium ampeloprasum,commonly_identified,,curated_by_project_team,4,3,3,529,sec-232,1,matched_in_text,public
-celery,الكرفس,food,vegetables,Apium graveolens,commonly_identified,,curated_by_project_team,2,2,2,529,sec-231,1,matched_in_text,public
-truffle,الكمأة,food,vegetables,Terfezia spp.,genus_level,فطر صحراوي (كمأة)؛ الأنواع متعددة.,curated_by_project_team,22,9,8,491,sec-227,1,matched_in_text,public
-nabq,النبق,plant,medicinal_herbs,Ziziphus spina-christi,commonly_identified,,curated_by_project_team,7,3,3,123,sec-283,1,matched_in_text,public
-talh,الطلح,plant,trees_plants_parts,Vachellia spp. (Acacia),genus_level,,curated_by_project_team,4,2,2,486,sec-194,1,matched_in_text,public
-kabath,الكباث,plant,trees_plants_parts,Salvadora persica,commonly_identified,ثمر الأراك قبل نضجه.,curated_by_project_team,4,2,2,523,sec-228,1,matched_in_text,public
-sugar_cane,قصب السكر,plant,medicinal_herbs,Saccharum officinarum,commonly_identified,,curated_by_project_team,6,5,5,166,sec-213,1,matched_in_text,public
+pomegranate,الرمان,food,fruits,Punica granatum,commonly_identified,,curated_by_project_team,15,8,7,411,sec-164,1,matched_in_text,public
+quince,السفرجل,food,fruits,Cydonia oblonga,commonly_identified,,curated_by_project_team,3,2,2,461,sec-172,1,matched_in_text,public
+grape,العنب,food,fruits,Vitis vinifera,commonly_identified,«الكرم» من أسماء شجر العنب.,curated_by_project_team,28,14,13,152,sec-197,1,matched_in_text,public
+raisin,الزبيب,food,fruits,Vitis vinifera,commonly_identified,العنب المجفف.,curated_by_project_team,6,6,6,109,sec-168,1,matched_in_text,public
+citron,الأترج,plant,fruits,Citrus medica,commonly_identified,,curated_by_project_team,3,2,2,408,sec-123,1,matched_in_text,public
+watermelon,البطيخ,food,fruits,Citrullus lanatus,commonly_identified,الاسم التاريخي قد يشمل البطيخ والشمام؛ الشائع اليوم البطيخ الأحمر.,curated_by_project_team,7,5,5,318,sec-128,1,matched_in_text,public
+cucumber,القثاء,food,vegetables,Cucumis sativus,commonly_identified,يُفسر غالباً بالخيار؛ يحتمل Cucumis melo var. flexuosus.,curated_by_project_team,12,9,9,52,sec-211,1,matched_in_text,public
+pumpkin,اليقطين,food,vegetables,Lagenaria siceraria / Cucurbita pepo,uncertain,اليقطين في التفسير يشمل القرع؛ التعيين النوعي غير محسوم.,curated_by_project_team,26,11,11,52,sec-290,1,matched_in_text,public
+eggplant,الباذنجان,food,vegetables,Solanum melongena,commonly_identified,,curated_by_project_team,6,4,4,52,sec-133,1,matched_in_text,public
+chard,السلق,food,vegetables,Beta vulgaris,commonly_identified,,curated_by_project_team,5,4,4,153,sec-176,1,matched_in_text,public
+leek,الكراث,food,vegetables,Allium ampeloprasum,commonly_identified,,curated_by_project_team,3,2,2,529,sec-232,1,matched_in_text,public
+celery,الكرفس,food,vegetables,Apium graveolens,commonly_identified,,curated_by_project_team,1,1,1,529,sec-231,1,matched_in_text,public
+truffle,الكمأة,food,vegetables,Terfezia spp.,genus_level,فطر صحراوي (كمأة)؛ الأنواع متعددة.,curated_by_project_team,18,8,7,491,sec-227,1,matched_in_text,public
+nabq,النبق,plant,medicinal_herbs,Ziziphus spina-christi,commonly_identified,,curated_by_project_team,6,2,2,123,sec-283,1,matched_in_text,public
+talh,الطلح,plant,trees_plants_parts,Vachellia spp. (Acacia),genus_level,,curated_by_project_team,3,1,1,486,sec-194,1,matched_in_text,public
+kabath,الكباث,plant,trees_plants_parts,Salvadora persica,commonly_identified,ثمر الأراك قبل نضجه.,curated_by_project_team,3,1,1,523,sec-228,1,matched_in_text,public
+sugar_cane,قصب السكر,plant,medicinal_herbs,Saccharum officinarum,commonly_identified,,curated_by_project_team,5,4,4,166,sec-213,1,matched_in_text,public
 apple,التفاح,food,fruits,Malus domestica,commonly_identified,,curated_by_project_team,3,3,3,133,,0,matched_in_text,public
 banana,الموز,food,fruits,Musa spp.,genus_level,,curated_by_project_team,3,1,1,486,,0,matched_in_text,public
 almond,اللوز,food,grains_legumes,Prunus dulcis,commonly_identified,,curated_by_project_team,6,5,5,416,,0,matched_in_text,public
-sesame_oil,زيت السمسم,oil,plant_oils,Sesamum indicum,commonly_identified,,curated_by_project_team,1,1,1,442,,0,matched_in_text,public
 walnut,الجوز,food,grains_legumes,Juglans regia,commonly_identified,,curated_by_project_team,7,4,4,235,,0,matched_in_text,public
 wheat,القمح,plant,grains_legumes,Triticum aestivum,commonly_identified,,curated_by_project_team,12,8,8,142,,0,matched_in_text,public
-barley,الشعير,plant,grains_legumes,Hordeum vulgare,commonly_identified,,curated_by_project_team,15,11,11,153,sec-180,1,matched_in_text,public
-rice,الأرز,food,grains_legumes,Oryza sativa,commonly_identified,في حرف الألف ورد «الأرز» في صفحتين؛ قد تتداخل الإحالة مع شجر الأرز (الصنوبر) عند بعض اللغويين.,curated_by_project_team,5,4,4,410,sec-124,1,matched_in_text,public
-lentil,العدس,food,grains_legumes,Lens culinaris,commonly_identified,,curated_by_project_team,6,5,5,424,sec-202,1,matched_in_text,public
-chickpea,الحمص,food,grains_legumes,Cicer arietinum,commonly_identified,,curated_by_project_team,1,1,1,443,,0,matched_in_text,public
-bread,الخبز,food,grains_legumes,,,غذاء مركب من دقيق الحبوب (غالباً القمح).,,41,18,18,151,sec-152,1,matched_in_text,public
-tharid,الثريد,food,cooked_dishes,,,طعام من خبز مبلول بمرق اللحم.,,6,5,5,424,sec-141,1,matched_in_text,public
-talbinah,التلبينة,food,cooked_dishes,Hordeum vulgare,commonly_identified,حساء/عصيدة من دقيق الشعير.,curated_by_project_team,12,7,7,106,sec-137,1,matched_in_text,public
+barley,الشعير,plant,grains_legumes,Hordeum vulgare,commonly_identified,,curated_by_project_team,14,10,10,153,sec-180,1,matched_in_text,public
+rice,الأرز,food,grains_legumes,Oryza sativa,commonly_identified,في حرف الألف ورد «الأرز» في صفحتين؛ قد تتداخل الإحالة مع شجر الأرز (الصنوبر) عند بعض اللغويين.,curated_by_project_team,3,2,2,410,sec-124,1,matched_in_text,public
+lentil,العدس,food,grains_legumes,Lens culinaris,commonly_identified,,curated_by_project_team,5,4,4,424,sec-202,1,matched_in_text,public
+bread,الخبز,food,grains_legumes,,,غذاء مركب من دقيق الحبوب (غالباً القمح).,,35,16,16,151,sec-152,1,matched_in_text,public
+tharid,الثريد,food,cooked_dishes,,,طعام من خبز مبلول بمرق اللحم.,,5,4,4,424,sec-141,1,matched_in_text,public
+talbinah,التلبينة,food,cooked_dishes,Hordeum vulgare,commonly_identified,حساء/عصيدة من دقيق الشعير.,curated_by_project_team,10,6,6,106,sec-137,1,matched_in_text,public
 sawiq,السويق,food,cooked_dishes,,,دقيق الحبوب المحمص (غالباً الشعير أو القمح).,,2,2,2,432,,0,matched_in_text,public
 vinegar,الخل,food,condiments_spices,,,خل العنب أو التمر أو غيرهما.,,16,10,10,73,sec-153,1,matched_in_text,public
-meat,اللحم,food,meats_poultry,,,لفظ عام يشمل لحوم الأنعام والطيور وغيرها.,,128,53,52,44,sec-234,1,matched_in_text,public
-mutton,لحم الضأن,food,meats_poultry,Ovis aries,commonly_identified,,curated_by_project_team,10,10,10,131,,0,matched_in_text,public
-goat_meat,لحم المعز,food,meats_poultry,Capra hircus,commonly_identified,,curated_by_project_team,10,8,8,113,,0,matched_in_text,public
-beef,لحم البقر,food,meats_poultry,Bos taurus,commonly_identified,,curated_by_project_team,9,8,8,410,,0,matched_in_text,public
-camel_meat,لحم الإبل,food,meats_poultry,Camelus dromedarius,commonly_identified,,curated_by_project_team,4,4,4,535,,0,matched_in_text,public
-chicken,لحم الدجاج,food,meats_poultry,Gallus gallus domesticus,commonly_identified,,curated_by_project_team,3,2,2,544,,0,matched_in_text,public
-pigeon,لحم الحمام,food,meats_poultry,Columba livia,commonly_identified,,curated_by_project_team,27,19,19,64,,0,matched_in_text,public
-fish,السمك,food,meats_poultry,,,لفظ عام للأسماك.,,17,11,11,292,sec-175,1,matched_in_text,public
-locust,الجراد,food,meats_poultry,Schistocerca gregaria,commonly_identified,الجراد الصحراوي الشائع في الجزيرة.,curated_by_project_team,5,3,3,467,,0,matched_in_text,public
-egg,البيض,food,dairy_eggs,Gallus gallus domesticus,commonly_identified,,curated_by_project_team,13,8,7,52,sec-131,1,matched_in_text,public
-milk,اللبن,food,dairy_eggs,,,لفظ عام؛ يشمل لبن الأنعام والإبل والبقر والغنم.,,57,25,25,31,sec-263,1,matched_in_text,public
-camel_milk,لبن الإبل,food,dairy_eggs,Camelus dromedarius,commonly_identified,,curated_by_project_team,6,3,3,69,,0,matched_in_text,public
-cheese,الجبن,food,dairy_eggs,,,,,7,7,6,202,sec-144,1,matched_in_text,public
-butter,الزبد,food,dairy_eggs,,,زبد اللبن (الزبدة).,,9,6,6,102,sec-167,1,matched_in_text,public
-ghee,السمن,food,dairy_eggs,,,السمن الحيواني (المطبوخ من الزبد).,,24,15,15,110,sec-174,1,matched_in_text,public
-animal_fat,الشحم,oil,animal_fats,,,دهن الحيوان الجامد.,,12,4,4,475,sec-182,1,matched_in_text,public
-roasted_meat,الشواء,food,cooked_dishes,,,,,12,7,7,319,sec-181,1,matched_in_text,public
-honey,العسل,food,honey_bee_products,Apis mellifera,commonly_identified,النحل منتج العسل لا النبات نفسه.,curated_by_project_team,70,44,44,52,sec-198,1,matched_in_text,public
-silk,الحرير,substance,animal_products,,,خيط تنتجه دودة القز.,,22,10,9,111,sec-148,1,matched_in_text,public
-water,الماء,beverage,water,,,لفظ عام.,,125,82,82,14,sec-270,1,matched_in_text,public
-zamzam,ماء زمزم,beverage,water,,,,,14,7,7,45,sec-273,1,matched_in_text,public
-sea_water,ماء البحر,beverage,water,,,,,21,11,11,21,sec-275,1,matched_in_text,public
-snow_water,ماء الثلج والبرد,beverage,water,,,,,61,39,37,16,sec-139,1,matched_in_text,public
-well_water,ماء الآبار والقني,beverage,water,,,,,3,2,2,562,sec-272,1,matched_in_text,public
-rain_water,الغيث,beverage,water,,,ماء المطر.,,8,6,6,198,sec-204,1,matched_in_text,public
-nile_water,ماء النيل,beverage,water,,,,,11,10,10,133,sec-274,1,matched_in_text,public
+meat,اللحم,food,meats_poultry,,,لفظ عام يشمل لحوم الأنعام والطيور وغيرها.,,106,50,49,44,sec-234,1,matched_in_text,public
+mutton,لحم الضأن,food,meats_poultry,Ovis aries,commonly_identified,,curated_by_project_team,7,7,7,131,,0,matched_in_text,public
+goat_meat,لحم المعز,food,meats_poultry,Capra hircus,commonly_identified,,curated_by_project_team,8,6,6,113,,0,matched_in_text,public
+beef,لحم البقر,food,meats_poultry,Bos taurus,commonly_identified,,curated_by_project_team,7,6,6,410,,0,matched_in_text,public
+camel_meat,لحم الإبل,food,meats_poultry,Camelus dromedarius,commonly_identified,,curated_by_project_team,3,3,3,535,,0,matched_in_text,public
+chicken,لحم الدجاج,food,meats_poultry,Gallus gallus domesticus,commonly_identified,,curated_by_project_team,2,1,1,544,,0,matched_in_text,public
+pigeon,لحم الحمام,food,meats_poultry,Columba livia,commonly_identified,,curated_by_project_team,24,17,17,64,,0,matched_in_text,public
+fish,السمك,food,meats_poultry,,,لفظ عام للأسماك.,,14,9,9,292,sec-175,1,matched_in_text,public
+locust,الجراد,food,meats_poultry,Schistocerca gregaria,commonly_identified,الجراد الصحراوي الشائع في الجزيرة.,curated_by_project_team,4,2,2,467,,0,matched_in_text,public
+egg,البيض,food,dairy_eggs,Gallus gallus domesticus,commonly_identified,,curated_by_project_team,11,6,6,52,sec-131,1,matched_in_text,public
+milk,اللبن,food,dairy_eggs,,,لفظ عام؛ يشمل لبن الأنعام والإبل والبقر والغنم.,,51,22,22,31,sec-263,1,matched_in_text,public
+camel_milk,لبن الإبل,food,dairy_eggs,Camelus dromedarius,commonly_identified,,curated_by_project_team,5,2,2,69,,0,matched_in_text,public
+cheese,الجبن,food,dairy_eggs,,,,,5,5,5,202,sec-144,1,matched_in_text,public
+butter,الزبد,food,dairy_eggs,,,زبد اللبن (الزبدة).,,8,5,5,102,sec-167,1,matched_in_text,public
+ghee,السمن,food,dairy_eggs,,,السمن الحيواني (المطبوخ من الزبد).,,22,13,13,110,sec-174,1,matched_in_text,public
+animal_fat,الشحم,oil,animal_fats,,,دهن الحيوان الجامد.,,10,2,2,475,sec-182,1,matched_in_text,public
+roasted_meat,الشواء,food,cooked_dishes,,,,,11,6,6,319,sec-181,1,matched_in_text,public
+honey,العسل,food,honey_bee_products,Apis mellifera,commonly_identified,النحل منتج العسل لا النبات نفسه.,curated_by_project_team,63,39,39,52,sec-198,1,matched_in_text,public
+silk,الحرير,substance,animal_products,,,خيط تنتجه دودة القز.,,20,8,7,111,sec-148,1,matched_in_text,public
+water,الماء,beverage,water,,,لفظ عام.,,119,79,79,14,sec-270,1,matched_in_text,public
+zamzam,ماء زمزم,beverage,water,,,,,10,6,6,45,sec-273,1,matched_in_text,public
+sea_water,ماء البحر,beverage,water,,,,,18,9,9,21,sec-275,1,matched_in_text,public
+snow_water,ماء الثلج والبرد,beverage,water,,,,,59,37,35,16,sec-139,1,matched_in_text,public
+well_water,ماء الآبار والقني,beverage,water,,,,,2,1,1,562,sec-272,1,matched_in_text,public
+rain_water,الغيث,beverage,water,,,ماء المطر.,,7,5,5,198,sec-204,1,matched_in_text,public
+nile_water,ماء النيل,beverage,water,,,,,9,8,8,389,sec-274,1,matched_in_text,public
 barley_water,ماء الشعير,beverage,other_drinks,Hordeum vulgare,commonly_identified,,curated_by_project_team,10,5,5,153,,0,matched_in_text,public
-oil,الزيت,oil,plant_oils,,,لفظ عام؛ كثيراً ما يراد به زيت الزيتون في نصوص الطب القديم.,,19,15,15,20,sec-166,1,matched_in_text,public
-fat,الدهن,oil,oils_fats,,,لفظ عام للدهون والزيوت.,,35,20,20,52,sec-156,1,matched_in_text,public
+oil,الزيت,oil,plant_oils,,,لفظ عام؛ كثيراً ما يراد به زيت الزيتون في نصوص الطب القديم.,,17,13,13,20,sec-166,1,matched_in_text,public
+fat,الدهن,oil,oils_fats,,,لفظ عام للدهون والزيوت.,,34,19,19,52,sec-156,1,matched_in_text,public
 antimony,الإثمد,mineral,minerals_metals,Antimony trisulfide (stibnite),commonly_identified,معدن يُستعمل في الكحل.,curated_by_project_team,6,5,5,192,sec-122,1,matched_in_text,public
-salt,الملح,mineral,minerals_metals,Sodium chloride,commonly_identified,,curated_by_project_team,28,16,16,256,sec-278,1,matched_in_text,public
-silver,الفضة,mineral,minerals_metals,Silver (Ag),commonly_identified,,curated_by_project_team,15,6,5,446,sec-208,1,matched_in_text,public
-gold,الذهب,mineral,minerals_metals,Gold (Au),commonly_identified,,curated_by_project_team,20,12,11,51,sec-160,1,matched_in_text,public
-clay,الطين,substance,other_substances,,,,,15,11,11,34,sec-193,1,matched_in_text,public
-lime,النورة,substance,minerals_metals,Calcium hydroxide,commonly_identified,مادة كاوية لإزالة الشعر؛ تستدعي حذراً.,curated_by_project_team,12,7,7,15,sec-282,1,matched_in_text,public
-musk,المسك,substance,animal_products,,,مادة عطرية من غدد الحيوان (المسك).,,17,8,8,402,sec-276,1,matched_in_text,public
-ambergris,العنبر,substance,animal_products,,,مادة عطرية تخرج من البحر (العنبر/Ambergris).,,9,4,4,469,sec-200,1,matched_in_text,public
-agarwood,العود,substance,aromatic_substances,Aquilaria spp.,genus_level,,curated_by_project_team,24,15,15,120,sec-201,1,matched_in_text,public
-frankincense,اللبان,substance,aromatic_substances,Boswellia spp.,genus_level,قد يلتبس لفظ اللبان باللبن في بعض المواضع؛ يُراجع السياق.,curated_by_project_team,6,3,3,555,sec-268,1,matched_in_text,public
-dharira,الذريرة,substance,aromatic_substances,,,مسحوق عطري مركب من عدة مواد.,,10,4,4,166,sec-158,1,matched_in_text,public
-fever,الحمى,disease,fever_infections,,,,,69,35,34,41,,0,matched_in_text,public
-plague,الطاعون,disease,fever_infections,,,,,27,11,11,57,,0,matched_in_text,public
+salt,الملح,mineral,minerals_metals,Sodium chloride,commonly_identified,,curated_by_project_team,21,11,11,266,sec-278,1,matched_in_text,public
+silver,الفضة,mineral,minerals_metals,Silver (Ag),commonly_identified,,curated_by_project_team,13,4,4,446,sec-208,1,matched_in_text,public
+gold,الذهب,mineral,minerals_metals,Gold (Au),commonly_identified,,curated_by_project_team,18,10,10,51,sec-160,1,matched_in_text,public
+clay,الطين,substance,other_substances,,,,,14,10,10,34,sec-193,1,matched_in_text,public
+lime,النورة,substance,minerals_metals,Calcium hydroxide,commonly_identified,مادة كاوية لإزالة الشعر؛ تستدعي حذراً.,curated_by_project_team,9,5,5,15,sec-282,1,matched_in_text,public
+musk,المسك,substance,animal_products,,,مادة عطرية من غدد الحيوان (المسك).,,16,7,7,402,sec-276,1,matched_in_text,public
+ambergris,العنبر,substance,animal_products,,,مادة عطرية تخرج من البحر (العنبر/Ambergris).,,5,3,3,469,sec-200,1,matched_in_text,public
+agarwood,العود,substance,aromatic_substances,Aquilaria spp.,genus_level,,curated_by_project_team,23,14,14,120,sec-201,1,matched_in_text,public
+frankincense,اللبان,substance,aromatic_substances,Boswellia spp.,genus_level,قد يلتبس لفظ اللبان باللبن في بعض المواضع؛ يُراجع السياق.,curated_by_project_team,5,2,2,555,sec-268,1,matched_in_text,public
+dharira,الذريرة,substance,aromatic_substances,,,مسحوق عطري مركب من عدة مواد.,,9,3,3,166,sec-158,1,matched_in_text,public
+fever,الحمى,disease,fever_infections,,,,,62,32,32,41,,0,matched_in_text,public
+plague,الطاعون,disease,fever_infections,,,,,23,10,10,57,,0,matched_in_text,public
 smallpox,الجدري,disease,fever_infections,,,,,3,2,2,130,,0,matched_in_text,public
 measles,الحصبة,disease,fever_infections,,,,,1,1,1,441,,0,matched_in_text,public
-headache,الصداع,symptom,pain_neuro,,,,,36,23,23,82,,0,matched_in_text,public
-migraine,الشقيقة,disease,pain_neuro,,,,,10,7,7,123,,0,matched_in_text,public
-epilepsy,الصرع,disease,pain_neuro,,,,,29,14,13,97,,0,matched_in_text,public
-sciatica,عرق النسا,disease,pain_neuro,,,,,77,50,49,5,,0,matched_in_text,public
-stroke,الفالج,disease,pain_neuro,,,,,13,11,11,43,,0,matched_in_text,public
+headache,الصداع,symptom,pain_neuro,,,,,33,22,22,82,,0,matched_in_text,public
+migraine,الشقيقة,disease,pain_neuro,,,,,8,6,6,123,,0,matched_in_text,public
+epilepsy,الصرع,disease,pain_neuro,,,,,27,13,12,97,,0,matched_in_text,public
+sciatica,عرق النسا,disease,pain_neuro,,,,,69,46,45,12,,0,matched_in_text,public
+stroke,الفالج,disease,pain_neuro,,,,,12,11,11,43,,0,matched_in_text,public
 facial_palsy,اللقوة,disease,pain_neuro,,,,,8,8,8,27,,0,matched_in_text,public
-numbness,الخدران,symptom,pain_neuro,,,,,3,3,3,161,,0,matched_in_text,public
-gout,النقرس,disease,other_diseases,,,,,7,6,6,85,,0,matched_in_text,public
+numbness,الخدران,symptom,pain_neuro,,,,,2,2,2,161,,0,matched_in_text,public
+gout,النقرس,disease,other_diseases,,,,,6,5,5,85,,0,matched_in_text,public
 joint_pain,وجع المفاصل,symptom,other_diseases,,,,,1,1,1,553,,0,matched_in_text,public
-dropsy,الاستسقاء,disease,other_diseases,,,,,15,12,12,68,,0,matched_in_text,public
-scabies,الجرب,disease,skin_diseases,,,,,18,18,17,70,,0,matched_in_text,public
-itching,الحكة,symptom,skin_diseases,,,,,20,16,15,14,,0,matched_in_text,public
-pustule,البثرة,symptom,skin_diseases,,,,,11,8,7,109,,0,matched_in_text,public
-abscess,الخراج,disease,skin_diseases,,,,,8,8,8,58,,0,matched_in_text,public
-tumor,الأورام,disease,other_diseases,,,,,75,47,47,42,,0,matched_in_text,public
-wound,الجرح,disease,other_diseases,,,,,10,7,7,72,,0,matched_in_text,public
-ophthalmia,الرمد,disease,eye_ear_diseases,,,,,25,14,13,43,,0,matched_in_text,public
-udhra,العذرة,disease,other_diseases,,,التهاب الحلق/اللوزتين عند الأطفال في الطب القديم.,,8,3,3,137,,0,matched_in_text,public
-pleurisy,ذات الجنب,disease,respiratory_diseases,,,,,40,16,16,80,,0,matched_in_text,public
+dropsy,الاستسقاء,disease,other_diseases,,,,,14,11,11,68,,0,matched_in_text,public
+scabies,الجرب,disease,skin_diseases,,,,,17,17,16,70,,0,matched_in_text,public
+itching,الحكة,symptom,skin_diseases,,,,,19,15,14,14,,0,matched_in_text,public
+pustule,البثرة,symptom,skin_diseases,,,,,9,6,6,109,,0,matched_in_text,public
+abscess,الخراج,disease,skin_diseases,,,,,6,6,6,58,,0,matched_in_text,public
+tumor,الأورام,disease,other_diseases,,,,,73,45,45,42,,0,matched_in_text,public
+wound,الجرح,disease,other_diseases,,,,,8,5,5,72,,0,matched_in_text,public
+ophthalmia,الرمد,disease,eye_ear_diseases,,,,,19,12,11,43,,0,matched_in_text,public
+udhra,العذرة,disease,other_diseases,,,التهاب الحلق/اللوزتين عند الأطفال في الطب القديم.,,7,2,2,137,,0,matched_in_text,public
+pleurisy,ذات الجنب,disease,respiratory_diseases,,,,,39,15,15,80,,0,matched_in_text,public
 cough,السعال,symptom,respiratory_diseases,,,,,19,19,19,52,,0,matched_in_text,public
 asthma,الربو,disease,respiratory_diseases,,,,,6,6,5,81,,0,matched_in_text,public
 tuberculosis,السل,disease,respiratory_diseases,,,,,2,2,2,219,,0,matched_in_text,public
-diarrhea,الإسهال,disease,digestive_diseases,,,,,26,24,23,51,,0,matched_in_text,public
-constipation,الإمساك,disease,digestive_diseases,,,,,4,3,3,174,,0,matched_in_text,public
-vomiting,القيء,symptom,digestive_diseases,,,,,16,15,15,58,,0,matched_in_text,public
-indigestion,التخمة,disease,digestive_diseases,,,,,4,4,4,29,,0,matched_in_text,public
+diarrhea,الإسهال,disease,digestive_diseases,,,,,23,21,20,51,,0,matched_in_text,public
+constipation,الإمساك,disease,digestive_diseases,,,,,3,2,2,174,,0,matched_in_text,public
+vomiting,القيء,symptom,digestive_diseases,,,,,15,14,14,58,,0,matched_in_text,public
+indigestion,التخمة,disease,digestive_diseases,,,,,3,3,3,29,,0,matched_in_text,public
 piles,البواسير,disease,digestive_diseases,,,,,13,12,12,85,,0,matched_in_text,public
-toothache,وجع الأسنان,symptom,other_diseases,,,,,9,8,8,85,,0,matched_in_text,public
-epistaxis,الرعاف,symptom,other_diseases,,,,,3,3,3,451,,0,matched_in_text,public
-herpes,الحزاز,disease,skin_diseases,,,الحزاز/القوباء من الأسماء القديمة للأمراض الجلدية المتنوعة.,,10,8,7,409,,0,matched_in_text,public
-vitiligo,البرص,disease,skin_diseases,,,البرص (البهاق) في الطب القديم؛ ليس الجذام.,,12,9,9,89,,0,matched_in_text,public
+toothache,وجع الأسنان,symptom,other_diseases,,,,,8,7,7,85,,0,matched_in_text,public
+epistaxis,الرعاف,symptom,other_diseases,,,,,2,2,2,451,,0,matched_in_text,public
+herpes,الحزاز,disease,skin_diseases,,,الحزاز/القوباء من الأسماء القديمة للأمراض الجلدية المتنوعة.,,7,6,6,409,,0,matched_in_text,public
+vitiligo,البرص,disease,skin_diseases,,,البرص (البهاق) في الطب القديم؛ ليس الجذام.,,11,9,9,89,,0,matched_in_text,public
 leukoderma,البهق,disease,skin_diseases,,,,,9,9,9,417,,0,matched_in_text,public
 melasma,الكلف,disease,skin_diseases,,,,,9,9,9,409,,0,matched_in_text,public
 warts,الثآليل,disease,skin_diseases,,,,,3,3,3,417,,0,matched_in_text,public
 alopecia,تساقط الشعر,symptom,skin_diseases,,,,,3,3,3,417,,0,matched_in_text,public
-lice,القمل,disease,skin_diseases,,,,,18,12,12,14,,0,matched_in_text,public
+lice,القمل,disease,skin_diseases,,,,,16,10,10,14,,0,matched_in_text,public
 obsession,الوسواس,disease,mental_psychological,,,,,7,7,7,109,,0,matched_in_text,public
-melancholia,الماليخوليا,disease,mental_psychological,,,,,29,25,25,60,,0,matched_in_text,public
-insomnia,الأرق,symptom,mental_psychological,,,,,13,10,10,69,,0,matched_in_text,public
-kidney_stones,حصى الكلى,disease,urinary_reproductive,,,,,6,6,6,20,,0,matched_in_text,public
+melancholia,الماليخوليا,disease,mental_psychological,,,,,26,23,23,60,,0,matched_in_text,public
+insomnia,الأرق,symptom,mental_psychological,,,,,12,9,9,69,,0,matched_in_text,public
+kidney_stones,حصى الكلى,disease,urinary_reproductive,,,,,6,6,6,412,,0,matched_in_text,public
 dysuria,عسر البول,symptom,urinary_reproductive,,,,,1,1,1,519,,0,matched_in_text,public
 incontinence,سلس البول,disease,urinary_reproductive,,,,,1,1,1,496,,0,matched_in_text,public
-hijama,الحجامة,method,cupping_hijama,,,,,71,29,29,74,,0,matched_in_text,public
+hijama,الحجامة,method,cupping_hijama,,,,,64,27,27,74,,0,matched_in_text,public
 cautery,الكي,method,cautery,,,,,18,9,9,74,,0,matched_in_text,public
-phlebotomy,الفصد,method,phlebotomy_bloodletting,,,,,25,11,11,74,,0,matched_in_text,public
-ruqyah,الرقية,method,ruqyah_dua,,,,,66,31,31,22,,0,matched_in_text,public
-dua,الدعاء,method,ruqyah_dua,,,,,39,31,30,21,,0,matched_in_text,public
+phlebotomy,الفصد,method,phlebotomy_bloodletting,,,,,24,10,10,74,,0,matched_in_text,public
+ruqyah,الرقية,method,ruqyah_dua,,,,,56,29,29,22,,0,matched_in_text,public
+dua,الدعاء,method,ruqyah_dua,,,,,31,25,25,21,,0,matched_in_text,public
 quran_healing,العلاج بالقرآن,method,ruqyah_dua,,,,,1,1,1,55,,0,matched_in_text,public
-saoot,السعوط,method,other_methods,,,إدخال الدواء إلى الأنف.,,9,7,7,78,,0,matched_in_text,public
+saoot,السعوط,method,other_methods,,,إدخال الدواء إلى الأنف.,,8,6,6,78,,0,matched_in_text,public
 enema,الحقنة,method,manual_surgical,,,,,1,1,1,190,,0,matched_in_text,public
 wajoor,الوجور,method,other_methods,,,صب الدواء في الفم من جانبه.,,2,2,2,122,,0,matched_in_text,public
 massage,التدليك,method,other_methods,,,,,6,5,5,120,,0,matched_in_text,public
-hima,الحمية,method,diet_therapy,,,,,42,24,24,13,,0,matched_in_text,public
-fasting,الصوم,method,diet_therapy,,,,,26,16,16,13,sec-187,1,matched_in_text,public
-istifragh,الاستفراغ,method,other_methods,,,,,37,26,26,13,,0,matched_in_text,public
-exercise,الرياضة والمشي,method,preventive_health,,,,,39,25,24,64,,0,matched_in_text,public
-tadawi,التداوي,method,other_methods,,,,,181,104,102,16,,0,matched_in_text,public
-health_preservation,حفظ الصحة,method,preventive_health,,,,,41,32,32,13,,0,matched_in_text,public
-sleep,النوم,method,preventive_health,,,,,56,25,23,14,,0,matched_in_text,public
-head,الرأس,body_part,body_parts_anatomy,,,,,78,47,45,14,,0,matched_in_text,public
-eye,العين,body_part,body_parts_anatomy,,,,,116,65,65,43,,0,matched_in_text,public
-heart,القلب,body_part,body_parts_anatomy,,,,,135,88,87,9,,0,matched_in_text,public
+hima,الحمية,method,diet_therapy,,,,,38,22,22,13,,0,matched_in_text,public
+fasting,الصوم,method,diet_therapy,,,,,25,15,15,13,sec-187,1,matched_in_text,public
+istifragh,الاستفراغ,method,other_methods,,,,,36,25,25,13,,0,matched_in_text,public
+exercise,الرياضة والمشي,method,preventive_health,,,,,38,24,23,64,,0,matched_in_text,public
+tadawi,التداوي,method,other_methods,,,,,137,97,95,16,,0,matched_in_text,public
+health_preservation,حفظ الصحة,method,preventive_health,,,,,38,29,29,13,,0,matched_in_text,public
+sleep,النوم,method,preventive_health,,,,,54,25,23,14,,0,matched_in_text,public
+head,الرأس,body_part,body_parts_anatomy,,,,,73,42,40,14,,0,matched_in_text,public
+eye,العين,body_part,body_parts_anatomy,,,,,106,58,58,83,,0,matched_in_text,public
+heart,القلب,body_part,body_parts_anatomy,,,,,132,86,85,15,,0,matched_in_text,public
 liver,الكبد,body_part,body_parts_anatomy,,,,,47,32,32,52,,0,matched_in_text,public
-stomach,المعدة,body_part,body_parts_anatomy,,,,,159,96,95,53,,0,matched_in_text,public
-intestines,الأمعاء,body_part,body_parts_anatomy,,,,,14,14,14,9,,0,matched_in_text,public
-kidney,الكلى,body_part,body_parts_anatomy,,,,,38,36,36,22,,0,matched_in_text,public
+stomach,المعدة,body_part,body_parts_anatomy,,,,,158,95,94,53,,0,matched_in_text,public
+intestines,الأمعاء,body_part,body_parts_anatomy,,,,,13,13,13,52,,0,matched_in_text,public
+kidney,الكلى,body_part,body_parts_anatomy,,,,,36,34,34,22,,0,matched_in_text,public
 bladder,المثانة,body_part,body_parts_anatomy,,,,,16,15,15,53,,0,matched_in_text,public
 uterus,الرحم,body_part,body_parts_anatomy,,,,,4,4,4,198,,0,matched_in_text,public
-skin,الجلد,body_part,body_parts_anatomy,,,,,13,12,12,79,,0,matched_in_text,public
+skin,الجلد,body_part,body_parts_anatomy,,,,,11,10,10,79,,0,matched_in_text,public
 teeth,الأسنان,body_part,body_parts_anatomy,,,,,24,21,21,52,,0,matched_in_text,public
 bones,العظام,body_part,body_parts_anatomy,,,,,10,9,9,16,,0,matched_in_text,public
-veins,العروق,body_part,body_parts_anatomy,,,,,41,32,32,42,,0,matched_in_text,public
-blood,الدم,body_part,body_parts_anatomy,,,,,75,53,53,14,,0,matched_in_text,public
+veins,العروق,body_part,body_parts_anatomy,,,,,35,29,29,42,,0,matched_in_text,public
+blood,الدم,body_part,body_parts_anatomy,,,,,73,53,53,14,,0,matched_in_text,public
 lungs,الرئة,body_part,body_parts_anatomy,,,,,25,22,22,48,,0,matched_in_text,public
-chest,الصدر,body_part,body_parts_anatomy,,,,,35,32,32,52,,0,matched_in_text,public
+chest,الصدر,body_part,body_parts_anatomy,,,,,34,31,31,52,,0,matched_in_text,public
 nose,الأنف,body_part,body_parts_anatomy,,,,,6,5,5,73,,0,matched_in_text,public
 ear,الأذن,body_part,body_parts_anatomy,,,,,44,29,29,23,,0,matched_in_text,public
-tongue,اللسان,body_part,body_parts_anatomy,,,,,19,16,16,25,,0,matched_in_text,public
-hair,الشعر,body_part,body_parts_anatomy,,,,,26,20,20,14,,0,matched_in_text,public
-joints,المفاصل,body_part,body_parts_anatomy,,,,,13,12,12,49,,0,matched_in_text,public
-back,الظهر,body_part,body_parts_anatomy,,,,,24,20,20,65,,0,matched_in_text,public
+tongue,اللسان,body_part,body_parts_anatomy,,,,,15,13,13,25,,0,matched_in_text,public
+hair,الشعر,body_part,body_parts_anatomy,,,,,20,15,15,14,,0,matched_in_text,public
+joints,المفاصل,body_part,body_parts_anatomy,,,,,11,10,10,49,,0,matched_in_text,public
+back,الظهر,body_part,body_parts_anatomy,,,,,23,19,19,65,,0,matched_in_text,public
 spleen,الطحال,body_part,body_parts_anatomy,,,,,21,18,18,53,,0,matched_in_text,public
 brain,المخ,body_part,body_parts_anatomy,,,,,27,18,18,83,,0,matched_in_text,public
 throat,الحلق,body_part,body_parts_anatomy,,,,,31,20,20,14,,0,matched_in_text,public
-fly,الذباب,animal,animals_living,Musca domestica,commonly_identified,ورد في حديث الذباب؛ لا يُستعمل علاجاً بلا ضوابط.,curated_by_project_team,13,7,7,163,sec-159,1,matched_in_text,public
-dabb,الضب,animal,animals_living,Uromastyx spp.,genus_level,,curated_by_project_team,3,3,3,319,sec-189,1,matched_in_text,public
-frog,الضفدع,animal,animals_living,,,,,4,2,2,483,sec-190,1,matched_in_text,public
+fly,الذباب,animal,animals_living,Musca domestica,commonly_identified,ورد في حديث الذباب؛ لا يُستعمل علاجاً بلا ضوابط.,curated_by_project_team,10,4,4,163,sec-159,1,matched_in_text,public
+dabb,الضب,animal,animals_living,Uromastyx spp.,genus_level,,curated_by_project_team,2,2,2,319,sec-189,1,matched_in_text,public
+frog,الضفدع,animal,animals_living,,,,,3,1,1,483,sec-190,1,matched_in_text,public
 camel_animal,الإبل,animal,animals_living,Camelus dromedarius,commonly_identified,,curated_by_project_team,14,12,12,62,,0,matched_in_text,public
-sheep,الغنم,animal,animals_living,Ovis aries / Capra hircus,genus_level,,curated_by_project_team,3,3,3,49,,0,matched_in_text,public
+sheep,الغنم,animal,animals_living,Ovis aries / Capra hircus,genus_level,,curated_by_project_team,2,2,2,260,,0,matched_in_text,public
 galen,جالينوس,person,people_scholars,,,طبيب يوناني قديم.,,12,11,11,44,,0,matched_in_text,public
 hippocrates,أبقراط,person,people_scholars,,,طبيب يوناني قديم.,,17,16,16,61,,0,matched_in_text,public
-avicenna,ابن سينا,person,people_scholars,,,,,2,2,2,36,,0,matched_in_text,public
-rhazes,الرازي,person,people_scholars,,,,,9,8,8,44,,0,matched_in_text,public
-ibn_masawayh,ابن ماسويه,person,people_scholars,,,,,4,3,2,409,,0,matched_in_text,public
+avicenna,ابن سينا,person,people_scholars,,,,,1,1,1,185,,0,matched_in_text,public
+rhazes,الرازي,person,people_scholars,,,,,7,7,7,44,,0,matched_in_text,public
+ibn_masawayh,ابن ماسويه,person,people_scholars,,,,,2,2,2,409,,0,matched_in_text,public
 ibn_bakhtishu,ابن بختيشوع,person,people_scholars,,,,,1,1,1,587,,0,matched_in_text,public
-bukhari,البخاري,person,people_scholars,,,,,211,159,157,23,,0,matched_in_text,public
-muslim,مسلم,person,people_scholars,,,,,103,77,77,23,,0,matched_in_text,public
-tirmidhi,الترمذي,person,people_scholars,,,,,156,89,88,24,,0,matched_in_text,public
-abu_dawud,أبو داود,person,people_scholars,,,,,141,93,93,24,,0,matched_in_text,public
-nasai,النسائي,person,people_scholars,,,,,59,50,50,46,,0,matched_in_text,public
-ibn_majah,ابن ماجه,person,people_scholars,,,,,155,108,107,24,,0,matched_in_text,public
-ahmad,الإمام أحمد,person,people_scholars,,,,,157,122,121,7,,0,matched_in_text,public
-malik,مالك,person,people_scholars,,,,,53,44,44,27,,0,matched_in_text,public
-shafii,الشافعي,person,people_scholars,,,,,18,15,14,82,,0,matched_in_text,public
-abu_hanifa,أبو حنيفة,person,people_scholars,,,,,7,6,6,61,,0,matched_in_text,public
-sahih_bukhari,صحيح البخاري,book,books_sources,,,,,13,13,13,74,,0,matched_in_text,public
-sahih_muslim,صحيح مسلم,book,books_sources,,,,,29,26,26,34,,0,matched_in_text,public
-sunen_abi_dawud,سنن أبي داود,book,books_sources,,,,,32,27,27,66,,0,matched_in_text,public
-sunan_tirmidhi,سنن الترمذي,book,books_sources,,,,,7,7,7,78,,0,matched_in_text,public
-sunan_nasai,سنن النسائي,book,books_sources,,,,,11,11,11,117,,0,matched_in_text,public
-sunan_ibn_majah,سنن ابن ماجه,book,books_sources,,,,,23,20,20,47,,0,matched_in_text,public
-musnad_ahmad,مسند أحمد,book,books_sources,,,,,6,6,6,23,,0,matched_in_text,public
-muwatta,موطأ مالك,book,books_sources,,,,,13,11,11,42,,0,matched_in_text,public
-zad_almaad,زاد المعاد,book,books_sources,,,من مؤلفات ابن قيم الجوزية.,,23,21,21,7,,0,matched_in_text,public
-al_qanun,القانون في الطب,book,books_sources,,,,,22,20,20,22,,0,matched_in_text,public
-al_hawi,الحاوي,book,books_sources,,,,,4,3,3,44,,0,matched_in_text,public
-toc_108,أشكال الجماع,substance,other_substances,,,,,3,2,2,370,sec-108,1,matched_in_text,public
-toc_109,تحريم الدبر,substance,other_substances,,,,,2,2,2,372,sec-109,1,matched_in_text,public
-toc_113,علة العشق,substance,other_substances,,,,,3,2,2,386,sec-113,1,matched_in_text,public
-toc_114,أنواع المحبة,substance,other_substances,,,,,3,3,3,388,sec-114,1,matched_in_text,public
-toc_154,خلال,substance,other_substances,,,,,3,3,3,101,sec-154,1,matched_in_text,public
-toc_192,طيب,substance,other_substances,,,,,25,20,20,21,sec-192,1,matched_in_text,public
+bukhari,البخاري,person,people_scholars,,,,,13,13,13,46,,0,matched_in_text,public
+muslim,مسلم,person,people_scholars,,,,,24,21,21,23,,0,matched_in_text,public
+tirmidhi,الترمذي,person,people_scholars,,,,,53,45,45,50,,0,matched_in_text,public
+abu_dawud,أبو داود,person,people_scholars,,,,,28,26,26,90,,0,matched_in_text,public
+nasai,النسائي,person,people_scholars,,,,,10,10,10,117,,0,matched_in_text,public
+ibn_majah,ابن ماجه,person,people_scholars,,,,,27,26,26,78,,0,matched_in_text,public
+ahmad,الإمام أحمد,person,people_scholars,,,,,40,35,35,71,,0,matched_in_text,public
+malik,مالك,person,people_scholars,,,,,20,19,19,27,,0,matched_in_text,public
+shafii,الشافعي,person,people_scholars,,,,,10,8,8,112,,0,matched_in_text,public
+abu_hanifa,أبو حنيفة,person,people_scholars,,,,,6,5,5,109,,0,matched_in_text,public
+sahih_bukhari,صحيح البخاري,book,books_sources,,,,,7,7,7,74,,0,matched_in_text,public
+sahih_muslim,صحيح مسلم,book,books_sources,,,,,18,17,17,34,,0,matched_in_text,public
+sunen_abi_dawud,سنن أبي داود,book,books_sources,,,,,15,15,15,66,,0,matched_in_text,public
+sunan_tirmidhi,سنن الترمذي,book,books_sources,,,,,5,5,5,78,,0,matched_in_text,public
+sunan_nasai,سنن النسائي,book,books_sources,,,,,4,4,4,228,,0,matched_in_text,public
+sunan_ibn_majah,سنن ابن ماجه,book,books_sources,,,,,22,20,20,47,,0,matched_in_text,public
+musnad_ahmad,مسند أحمد,book,books_sources,,,,,5,5,5,23,,0,matched_in_text,public
+muwatta,موطأ مالك,book,books_sources,,,,,1,1,1,551,,0,matched_in_text,public
+al_qanun,القانون في الطب,book,books_sources,,,,,21,20,20,22,,0,matched_in_text,public
+toc_108,أشكال الجماع,substance,other_substances,,,,,2,1,1,370,sec-108,1,matched_in_text,public
+toc_109,تحريم الدبر,substance,other_substances,,,,,1,1,1,372,sec-109,1,matched_in_text,public
+toc_113,علة العشق,substance,other_substances,,,,,2,1,1,386,sec-113,1,matched_in_text,public
+toc_114,أنواع المحبة,substance,other_substances,,,,,2,2,2,388,sec-114,1,matched_in_text,public
+toc_154,خلال,substance,other_substances,,,,,2,2,2,101,sec-154,1,matched_in_text,public
+toc_192,طيب,substance,other_substances,,,,,19,14,14,167,sec-192,1,matched_in_text,public

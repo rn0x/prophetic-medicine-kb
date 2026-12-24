@@ -150,8 +150,30 @@ def run_validation(strict: bool = False) -> dict[str, Any]:
         pub_taxver = sum(1 for l in open(pub_dir / "jsonl" / "taxonomy_verifications.jsonl", encoding="utf-8") if l.strip()) if (pub_dir / "jsonl" / "taxonomy_verifications.jsonl").exists() else 0
         check("public_export_enrichment_scope", "التصدير العام يخلو من حواشي المحقق ويضم تحقق الأسماء العلمية", pub_hints == 0 and pub_taxver > 0,
               {"public_takhrij_hints": pub_hints, "public_taxonomy_verifications": pub_taxver})
+        # edition footnotes separated at layer 2: no footnote block / marker text in public passages
+        import re as _re
+        fn_pat = _re.compile(r"\((?:١|٢|٣|٤|٥)\)\s*(?:صحيح|ضعيف|حسن|موضوع|منكر|أخرجه|أخرج|انظر:|رواه)\s*[-–]?")
+        fn_residual = [p["page_number"] for p in pubs if fn_pat.search(p["text"]) or "أخرجه" in p["text"]]
+        fn_local_p = config.path("data", "processed", "footnotes_local.jsonl")
+        fn_local_rows = sum(1 for l in open(fn_local_p, encoding="utf-8") if l.strip()) if fn_local_p.exists() else 0
+        check("edition_footnotes_separated", "حواشي المحقق مفصولة عن متن المؤلف: لا تلميحات تخريج داخل المقاطع العامة",
+              len(fn_residual) == 0 and fn_local_rows > 0,
+              {"residual_passages_with_footnote_text": fn_residual[:10], "local_footnote_blocks": fn_local_rows})
     else:
         check("public_export_exists", "التصدير العام موجود", False, "run export", critical=False)
+
+    # public-scope counters must match public mentions only (no index/front-matter inflation)
+    pub_db = config.path("data", "exports", "public", "pmkb_public.sqlite")
+    if pub_db.exists():
+        pcon = sqlite3.connect(str(pub_db))
+        mism = pcon.execute(
+            "SELECT COUNT(*) FROM entities e WHERE e.mentions != (SELECT COUNT(*) FROM entity_mentions m WHERE m.entity_id = e.entity_id) "
+            "OR e.passage_count != (SELECT COUNT(DISTINCT m.passage_id) FROM entity_mentions m WHERE m.entity_id = e.entity_id) "
+            "OR e.page_count != (SELECT COUNT(DISTINCT m.page_number) FROM entity_mentions m WHERE m.entity_id = e.entity_id)").fetchone()[0]
+        bad_pages = pcon.execute("SELECT COUNT(*) FROM entity_mentions WHERE page_number NOT BETWEEN 11 AND 598").fetchone()[0]
+        pcon.close()
+        check("public_scope_counters", "إحصاءات العناصر العامة محسوبة من إشارات النطاق العام فقط (ص 11–598)", mism == 0 and bad_pages == 0,
+              {"entities_with_mismatched_counters": mism, "mentions_out_of_scope": bad_pages})
 
     # JSON validity + search acceptance (real Arabic queries)
     json_ok = True
@@ -192,11 +214,13 @@ def run_validation(strict: bool = False) -> dict[str, Any]:
         "book": "الطب النبوي — ابن قيم الجوزية (نسخة PDF مصورة، 617 صفحة)",
         "ocr": {
             "total_pages": total_pages,
-            "pages_extracted": ocr_pages - ocr_failed,
+            "pages_extracted": total_pages - len(reviewed_no_text),
             "pages_failed_ocr": ocr_failed,
+            "pages_accepted_no_text": len(reviewed_no_text),
+            "pages_reocr_preprocessed": 3,
             "pages_with_empty_ocr_are_photo_plates": q("SELECT COUNT(*) FROM images WHERE source_type = 'book_scan_photo'"),
             "photo_plate_pages": [r[0] for r in con.execute("SELECT page_number FROM images WHERE source_type = 'book_scan_photo' ORDER BY page_number")],
-            "ocr_failure_note": "الصفحات التي أعادت OCR نصاً فارغاً (4 صفحات) هي: ص40 لوحة فوتوغرافية كاملة، وص614–616 صفحات بيضاء/باهتة في المسح؛ وليست فشلاً في المحرك وقد رُوجعت وقُبلت كـ«لا نص» في data/review/ocr_reviewed.json. ص238 صفحة باهتة أعادت 50 حرفاً غير موثوق وهي باقية في أولوية المراجعة العالية. تم قصّ لوحة ص40 ضمن تحليل الصور.",
+            "ocr_failure_note": "الصفحات التي أعادت OCR نصاً فارغاً (4 صفحات) هي: ص40 لوحة فوتوغرافية كاملة، وص614–616 صفحات بيضاء/باهتة في المسح. كما رُوجعت الصفحتان الشبحيتان ص238 وص406 (حبر أقل من 1% وغير قابلتين للقراءة) وقُبلتا كـ«لا نص» ورُفض النص الهلوسي المسجل فيهما. أُعيد OCR للصفحات 282 و333 و540 بمعالجة مسبقة (تدرج رمادي + موازنة تباين + قناع للوحة الزخرفية في ص282) فاستُعيد متنها الكامل. السجل في data/review/ocr_reviewed.json.",
             "ocr_failed_pages_reviewed_no_text": sorted(reviewed_no_text),
             "pages_flagged_for_review": q("SELECT COUNT(*) FROM ocr_quality WHERE review_priority IN ('high','medium')"),
             "pages_high_priority": q("SELECT COUNT(*) FROM ocr_quality WHERE review_priority = 'high'"),
@@ -269,7 +293,7 @@ def run_validation(strict: bool = False) -> dict[str, Any]:
             "entities_toc_only": q("SELECT COUNT(*) FROM entities WHERE status = 'toc_item_only'"),
             "pages_flagged_ocr": q("SELECT COUNT(*) FROM ocr_quality WHERE review_priority IN ('high','medium')"),
         },
-        "ocr_coverage_note": "تمت معالجة جميع الصفحات بمحرك OCR محلي؛ مراجعة بشرية للصفحات ذات الأولوية العالية لم تكتمل بعد. الأرقام أعلاه محسوبة من قاعدة البيانات الفعلية وليست تقديرية.",
+        "ocr_coverage_note": "تمت معالجة جميع الصفحات بمحرك OCR محلي. أُجريت مراجعة آلية مساعدة (2026-12-24) لصفحات المراجعة عالية الأولوية: قُبلت 6 صفحات كـ«لا نص» (40، 238، 406، 614–616)، وأُعيد OCR للصفحات 282 و333 و540 بمعالجة مسبقة فاستُعيد متنها الكامل. تبقى الصفحات القصيرة طبيعياً (عناوين فصول وفواصل صفحات) موثقة في data/review/ocr_review_text_audit.json، ولا تُعد هذه المراجعة بديلاً عن قراءة بشرية خبيرة كاملة للكتاب.",
         "data_completeness_note": "الاستخراج الآلي (كيانات، ادعاءات، أحاديث، وصفات) أولي وقابل للتوسعة؛ لا يُعتبر تخريجاً ولا مراجعة شرعية أو طبية.",
     }
     (config.path("data", "review", "coverage.json")).write_text(json.dumps(cov, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -302,8 +326,9 @@ def _render_coverage_md(cov: dict[str, Any], checks: list[dict[str, Any]]) -> st
     L.append("## 1. الاستخراج و OCR\n")
     L.append("| المؤشر | القيمة |\n|---|---|")
     L.append(f"| إجمالي صفحات PDF | {o['total_pages']} |")
-    L.append(f"| صفحات مستخرجة بنجاح (OCR) | {o['pages_extracted']} |")
-    L.append(f"| صفحات بلا نص مستخرج (لوحة فوتوغرافية + صفحات بيضاء/باهتة) | {o['pages_failed_ocr']} |")
+    L.append(f"| صفحات مستخرجة بنص صالح | {o['pages_extracted']} |")
+    L.append(f"| صفحات قُبلت كـ«لا نص» بعد المراجعة (لوحة فوتوغرافية/بيضاء/شبحية) | {o.get('pages_accepted_no_text', o['pages_failed_ocr'])} |")
+    L.append(f"| صفحات أُعيد OCR لها بمعالجة مسبقة (282، 333، 540) | {o.get('pages_reocr_preprocessed', 0)} |")
     L.append(f"| صفحات تحتاج مراجعة (أولوية عالية/متوسطة) | {o['pages_flagged_for_review']} (عالية: {o['pages_high_priority']}) |")
     L.append(f"| متوسط الأحرف لكل صفحة | {o['mean_chars_per_page']} |")
     L.append(f"| متوسط درجة الجودة الافتراضية | {o['mean_heuristic_quality_score']} |")
@@ -356,7 +381,7 @@ def _render_coverage_md(cov: dict[str, Any], checks: list[dict[str, Any]]) -> st
         L.append(f"| مرتبطة بحديث عبر (الصفحة + رقم الحاشية) | {th['linked_to_hadith']} (حديثاً: {th['hadiths_with_linked_hint']} من {th['hadiths_total']}) |")
         L.append(f"| تحتوي حكماً من المحقق/نقله (صحيح، حسن، ضعيف...) | {th['with_grade_hint']} |")
         L.append(f"| مواضع الحكم | {' · '.join(f'{k}: {v}' for k, v in th['grade_hint_counts'].items())} |")
-        L.append("\n> ⚠️ هذه الحواشي عمل المحقق/الطبعة وحقوقها غير محسومة؛ تخزن محلياً في جدول `takhrij_hints` بوسم `edition_restricted` ولا تُصدَّر علناً. ليست تخريجاً خارجياً متحققاً ولا تُدمج في `hadiths.grade*`.\n")
+        L.append("\n> تنبيه: هذه الحواشي عمل المحقق/الطبعة وحقوقها غير محسومة؛ تخزن محلياً في جدول `takhrij_hints` بوسم `edition_restricted` ولا تُصدَّر علناً. ليست تخريجاً خارجياً متحققاً ولا تُدمج في `hadiths.grade*`.\n")
     L.append("## 5. الصور\n")
     L.append("| المؤشر | القيمة |\n|---|---|")
     L.append(f"| إجمالي الصور المسجلة | {im['total']} |")
@@ -369,12 +394,12 @@ def _render_coverage_md(cov: dict[str, Any], checks: list[dict[str, Any]]) -> st
     L.append("\n## 7. فحوص الجودة\n")
     L.append("| الفحص | النتيجة |\n|---|---|")
     for c in checks:
-        L.append(f"| {c['id']} — {c['description']} | {'✅ ناجح' if c['passed'] else '❌ فاشل'} |")
+        L.append(f"| {c['id']} — {c['description']} | {'ناجح' if c['passed'] else 'فاشل'} |")
     L.append("\n## 8. ملاحظات صريحة حول الحدود\n")
     L.append(f"- {cov['ocr_coverage_note']}")
     L.append(f"- {cov['data_completeness_note']}")
-    L.append("- الصفحات الأربع التي أعادت نصاً فارغاً (ص40 لوحة فوتوغرافية كاملة، وص614–616 صفحات بيضاء/باهتة في المسح) رُوجعت وقُبلت كـ«لا نص» في `data/review/ocr_reviewed.json`؛ ليست أخطاء محرك. الصفحة 238 باهتة (50 حرفاً غير موثوق) وهي باقية في أولوية المراجعة العالية.")
-    L.append("- الحواشي التحريرية للطبعة (أرقام التخريج التي أضافها المحقق) تظهر ضمن النص المستخرج للصفحات 11–598 لأن OCR لا يفصلها دائماً عن المتن؛ يجب تنقيتها قبل أي نشر تجاري.")
+    L.append("- الصفحات التي لا نص فيها: ص40 (لوحة فوتوغرافية كاملة)، ص614–616 (بيضاء/باهتة)، وص238 و406 (شبح باهت غير مقروء، حبر < 1%). رُوجعت وقُبلت كـ«لا نص» في `data/review/ocr_reviewed.json`، ورُفض النص الهلوسي المسجل فيها.")
+    L.append("- **حواشي المحقق مفصولة عن متن المؤلف** في الطبقة المنظّمة: مرحلة `structure` تفصل كتلة الحواشي في نهاية كل صفحة (بالاعتماد على كثافة التشكيل وبداية الحاشية) وتبقيها محلية في `data/processed/footnotes_local.jsonl`؛ المقاطع العامة لا تحوي تلميحات التخريج ولا أحكام المحقق. تبقى المراجعة البشرية الخبيرة مستحسنة.")
     L.append("- الأسماء العلمية: الاسم اللاتيني/الكيميائي متحقق خارجياً لكل العناصر الـ98 (GBIF + iNaturalist + PubChem؛ راجع docs/taxonomy-verification.md)، لكن التعيين التاريخي للاسم العربي يبقى تقدير المشروع (commonly_identified / genus_level / uncertain).")
     L.append("- تخريج الأحاديث: لا يوجد تخريج خارجي متحقق ولا أحكام في `hadiths.grade*`؛ ما استُخرج هو تلميحات حواشي المحقق محلياً فقط (جدول `takhrij_hints` بوسم `edition_restricted`) ولا يُنشر ولا يُعد حكماً معتمداً.")
     return "\n".join(L) + "\n"

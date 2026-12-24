@@ -36,4 +36,4 @@ description: توليد بطاقات معرفية اقتباسية وملفات 
 بطاقة «الحبة السوداء»: summary من جملة في قسمها، usage من جملة «يؤخذ…»، dosage فقط إذا ورد وزن/عدد، warnings من جمل التحذير، مع أرقام الصفحات.
 
 ## ملفات ذات صلة
-`src/pmkb/knowledge.py`, `schemas/`, `docs/data-model/README.md`
+`src/pmkb/knowledge.py`, `schemas/`, `docs/data-model.md`

@@ -1,0 +1,27 @@
+{
+  "name_ar": "موسوعة الطب النبوي",
+  "name_en": "Prophetic Medicine Knowledge Base",
+  "short_name": "الطب النبوي",
+  "tagline": "قاعدة معرفة رقمية مفتوحة المصدر لكتاب «الطب النبوي» لابن قيم الجوزية",
+  "description": "موسوعة رقمية مفتوحة المصدر تحوّل «الطب النبوي» لابن قيم الجوزية إلى قاعدة معرفة عربية منظمة: عناصر وبطاقات اقتباسية وأحاديث ومراجع قرآنية وصور موثقة الترخيص، جاهزة للبحث والتحليل والذكاء الاصطناعي.",
+  "base_url": "https://rn0x.github.io/prophetic-medicine-kb",
+  "repo_url": "https://github.com/rn0x/prophetic-medicine-kb",
+  "github_user": "rn0x",
+  "repo_name": "prophetic-medicine-kb",
+  "language": "ar",
+  "dir": "rtl",
+  "author_ar": "ابن قيم الجوزية (ت 751هـ / 1350م)",
+  "license_code": "MIT",
+  "license_data": "CC BY 4.0 (structured data) / Public Domain (author text) / per-file (images)",
+  "keywords": [
+    "الطب النبوي",
+    "ابن قيم الجوزية",
+    "موسوعة",
+    "قاعدة بيانات",
+    "ذكاء اصطناعي",
+    "RAG",
+    "SQLite",
+    "Prophetic Medicine",
+    "Arabic NLP"
+  ]
+}

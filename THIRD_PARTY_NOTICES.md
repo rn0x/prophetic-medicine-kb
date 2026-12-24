@@ -1,8 +1,10 @@
 # Third-Party Notices
 
-This repository's original code is MIT-licensed (`LICENSE-CODE`). The dataset is released under
-`LICENSE-DATA` (public-domain author text + project metadata CC0 where applicable), while images,
-fonts and third-party services keep their own licenses listed below. No third-party binaries or
+This repository's original code is MIT-licensed (`LICENSE`). The dataset is released under
+`LICENSE-DATA`: the author's heritage text (pp. 11-598, author d. 751 AH / 1350 CE) is public
+domain, project-created structured data (entities, cards, typed claims, relations, verification
+metadata, RAG/training sets) is **CC BY 4.0**, and external images keep their per-file licenses.
+Fonts and third-party services keep their own licenses listed below. No third-party binaries or
 model weights are committed to this repository.
 
 ## 1. Tools & models used to build the dataset
@@ -22,7 +24,7 @@ model weights are committed to this repository.
 | requests | HTTP client for open APIs | Apache-2.0 | https://requests.readthedocs.io |
 | pytest | Tests | MIT | https://pytest.org |
 
-## 2. External data sources used for verification & enrichment (v0.2.0)
+## 2. External data sources used for verification & enrichment (v0.3.0)
 
 | Source | What we used | License / terms | URL |
 |---|---|---|---|
@@ -32,7 +34,7 @@ model weights are committed to this repository.
 | **Wikimedia Commons API** (`imageinfo`, extmetadata) | License/author/description metadata + 225 illustrative images reached through Wikipedia lead images; only CC0 / Public Domain / CC BY / CC BY-SA accepted; NC/ND/GFDL-only and non-Commons local files rejected | Per-file license — recorded in the `images` table and `ATTRIBUTION.md` | https://commons.wikimedia.org/w/api.php |
 | **Wikipedia REST API** (`page/summary`, `page/media-list`) | Lead-image discovery for encyclopedia articles (English first, Arabic fallback) | Article text CC BY-SA 4.0; images per Commons file (we do not store article text) | https://en.wikipedia.org/api/rest_v1/ |
 | **Wikidata API** (`wbgetclaims` P18) | Fallback lookup of an image filename (no final image sourced from it in this release) | CC0 | https://www.wikidata.org/w/api.php |
-| **Openverse API** | 3 retained images from v0.1.0; new calls were rate-limited (HTTP 429) during the v0.2.0 build | Per-image CC license (recorded) | https://api.openverse.org/v1/ |
+| **Openverse API** | 3 retained images from v0.3.0; new calls were rate-limited (HTTP 429) during the v0.3.0 build | Per-image CC license (recorded) | https://api.openverse.org/v1/ |
 
 All other external image candidates (rate-limited or license-rejected) are recorded in
 `data/images/external_manifest.json` → `errors`, and none of their files were kept.

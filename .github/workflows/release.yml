@@ -22,21 +22,23 @@ jobs:
           pip install -e ".[core,exports,dev]"
       - name: Run test suite
         run: python -m pytest -q
-      - name: Pack public dataset archive
+      - name: Build release bundle (source snapshot + public datasets)
         run: |
           mkdir -p dist
-          tar -czf "dist/prophetic-medicine-kb-public-${{ github.ref_name }}.tar.gz" \
-            data/exports/public data/exports/rag data/exports/training \
-            site data/images/external data/images/external_manifest.json \
-            docs/coverage-report.md docs/taxonomy-verification.md docs/enrichment-report.md \
-            docs/release-notes-v0.2.0.md data/release_policy.json \
-            LICENSE-DATA LICENSE-CODE ATTRIBUTION.md THIRD_PARTY_NOTICES.md site/README.md
+          git archive --format=tar.gz --prefix="prophetic-medicine-kb-${GITHUB_REF_NAME}/" -o "dist/prophetic-medicine-kb-${GITHUB_REF_NAME}-source.tar.gz" HEAD
+          cp site/downloads/pmkb_public.sqlite dist/
+          cp site/downloads/pmkb-public-*.zip dist/
+          cp ATTRIBUTION.md LICENSE LICENSE-DATA CITATION.cff README.md README_EN.md dist/
+          (cd dist && sha256sum * > SHA256SUMS.txt)
+          ls -lh dist
       - name: Create GitHub release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          NOTES="docs/release-notes-v0.2.0.md"
-          if [ ! -f "$NOTES" ]; then NOTES="docs/coverage-report.md"; fi
-          gh release create "${GITHUB_REF_NAME}" "dist/prophetic-medicine-kb-public-${{ github.ref_name }}.tar.gz" \
-            --title "Prophetic-Medicine-KB ${GITHUB_REF_NAME}" \
-            --notes-file "$NOTES"
+          TAG="${GITHUB_REF_NAME}"
+          NOTES="docs/release-notes-${TAG}.md"
+          if [ ! -f "$NOTES" ]; then NOTES="docs/verification-report.md"; fi
+          gh release create "$TAG" dist/* \
+            --title "Prophetic Medicine Knowledge Base ${TAG}" \
+            --notes-file "$NOTES" \
+            --verify-tag

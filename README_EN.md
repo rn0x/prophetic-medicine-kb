@@ -1,100 +1,184 @@
-# Prophetic-Medicine-Knowledge-Base
+<p align="center">
+  <img src="docs/assets/logo.png" width="430" alt="Prophetic Medicine Knowledge Base">
+</p>
 
-An open-source Arabic knowledge base built from Ibn Qayyim al-Jawziyya's **Al-Tibb al-Nabawi (Prophetic Medicine, d. 751 AH / 1350 CE)**. The source is a 617-page image-only scanned PDF; every page was processed locally with a state-of-the-art Arabic OCR model (Nuqta-Arabic-OCR 0.8B via llama.cpp), then structured, indexed, classified, verified and exported into a portable SQLite database, JSON/JSONL/CSV/Parquet datasets, a RAG corpus and a grounded QA dataset.
+<h1 align="center">Prophetic Medicine Knowledge Base</h1>
 
-[العربية](README_AR.md) · [Interactive showcase](site/README.md) · [Documentation (Arabic)](docs/) · [Coverage report](docs/coverage-report.md) · [Enrichment & verification report](docs/enrichment-report.md) · [Contributing](CONTRIBUTING.md)
+<p align="center"><strong>An open-source Arabic knowledge base</strong> built from Ibn Qayyim al-Jawziyya's <em>Al-Tibb al-Nabawi</em> (Prophetic Medicine, d. 751 AH / 1350 CE)<br>from a 617-page image-only scan to structured author text, knowledge cards, hadith quotations, Quran references, licensed illustrations, and AI-ready datasets.</p>
 
-> ⚠️ **Disclaimer:** Research/educational heritage project only. It is **not** medical advice and **not** an authoritative hadith grading. All extraction is machine-generated and unreviewed by humans.
+<p align="center">
+  <img src="docs/assets/badges/version.svg" alt="Version v0.3.0">
+  <img src="docs/assets/badges/license-code.svg" alt="Code license MIT">
+  <img src="docs/assets/badges/license-data.svg" alt="Data license CC BY 4.0">
+  <img src="docs/assets/badges/validation.svg" alt="Validation checks">
+  <img src="docs/assets/badges/pages.svg" alt="Public scope">
+  <img src="docs/assets/badges/ocr.svg" alt="Local Arabic OCR">
+  <img src="docs/assets/badges/database.svg" alt="SQLite FTS5">
+  <img src="docs/assets/badges/images.svg" alt="Freely licensed images">
+  <img src="docs/assets/badges/site.svg" alt="Static site, no CDN">
+</p>
 
-## What is inside (v0.2.0)
-| Deliverable | Path | Notes |
-|---|---|---|
-| SQLite database | `data/database/pmkb.sqlite` (local) · `data/exports/public/pmkb_public.sqlite` | 35 data tables + `meta`, Arabic FTS5 search, taxonomy verification table |
-| Text layers | raw OCR `data/raw/ocr/` (local) → `data/processed/` → `data/knowledge/` | raw → structured → extractive cards; public export = pages 11–598 only |
-| Knowledge cards | `data/exports/public/json/knowledge_cards.json` | 237 cards (public: 232) |
-| Entities / claims | `data/exports/public/jsonl/` | 237 entities matched in text (lexicon 259), 5,485 claims, 5,944 relations |
-| Hadiths / Quran | `data/exports/public/jsonl/hadiths.jsonl`, `quran_references.jsonl` | 383 hadith texts (no external takhrij yet), 136 Quran references |
-| Scientific-name verification | `data/exports/public/jsonl/taxonomy_verifications.jsonl` · `docs/taxonomy-verification.md` | **98 / 98** Latin/chemical names verified via GBIF + iNaturalist + PubChem (88 in the public scope) |
-| Images | `data/images/external/` · `ATTRIBUTION.md` | **240 freely licensed illustrations** (225 Wikimedia Commons · 12 iNaturalist research-grade · 3 Openverse) — 223 linked to public entities; 61 edition images kept local (unpublished) |
-| Edition footnote hints | `data/knowledge/takhrij_hints_local.jsonl` (local only) | 618 hints (236 linked to a hadith, 315 carrying an editor grading/quote) — **never exported**, never merged into `grade*` |
-| Interactive showcase | `site/index.html` | RTL SPA: instant Arabic search (Ctrl+K), entities, cards, chapters, hadiths, Quran, claims, safety, recipes, knowledge graph, code samples, downloads — no CDN |
-| RAG corpus | `data/exports/rag/corpus_public.jsonl` | 625 public chunks with page/section/entities |
-| Training QA | `data/exports/training/` | 1,527 deterministic extractive items with provenance; no synthetic data |
-| Agents & skills | `.opencode/agents/` (9) · `.opencode/skills/` (20) | reusable for other books |
+<p align="center">
+  <a href="README.md"><strong>العربية</strong></a> ·
+  <a href="https://rn0x.github.io/prophetic-medicine-kb/"><strong>Static website</strong></a> ·
+  <a href="https://github.com/rn0x/prophetic-medicine-kb/releases/latest"><strong>Releases & downloads</strong></a> ·
+  <a href="docs/verification-report.md"><strong>Verification report</strong></a> ·
+  <a href="docs/coverage-report.md"><strong>Coverage report</strong></a>
+</p>
 
-## Real coverage numbers (generated from the database, see `docs/coverage-report.md`)
-| Metric | Value |
+<p align="center">
+  <a href="https://rn0x.github.io/prophetic-medicine-kb/"><img src="docs/assets/site-preview.png" alt="The static showcase site" width="100%"></a>
+</p>
+
+---
+
+## <img src="docs/assets/icons/book-open.svg" width="22" height="22" alt=""> What is this?
+
+A research/educational heritage project that turns a scanned, image-only PDF (617 pages, no text layer) into a searchable, documented Arabic knowledge base using a fully local pipeline:
+
+1. **Local Arabic OCR** with `Nuqta-Arabic-OCR 0.8B` (GGUF via llama.cpp/CUDA) — no paid cloud services.
+2. **Structure & passages** from the embedded TOC (20 chapters · 290 sections), with the **editor's footnotes separated from the author's matn**.
+3. **Extractive knowledge** with transparent rules: entities, extractive cards, typed claims, hadith quotations, Quran references, co-mention relations, safety notes.
+4. **External verification of scientific names** via GBIF + iNaturalist + PubChem (the Latin/chemical name is verified; the historical Arabic identification remains a curated estimate).
+5. **240 freely licensed illustrative images** (Wikimedia Commons · iNaturalist · Openverse) with author, license and source URLs.
+6. **Ready exports**: SQLite + FTS5, JSON/JSONL/CSV/Parquet, a RAG corpus, an extractive QA set, and a **fully static SEO site** with permanent URLs for every item.
+
+<p align="center">
+  <img src="docs/assets/architecture.png" alt="Architecture: three layers, pipeline and outputs" width="100%">
+</p>
+
+## <img src="docs/assets/icons/database.svg" width="22" height="22" alt=""> Key numbers (v0.3.0)
+
+| Area | Numbers |
 |---|---|
-| PDF pages (all image-only, no text layer) | 617 |
-| Pages with OCR text | 613 |
-| Pages with empty OCR (reviewed & accepted as "no text" in `data/review/ocr_reviewed.json`) | 4: p. 40 full-page photo plate + pp. 614–616 blank/faint index pages (faint p. 238 with ~50 unreliable chars stays flagged) |
-| Pages flagged for human review | 51 |
-| Chapters / sections (embedded TOC) | 20 / 290 |
-| Passages (public) | 699 (672) |
-| Entities matched in text (lexicon 259) | 237 |
-| Plants · foods · diseases/symptoms · methods | 40 · 47 · 46 · 17 |
-| Scientific names (matched entities) | 88: commonly_identified 71 · genus_level 15 · uncertain 2 |
-| External verification of names (full lexicon) | **98 / 98**: 70 accepted · 15 genus · 3 synonym · 2 name in use (GBIF DOUBTFUL caveat) · 3 multi-candidate · 5 chemical identity |
-| Claims by type | author_statement 3767 · quoted_other 1243 · hadith 337 · quran_verse 111 · transmitted_experience 15 · author_inference 12 |
-| Hadiths extracted / verified externally | 383 / **0** |
-| Edition footnote takhrij hints (local only, unpublished) | 618 · 236 linked to hadiths · 315 with an editor grading/quote |
-| Quran references (with surah & ayah) | 136 / 119 |
-| Recipes & formulas (candidates) | 16 |
-| Publishable external images (public scope) | 240 (223) |
-| Validation checks passed | **25 / 25** |
-| pytest tests | 37 |
+| **Public scope** | pages **11–598** · **636** passages of the author's matn · **18** chapters · **284** sections |
+| **Entities & cards** | **233** entities · **233** extractive cards · **4575** co-mention relations |
+| **Knowledge** | **4319** typed sentences · **337** hadith quotations (0 external takhrij · 0 grades) · **132** Quran references · **410** safety notes · **4** written ruqyah formulas |
+| **Name verification** | **98 / 98** Latin/chemical names verified externally (**86** in the public entities) |
+| **Images** | **240** freely licensed images · **219** linked to public entities and shown on the site |
+| **Data** | **35** data tables + `meta` · **596** RAG chunks · **1427** QA items · **382** pages with separated edition footnotes (local only) |
+| **Quality** | **27 / 27** acceptance checks passed · **46** pytest tests · **1,606** static pages |
 
-## Quick start
+> All numbers are computed from the public export (pages 11–598) after the latest build. See [docs/coverage-report.md](docs/coverage-report.md) and [docs/verification-report.md](docs/verification-report.md).
+
+## <img src="docs/assets/icons/download.svg" width="22" height="22" alt=""> Download the data
+
+| File | Content |
+|---|---|
+| [pmkb_public.sqlite](data/exports/public/pmkb_public.sqlite) | Public SQLite database: 35 tables + FTS5 + verification tables |
+| [JSONL](site/downloads/pmkb-public-jsonl.zip) · [JSON](site/downloads/pmkb-public-json.zip) | Every table as JSONL / JSON |
+| [CSV](site/downloads/pmkb-public-csv.zip) · [Parquet](site/downloads/pmkb-public-parquet.zip) | Same tables for spreadsheets and analytics warehouses |
+| [RAG corpus](site/downloads/pmkb-public-rag.zip) | 596 chunks with page/chapter/entities/claim types |
+| [Training set](site/downloads/pmkb-public-training.zip) | 1427 deterministic extractive QA items (train/val/test + dataset card) |
+| [Images](site/downloads/pmkb-public-images.zip) | 240 images + manifest + `ATTRIBUTION.md` |
+| [Docs & licenses](site/downloads/pmkb-public-docs.zip) | README, attribution, licenses, reports |
+
+- All files are also listed with sizes and SHA-256 checksums on the site's data page: [site/data/index.html](site/data/index.html), together with copy-ready **SQL · Python · Node.js · Android (Kotlin) · RAG · CLI** examples.
+- Release archives: [GitHub Releases](https://github.com/rn0x/prophetic-medicine-kb/releases/latest).
+- **Scope:** the public-domain author text only (pp. 11–598). Edition front matter (1–10), the index (599–617), editor footnotes, scan images and the source PDF are **not** published.
+
+## <img src="docs/assets/icons/terminal.svg" width="22" height="22" alt=""> Quick start
+
 ```bash
-git clone <repo-url> && cd prophetic-medicine-kb
+git clone https://github.com/rn0x/prophetic-medicine-kb.git
+cd prophetic-medicine-kb
 pip install -e ".[core,exports]"
 
-python -m pmkb search "الحبة السوداء"     # Arabic search (spelling variants work: "الحبه السوداء")
+python -m pmkb search "الحبة السوداء"          # Arabic-normalised search
 python examples/python/query.py black_seed
-node examples/node/query.mjs honey          # Node >= 22.5, built-in node:sqlite
-
-# Interactive showcase (works from file:// too: open site/index.html)
-python -m http.server 8000                  # http://localhost:8000/site/
-```
-Full rebuild from the scanned PDF (optional; requires local OCR tools — see `tools/README.md`):
-```bash
-python -m pmkb inspect
-python -m pmkb ocr --workers 4
-python -m pmkb run-all       # quality → structure → extract → knowledge → images → db → export → rag → training → validate
-# enrichment & verification (v0.2.0)
-python scripts/verify_taxonomy.py
-python scripts/enrich_images.py
-python scripts/extract_takhrij_hints.py
-python scripts/build_site.py
-python -m pytest -q
+node examples/node/query.mjs honey             # Node.js >= 22.5 (node:sqlite)
+python -m http.server 8000                     # http://localhost:8000/site/
 ```
 
-## OCR decision
-Tesseract 5.4 (`ara` best) and PaddleOCR 2.10 (`ar`) were tested on real pages and rejected (heavy diacritic errors / reversed line order). **Nuqta-Arabic-OCR 0.8B** (HuggingFace, Apache-2.0; reported CER 0.117 on KITAB-Bench) running locally through **llama.cpp (CUDA)** produced accurate vocalised Arabic, Quranic verses and hadith quotes. Details: `docs/extraction/ocr-evaluation.md`.
+```python
+import sqlite3
 
-## Data integrity principles
-- Three independent layers: raw OCR (never mutated) → structured passages → extractive knowledge cards. Search normalization lives in separate fields.
-- Every claim is a verbatim sentence from its source passage with `source_page`, `source_passage_id`, `claim_type`, `attributed_to`, `verification_status`.
-- Hadiths are extracted as quoted matn only — **no grades, no external takhrij, no invented narrators**; fields stay `NULL` and `verification_status = not_verified_externally`. Local hints extracted from the edition's editor footnotes (618) live in a separate local-only table marked `edition_restricted` and are never published or merged into `grade*`.
-- `modern_evidence_status = not_reviewed` everywhere; modern safety flags come from project curation (`note_source = project_curation`), never attributed to the author.
-- **Scientific names:** the Latin/chemical name is verified externally (accepted name, rank, family, GBIF key / PubChem CID) in `taxonomy_verifications`; the historical Arabic-name identification remains a curated project estimate (`commonly_identified` / `genus_level` / `uncertain`). Verification statuses: 98/98 resolved, with caveats documented (e.g. `shabram` Euphorbia spp. identity uncertain; `costus` → Dolomiaea costus; `lentil` → Vicia lens; `almond` → Prunus amygdalus).
-- **Images:** 240 licensed candidate illustrations (CC0/PD/CC BY/CC BY-SA only; NC/ND/GFDL-only and local wiki files rejected) with author, license and source page. Identity is illustrative only, not taxonomic verification. Public export and public DB are aligned (237 entities, 232 cards, 223 images, 18 chapters, 284 sections, 88 name verifications, empty public hints table).
+con = sqlite3.connect("data/exports/public/pmkb_public.sqlite")
+con.row_factory = sqlite3.Row
 
-## Known limitations (v0.2.0)
-1. **No external verified takhrij / hadith grading**; `grade*` fields stay NULL. Edition-footnote hints are local-only research leads, not authoritative gradings.
-2. Rule-based claim typing, recipe candidates and co-mention relations are unreviewed and may contain errors; 51 flagged OCR pages still need human review (the 4 empty pages were reviewed and accepted as no-text; faint p. 238 remains flagged).
-3. Scientific-name verification proves the Latin/chemical name only — not the historical Arabic-to-species identification; some names are synonyms or carry GBIF backbone caveats.
-4. Illustrations are candidate illustrations (some generic/historical); 17 images belong to lexicon-only entries not present in the text (local/all scope only); `ibn_bakhtishu` has no image yet (candidate too small + HTTP 429).
-5. Edition front matter (pp. 1–10), index (pp. 599–617), editor footnotes and the full-page photograph (p. 40) have **unresolved rights** and are excluded from public exports.
-6. Modern medical evidence has not been reviewed for any claim (`modern_evidence_status = not_reviewed`).
+rows = con.execute("""
+    SELECT e.name_ar, e.scientific_name, e.mentions, t.verification_status, t.accepted_name
+    FROM entities e
+    LEFT JOIN taxonomy_verifications t USING (entity_id)
+    ORDER BY e.mentions DESC
+    LIMIT 8
+""").fetchall()
+for r in rows:
+    print(f"{r['name_ar']} — {r['scientific_name']} -> {r['accepted_name']} ({r['verification_status']})")
 
-## Licensing
-- **Code:** MIT (`LICENSE-CODE`); showcase page JS/CSS is MIT too.
-- **Author's text (pp. 11–598) & project metadata:** public domain / CC0 where applicable (`LICENSE-DATA`).
-- **Edition-specific matter & editor footnotes:** unresolved rights — local only, not published (`data/release_policy.json`).
-- **External images:** per-file CC0/PD/CC BY/CC BY-SA licenses in `ATTRIBUTION.md` and the `images` table.
-- **Showcase fonts:** Amiri and IBM Plex Sans Arabic, SIL OFL 1.1 (`site/assets/fonts/LICENSE-NOTICE.md`).
-- **Third-party tools and verification sources:** see `THIRD_PARTY_NOTICES.md` (Nuqta Apache-2.0, llama.cpp MIT, PyMuPDF AGPL-3.0 as external dependency, GBIF/iNaturalist/PubChem/Wikimedia per their terms).
+card = con.execute("SELECT card_id, summary_ar FROM knowledge_cards WHERE entity_id = ?", ("black_seed",)).fetchone()
+print(card["card_id"], card["summary_ar"][:160])
+```
 
-## Citation
-See `CITATION.cff` (version 0.2.0).
+```sql
+-- Arabic-normalised FTS5 search (ignores diacritics, hamza forms and ta marbuta)
+SELECT kind, title, substr(body, 1, 160) AS snippet
+FROM search_docs
+WHERE doc_id IN (
+  SELECT rowid FROM search_fts
+  WHERE search_fts MATCH '"الحبه"* AND "السودا"*'
+)
+LIMIT 5;
+```
+
+More: [examples/README.md](examples/README.md) · [docs/integration.md](docs/integration.md) · [docs/data-model.md](docs/data-model.md).
+
+## <img src="docs/assets/icons/network.svg" width="22" height="22" alt=""> Static site & SEO
+
+`site/` is a fully static website (no CDN, no backend) that works from `file://`, any static host, or GitHub Pages:
+
+- **Permanent URL per item:** entities (233), cards (233), hadiths (337), Quran references (132), chapters (18), formulas (4), passages (636); claims and safety notes have stable anchors.
+- **SEO:** unique titles/descriptions, canonical URLs, Open Graph/Twitter cards, JSON-LD (`WebSite` + `SearchAction`, `Dataset`, `DefinedTerm`, `CreativeWork`/`Quotation`/`Chapter`, `BreadcrumbList`), `sitemap.xml`, `robots.txt`, `manifest.webmanifest`, `llms.txt`, `404.html`.
+- **Features:** instant Arabic search page, light/dark themes, responsive RTL layout, consistent line SVG icons (no emoji), interactive canvas knowledge graph, data page with downloads (SQLite and ZIP archives) and usage snippets.
+- **Build:** `python scripts/build_brand.py && python scripts/build_site.py` — reads only `data/exports/public/`.
+- **Deploy:** `.github/workflows/pages.yml` publishes `site/` to GitHub Pages: <https://rn0x.github.io/prophetic-medicine-kb/>.
+- Full guide: [docs/site.md](docs/site.md).
+
+## <img src="docs/assets/icons/spark.svg" width="22" height="22" alt=""> Methodology, verification & review
+
+<p align="center">
+  <img src="docs/assets/verification.png" alt="Verification and review summary" width="100%">
+</p>
+
+- **OCR review (2026-12-24):** every record was scanned and flagged pages were inspected visually. Pages **282, 333 and 540** were re-OCR'd with preprocessing (grayscale + autocontrast + a mask for the decorative panel on p. 282), recovering their full text. **Six pages** were accepted as "no text": p. 40 (photo plate), pp. 238 & 406 (faded ghost scans whose hallucinated text was rejected), and pp. 614–616 (blank/faded). Corrections apply to layer 2 only: [data/review/text_corrections.json](data/review/text_corrections.json).
+- **Editor footnotes separated:** 382 pages / 101,382 characters of the modern edition's editorial footnotes were split from the author's matn and kept local-only; none appear in public passages, exports or the site. Local takhrij hints (620) are unpublished and never merged into hadith grades.
+- **Strict scope:** entity/card counters and the training set are computed from pages 11–598 only; no out-of-scope page numbers; entity counters match public mentions.
+- **Scientific names:** 98/98 Latin/chemical names verified via GBIF + iNaturalist + PubChem. This verifies the Latin/chemical name only — not the historical Arabic identification.
+- **Hadiths:** 337 quotations, no external takhrij, no grades; `grade*` columns stay NULL.
+- **Formulas:** 4 written ruqyah formulas from section headings (the detector now requires an explicit measure unit).
+- **Images:** 240 freely licensed images (CC0/PD/CC BY/CC BY-SA only); illustrative candidates, not taxonomic verification.
+- Details: [docs/verification-report.md](docs/verification-report.md) · [docs/coverage-report.md](docs/coverage-report.md) · [docs/taxonomy-verification.md](docs/taxonomy-verification.md).
+
+## <img src="docs/assets/icons/shield.svg" width="22" height="22" alt=""> Licensing
+
+| Component | License | File |
+|---|---|---|
+| **Code** (src, scripts, tests, site JS/CSS) | **MIT** | [LICENSE](LICENSE) |
+| **Author's heritage text** (pp. 11–598) | **Public Domain** (author died 751 AH / 1350 CE) | [LICENSE-DATA](LICENSE-DATA) |
+| **Project-created structured data** (entities, cards, claims, relations, verification metadata, RAG/training) | **CC BY 4.0** | [LICENSE-DATA](LICENSE-DATA) |
+| **External images** | **CC0 / Public Domain / CC BY / CC BY-SA** per file with attribution | [ATTRIBUTION.md](ATTRIBUTION.md) |
+| **Fonts** (Amiri · IBM Plex Sans Arabic) | **SIL OFL 1.1** | [LICENSE-NOTICE.md](site/assets/fonts/LICENSE-NOTICE.md) |
+| **Edition matter** (front matter 1–10, index 599–617, editor footnotes, scan images, PDF) | unresolved rights — **local only, not published** | [data/release_policy.json](data/release_policy.json) |
+
+## <img src="docs/assets/icons/alert.svg" width="22" height="22" alt=""> Known limitations
+
+- Research/educational heritage project only — **not** medical advice, diagnosis, treatment, a religious ruling, or authoritative hadith grading.
+- **AI-assisted review**, not a full expert human review; extraction, typing, cards, relations and formulas need specialist review before critical academic or commercial use.
+- **No external verified takhrij or grading** for any hadith; `modern_evidence_status = not_reviewed` everywhere.
+- Scientific-name verification covers the Latin/chemical name, not the historical Arabic-to-species identification.
+- Illustrations are candidate illustrations, not taxonomic verification; 21 additional images in the full archive belong to lexicon-only entries absent from the matn.
+
+## <img src="docs/assets/icons/file.svg" width="22" height="22" alt=""> Citation
+
+```bibtex
+@dataset{prophetic_medicine_kb_2026,
+  title   = {Prophetic-Medicine-Knowledge-Base: Open-source digital knowledge base of Ibn Qayyim al-Jawziyya's Al-Tibb al-Nabawi},
+  author  = {{Prophetic-Medicine-KB contributors}},
+  year    = {2026},
+  version = {0.3.0},
+  url     = {https://github.com/rn0x/prophetic-medicine-kb},
+  license = {CC-BY-4.0}
+}
+```
+
+<p align="center"><sub>Prophetic Medicine Knowledge Base · v0.3.0 · Code MIT · Structured data CC BY 4.0 · Heritage text public domain · Images per file</sub></p>

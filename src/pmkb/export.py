@@ -75,6 +75,17 @@ def export_all(formats: list[str] | None = None, public_only: bool = True) -> di
             where = "release_status = 'public' AND status != 'lexicon_only'"
         sql = f'SELECT * FROM "{table}"' + (f" WHERE {where}" if where else "")
         rows = [dict(r) for r in con.execute(sql)]
+        if public_only and table == "entities":
+            # Recompute mention/page counters from the public-scope mentions only.
+            pstats = {r["entity_id"]: dict(r) for r in con.execute(
+                "SELECT m.entity_id, COUNT(*) AS mentions, COUNT(DISTINCT m.passage_id) AS passage_count, "
+                "COUNT(DISTINCT m.page_number) AS page_count, MIN(m.page_number) AS first_page "
+                "FROM entity_mentions m JOIN passages p ON p.passage_id = m.passage_id "
+                "WHERE p.release_status = 'public' GROUP BY m.entity_id")}
+            for r in rows:
+                s = pstats.get(r["entity_id"], {"mentions": 0, "passage_count": 0, "page_count": 0, "first_page": None})
+                r["mentions"], r["passage_count"], r["page_count"], r["first_page"] = (
+                    s["mentions"], s["passage_count"], s["page_count"], s["first_page"])
         counts[table] = len(rows)
         if "json" in formats:
             d = out_dir / "json"

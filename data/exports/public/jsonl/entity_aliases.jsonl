@@ -14,9 +14,6 @@
 {"alias_id": 111, "entity_id": "ajwa", "alias": "العجوة", "alias_search": "العجوه", "is_primary": 1}
 {"alias_id": 112, "entity_id": "ajwa", "alias": "عجوة", "alias_search": "عجوه", "is_primary": 0}
 {"alias_id": 113, "entity_id": "ajwa", "alias": "عجوة المدينة", "alias_search": "عجوه المدينه", "is_primary": 0}
-{"alias_id": 695, "entity_id": "al_hawi", "alias": "الحاوي", "alias_search": "الحاوي", "is_primary": 1}
-{"alias_id": 696, "entity_id": "al_hawi", "alias": "الحاوي الكبير", "alias_search": "الحاوي الكبير", "is_primary": 0}
-{"alias_id": 697, "entity_id": "al_hawi", "alias": "حاوي الرازي", "alias_search": "حاوي الرازي", "is_primary": 0}
 {"alias_id": 692, "entity_id": "al_qanun", "alias": "القانون في الطب", "alias_search": "القانون في الطب", "is_primary": 1}
 {"alias_id": 693, "entity_id": "al_qanun", "alias": "قانون ابن سينا", "alias_search": "قانون ابن سينا", "is_primary": 0}
 {"alias_id": 694, "entity_id": "al_qanun", "alias": "القانون", "alias_search": "القانون", "is_primary": 0}
@@ -110,8 +107,6 @@
 {"alias_id": 240, "entity_id": "chicken", "alias": "لحم الدجاج", "alias_search": "لحم الدجاج", "is_primary": 1}
 {"alias_id": 241, "entity_id": "chicken", "alias": "الدجاج", "alias_search": "الدجاج", "is_primary": 0}
 {"alias_id": 242, "entity_id": "chicken", "alias": "دجاج", "alias_search": "دجاج", "is_primary": 0}
-{"alias_id": 210, "entity_id": "chickpea", "alias": "الحمص", "alias_search": "الحمص", "is_primary": 1}
-{"alias_id": 211, "entity_id": "chickpea", "alias": "حمص", "alias_search": "حمص", "is_primary": 0}
 {"alias_id": 59, "entity_id": "chicory", "alias": "الهندبا", "alias_search": "الهندبا", "is_primary": 1}
 {"alias_id": 60, "entity_id": "chicory", "alias": "هندبا", "alias_search": "هندبا", "is_primary": 0}
 {"alias_id": 61, "entity_id": "chicory", "alias": "الهندب", "alias_search": "الهندب", "is_primary": 0}
@@ -500,9 +495,6 @@
 {"alias_id": 10, "entity_id": "senna", "alias": "السنامكي", "alias_search": "السنامكي", "is_primary": 0}
 {"alias_id": 11, "entity_id": "senna", "alias": "سنامكي", "alias_search": "سنامكي", "is_primary": 0}
 {"alias_id": 12, "entity_id": "senna", "alias": "السنا المكي", "alias_search": "السنا المكي", "is_primary": 0}
-{"alias_id": 193, "entity_id": "sesame_oil", "alias": "زيت السمسم", "alias_search": "زيت السمسم", "is_primary": 1}
-{"alias_id": 194, "entity_id": "sesame_oil", "alias": "دهن السمسم", "alias_search": "دهن السمسم", "is_primary": 0}
-{"alias_id": 195, "entity_id": "sesame_oil", "alias": "زيت الجلجلان", "alias_search": "زيت الجلجلان", "is_primary": 0}
 {"alias_id": 72, "entity_id": "shabram", "alias": "الشبرم", "alias_search": "الشبرم", "is_primary": 1}
 {"alias_id": 73, "entity_id": "shabram", "alias": "شبرم", "alias_search": "شبرم", "is_primary": 0}
 {"alias_id": 671, "entity_id": "shafii", "alias": "الشافعي", "alias_search": "الشافعي", "is_primary": 1}
@@ -639,7 +631,5 @@
 {"alias_id": 397, "entity_id": "wound", "alias": "جرح", "alias_search": "جرح", "is_primary": 0}
 {"alias_id": 398, "entity_id": "wound", "alias": "الجروح", "alias_search": "الجروح", "is_primary": 0}
 {"alias_id": 399, "entity_id": "wound", "alias": "جراح", "alias_search": "جراح", "is_primary": 0}
-{"alias_id": 690, "entity_id": "zad_almaad", "alias": "زاد المعاد", "alias_search": "زاد المعاد", "is_primary": 1}
-{"alias_id": 691, "entity_id": "zad_almaad", "alias": "زاد المعاد في هدي خير العباد", "alias_search": "زاد المعاد في هدي خير العباد", "is_primary": 0}
 {"alias_id": 285, "entity_id": "zamzam", "alias": "ماء زمزم", "alias_search": "ما زمزم", "is_primary": 1}
 {"alias_id": 286, "entity_id": "zamzam", "alias": "زمزم", "alias_search": "زمزم", "is_primary": 0}

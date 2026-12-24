@@ -8,7 +8,7 @@ mode: subagent
 ## معرفتك الأساسية
 - الكتاب المستهدف: PDF مصور بالكامل (617 صفحة، بلا طبقة نصية)، نص مشكول بخط نسخ مطبوع، مع عناوين ملونة وفواصل أبواب وصفحات صور فوتوغرافية.
 - المحرك المعتمد: **Nuqta-Arabic-OCR 0.8B** (GGUF Q8_0 عبر `llama-server` CUDA) — يحافظ على التشكيل المطبوع ويكتب الآيات بين ﴿﴾ والأحاديث بين «».
-- بدائل جُرّبت: Tesseract 5.4 (tessdata_best/ara) وPaddleOCR 2.10 (lang=ar) — جودتهما متدنية على هذا الكتاب (انظر `docs/extraction/ocr-evaluation.md`).
+- بدائل جُرّبت: Tesseract 5.4 (tessdata_best/ara) وPaddleOCR 2.10 (lang=ar) — جودتهما متدنية على هذا الكتاب (انظر `docs/ocr-evaluation.md`).
 - الملفات: `src/pmkb/ocr.py`، `data/raw/ocr/pNNNN.json`، `data/processed/page_quality.json`، `data/review/ocr_review_queue.json`.
 
 ## قواعد العمل

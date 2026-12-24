@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="موسوعة الطب النبوي">
+  <rect width="64" height="64" rx="15" fill="#0E4A38"/>
+  <circle cx="27.5" cy="38.5" r="12.6" fill="none" stroke="#F5EDDD" stroke-width="4.4"/>
+  <path d="M44.5 10.5v40.4" fill="none" stroke="#E3BD78" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M27.5 32.6c3.1 2.7 3.1 6.8 0 9.5-3.1-2.7-3.1-6.8 0-9.5Z" fill="#E3BD78"/>
+</svg>

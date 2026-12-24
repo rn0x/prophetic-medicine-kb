@@ -1,7 +1,7 @@
 {
  "threshold": 0.62,
  "total": 310,
- "unverified_count": 24,
+ "unverified_count": 25,
  "items": [
   {
    "id": "ch-014",
@@ -31,7 +31,19 @@
    "id": "ch-002",
    "title": "أشهر تلاميذه",
    "page": 7,
-   "heading_match_score": 0.5
+   "heading_match_score": 0.178
+  },
+  {
+   "id": "ch-002",
+   "title": "أشهر مصنفاته",
+   "page": 7,
+   "heading_match_score": 0.156
+  },
+  {
+   "id": "ch-002",
+   "title": "وفاته",
+   "page": 7,
+   "heading_match_score": 0.098
   },
   {
    "id": "ch-010",
@@ -55,7 +67,7 @@
    "id": "ch-010",
    "title": "الأول طبيب حاذق أعطى الصنعة حقها ولم تجن يده",
    "page": 206,
-   "heading_match_score": 0.158
+   "heading_match_score": 0.17
   },
   {
    "id": "ch-010",
@@ -97,7 +109,7 @@
    "id": "ch-012",
    "title": "زبيب",
    "page": 457,
-   "heading_match_score": 0.075
+   "heading_match_score": 0.05
   },
   {
    "id": "ch-012",
@@ -119,15 +131,9 @@
   },
   {
    "id": "ch-012",
-   "title": "لحم الأرانب",
-   "page": 540,
-   "heading_match_score": 0.135
-  },
-  {
-   "id": "ch-012",
-   "title": "لحم حمار الوحش",
-   "page": 540,
-   "heading_match_score": 0.108
+   "title": "الحم الإوز",
+   "page": 545,
+   "heading_match_score": 0.5
   },
   {
    "id": "ch-012",

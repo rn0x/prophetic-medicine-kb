@@ -1,21 +1,35 @@
 cff-version: 1.2.0
-message: "إذا استخدمت هذه الموسوعة أو بنيت عليها بحثاً، فشارك بالاستشهاد بها."
+message: "إذا استخدمت هذه البيانات أو الأدوات في بحث، فالرجاء الاستشهاد بها كما يلي. / If you use this dataset or toolkit in research, please cite it as below."
 title: "Prophetic-Medicine-Knowledge-Base: Open-source digital knowledge base of Ibn Qayyim al-Jawziyya's Al-Tibb al-Nabawi"
 type: dataset
 authors:
   - name: "Prophetic-Medicine-KB contributors"
-version: 0.2.0
+version: 0.3.0
 date-released: "2026-12-24"
-license: "MIT (code) / CC0-1.0 for public-domain author text (data) / per-file for images"
-url: "https://github.com/<org>/prophetic-medicine-kb"
+license: "CC-BY-4.0"
+url: "https://github.com/rn0x/prophetic-medicine-kb"
+repository-code: "https://github.com/rn0x/prophetic-medicine-kb"
+repository-artifact: "https://rn0x.github.io/prophetic-medicine-kb/"
+abstract: >-
+  Open-source Arabic knowledge base built from a 617-page scanned edition of Ibn Qayyim
+  al-Jawziyya's Al-Tibb al-Nabawi (Prophetic Medicine): locally OCR'd author text for
+  pages 11-598 (editorial footnotes separated and kept local), structured passages,
+  233 knowledge cards, 4,319 typed claims, 337 extracted hadith quotations (no external
+  takhrij or grading), 132 Quran references, 4,575 co-mention relations, external
+  verification of 98 scientific/chemical names (GBIF, iNaturalist, PubChem), 240 freely
+  licensed illustrative images, SQLite/JSON/JSONL/CSV/Parquet exports, a RAG corpus,
+  an extractive QA training set, and a static SEO-first showcase site.
 keywords:
   - Arabic OCR
   - Prophetic Medicine
   - Ibn Qayyim al-Jawziyya
   - Islamic medical heritage
-  - SQLite knowledge base
   - Arabic NLP
-  - RAG corpus
+  - SQLite
+  - Knowledge base
+  - RAG
+  - Dataset
+  - Digital humanities
 references:
   - type: software
     title: "Nuqta-Arabic-OCR 0.8B (GGUF Q8_0) and Arabic OCR evaluation"
@@ -24,10 +38,26 @@ references:
         given-names: Salah
     license: Apache-2.0
     url: "https://huggingface.co/SalahALHaismawi/Nuqta-Arabic-OCR-0.8B"
+  - type: software
+    title: "llama.cpp (local inference engine for the OCR model)"
+    license: MIT
+    url: "https://github.com/ggml-org/llama.cpp"
+  - type: data
+    title: "GBIF Backbone Taxonomy"
+    license: CC-BY-4.0
+    url: "https://www.gbif.org/developer/species"
+  - type: data
+    title: "iNaturalist API"
+    url: "https://api.inaturalist.org/v1/docs/"
+  - type: data
+    title: "PubChem PUG REST (NIH/NLM)"
+    url: "https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest"
 preferred-citation:
   type: dataset
-  title: "Prophetic-Medicine-Knowledge-Base (v0.2.0): extracted text, knowledge cards, SQLite database and RAG/training datasets from Al-Tibb al-Nabawi"
+  title: "Prophetic-Medicine-Knowledge-Base (v0.3.0): extracted text, knowledge cards, SQLite database, RAG/training datasets and verified taxonomy from Al-Tibb al-Nabawi"
   authors:
     - name: "Prophetic-Medicine-KB contributors"
   year: 2026
-  version: 0.2.0
+  version: 0.3.0
+  license: CC-BY-4.0
+  url: "https://github.com/rn0x/prophetic-medicine-kb"

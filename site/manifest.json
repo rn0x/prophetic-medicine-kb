@@ -1,26 +1,111 @@
 {
- "generated_at": "2026-12-24T14:39:29+00:00",
- "data_js_bytes": 5753010,
- "images": 223,
- "image_bytes": 19992508,
+ "generated_at": "2026-12-24T17:22:39+00:00",
+ "base_url": "https://rn0x.github.io/prophetic-medicine-kb",
+ "version": "0.3.0",
  "counts": {
-  "entities": 231,
-  "cards": 226,
-  "passages": 672,
-  "hadiths": 383,
-  "quran": 133,
-  "recipes": 16,
-  "safety": 436,
-  "claims": 5404,
-  "relations": 5376,
-  "images": 223,
-  "chapters": 16,
-  "entities_total_public": 237,
-  "toc_headings": 6,
-  "taxonomy_verified": 88,
+  "entities": 233,
+  "cards": 233,
+  "passages": 636,
+  "hadiths": 337,
+  "quran": 132,
+  "claims": 4319,
+  "safety": 410,
+  "recipes": 4,
+  "chapters": 18,
+  "sections": 284,
+  "images": 219,
+  "taxonomy": 86,
+  "relations": 4575,
+  "aliases": 402,
   "tables": 35
  },
- "public_export_manifest": "2026-12-24T14:39:24+00:00",
- "data_js_sha256": "6eb7b3d3c8138f61d6b2d4ae3d3275c4db31fbd3b8b41b9f7f4a50249123be6b",
- "notes": "generated from data/exports/public only; see site/README.md and docs/demo-site.md"
+ "pages": 1606,
+ "images": 219,
+ "downloads": [
+  {
+   "name": "pmkb_public.sqlite",
+   "size": 15298560,
+   "sha256": "48908c6f4c6ef3881847137e4eb77d3850940c5aa48502431910f14bb8cd1ffb"
+  },
+  {
+   "name": "schema.sql",
+   "size": 13018,
+   "sha256": "4121f720330dd324f377aa8d81a7088b43262d7516b616b733db1de826c49e2a"
+  },
+  {
+   "name": "pmkb-public-jsonl.zip",
+   "size": 2148496,
+   "sha256": "bc707429e0e1170436b9cfd20ee766b73cd5347e793d39db8f18d28677f7ed38"
+  },
+  {
+   "name": "pmkb-public-json.zip",
+   "size": 2162518,
+   "sha256": "c713003c2fc2cb2cb16258df99c31c1d7caa3826a441dd50455dbbda040c0f7b"
+  },
+  {
+   "name": "pmkb-public-csv.zip",
+   "size": 2035650,
+   "sha256": "5daacef7ffb39d14e8fd552d1f7ace90c404e6452cf0470346837df0d2054283"
+  },
+  {
+   "name": "pmkb-public-parquet.zip",
+   "size": 2141649,
+   "sha256": "f00378b2e8e3affda8494e7ddadf03d5f860898d495a42a65e465b3972e02c97"
+  },
+  {
+   "name": "pmkb-public-rag.zip",
+   "size": 338303,
+   "sha256": "07d1c6ecf6434338aa1c1bf95021b07a49e3c712bb3c87fc320fb5da855a21db"
+  },
+  {
+   "name": "pmkb-public-training.zip",
+   "size": 255536,
+   "sha256": "ab17b7943aadee22f28c3c9d70b5d79960a8cfcde612c08609278579e66ce193"
+  },
+  {
+   "name": "pmkb-public-images.zip",
+   "size": 32608730,
+   "sha256": "213e66a72a5f2d2c86b8ed0b64232ada5c11ebc94457c25c2d13f99d0d01818a"
+  },
+  {
+   "name": "pmkb-public-docs.zip",
+   "size": 49851,
+   "sha256": "dcdb61f5d4a26943b94f14b665710b496c6e91532ad324a8ec2115ef7c9819a6"
+  },
+  {
+   "name": "ATTRIBUTION.md",
+   "size": 54319,
+   "sha256": "da63f30420e9592a62056a538a5d5409e63f1173dc04476aa52000e21ecb6b7d"
+  },
+  {
+   "name": "LICENSE-DATA.txt",
+   "size": 5162,
+   "sha256": "4ac30ddb07f448025a41305016a2de56c16e87c17768980b0582af507350c46d"
+  },
+  {
+   "name": "LICENSE.txt",
+   "size": 1286,
+   "sha256": "e95f4f3d6de8a907547d8cf726c2253ad363d2d3a9cf5b0934a539aab8d3ae53"
+  },
+  {
+   "name": "CITATION.cff",
+   "size": 2691,
+   "sha256": "90d6cec1069c2efad1d6af64159291d2f409ce39b93c872aa87e3572c0d8ef38"
+  },
+  {
+   "name": "coverage-report.md",
+   "size": 11074,
+   "sha256": "74edc9fb485e131619fa7850633fdac0b21dfca1e2d24e31526c6d637e339172"
+  },
+  {
+   "name": "verification-report.md",
+   "size": 14365,
+   "sha256": "f1e1b03ca5055b388b231e3907378efe1a14dab8d21b39b92c4478d42621f06e"
+  }
+ ],
+ "files": {
+  "search_data": 3076943,
+  "graph_data": 126355
+ },
+ "notes": "Built from data/exports/public only. No emoji, no external CDN, no local-only footnote hints."
 }

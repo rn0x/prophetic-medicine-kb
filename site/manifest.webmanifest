@@ -1,0 +1,45 @@
+{
+ "name": "موسوعة الطب النبوي",
+ "short_name": "الطب النبوي",
+ "description": "موسوعة رقمية مفتوحة المصدر تحوّل «الطب النبوي» لابن قيم الجوزية إلى قاعدة معرفة عربية منظمة: عناصر وبطاقات اقتباسية وأحاديث ومراجع قرآنية وصور موثقة الترخيص، جاهزة للبحث والتحليل والذكاء الاصطناعي.",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f7f3ea",
+ "theme_color": "#0e4a38",
+ "icons": [
+  {
+   "src": "assets/brand/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/brand/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "assets/brand/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "العناصر",
+   "url": "entities/index.html"
+  },
+  {
+   "name": "البحث",
+   "url": "search/index.html"
+  },
+  {
+   "name": "التحميل",
+   "url": "data/index.html"
+  }
+ ]
+}

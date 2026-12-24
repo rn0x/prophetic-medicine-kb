@@ -775,7 +775,7 @@
   "title_search": "الاول طبيب حاذق اعطي الصنعه حقها ولم تجن يده",
   "page_start": 206,
   "page_end": 206,
-  "heading_match_score": 0.158,
+  "heading_match_score": 0.17,
   "heading_verified": 0,
   "toc_index": 67
  },
@@ -2425,7 +2425,7 @@
   "title_search": "زبيب",
   "page_start": 457,
   "page_end": 457,
-  "heading_match_score": 0.075,
+  "heading_match_score": 0.05,
   "heading_verified": 0,
   "toc_index": 179
  },
@@ -3565,8 +3565,8 @@
   "title_search": "لحم الارانب",
   "page_start": 540,
   "page_end": 540,
-  "heading_match_score": 0.135,
-  "heading_verified": 0,
+  "heading_match_score": 1.0,
+  "heading_verified": 1,
   "toc_index": 255
  },
  {
@@ -3580,8 +3580,8 @@
   "title_search": "لحم حمار الوحش",
   "page_start": 540,
   "page_end": 540,
-  "heading_match_score": 0.108,
-  "heading_verified": 0,
+  "heading_match_score": 1.0,
+  "heading_verified": 1,
   "toc_index": 256
  },
  {
@@ -3700,8 +3700,8 @@
   "title_search": "الحم الاوز",
   "page_start": 545,
   "page_end": 545,
-  "heading_match_score": 1.0,
-  "heading_verified": 1,
+  "heading_match_score": 0.5,
+  "heading_verified": 0,
   "toc_index": 264
  },
  {

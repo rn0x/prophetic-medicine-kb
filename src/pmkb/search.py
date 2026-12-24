@@ -114,7 +114,7 @@ def get_entity(entity_id: str, con: sqlite3.Connection | None = None) -> dict[st
             "FROM taxonomy_verifications WHERE entity_id = ?", (entity_id,)).fetchone()
         e["taxonomy_verification"] = dict(tv) if tv else None
     except sqlite3.OperationalError:
-        e["taxonomy_verification"] = None  # older DB without the v0.2.0 table
+        e["taxonomy_verification"] = None  # older DB without the v0.3.0 table
     if own:
         con.close()
     return e

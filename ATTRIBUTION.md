@@ -233,7 +233,7 @@
 | truffle | `data/images/external/truffle.jpg` | davidepuddu | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) | https://www.inaturalist.org/observations/11185490 |
 | tuberculosis | `data/images/external/tuberculosis.jpg` | Unknown author Unknown author | Public domain (—) | https://commons.wikimedia.org/wiki/File:Tuberculosis-x-ray-1.jpg |
 | tumor | `data/images/external/tumor.jpg` | Original uploader was Emmanuelm at en.wikipedia (Original text : Emmanuelm ( talk ) ) | CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) | https://commons.wikimedia.org/wiki/File:Colon_cancer_2.jpg |
-| uterus | `data/images/external/uterus.jpg` | Original: ‍US Government Vector: Pixelsquid 🎱 | Public domain (—) | https://commons.wikimedia.org/wiki/File:Illu_cervix.svg |
+| uterus | `data/images/external/uterus.jpg` | Original: US Government Vector: Pixelsquid | Public domain (—) | https://commons.wikimedia.org/wiki/File:Illu_cervix.svg |
 | veins | `data/images/external/veins.jpg` | File:Blood vessels-en.svg : Kelvinsong derivative work: Begoon | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Blood_vessels_(retouched)_-en.svg |
 | vinegar | `data/images/external/vinegar.jpg` | Georges Seguin ( Okki ) | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Eguilles_20110828_14.jpg |
 | vitiligo | `data/images/external/vitiligo.jpg` | James Heilman, MD | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Vitiligo2.JPG |
@@ -251,7 +251,8 @@
 | zad_almaad | `data/images/external/zad_almaad.jpg` | ابن قيم الجوزية | Public domain (—) | https://commons.wikimedia.org/wiki/File:%D8%B2%D8%A7%D8%AF_%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF_%D9%81%D9%8A_%D9%87%D8%AF%D9%8A_%D8%AE%D9%8A%D8%B1_%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%AF.svg |
 | zamzam | `data/images/external/zamzam.jpg` | Mohammad Bahareth | CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) | https://commons.wikimedia.org/wiki/File:%D8%A8%D8%A6%D8%B1_%D8%B2%D9%85%D8%B2%D9%85_%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A.jpg |
 
-> صفحة العرض `site/assets/img/` تستخدم نسخاً مصغّرة (≤760px) من هذه الصور نفسها، مع نسبة المؤلف والترخيص ورابط المصدر داخل نافذة كل عنصر.
+> صفحة العرض `site/` تستخدم نسخاً مصغّرة (≤760px) من 240 صورة مرتبطة بعناصر التصدير العام (219 منها في v0.3.0)، مع نسبة المؤلف والترخيص ورابط المصدر داخل صفحة كل عنصر وجدول `site/attribution/index.html`. الصور الـ21 الإضافية لعناصر معجمية غير واردة في المتن تبقى ضمن الأرشيف الكامل `pmkb-public-images.zip` وهذا الملف.
+> ترخيص البيانات المنظمة بإعداد المشروع: CC BY 4.0؛ النص التراثي: الملك العام؛ الصور: بحسب كل ملف كما في الجدول أعلاه.
 
 ## 2. صور الطبعة (محلية — غير منشورة)
 

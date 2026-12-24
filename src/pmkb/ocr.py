@@ -34,7 +34,33 @@ NUQTA_PROMPT_MARKDOWN = (
     "Convert this document to Markdown: headings, paragraphs, lists and tables in reading order. "
     "Include only the diacritics visible in the image."
 )
-THINK_RE = re.compile(r"<think>.*?</think>", re.DOTALL | re.IGNORECASE)
+THINK_RE = re.compile(r" thinking.*?</think>", re.DOTALL | re.IGNORECASE)
+# A VLM can fall into a repetition loop on photo-heavy pages ("١٠٠٠٠٠٠…" or a single glyph
+# repeated dozens of times). Such output is never valid page text; it triggers a
+# preprocessed retry (grayscale + autocontrast, plus documented mask regions if configured).
+DEGENERATE_RE = re.compile(r"[0-9٠-٩]{12,}|([^\s])\1{29,}")
+
+
+def is_degenerate_ocr_text(text: str) -> bool:
+    return bool(text) and bool(DEGENERATE_RE.search(text))
+
+
+def preprocess_ocr_image(img, mask_regions: list[list[float]] | None = None):
+    """Grayscale + autocontrast retry image; optional normalized [x0,y0,x1,y1] masks.
+
+    This is a retry-only helper for pages where the raw OCR looped on a large photo. The raw
+    first-pass output is not mutated in place: the retry replaces the page record only when
+    it yields non-degenerate text, and the record notes which preprocessing was used.
+    """
+    from PIL import ImageDraw, ImageOps
+
+    out = ImageOps.autocontrast(ImageOps.grayscale(img)).convert("RGB")
+    if mask_regions:
+        draw = ImageDraw.Draw(out)
+        w, h = out.size
+        for x0, y0, x1, y1 in mask_regions:
+            draw.rectangle([int(x0 * w), int(y0 * h), int(x1 * w), int(y1 * h)], fill=(255, 255, 255))
+    return out
 
 
 def now_iso() -> str:
@@ -270,18 +296,31 @@ def _run_nuqta(pdf_path: Path, page_numbers: list[int], cfg: dict[str, Any],
         else:
             todo.append(page)
 
+    pp = cfg["ocr"].get("nuqta", {}).get("preprocess") or {}
+    masks_by_page = pp.get("mask_regions") or {}
+    retry_auto = bool(pp.get("auto_contrast_on_degenerate", True))
+
     def work(page: int) -> dict[str, Any]:
         page_t0 = time.time()
         err = "unknown"
+        extra: dict[str, Any] = {}
         for attempt in range(1, 1 + max(0, retry_failed) + 1):
             try:
                 with doc_lock:
                     img = render_page_image(doc, page)
                 text = server.transcribe(img, prompt=NUQTA_PROMPT)
+                if text and is_degenerate_ocr_text(text) and retry_auto:
+                    # Retry once on a contrast-normalised copy, masking documented photo/plate regions.
+                    masks = masks_by_page.get(str(page))
+                    proc = preprocess_ocr_image(img, masks)
+                    alt = server.transcribe(proc, prompt=NUQTA_PROMPT)
+                    if alt and not is_degenerate_ocr_text(alt):
+                        extra["preprocess"] = "grayscale_autocontrast" + ("+mask" if masks else "")
+                        text = alt
                 if text:
                     rec = _finalize_record(page, "nuqta", text, time.time() - page_t0,
                                            ncfg.get("model_name", "nuqta-0.8b-Q8_0"),
-                                           extra={"attempts": attempt, "device": "cuda" if int(ncfg.get("gpu_layers", 0)) else "cpu"})
+                                           extra={"attempts": attempt, "device": "cuda" if int(ncfg.get("gpu_layers", 0)) else "cpu", **extra})
                     rec["status"] = "done"
                 else:
                     err = "empty OCR text"

@@ -4889,8 +4889,8 @@
   "needs_ocr": 1,
   "ocr_engine": "nuqta",
   "ocr_model": "SalahALHaismawi/Nuqta-Arabic-OCR-0.8B-GGUF (Q8_0 + mmproj f16)",
-  "ocr_chars": 139,
-  "arabic_ratio": 0.0735,
+  "ocr_chars": 1311,
+  "arabic_ratio": 0.9708,
   "heuristic_quality_score": 0.241,
   "review_priority": "high",
   "release_status": "public"
@@ -5807,8 +5807,8 @@
   "needs_ocr": 1,
   "ocr_engine": "nuqta",
   "ocr_model": "SalahALHaismawi/Nuqta-Arabic-OCR-0.8B-GGUF (Q8_0 + mmproj f16)",
-  "ocr_chars": 141,
-  "arabic_ratio": 0.1095,
+  "ocr_chars": 850,
+  "arabic_ratio": 0.9556,
   "heuristic_quality_score": 0.245,
   "review_priority": "high",
   "release_status": "public"
@@ -9533,8 +9533,8 @@
   "needs_ocr": 1,
   "ocr_engine": "nuqta",
   "ocr_model": "SalahALHaismawi/Nuqta-Arabic-OCR-0.8B-GGUF (Q8_0 + mmproj f16)",
-  "ocr_chars": 209,
-  "arabic_ratio": 0.0483,
+  "ocr_chars": 777,
+  "arabic_ratio": 0.9422,
   "heuristic_quality_score": 0.257,
   "review_priority": "high",
   "release_status": "public"

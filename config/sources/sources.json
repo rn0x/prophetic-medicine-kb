@@ -65,7 +65,7 @@
       "url": "https://github.com/tesseract-ocr/tessdata_best",
       "accessed": "2026-12-24",
       "license": "Apache-2.0",
-      "note": "استُخدم في اختبارات أولية؛ جودة OCR العربي على هذا الكتاب المصوَّر كانت متدنية مقارنة بـ Nuqta (راجع docs/extraction/ocr-evaluation.md).",
+      "note": "استُخدم في اختبارات أولية؛ جودة OCR العربي على هذا الكتاب المصوَّر كانت متدنية مقارنة بـ Nuqta (راجع docs/ocr-evaluation.md).",
       "verification_status": "fetched_from_primary_source"
     },
     {
@@ -164,7 +164,7 @@
       "url": "https://api.openverse.org/v1/",
       "accessed": "2026-12-24",
       "license": "صور بتراخيص حرة لكل صورة",
-      "note": "أُبقي على 3 صور من إصدار v0.1.0؛ استدعاءات v0.2 قوبلت بجدار تحديد معدل (HTTP 429) فاستُعيض عنه بمسار ويكيميديا/iNaturalist.",
+      "note": "أُبقي على 3 صور من إصدار v0.3.0؛ استدعاءات v0.3 قوبلت بجدار تحديد معدل (HTTP 429) فاستُعيض عنه بمسار ويكيميديا/iNaturalist.",
       "verification_status": "api_source_rate_limited"
     },
     {

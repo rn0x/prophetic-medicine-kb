@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T14:39:25+00:00",
+ "generated_at": "2026-12-24T17:17:40+00:00",
  "ok": true,
  "critical_failed": [],
- "checks_passed": 25,
- "checks_total": 25,
+ "checks_passed": 27,
+ "checks_total": 27,
  "checks": [
   {
    "id": "db_exists",
@@ -168,10 +168,10 @@
    "passed": true,
    "critical": false,
    "details": {
-    "hints_total": 618,
-    "linked_to_hadith": 236,
-    "hadiths_with_hint": 236,
-    "with_grade_hint": 315,
+    "hints_total": 620,
+    "linked_to_hadith": 206,
+    "hadiths_with_hint": 206,
+    "with_grade_hint": 316,
     "note": "local only — release_status=edition_restricted; not independent verification"
    }
   },
@@ -210,7 +210,7 @@
    "passed": true,
    "critical": true,
    "details": {
-    "public_passages": 672,
+    "public_passages": 636,
     "out_of_scope": 0
    }
   },
@@ -220,7 +220,7 @@
    "passed": true,
    "critical": true,
    "details": {
-    "public_images": 223
+    "public_images": 219
    }
   },
   {
@@ -230,7 +230,27 @@
    "critical": true,
    "details": {
     "public_takhrij_hints": 0,
-    "public_taxonomy_verifications": 88
+    "public_taxonomy_verifications": 86
+   }
+  },
+  {
+   "id": "edition_footnotes_separated",
+   "description": "حواشي المحقق مفصولة عن متن المؤلف: لا تلميحات تخريج داخل المقاطع العامة",
+   "passed": true,
+   "critical": true,
+   "details": {
+    "residual_passages_with_footnote_text": [],
+    "local_footnote_blocks": 382
+   }
+  },
+  {
+   "id": "public_scope_counters",
+   "description": "إحصاءات العناصر العامة محسوبة من إشارات النطاق العام فقط (ص 11–598)",
+   "passed": true,
+   "critical": true,
+   "details": {
+    "entities_with_mismatched_counters": 0,
+    "mentions_out_of_scope": 0
    }
   },
   {
@@ -251,7 +271,7 @@
      "top": [
       "entity:black_seed",
       "card:card-0001",
-      "passage:psg-00494"
+      "passage:psg-00465"
      ]
     },
     "الحبه السوداء": {
@@ -259,15 +279,15 @@
      "top": [
       "entity:black_seed",
       "card:card-0001",
-      "passage:psg-00494"
+      "passage:psg-00465"
      ]
     },
     "العسل": {
      "results": 5,
      "top": [
       "entity:honey",
-      "card:card-0089",
-      "passage:psg-00069"
+      "card:card-0087",
+      "passage:psg-00062"
      ]
     },
     "الحجامة": {
@@ -275,39 +295,39 @@
      "top": [
       "entity:hijama",
       "entity:phlebotomy",
-      "passage:psg-00099"
+      "passage:psg-00089"
      ]
     },
     "الحمى": {
      "results": 5,
      "top": [
       "entity:hima",
-      "card:card-0112",
-      "hadith:hdt-00009"
+      "hadith:hdt-00006",
+      "card:card-0110"
      ]
     },
     "عرق النسا": {
      "results": 5,
      "top": [
       "entity:sciatica",
-      "card:card-0119",
-      "passage:psg-00127"
+      "card:card-0117",
+      "passage:psg-00116"
      ]
     },
     "زنجبيل": {
      "results": 5,
      "top": [
       "entity:ginger",
-      "card:card-0006",
-      "passage:psg-00693"
+      "passage:psg-00657",
+      "card:card-0006"
      ]
     },
     "التلبينة": {
      "results": 5,
      "top": [
       "entity:talbinah",
-      "hadith:hdt-00101",
-      "passage:psg-00208"
+      "hadith:hdt-00084",
+      "passage:psg-00194"
      ]
     }
    }
@@ -315,14 +335,14 @@
  ],
  "summary": {
   "ok": true,
-  "checks_passed": 25,
-  "checks_total": 25,
+  "checks_passed": 27,
+  "checks_total": 27,
   "critical_failed": [],
-  "passages": 699,
-  "entities_matched": 237,
-  "cards": 237,
-  "hadiths": 383,
-  "claims": 5485,
+  "passages": 663,
+  "entities_matched": 233,
+  "cards": 233,
+  "hadiths": 337,
+  "claims": 4383,
   "images_publishable": 240
  }
 }

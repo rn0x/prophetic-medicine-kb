@@ -120,11 +120,6 @@
   "notes": null
  },
  {
-  "entity_id": "chickpea",
-  "food_group": "الحبوب والبقول",
-  "notes": null
- },
- {
   "entity_id": "bread",
   "food_group": "الحبوب والبقول",
   "notes": "غذاء مركب من دقيق الحبوب (غالباً القمح)."

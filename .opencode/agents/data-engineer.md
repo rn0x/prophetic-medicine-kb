@@ -13,7 +13,7 @@ mode: subagent
 - الأداء: SQLite واحدة محمولة (`data/database/pmkb.sqlite`) قابلة للاستخدام على Android/Node/Python دون خدمة سحابية.
 
 ## قواعد
-1. أي تعديل مخطط: ترحيل + تحديث `docs/data-model/README.md` + اختبارات `tests/`.
+1. أي تعديل مخطط: ترحيل + تحديث `docs/data-model.md` + اختبارات `tests/`.
 2. لا تكسر `build-db` (يبني من الصفر)؛ لا بيانات اختبار في القاعدة النهائية.
 3. فحوص إلزامية بعد البناء: `PRAGMA integrity_check`، `PRAGMA foreign_key_check`، لا سجلات يتيمة، لا تكرار.
 4. لا تضف حقولاً مشتقة بلا مصدر؛ الحقول الحديثة منفصلة عن النص التراثي.

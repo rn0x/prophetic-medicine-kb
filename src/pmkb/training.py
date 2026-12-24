@@ -64,11 +64,14 @@ def build_training_set() -> dict[str, Any]:
 
     # 1-4: entity cards (public pages only for a publishable dataset by default)
     for c in cards:
+        if c.get("release_status") != "public":
+            continue
         pg = min(c["pages"]) if c.get("pages") else None
         if not pg or not (11 <= pg <= 598):
             continue
         e = ents.get(c["entity_id"], {})
-        pages = e.get("pages") or []
+        # A card's card pages are already public-scope (knowledge.py); filter again defensively.
+        pages = [x for x in (e.get("pages") or []) if 11 <= x <= 598] or [x for x in (c.get("pages") or []) if 11 <= x <= 598]
         if pages:
             add("entity_pages_lookup",
                 f"في أي صفحات ورد ذكر {c['title']} في كتاب الطب النبوي؟",
@@ -141,7 +144,7 @@ def build_training_set() -> dict[str, Any]:
 - **التقسيم:** حسب رقم الصفحة (page % 10) لمنع تسرب المقاطع بين المجموعات.
 - **الحقول:** `question_ar`, `answer_ar`, `evidence_text`, `source.book_id`, `source.page`, `source.passage_ids`, `task_type`, `confidence`, `verification_status`.
 - **حدود الاستخدام:** الإجابات اقتباسات من نص الكتاب أو استعلامات صفحات؛ لا تحتوي المجموعة على تخريج أحاديث ولا أحكام طبية حديثة. أي استخدام طبي يتطلب مراجعة مختص.
-- **الترخيص:** يخضع لمكانة النص (مؤلفه في الملك العام) مع استبعاد صفحات مقدمة الطبعة (1–10)، والفهرس (599–617)، وهوامش المحقق تظهر فقط ضمن الصفحات المشمولة وقد تحتاج تنقية قبل النشر التجاري.
+- **النطاق والحقوق:** الإجمالي {len(items)} مثالاً من الصفحات 11–598 فقط. حواشي المحقق التحريرية مفصولة عن المتن ومستبعدة، ومقدمات الطبعة (1–10) والفهرس (599–617) غير مشمولة. النص التراثي في الملك العام والبيانات المنظمة بإعداد المشروع تحت CC BY 4.0.
 """
     (out_dir / "DATASET_CARD.md").write_text(card_md, encoding="utf-8")
     return stats

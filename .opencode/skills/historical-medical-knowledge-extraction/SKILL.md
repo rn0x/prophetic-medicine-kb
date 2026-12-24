@@ -39,4 +39,4 @@ description: استخراج المضامين الطبية التراثية (عن
 سؤال: «ماذا ورد عن الحبة السوداء؟» → ابحث `python -m pmkb search "الحبة السوداء"` ثم افتح بطاقة العنصر ومقاطعها المصدرية؛ لا تستنتج فائدة غير موجودة في النص.
 
 ## ملفات ذات صلة
-`src/pmkb/extract.py`, `src/pmkb/knowledge.py`, `docs/data-model/README.md`
+`src/pmkb/extract.py`, `src/pmkb/knowledge.py`, `docs/data-model.md`

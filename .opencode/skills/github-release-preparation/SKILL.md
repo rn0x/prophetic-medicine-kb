@@ -19,7 +19,7 @@ description: تجهيز المستودع للإصدار العام: تنظيف �
 4. **الوثائق:** README الثلاثة + docs + `docs/coverage-report.md` محدثة من `validate`.
 5. **الاختبارات:** `pytest` أخضر و`validate` `ok=true`؛ `data/review/validation_report.json` محدث.
 6. **CI:** `.github/workflows/ci.yml` (اختبارات + validate على البيانات المضمنة) و`release.yml` (إنشاء إصدار GitHub).
-7. **الإصدار:** `git tag v0.2.0 && git push origin main --tags` ثم أنشئ Release من الوسم مع ملاحظات الإصدار وقائمة الحدود.
+7. **الإصدار:** `git tag v0.3.0 && git push origin main --tags` ثم أنشئ Release من الوسم مع ملاحظات الإصدار وقائمة الحدود.
 
 ## ما لا يُرفع
 - PDF الأصلي، أوزان النماذج، بيئة افتراضية، `data/raw/ocr/*.json` الخام إن كان يحتوي مقدمات الطبعة (يُفضّل استبعاد `data/raw/` و`data/exports/all/` من Git العام)، الصور غير المرخصة، `data/exports/public` المحتوي على مقدمات.

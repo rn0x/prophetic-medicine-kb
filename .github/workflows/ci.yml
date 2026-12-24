@@ -20,55 +20,88 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -e ".[core,exports,dev]"
-      - name: Test suite (unit + public-exports acceptance + enrichment + site)
+      - name: Test suite (unit + public exports + enrichment + static site)
         run: python -m pytest -q
-        # tests requiring the local working DB/raw OCR are skipped automatically in CI;
-        # public-export, taxonomy, image-manifest, hints-policy and site tests run against tracked files.
-      - name: Public dataset sanity (committed exports / RAG / training / site)
+      - name: Public dataset & static site sanity
         run: |
           python - <<'PY'
-          import json, pathlib, sys
+          import json, pathlib, re, sys
           root = pathlib.Path('.')
           ok = True
           required = [
+              'README.md', 'README_EN.md', 'LICENSE', 'LICENSE-DATA', 'CITATION.cff', 'ATTRIBUTION.md',
               'data/exports/public/manifest.json', 'data/exports/public/pmkb_public.sqlite',
               'data/exports/public/schema.sql', 'data/exports/rag/manifest.json',
               'data/exports/training/stats.json', 'data/review/coverage.json',
               'data/review/validation_report.json', 'data/review/ocr_reviewed.json',
-              'docs/coverage-report.md', 'docs/taxonomy-verification.md', 'docs/enrichment-report.md',
-              'site/index.html', 'site/assets/data.js', 'site/assets/app.js', 'site/assets/style.css',
-              'site/manifest.json', 'data/images/external_manifest.json', 'ATTRIBUTION.md',
+              'data/review/ocr_review_text_audit.json', 'data/review/text_corrections.json',
+              'docs/coverage-report.md', 'docs/verification-report.md', 'docs/taxonomy-verification.md',
+              'docs/enrichment-report.md', 'docs/data-model.md', 'docs/integration.md', 'docs/site.md',
+              'site/index.html', 'site/404.html', 'site/sitemap.xml', 'site/robots.txt',
+              'site/assets/css/site.css', 'site/assets/js/site.js', 'site/assets/js/search-data.js',
+              'site/assets/brand/logo-mark.svg', 'site/assets/brand/og-image.png',
+              'site/downloads/pmkb_public.sqlite', 'site/downloads/pmkb-public-jsonl.zip',
+              'site/downloads/pmkb-public-parquet.zip', 'site/downloads/pmkb-public-images.zip',
+              'docs/assets/banner.png', 'docs/assets/architecture.png', 'docs/assets/site-preview.png',
           ]
           for rel in required:
               p = root / rel
-              print(('OK  ' if p.exists() else 'MISS'), rel)
-              ok &= p.exists()
-          # public passages must stay outside edition front matter / index
+              if not p.exists():
+                  print('MISSING', rel); ok = False
+          # public passages: public pages only and no editorial footnote blocks
+          fn_pat = re.compile(r'\((?:١|٢|٣)\)\s*(?:صحيح|ضعيف|حسن|موضوع|أخرجه|انظر:)')
           for line in open('data/exports/public/jsonl/passages.jsonl', encoding='utf-8'):
-              pg = json.loads(line)['page_number']
-              ok &= 11 <= pg <= 598
-          # publishable images must carry license metadata
+              p = json.loads(line)
+              ok &= 11 <= p['page_number'] <= 598
+              ok &= 'أخرجه' not in p['text'] and not fn_pat.search(p['text'])
+          # images must carry license metadata; no emoji/zwj in credit strings
+          emoji = re.compile('[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u200D]')
           for line in open('data/exports/public/jsonl/images.jsonl', encoding='utf-8'):
               im = json.loads(line)
               ok &= im['publication_status'] == 'publishable' and bool(im['license']) and bool(im['source_url']) and bool(im['attribution_text'])
-          # hadiths must not contain grades unless externally documented
+              ok &= not emoji.search((im.get('author') or '') + (im.get('attribution_text') or ''))
+          # hadiths: no grades unless externally verified; hints never public
           for line in open('data/exports/public/jsonl/hadiths.jsonl', encoding='utf-8'):
               h = json.loads(line)
               if h['grade'] or h['grade_by'] or h['external_url']:
                   ok &= h['verification_status'].startswith('verified_external')
-          # edition-footnote hints must never be exported publicly
           hp = root / 'data/exports/public/jsonl/takhrij_hints.jsonl'
           ok &= (not hp.exists()) or all(not l.strip() for l in open(hp, encoding='utf-8'))
-          # taxonomy verification of scientific names (public scope)
+          # public entity counters match public mentions only
+          ents = {e['entity_id']: e for e in map(json.loads, open('data/exports/public/jsonl/entities.jsonl', encoding='utf-8'))}
+          cnt = {}
+          for line in open('data/exports/public/jsonl/entity_mentions.jsonl', encoding='utf-8'):
+              m = json.loads(line); c = cnt.setdefault(m['entity_id'], [0, set(), set()])
+              c[0] += 1; c[1].add(m['passage_id']); c[2].add(m['page_number'])
+          for eid, e in ents.items():
+              c = cnt.get(eid, [0, set(), set()])
+              ok &= e['mentions'] == c[0] and e['passage_count'] == len(c[1]) and e['page_count'] == len(c[2])
+          # taxonomy rows resolved
           tax = [json.loads(l) for l in open('data/exports/public/jsonl/taxonomy_verifications.jsonl', encoding='utf-8') if l.strip()]
           ok &= len(tax) >= 80 and all(t['verification_status'].startswith('verified_') for t in tax)
-          # public site data must not contain local-only footnote hints
-          site_js = open('site/assets/data.js', encoding='utf-8').read()
-          ok &= 'takhrij_hints' not in site_js and 'edition_restricted' not in site_js
-          print('PUBLIC DATASET SANITY:', 'OK' if ok else 'FAILED')
+          # training answers stay within the public page range
+          for line in open('data/exports/training/qa_all.jsonl', encoding='utf-8'):
+              it = json.loads(line)
+              ok &= 11 <= it['source']['page'] <= 598
+              if it['task_type'] == 'entity_pages_lookup':
+                  ok &= all(11 <= int(n) <= 598 for n in re.findall(r'\d+', it['answer_ar']))
+          # site: no local/restricted leak terms, no emoji, every HTML page has SEO metadata + JSON-LD
+          site_js = open('site/assets/js/search-data.js', encoding='utf-8').read()
+          ok &= all(t not in site_js for t in ('takhrij_hints', 'edition_restricted', 'data/knowledge', 'data/raw'))
+          htmls = list((root / 'site').rglob('*.html'))
+          for p in htmls:
+              t = p.read_text(encoding='utf-8')
+              if emoji.search(t) or 'takhrij_hints' in t or 'edition_restricted' in t:
+                  print('SITE POLICY FAIL', p); ok = False
+              if '<link rel="canonical"' not in t or 'application/ld+json' not in t:
+                  print('SEO FAIL', p); ok = False
+          for name in ('README.md', 'README_EN.md', 'docs/verification-report.md'):
+              if emoji.search((root / name).read_text(encoding='utf-8')):
+                  print('EMOJI IN', name); ok = False
+          print('PUBLIC DATASET + SITE SANITY:', 'OK' if ok else 'FAILED', '| html pages:', len(htmls))
           sys.exit(0 if ok else 1)
           PY
-      - name: Check .opencode catalog matches tests
+      - name: Check .opencode catalog
         run: |
           test "$(find .opencode/agents -name '*.md' | wc -l)" -eq 9
           test "$(find .opencode/skills -name 'SKILL.md' | wc -l)" -eq 20

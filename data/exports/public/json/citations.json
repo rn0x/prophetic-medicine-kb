@@ -2,140 +2,96 @@
  {
   "citation_id": "cit-00001",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00038",
-  "page_number": 31,
-  "target_type": "hadith",
-  "target_id": "hdt-00005",
-  "citation_text": "أخرجه البخاري",
-  "reference_raw": "أخرجه البخاري",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00002",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00043",
+  "passage_id": "psg-00041",
   "page_number": 34,
   "target_type": "hadith",
-  "target_id": "hdt-00008",
+  "target_id": "hdt-00005",
   "citation_text": "في «صحيح مسلم",
   "reference_raw": "في «صحيح مسلم",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00003",
+  "citation_id": "cit-00002",
   "book_id": "al-tibb-al-nabawi",
   "passage_id": "psg-00061",
-  "page_number": 48,
-  "target_type": "hadith",
-  "target_id": "hdt-00013",
-  "citation_text": "أخرجه مسلم",
-  "reference_raw": "أخرجه مسلم",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00004",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00067",
   "page_number": 53,
   "target_type": "hadith",
-  "target_id": "hdt-00018",
+  "target_id": "hdt-00012",
   "citation_text": "في «سنن ابن ماجه",
   "reference_raw": "في «سنن ابن ماجه",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00005",
+  "citation_id": "cit-00003",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00086",
-  "page_number": 67,
-  "target_type": "hadith",
-  "target_id": "hdt-00028",
-  "citation_text": "أخرجه البخاري",
-  "reference_raw": "أخرجه البخاري",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00006",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00087",
+  "passage_id": "psg-00077",
   "page_number": 68,
   "target_type": "hadith",
-  "target_id": "hdt-00030",
+  "target_id": "hdt-00021",
   "citation_text": "رواه مسلم",
   "reference_raw": "رواه مسلم",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00007",
+  "citation_id": "cit-00004",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00093",
+  "passage_id": "psg-00083",
   "page_number": 74,
   "target_type": "hadith",
-  "target_id": "hdt-00031",
+  "target_id": "hdt-00022",
   "citation_text": "في «صحيح البخاري",
   "reference_raw": "في «صحيح البخاري",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00008",
+  "citation_id": "cit-00005",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00096",
-  "page_number": 76,
-  "target_type": "hadith",
-  "target_id": "hdt-00032",
-  "citation_text": "أخرجه البخاري",
-  "reference_raw": "أخرجه البخاري",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00009",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00097",
+  "passage_id": "psg-00087",
   "page_number": 77,
   "target_type": "hadith",
-  "target_id": "hdt-00033",
+  "target_id": "hdt-00024",
   "citation_text": "في «سنن ابن ماجه",
   "reference_raw": "في «سنن ابن ماجه",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00010",
+  "citation_id": "cit-00006",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00097",
-  "page_number": 77,
-  "target_type": "hadith",
-  "target_id": "hdt-00035",
-  "citation_text": "أخرجه ابن ماجه",
-  "reference_raw": "أخرجه ابن ماجه",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00011",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00102",
-  "page_number": 82,
-  "target_type": "hadith",
-  "target_id": "hdt-00044",
-  "citation_text": "أخرجه البخاري",
-  "reference_raw": "أخرجه البخاري",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00012",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00103",
-  "page_number": 83,
-  "target_type": "hadith",
-  "target_id": "hdt-00047",
-  "citation_text": "أخرجه الطبراني",
-  "reference_raw": "أخرجه الطبراني",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00013",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00106",
+  "passage_id": "psg-00096",
   "page_number": 86,
+  "target_type": "hadith",
+  "target_id": "hdt-00036",
+  "citation_text": "في «سنن ابن ماجه",
+  "reference_raw": "في «سنن ابن ماجه",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00007",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00105",
+  "page_number": 95,
+  "target_type": "hadith",
+  "target_id": "hdt-00041",
+  "citation_text": "في الترمذي",
+  "reference_raw": "في الترمذي",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00008",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00105",
+  "page_number": 95,
+  "target_type": "hadith",
+  "target_id": "hdt-00042",
+  "citation_text": "في الترمذي",
+  "reference_raw": "في الترمذي",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00009",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00119",
+  "page_number": 107,
   "target_type": "hadith",
   "target_id": "hdt-00048",
   "citation_text": "في «سنن ابن ماجه",
@@ -143,243 +99,287 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00014",
+  "citation_id": "cit-00010",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00115",
-  "page_number": 94,
-  "target_type": "hadith",
-  "target_id": "hdt-00053",
-  "citation_text": "أخرجه عبد الرزاق",
-  "reference_raw": "أخرجه عبد الرزاق",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00015",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00116",
-  "page_number": 95,
-  "target_type": "hadith",
-  "target_id": "hdt-00054",
-  "citation_text": "في الترمذي",
-  "reference_raw": "في الترمذي",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00016",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00116",
-  "page_number": 95,
-  "target_type": "hadith",
-  "target_id": "hdt-00055",
-  "citation_text": "في الترمذي",
-  "reference_raw": "في الترمذي",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00017",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00130",
-  "page_number": 107,
-  "target_type": "hadith",
-  "target_id": "hdt-00061",
-  "citation_text": "في «سنن ابن ماجه",
-  "reference_raw": "في «سنن ابن ماجه",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00018",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00130",
-  "page_number": 107,
-  "target_type": "hadith",
-  "target_id": "hdt-00062",
-  "citation_text": "أخرجه أحمد",
-  "reference_raw": "أخرجه أحمد",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00019",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00142",
+  "passage_id": "psg-00131",
   "page_number": 117,
   "target_type": "hadith",
-  "target_id": "hdt-00066",
+  "target_id": "hdt-00052",
   "citation_text": "في «صحيح البخاري",
   "reference_raw": "في «صحيح البخاري",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00020",
+  "citation_id": "cit-00011",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00172",
-  "page_number": 144,
-  "target_type": "hadith",
-  "target_id": "hdt-00084",
-  "citation_text": "أخرجه البخاري",
-  "reference_raw": "أخرجه البخاري",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00021",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00179",
+  "passage_id": "psg-00167",
   "page_number": 151,
   "target_type": "hadith",
-  "target_id": "hdt-00087",
+  "target_id": "hdt-00072",
   "citation_text": "في «سنن ابن ماجه",
   "reference_raw": "في «سنن ابن ماجه",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00022",
+  "citation_id": "cit-00012",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00194",
+  "passage_id": "psg-00180",
   "page_number": 163,
   "target_type": "hadith",
-  "target_id": "hdt-00096",
+  "target_id": "hdt-00080",
   "citation_text": "في «سنن ابن ماجه",
   "reference_raw": "في «سنن ابن ماجه",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00023",
+  "citation_id": "cit-00013",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00198",
-  "page_number": 166,
-  "target_type": "hadith",
-  "target_id": "hdt-00098",
-  "citation_text": "أخرجه أحمد",
-  "reference_raw": "أخرجه أحمد",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00024",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00252",
+  "passage_id": "psg-00236",
   "page_number": 218,
   "target_type": "hadith",
-  "target_id": "hdt-00116",
+  "target_id": "hdt-00099",
   "citation_text": "في «صحيح مسلم",
   "reference_raw": "في «صحيح مسلم",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00025",
+  "citation_id": "cit-00014",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00252",
+  "passage_id": "psg-00236",
   "page_number": 218,
   "target_type": "hadith",
-  "target_id": "hdt-00118",
+  "target_id": "hdt-00101",
   "citation_text": "في «سنن ابن ماجه",
   "reference_raw": "في «سنن ابن ماجه",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00026",
+  "citation_id": "cit-00015",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00253",
-  "page_number": 219,
-  "target_type": "hadith",
-  "target_id": "hdt-00121",
-  "citation_text": "أخرجه البخاري",
-  "reference_raw": "أخرجه البخاري",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00027",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00255",
+  "passage_id": "psg-00239",
   "page_number": 221,
   "target_type": "hadith",
-  "target_id": "hdt-00122",
+  "target_id": "hdt-00104",
   "citation_text": "رواه الترمذي",
   "reference_raw": "رواه الترمذي",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00028",
+  "citation_id": "cit-00016",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00255",
+  "passage_id": "psg-00239",
   "page_number": 221,
   "target_type": "hadith",
-  "target_id": "hdt-00123",
+  "target_id": "hdt-00105",
   "citation_text": "رواه ابن ماجه",
   "reference_raw": "رواه ابن ماجه",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00029",
+  "citation_id": "cit-00017",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00261",
-  "page_number": 226,
-  "target_type": "hadith",
-  "target_id": "hdt-00128",
-  "citation_text": "أخرجه أبو داود",
-  "reference_raw": "أخرجه أبو داود",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00030",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00263",
+  "passage_id": "psg-00247",
   "page_number": 228,
   "target_type": "hadith",
-  "target_id": "hdt-00130",
+  "target_id": "hdt-00111",
   "citation_text": "في «صحيح مسلم",
   "reference_raw": "في «صحيح مسلم",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00031",
+  "citation_id": "cit-00018",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00263",
+  "passage_id": "psg-00247",
   "page_number": 228,
   "target_type": "hadith",
-  "target_id": "hdt-00131",
+  "target_id": "hdt-00112",
   "citation_text": "رواه أبو داود",
   "reference_raw": "رواه أبو داود",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00032",
+  "citation_id": "cit-00019",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00263",
+  "passage_id": "psg-00247",
   "page_number": 228,
   "target_type": "hadith",
-  "target_id": "hdt-00133",
+  "target_id": "hdt-00114",
   "citation_text": "في «سنن النسائي",
   "reference_raw": "في «سنن النسائي",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00033",
+  "citation_id": "cit-00020",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00299",
+  "passage_id": "psg-00279",
   "page_number": 258,
   "target_type": "hadith",
-  "target_id": "hdt-00147",
+  "target_id": "hdt-00127",
   "citation_text": "في «صحيح مسلم",
   "reference_raw": "في «صحيح مسلم",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00021",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00280",
+  "page_number": 259,
+  "target_type": "hadith",
+  "target_id": "hdt-00129",
+  "citation_text": "في «صحيح مسلم",
+  "reference_raw": "في «صحيح مسلم",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00022",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00293",
+  "page_number": 270,
+  "target_type": "hadith",
+  "target_id": "hdt-00137",
+  "citation_text": "في «صحيح مسلم",
+  "reference_raw": "في «صحيح مسلم",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00023",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00309",
+  "page_number": 284,
+  "target_type": "hadith",
+  "target_id": "hdt-00146",
+  "citation_text": "في الترمذي",
+  "reference_raw": "في الترمذي",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00024",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00316",
+  "page_number": 290,
+  "target_type": "hadith",
+  "target_id": "hdt-00149",
+  "citation_text": "في «جامع الترمذي",
+  "reference_raw": "في «جامع الترمذي",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00025",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00318",
+  "page_number": 292,
+  "target_type": "hadith",
+  "target_id": "hdt-00153",
+  "citation_text": "في الترمذي",
+  "reference_raw": "في الترمذي",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00026",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00343",
+  "page_number": 315,
+  "target_type": "hadith",
+  "target_id": "hdt-00168",
+  "citation_text": "في الترمذي",
+  "reference_raw": "في الترمذي",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00027",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00343",
+  "page_number": 315,
+  "target_type": "hadith",
+  "target_id": "hdt-00169",
+  "citation_text": "في الترمذي",
+  "reference_raw": "في الترمذي",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00028",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00343",
+  "page_number": 315,
+  "target_type": "hadith",
+  "target_id": "hdt-00170",
+  "citation_text": "في الترمذي",
+  "reference_raw": "في الترمذي",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00029",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00345",
+  "page_number": 317,
+  "target_type": "hadith",
+  "target_id": "hdt-00173",
+  "citation_text": "في الترمذي",
+  "reference_raw": "في الترمذي",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00030",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00361",
+  "page_number": 331,
+  "target_type": "hadith",
+  "target_id": "hdt-00180",
+  "citation_text": "رواه البخاري",
+  "reference_raw": "رواه البخاري",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00031",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00366",
+  "page_number": 336,
+  "target_type": "hadith",
+  "target_id": "hdt-00181",
+  "citation_text": "في «صحيح مسلم",
+  "reference_raw": "في «صحيح مسلم",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00032",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00373",
+  "page_number": 342,
+  "target_type": "hadith",
+  "target_id": "hdt-00186",
+  "citation_text": "في «جامع الترمذي",
+  "reference_raw": "في «جامع الترمذي",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00033",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00373",
+  "page_number": 342,
+  "target_type": "hadith",
+  "target_id": "hdt-00187",
+  "citation_text": "في «جامع الترمذي",
+  "reference_raw": "في «جامع الترمذي",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00034",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00300",
-  "page_number": 259,
+  "passage_id": "psg-00376",
+  "page_number": 345,
   "target_type": "hadith",
-  "target_id": "hdt-00149",
-  "citation_text": "في «صحيح مسلم",
-  "reference_raw": "في «صحيح مسلم",
+  "target_id": "hdt-00188",
+  "citation_text": "في «جامع الترمذي",
+  "reference_raw": "في «جامع الترمذي",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00035",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00300",
-  "page_number": 259,
+  "passage_id": "psg-00400",
+  "page_number": 366,
   "target_type": "hadith",
-  "target_id": "hdt-00150",
+  "target_id": "hdt-00195",
   "citation_text": "في «صحيح مسلم",
   "reference_raw": "في «صحيح مسلم",
   "release_status": "public"
@@ -387,43 +387,43 @@
  {
   "citation_id": "cit-00036",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00301",
-  "page_number": 260,
+  "passage_id": "psg-00400",
+  "page_number": 366,
   "target_type": "hadith",
-  "target_id": "hdt-00152",
-  "citation_text": "أخرجه البخاري",
-  "reference_raw": "أخرجه البخاري",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00037",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00313",
-  "page_number": 270,
-  "target_type": "hadith",
-  "target_id": "hdt-00158",
+  "target_id": "hdt-00196",
   "citation_text": "في «صحيح مسلم",
   "reference_raw": "في «صحيح مسلم",
   "release_status": "public"
  },
  {
+  "citation_id": "cit-00037",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00400",
+  "page_number": 366,
+  "target_type": "hadith",
+  "target_id": "hdt-00197",
+  "citation_text": "في «سنن النسائي",
+  "reference_raw": "في «سنن النسائي",
+  "release_status": "public"
+ },
+ {
   "citation_id": "cit-00038",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00322",
-  "page_number": 278,
+  "passage_id": "psg-00401",
+  "page_number": 367,
   "target_type": "hadith",
-  "target_id": "hdt-00165",
-  "citation_text": "أخرجه مسلم",
-  "reference_raw": "أخرجه مسلم",
+  "target_id": "hdt-00199",
+  "citation_text": "في الترمذي",
+  "reference_raw": "في الترمذي",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00039",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00329",
-  "page_number": 284,
+  "passage_id": "psg-00407",
+  "page_number": 373,
   "target_type": "hadith",
-  "target_id": "hdt-00167",
+  "target_id": "hdt-00206",
   "citation_text": "في الترمذي",
   "reference_raw": "في الترمذي",
   "release_status": "public"
@@ -431,76 +431,76 @@
  {
   "citation_id": "cit-00040",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00336",
-  "page_number": 290,
+  "passage_id": "psg-00409",
+  "page_number": 375,
   "target_type": "hadith",
-  "target_id": "hdt-00171",
-  "citation_text": "في «جامع الترمذي",
-  "reference_raw": "في «جامع الترمذي",
+  "target_id": "hdt-00211",
+  "citation_text": "في الترمذي",
+  "reference_raw": "في الترمذي",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00041",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00336",
-  "page_number": 290,
+  "passage_id": "psg-00438",
+  "page_number": 399,
   "target_type": "hadith",
-  "target_id": "hdt-00173",
-  "citation_text": "أخرجه البخاري",
-  "reference_raw": "أخرجه البخاري",
+  "target_id": "hdt-00224",
+  "citation_text": "في «صحيح البخاري",
+  "reference_raw": "في «صحيح البخاري",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00042",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00337",
-  "page_number": 291,
+  "passage_id": "psg-00439",
+  "page_number": 400,
   "target_type": "hadith",
-  "target_id": "hdt-00175",
-  "citation_text": "أخرجه أحمد",
-  "reference_raw": "أخرجه أحمد",
+  "target_id": "hdt-00225",
+  "citation_text": "في «مسند البزار",
+  "reference_raw": "في «مسند البزار",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00043",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00338",
-  "page_number": 292,
+  "passage_id": "psg-00452",
+  "page_number": 414,
   "target_type": "hadith",
-  "target_id": "hdt-00176",
-  "citation_text": "في الترمذي",
-  "reference_raw": "في الترمذي",
+  "target_id": "hdt-00234",
+  "citation_text": "رواه البزار",
+  "reference_raw": "رواه البزار",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00044",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00361",
-  "page_number": 311,
+  "passage_id": "psg-00469",
+  "page_number": 431,
   "target_type": "hadith",
-  "target_id": "hdt-00191",
-  "citation_text": "أخرجه الطبراني",
-  "reference_raw": "أخرجه الطبراني",
+  "target_id": "hdt-00245",
+  "citation_text": "رواه أبو داود",
+  "reference_raw": "رواه أبو داود",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00045",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00365",
-  "page_number": 315,
+  "passage_id": "psg-00477",
+  "page_number": 438,
   "target_type": "hadith",
-  "target_id": "hdt-00192",
-  "citation_text": "في الترمذي",
-  "reference_raw": "في الترمذي",
+  "target_id": "hdt-00252",
+  "citation_text": "في «سنن ابن ماجه",
+  "reference_raw": "في «سنن ابن ماجه",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00046",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00365",
-  "page_number": 315,
+  "passage_id": "psg-00480",
+  "page_number": 441,
   "target_type": "hadith",
-  "target_id": "hdt-00193",
+  "target_id": "hdt-00253",
   "citation_text": "في الترمذي",
   "reference_raw": "في الترمذي",
   "release_status": "public"
@@ -508,87 +508,87 @@
  {
   "citation_id": "cit-00047",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00365",
-  "page_number": 315,
+  "passage_id": "psg-00488",
+  "page_number": 449,
   "target_type": "hadith",
-  "target_id": "hdt-00194",
-  "citation_text": "في الترمذي",
-  "reference_raw": "في الترمذي",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00048",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00368",
-  "page_number": 317,
-  "target_type": "hadith",
-  "target_id": "hdt-00197",
-  "citation_text": "في الترمذي",
-  "reference_raw": "في الترمذي",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00049",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00384",
-  "page_number": 331,
-  "target_type": "hadith",
-  "target_id": "hdt-00204",
-  "citation_text": "رواه البخاري",
-  "reference_raw": "رواه البخاري",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00050",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00389",
-  "page_number": 336,
-  "target_type": "hadith",
-  "target_id": "hdt-00205",
+  "target_id": "hdt-00258",
   "citation_text": "في «صحيح مسلم",
   "reference_raw": "في «صحيح مسلم",
   "release_status": "public"
  },
  {
+  "citation_id": "cit-00048",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00489",
+  "page_number": 450,
+  "target_type": "hadith",
+  "target_id": "hdt-00259",
+  "citation_text": "في «سنن ابن ماجه",
+  "reference_raw": "في «سنن ابن ماجه",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00049",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00495",
+  "page_number": 455,
+  "target_type": "hadith",
+  "target_id": "hdt-00262",
+  "citation_text": "في الترمذي",
+  "reference_raw": "في الترمذي",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00050",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00501",
+  "page_number": 461,
+  "target_type": "hadith",
+  "target_id": "hdt-00266",
+  "citation_text": "رواه النسائي",
+  "reference_raw": "رواه النسائي",
+  "release_status": "public"
+ },
+ {
   "citation_id": "cit-00051",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00397",
-  "page_number": 342,
+  "passage_id": "psg-00501",
+  "page_number": 461,
   "target_type": "hadith",
-  "target_id": "hdt-00210",
-  "citation_text": "في «جامع الترمذي",
-  "reference_raw": "في «جامع الترمذي",
+  "target_id": "hdt-00267",
+  "citation_text": "رواه النسائي",
+  "reference_raw": "رواه النسائي",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00052",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00397",
-  "page_number": 342,
+  "passage_id": "psg-00503",
+  "page_number": 463,
   "target_type": "hadith",
-  "target_id": "hdt-00211",
-  "citation_text": "في «جامع الترمذي",
-  "reference_raw": "في «جامع الترمذي",
+  "target_id": "hdt-00269",
+  "citation_text": "في «صحيح البخاري",
+  "reference_raw": "في «صحيح البخاري",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00053",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00400",
-  "page_number": 345,
+  "passage_id": "psg-00534",
+  "page_number": 491,
   "target_type": "hadith",
-  "target_id": "hdt-00212",
-  "citation_text": "في «جامع الترمذي",
-  "reference_raw": "في «جامع الترمذي",
+  "target_id": "hdt-00286",
+  "citation_text": "في «سنن النسائي",
+  "reference_raw": "في «سنن النسائي",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00054",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00424",
-  "page_number": 366,
+  "passage_id": "psg-00573",
+  "page_number": 526,
   "target_type": "hadith",
-  "target_id": "hdt-00221",
+  "target_id": "hdt-00304",
   "citation_text": "في «صحيح مسلم",
   "reference_raw": "في «صحيح مسلم",
   "release_status": "public"
@@ -596,412 +596,82 @@
  {
   "citation_id": "cit-00055",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00424",
-  "page_number": 366,
+  "passage_id": "psg-00578",
+  "page_number": 531,
   "target_type": "hadith",
-  "target_id": "hdt-00222",
-  "citation_text": "في «صحيح مسلم",
-  "reference_raw": "في «صحيح مسلم",
+  "target_id": "hdt-00310",
+  "citation_text": "في «سنن ابن ماجه",
+  "reference_raw": "في «سنن ابن ماجه",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00056",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00424",
-  "page_number": 366,
+  "passage_id": "psg-00578",
+  "page_number": 531,
   "target_type": "hadith",
-  "target_id": "hdt-00223",
-  "citation_text": "في «سنن النسائي",
-  "reference_raw": "في «سنن النسائي",
+  "target_id": "hdt-00311",
+  "citation_text": "في «سنن ابن ماجه",
+  "reference_raw": "في «سنن ابن ماجه",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00057",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00425",
-  "page_number": 367,
+  "passage_id": "psg-00579",
+  "page_number": 532,
   "target_type": "hadith",
-  "target_id": "hdt-00225",
-  "citation_text": "في الترمذي",
-  "reference_raw": "في الترمذي",
+  "target_id": "hdt-00312",
+  "citation_text": "رواه أبو داود",
+  "reference_raw": "رواه أبو داود",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00058",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00431",
-  "page_number": 373,
+  "passage_id": "psg-00581",
+  "page_number": 534,
   "target_type": "hadith",
-  "target_id": "hdt-00232",
-  "citation_text": "في الترمذي",
-  "reference_raw": "في الترمذي",
+  "target_id": "hdt-00313",
+  "citation_text": "في «سنن ابن ماجه",
+  "reference_raw": "في «سنن ابن ماجه",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00059",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00433",
-  "page_number": 375,
+  "passage_id": "psg-00610",
+  "page_number": 563,
   "target_type": "hadith",
-  "target_id": "hdt-00238",
-  "citation_text": "في الترمذي",
-  "reference_raw": "في الترمذي",
+  "target_id": "hdt-00328",
+  "citation_text": "في «سنن ابن ماجه",
+  "reference_raw": "في «سنن ابن ماجه",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00060",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00433",
-  "page_number": 375,
+  "passage_id": "psg-00613",
+  "page_number": 566,
   "target_type": "hadith",
-  "target_id": "hdt-00239",
-  "citation_text": "أخرجه أحمد",
-  "reference_raw": "أخرجه أحمد",
+  "target_id": "hdt-00330",
+  "citation_text": "في «صحيح مسلم",
+  "reference_raw": "في «صحيح مسلم",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00061",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00446",
-  "page_number": 384,
+  "passage_id": "psg-00615",
+  "page_number": 568,
   "target_type": "hadith",
-  "target_id": "hdt-00244",
-  "citation_text": "أخرجه البخاري",
-  "reference_raw": "أخرجه البخاري",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00062",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00450",
-  "page_number": 388,
-  "target_type": "hadith",
-  "target_id": "hdt-00248",
-  "citation_text": "أخرجه البخاري",
-  "reference_raw": "أخرجه البخاري",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00063",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00464",
-  "page_number": 399,
-  "target_type": "hadith",
-  "target_id": "hdt-00252",
-  "citation_text": "في «صحيح البخاري",
-  "reference_raw": "في «صحيح البخاري",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00064",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00465",
-  "page_number": 400,
-  "target_type": "hadith",
-  "target_id": "hdt-00253",
+  "target_id": "hdt-00331",
   "citation_text": "في «مسند البزار",
   "reference_raw": "في «مسند البزار",
   "release_status": "public"
  },
  {
   "citation_id": "cit-00065",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00465",
-  "page_number": 400,
-  "target_type": "hadith",
-  "target_id": "hdt-00255",
-  "citation_text": "أخرجه البخاري",
-  "reference_raw": "أخرجه البخاري",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00066",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00480",
-  "page_number": 414,
-  "target_type": "hadith",
-  "target_id": "hdt-00263",
-  "citation_text": "رواه البزار",
-  "reference_raw": "رواه البزار",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00067",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00499",
-  "page_number": 431,
-  "target_type": "hadith",
-  "target_id": "hdt-00274",
-  "citation_text": "رواه أبو داود",
-  "reference_raw": "رواه أبو داود",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00068",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00507",
-  "page_number": 438,
-  "target_type": "hadith",
-  "target_id": "hdt-00282",
-  "citation_text": "في «سنن ابن ماجه",
-  "reference_raw": "في «سنن ابن ماجه",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00069",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00510",
-  "page_number": 441,
-  "target_type": "hadith",
-  "target_id": "hdt-00283",
-  "citation_text": "في الترمذي",
-  "reference_raw": "في الترمذي",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00070",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00518",
-  "page_number": 449,
-  "target_type": "hadith",
-  "target_id": "hdt-00288",
-  "citation_text": "في «صحيح مسلم",
-  "reference_raw": "في «صحيح مسلم",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00071",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00519",
-  "page_number": 450,
-  "target_type": "hadith",
-  "target_id": "hdt-00289",
-  "citation_text": "في «سنن ابن ماجه",
-  "reference_raw": "في «سنن ابن ماجه",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00072",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00525",
-  "page_number": 455,
-  "target_type": "hadith",
-  "target_id": "hdt-00293",
-  "citation_text": "في الترمذي",
-  "reference_raw": "في الترمذي",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00073",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00531",
-  "page_number": 461,
-  "target_type": "hadith",
-  "target_id": "hdt-00297",
-  "citation_text": "رواه النسائي",
-  "reference_raw": "رواه النسائي",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00074",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00531",
-  "page_number": 461,
-  "target_type": "hadith",
-  "target_id": "hdt-00298",
-  "citation_text": "رواه النسائي",
-  "reference_raw": "رواه النسائي",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00075",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00533",
-  "page_number": 463,
-  "target_type": "hadith",
-  "target_id": "hdt-00300",
-  "citation_text": "في «صحيح البخاري",
-  "reference_raw": "في «صحيح البخاري",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00076",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00561",
-  "page_number": 487,
-  "target_type": "hadith",
-  "target_id": "hdt-00316",
-  "citation_text": "أخرجه مسلم",
-  "reference_raw": "أخرجه مسلم",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00077",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00566",
-  "page_number": 491,
-  "target_type": "hadith",
-  "target_id": "hdt-00318",
-  "citation_text": "في «سنن النسائي",
-  "reference_raw": "في «سنن النسائي",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00078",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00579",
-  "page_number": 503,
-  "target_type": "hadith",
-  "target_id": "hdt-00324",
-  "citation_text": "أخرجه البخاري",
-  "reference_raw": "أخرجه البخاري",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00079",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00585",
-  "page_number": 508,
-  "target_type": "hadith",
-  "target_id": "hdt-00327",
-  "citation_text": "أخرجه أبو داود",
-  "reference_raw": "أخرجه أبو داود",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00080",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00601",
-  "page_number": 521,
-  "target_type": "hadith",
-  "target_id": "hdt-00335",
-  "citation_text": "أخرجه البخاري",
-  "reference_raw": "أخرجه البخاري",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00081",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00606",
-  "page_number": 525,
-  "target_type": "hadith",
-  "target_id": "hdt-00341",
-  "citation_text": "أخرجه البخاري",
-  "reference_raw": "أخرجه البخاري",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00082",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00607",
-  "page_number": 526,
-  "target_type": "hadith",
-  "target_id": "hdt-00342",
-  "citation_text": "في «صحيح مسلم",
-  "reference_raw": "في «صحيح مسلم",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00083",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00612",
-  "page_number": 531,
-  "target_type": "hadith",
-  "target_id": "hdt-00348",
-  "citation_text": "في «سنن ابن ماجه",
-  "reference_raw": "في «سنن ابن ماجه",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00084",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00612",
-  "page_number": 531,
-  "target_type": "hadith",
-  "target_id": "hdt-00349",
-  "citation_text": "في «سنن ابن ماجه",
-  "reference_raw": "في «سنن ابن ماجه",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00085",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00612",
-  "page_number": 531,
-  "target_type": "hadith",
-  "target_id": "hdt-00350",
-  "citation_text": "أخرجه ابن ماجه",
-  "reference_raw": "أخرجه ابن ماجه",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00086",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00613",
-  "page_number": 532,
-  "target_type": "hadith",
-  "target_id": "hdt-00351",
-  "citation_text": "رواه أبو داود",
-  "reference_raw": "رواه أبو داود",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00087",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00615",
-  "page_number": 534,
-  "target_type": "hadith",
-  "target_id": "hdt-00352",
-  "citation_text": "في «سنن ابن ماجه",
-  "reference_raw": "في «سنن ابن ماجه",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00088",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00622",
-  "page_number": 541,
-  "target_type": "hadith",
-  "target_id": "hdt-00355",
-  "citation_text": "أخرجه البخاري",
-  "reference_raw": "أخرجه البخاري",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00089",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00645",
-  "page_number": 563,
-  "target_type": "hadith",
-  "target_id": "hdt-00369",
-  "citation_text": "في «سنن ابن ماجه",
-  "reference_raw": "في «سنن ابن ماجه",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00090",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00649",
-  "page_number": 566,
-  "target_type": "hadith",
-  "target_id": "hdt-00371",
-  "citation_text": "في «صحيح مسلم",
-  "reference_raw": "في «صحيح مسلم",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00091",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00651",
-  "page_number": 568,
-  "target_type": "hadith",
-  "target_id": "hdt-00372",
-  "citation_text": "في «مسند البزار",
-  "reference_raw": "في «مسند البزار",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00095",
   "book_id": "al-tibb-al-nabawi",
   "passage_id": "psg-00013",
   "page_number": 12,
@@ -1012,7 +682,7 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00096",
+  "citation_id": "cit-00066",
   "book_id": "al-tibb-al-nabawi",
   "passage_id": "psg-00013",
   "page_number": 12,
@@ -1023,7 +693,7 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00097",
+  "citation_id": "cit-00067",
   "book_id": "al-tibb-al-nabawi",
   "passage_id": "psg-00014",
   "page_number": 13,
@@ -1034,7 +704,7 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00098",
+  "citation_id": "cit-00068",
   "book_id": "al-tibb-al-nabawi",
   "passage_id": "psg-00014",
   "page_number": 13,
@@ -1045,7 +715,7 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00099",
+  "citation_id": "cit-00069",
   "book_id": "al-tibb-al-nabawi",
   "passage_id": "psg-00015",
   "page_number": 14,
@@ -1056,9 +726,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00100",
+  "citation_id": "cit-00070",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00016",
+  "passage_id": "psg-00015",
   "page_number": 14,
   "target_type": "quran",
   "target_id": "qrn-00010",
@@ -1067,9 +737,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00101",
+  "citation_id": "cit-00071",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00029",
+  "passage_id": "psg-00028",
   "page_number": 25,
   "target_type": "quran",
   "target_id": "qrn-00011",
@@ -1078,9 +748,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00102",
+  "citation_id": "cit-00072",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00033",
+  "passage_id": "psg-00032",
   "page_number": 27,
   "target_type": "quran",
   "target_id": "qrn-00012",
@@ -1089,9 +759,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00103",
+  "citation_id": "cit-00073",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00033",
+  "passage_id": "psg-00032",
   "page_number": 27,
   "target_type": "quran",
   "target_id": "qrn-00013",
@@ -1100,9 +770,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00104",
+  "citation_id": "cit-00074",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00072",
+  "passage_id": "psg-00064",
   "page_number": 56,
   "target_type": "quran",
   "target_id": "qrn-00014",
@@ -1111,9 +781,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00105",
+  "citation_id": "cit-00075",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00081",
+  "passage_id": "psg-00071",
   "page_number": 62,
   "target_type": "quran",
   "target_id": "qrn-00016",
@@ -1122,9 +792,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00106",
+  "citation_id": "cit-00076",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00122",
+  "passage_id": "psg-00111",
   "page_number": 100,
   "target_type": "quran",
   "target_id": "qrn-00017",
@@ -1133,9 +803,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00107",
+  "citation_id": "cit-00077",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00137",
+  "passage_id": "psg-00126",
   "page_number": 113,
   "target_type": "quran",
   "target_id": "qrn-00018",
@@ -1144,174 +814,174 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00108",
+  "citation_id": "cit-00078",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00171",
-  "page_number": 143,
-  "target_type": "quran",
-  "target_id": "qrn-00019",
-  "citation_text": "[الحاقة: ٧]",
-  "reference_raw": "الحاقة: ٧",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00109",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00172",
+  "passage_id": "psg-00160",
   "page_number": 144,
   "target_type": "quran",
-  "target_id": "qrn-00020",
+  "target_id": "qrn-00019",
   "citation_text": "[البقرة: ٢٦١]",
   "reference_raw": "البقرة: ٢٦١",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00110",
+  "citation_id": "cit-00079",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00172",
+  "passage_id": "psg-00160",
   "page_number": 144,
   "target_type": "quran",
-  "target_id": "qrn-00021",
+  "target_id": "qrn-00020",
   "citation_text": "[يوسف: ٤٣]",
   "reference_raw": "يوسف: ٤٣",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00111",
+  "citation_id": "cit-00080",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00172",
+  "passage_id": "psg-00160",
   "page_number": 144,
   "target_type": "quran",
-  "target_id": "qrn-00022",
+  "target_id": "qrn-00021",
   "citation_text": "[يوسف: ٤٧]",
   "reference_raw": "يوسف: ٤٧",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00112",
+  "citation_id": "cit-00081",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00215",
+  "passage_id": "psg-00200",
   "page_number": 182,
   "target_type": "quran",
-  "target_id": "qrn-00023",
+  "target_id": "qrn-00022",
   "citation_text": "[البقرة:٨٧]",
   "reference_raw": "البقرة:٨٧",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00113",
+  "citation_id": "cit-00082",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00264",
+  "passage_id": "psg-00248",
   "page_number": 229,
   "target_type": "quran",
-  "target_id": "qrn-00026",
+  "target_id": "qrn-00025",
   "citation_text": "[النساء: ١٦٠]",
   "reference_raw": "النساء: ١٦٠",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00114",
+  "citation_id": "cit-00083",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00270",
+  "passage_id": "psg-00254",
   "page_number": 234,
   "target_type": "quran",
-  "target_id": "qrn-00027",
+  "target_id": "qrn-00026",
   "citation_text": "[آل عمران: ٧٩ - ٨٠]",
   "reference_raw": "آل عمران: ٧٩ - ٨٠",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00115",
+  "citation_id": "cit-00084",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00272",
+  "passage_id": "psg-00256",
   "page_number": 235,
   "target_type": "quran",
-  "target_id": "qrn-00028",
+  "target_id": "qrn-00027",
   "citation_text": "[البقرة:٥٨]",
   "reference_raw": "البقرة:٥٨",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00116",
+  "citation_id": "cit-00085",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00283",
+  "passage_id": "psg-00265",
   "page_number": 244,
   "target_type": "quran",
-  "target_id": "qrn-00031",
+  "target_id": "qrn-00030",
   "citation_text": "[القلم: ٥١]",
   "reference_raw": "القلم: ٥١",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00117",
+  "citation_id": "cit-00086",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00284",
+  "passage_id": "psg-00266",
   "page_number": 245,
   "target_type": "quran",
-  "target_id": "qrn-00032",
+  "target_id": "qrn-00031",
   "citation_text": "[الفلق: ١-٥]",
   "reference_raw": "الفلق: ١-٥",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00118",
+  "citation_id": "cit-00087",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00302",
+  "passage_id": "psg-00282",
   "page_number": 261,
   "target_type": "quran",
-  "target_id": "qrn-00035",
+  "target_id": "qrn-00034",
   "citation_text": "[الإسراء: ٨٢]",
   "reference_raw": "الإسراء: ٨٢",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00119",
+  "citation_id": "cit-00088",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00305",
+  "passage_id": "psg-00285",
   "page_number": 263,
   "target_type": "quran",
-  "target_id": "qrn-00037",
+  "target_id": "qrn-00036",
   "citation_text": "[الفاتحة: ٥]",
   "reference_raw": "الفاتحة: ٥",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00120",
+  "citation_id": "cit-00089",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00307",
+  "passage_id": "psg-00287",
   "page_number": 265,
   "target_type": "quran",
-  "target_id": "qrn-00038",
+  "target_id": "qrn-00037",
   "citation_text": "[القلق: ٤]",
   "reference_raw": "القلق: ٤",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00121",
+  "citation_id": "cit-00090",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00309",
+  "passage_id": "psg-00289",
   "page_number": 266,
   "target_type": "quran",
-  "target_id": "qrn-00039",
+  "target_id": "qrn-00038",
   "citation_text": "[الإخلاص: ١]",
   "reference_raw": "الإخلاص: ١",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00122",
+  "citation_id": "cit-00091",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00312",
+  "passage_id": "psg-00292",
   "page_number": 269,
   "target_type": "quran",
-  "target_id": "qrn-00040",
+  "target_id": "qrn-00039",
   "citation_text": "[الإخلاص:١]",
   "reference_raw": "الإخلاص:١",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00123",
+  "citation_id": "cit-00092",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00340",
+  "passage_id": "psg-00306",
+  "page_number": 282,
+  "target_type": "quran",
+  "target_id": "qrn-00041",
+  "citation_text": "[الحديد: ٢٢-٢٣]",
+  "reference_raw": "الحديد: ٢٢-٢٣",
+  "release_status": "public"
+ },
+ {
+  "citation_id": "cit-00093",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00319",
   "page_number": 293,
   "target_type": "quran",
   "target_id": "qrn-00042",
@@ -1320,9 +990,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00124",
+  "citation_id": "cit-00094",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00348",
+  "passage_id": "psg-00327",
   "page_number": 300,
   "target_type": "quran",
   "target_id": "qrn-00043",
@@ -1331,9 +1001,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00125",
+  "citation_id": "cit-00095",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00348",
+  "passage_id": "psg-00327",
   "page_number": 300,
   "target_type": "quran",
   "target_id": "qrn-00044",
@@ -1342,9 +1012,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00126",
+  "citation_id": "cit-00096",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00351",
+  "passage_id": "psg-00330",
   "page_number": 302,
   "target_type": "quran",
   "target_id": "qrn-00045",
@@ -1353,9 +1023,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00127",
+  "citation_id": "cit-00097",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00352",
+  "passage_id": "psg-00331",
   "page_number": 303,
   "target_type": "quran",
   "target_id": "qrn-00046",
@@ -1364,9 +1034,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00128",
+  "citation_id": "cit-00098",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00352",
+  "passage_id": "psg-00331",
   "page_number": 303,
   "target_type": "quran",
   "target_id": "qrn-00047",
@@ -1375,9 +1045,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00129",
+  "citation_id": "cit-00099",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00358",
+  "passage_id": "psg-00336",
   "page_number": 308,
   "target_type": "quran",
   "target_id": "qrn-00048",
@@ -1386,9 +1056,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00130",
+  "citation_id": "cit-00100",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00363",
+  "passage_id": "psg-00341",
   "page_number": 313,
   "target_type": "quran",
   "target_id": "qrn-00049",
@@ -1397,9 +1067,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00131",
+  "citation_id": "cit-00101",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00382",
+  "passage_id": "psg-00359",
   "page_number": 329,
   "target_type": "quran",
   "target_id": "qrn-00050",
@@ -1408,9 +1078,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00132",
+  "citation_id": "cit-00102",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00390",
+  "passage_id": "psg-00367",
   "page_number": 337,
   "target_type": "quran",
   "target_id": "qrn-00051",
@@ -1419,9 +1089,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00133",
+  "citation_id": "cit-00103",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00413",
+  "passage_id": "psg-00389",
   "page_number": 356,
   "target_type": "quran",
   "target_id": "qrn-00052",
@@ -1430,9 +1100,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00134",
+  "citation_id": "cit-00104",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00414",
+  "passage_id": "psg-00390",
   "page_number": 357,
   "target_type": "quran",
   "target_id": "qrn-00053",
@@ -1441,9 +1111,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00135",
+  "citation_id": "cit-00105",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00414",
+  "passage_id": "psg-00390",
   "page_number": 357,
   "target_type": "quran",
   "target_id": "qrn-00054",
@@ -1452,9 +1122,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00136",
+  "citation_id": "cit-00106",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00428",
+  "passage_id": "psg-00404",
   "page_number": 370,
   "target_type": "quran",
   "target_id": "qrn-00055",
@@ -1463,9 +1133,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00137",
+  "citation_id": "cit-00107",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00429",
+  "passage_id": "psg-00405",
   "page_number": 371,
   "target_type": "quran",
   "target_id": "qrn-00056",
@@ -1474,9 +1144,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00138",
+  "citation_id": "cit-00108",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00430",
+  "passage_id": "psg-00406",
   "page_number": 372,
   "target_type": "quran",
   "target_id": "qrn-00057",
@@ -1485,9 +1155,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00139",
+  "citation_id": "cit-00109",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00430",
+  "passage_id": "psg-00406",
   "page_number": 372,
   "target_type": "quran",
   "target_id": "qrn-00058",
@@ -1496,9 +1166,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00140",
+  "citation_id": "cit-00110",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00432",
+  "passage_id": "psg-00408",
   "page_number": 374,
   "target_type": "quran",
   "target_id": "qrn-00059",
@@ -1507,9 +1177,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00141",
+  "citation_id": "cit-00111",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00433",
+  "passage_id": "psg-00409",
   "page_number": 375,
   "target_type": "quran",
   "target_id": "qrn-00060",
@@ -1518,9 +1188,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00142",
+  "citation_id": "cit-00112",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00436",
+  "passage_id": "psg-00411",
   "page_number": 377,
   "target_type": "quran",
   "target_id": "qrn-00061",
@@ -1529,9 +1199,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00143",
+  "citation_id": "cit-00113",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00436",
+  "passage_id": "psg-00411",
   "page_number": 377,
   "target_type": "quran",
   "target_id": "qrn-00062",
@@ -1540,9 +1210,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00144",
+  "citation_id": "cit-00114",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00436",
+  "passage_id": "psg-00411",
   "page_number": 377,
   "target_type": "quran",
   "target_id": "qrn-00064",
@@ -1551,9 +1221,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00145",
+  "citation_id": "cit-00115",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00438",
+  "passage_id": "psg-00412",
   "page_number": 378,
   "target_type": "quran",
   "target_id": "qrn-00066",
@@ -1562,9 +1232,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00146",
+  "citation_id": "cit-00116",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00444",
+  "passage_id": "psg-00418",
   "page_number": 382,
   "target_type": "quran",
   "target_id": "qrn-00067",
@@ -1573,9 +1243,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00147",
+  "citation_id": "cit-00117",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00445",
+  "passage_id": "psg-00419",
   "page_number": 383,
   "target_type": "quran",
   "target_id": "qrn-00068",
@@ -1584,9 +1254,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00148",
+  "citation_id": "cit-00118",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00446",
+  "passage_id": "psg-00420",
   "page_number": 384,
   "target_type": "quran",
   "target_id": "qrn-00069",
@@ -1595,9 +1265,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00149",
+  "citation_id": "cit-00119",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00446",
+  "passage_id": "psg-00420",
   "page_number": 384,
   "target_type": "quran",
   "target_id": "qrn-00070",
@@ -1606,9 +1276,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00150",
+  "citation_id": "cit-00120",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00446",
+  "passage_id": "psg-00420",
   "page_number": 384,
   "target_type": "quran",
   "target_id": "qrn-00071",
@@ -1617,9 +1287,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00151",
+  "citation_id": "cit-00121",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00447",
+  "passage_id": "psg-00421",
   "page_number": 385,
   "target_type": "quran",
   "target_id": "qrn-00072",
@@ -1628,9 +1298,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00152",
+  "citation_id": "cit-00122",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00447",
+  "passage_id": "psg-00421",
   "page_number": 385,
   "target_type": "quran",
   "target_id": "qrn-00073",
@@ -1639,9 +1309,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00153",
+  "citation_id": "cit-00123",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00448",
+  "passage_id": "psg-00422",
   "page_number": 386,
   "target_type": "quran",
   "target_id": "qrn-00074",
@@ -1650,9 +1320,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00154",
+  "citation_id": "cit-00124",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00450",
+  "passage_id": "psg-00424",
   "page_number": 388,
   "target_type": "quran",
   "target_id": "qrn-00075",
@@ -1661,9 +1331,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00155",
+  "citation_id": "cit-00125",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00450",
+  "passage_id": "psg-00424",
   "page_number": 388,
   "target_type": "quran",
   "target_id": "qrn-00076",
@@ -1672,9 +1342,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00156",
+  "citation_id": "cit-00126",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00455",
+  "passage_id": "psg-00429",
   "page_number": 392,
   "target_type": "quran",
   "target_id": "qrn-00077",
@@ -1683,9 +1353,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00157",
+  "citation_id": "cit-00127",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00491",
+  "passage_id": "psg-00462",
   "page_number": 424,
   "target_type": "quran",
   "target_id": "qrn-00078",
@@ -1694,9 +1364,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00158",
+  "citation_id": "cit-00128",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00495",
+  "passage_id": "psg-00466",
   "page_number": 428,
   "target_type": "quran",
   "target_id": "qrn-00079",
@@ -1705,9 +1375,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00159",
+  "citation_id": "cit-00129",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00515",
+  "passage_id": "psg-00485",
   "page_number": 446,
   "target_type": "quran",
   "target_id": "qrn-00080",
@@ -1716,9 +1386,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00160",
+  "citation_id": "cit-00130",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00517",
+  "passage_id": "psg-00487",
   "page_number": 448,
   "target_type": "quran",
   "target_id": "qrn-00081",
@@ -1727,9 +1397,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00161",
+  "citation_id": "cit-00131",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00518",
+  "passage_id": "psg-00488",
   "page_number": 449,
   "target_type": "quran",
   "target_id": "qrn-00083",
@@ -1738,9 +1408,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00162",
+  "citation_id": "cit-00132",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00522",
+  "passage_id": "psg-00492",
   "page_number": 452,
   "target_type": "quran",
   "target_id": "qrn-00084",
@@ -1749,9 +1419,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00163",
+  "citation_id": "cit-00133",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00525",
+  "passage_id": "psg-00495",
   "page_number": 455,
   "target_type": "quran",
   "target_id": "qrn-00085",
@@ -1760,9 +1430,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00164",
+  "citation_id": "cit-00134",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00528",
+  "passage_id": "psg-00498",
   "page_number": 458,
   "target_type": "quran",
   "target_id": "qrn-00086",
@@ -1771,9 +1441,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00165",
+  "citation_id": "cit-00135",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00545",
+  "passage_id": "psg-00514",
   "page_number": 473,
   "target_type": "quran",
   "target_id": "qrn-00087",
@@ -1782,9 +1452,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00166",
+  "citation_id": "cit-00136",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00548",
+  "passage_id": "psg-00517",
   "page_number": 476,
   "target_type": "quran",
   "target_id": "qrn-00088",
@@ -1793,9 +1463,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00167",
+  "citation_id": "cit-00137",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00548",
+  "passage_id": "psg-00517",
   "page_number": 476,
   "target_type": "quran",
   "target_id": "qrn-00089",
@@ -1804,9 +1474,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00168",
+  "citation_id": "cit-00138",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00548",
+  "passage_id": "psg-00517",
   "page_number": 476,
   "target_type": "quran",
   "target_id": "qrn-00090",
@@ -1815,9 +1485,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00169",
+  "citation_id": "cit-00139",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00551",
+  "passage_id": "psg-00519",
   "page_number": 478,
   "target_type": "quran",
   "target_id": "qrn-00091",
@@ -1826,9 +1496,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00170",
+  "citation_id": "cit-00140",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00552",
+  "passage_id": "psg-00520",
   "page_number": 478,
   "target_type": "quran",
   "target_id": "qrn-00092",
@@ -1837,9 +1507,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00171",
+  "citation_id": "cit-00141",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00553",
+  "passage_id": "psg-00521",
   "page_number": 479,
   "target_type": "quran",
   "target_id": "qrn-00093",
@@ -1848,9 +1518,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00172",
+  "citation_id": "cit-00142",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00555",
+  "passage_id": "psg-00523",
   "page_number": 481,
   "target_type": "quran",
   "target_id": "qrn-00094",
@@ -1859,9 +1529,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00173",
+  "citation_id": "cit-00143",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00559",
+  "passage_id": "psg-00527",
   "page_number": 485,
   "target_type": "quran",
   "target_id": "qrn-00095",
@@ -1870,9 +1540,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00174",
+  "citation_id": "cit-00144",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00560",
+  "passage_id": "psg-00528",
   "page_number": 486,
   "target_type": "quran",
   "target_id": "qrn-00096",
@@ -1881,9 +1551,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00175",
+  "citation_id": "cit-00145",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00561",
+  "passage_id": "psg-00529",
   "page_number": 487,
   "target_type": "quran",
   "target_id": "qrn-00098",
@@ -1892,9 +1562,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00176",
+  "citation_id": "cit-00146",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "target_type": "quran",
   "target_id": "qrn-00099",
@@ -1903,9 +1573,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00177",
+  "citation_id": "cit-00147",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "target_type": "quran",
   "target_id": "qrn-00100",
@@ -1914,9 +1584,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00178",
+  "citation_id": "cit-00148",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "target_type": "quran",
   "target_id": "qrn-00101",
@@ -1925,9 +1595,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00179",
+  "citation_id": "cit-00149",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "target_type": "quran",
   "target_id": "qrn-00102",
@@ -1936,9 +1606,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00180",
+  "citation_id": "cit-00150",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "target_type": "quran",
   "target_id": "qrn-00103",
@@ -1947,9 +1617,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00181",
+  "citation_id": "cit-00151",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "target_type": "quran",
   "target_id": "qrn-00104",
@@ -1958,9 +1628,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00182",
+  "citation_id": "cit-00152",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "target_type": "quran",
   "target_id": "qrn-00105",
@@ -1969,9 +1639,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00183",
+  "citation_id": "cit-00153",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "target_type": "quran",
   "target_id": "qrn-00106",
@@ -1980,9 +1650,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00184",
+  "citation_id": "cit-00154",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "target_type": "quran",
   "target_id": "qrn-00107",
@@ -1991,9 +1661,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00185",
+  "citation_id": "cit-00155",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "target_type": "quran",
   "target_id": "qrn-00108",
@@ -2002,9 +1672,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00186",
+  "citation_id": "cit-00156",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "target_type": "quran",
   "target_id": "qrn-00109",
@@ -2013,9 +1683,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00187",
+  "citation_id": "cit-00157",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00584",
+  "passage_id": "psg-00551",
   "page_number": 507,
   "target_type": "quran",
   "target_id": "qrn-00110",
@@ -2024,9 +1694,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00188",
+  "citation_id": "cit-00158",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00584",
+  "passage_id": "psg-00551",
   "page_number": 507,
   "target_type": "quran",
   "target_id": "qrn-00112",
@@ -2035,9 +1705,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00189",
+  "citation_id": "cit-00159",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00585",
+  "passage_id": "psg-00552",
   "page_number": 508,
   "target_type": "quran",
   "target_id": "qrn-00113",
@@ -2046,9 +1716,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00190",
+  "citation_id": "cit-00160",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00590",
+  "passage_id": "psg-00557",
   "page_number": 513,
   "target_type": "quran",
   "target_id": "qrn-00114",
@@ -2057,9 +1727,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00191",
+  "citation_id": "cit-00161",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00591",
+  "passage_id": "psg-00558",
   "page_number": 514,
   "target_type": "quran",
   "target_id": "qrn-00115",
@@ -2068,9 +1738,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00192",
+  "citation_id": "cit-00162",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00591",
+  "passage_id": "psg-00558",
   "page_number": 514,
   "target_type": "quran",
   "target_id": "qrn-00116",
@@ -2079,9 +1749,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00193",
+  "citation_id": "cit-00163",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00593",
+  "passage_id": "psg-00559",
   "page_number": 515,
   "target_type": "quran",
   "target_id": "qrn-00117",
@@ -2090,9 +1760,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00194",
+  "citation_id": "cit-00164",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00593",
+  "passage_id": "psg-00559",
   "page_number": 515,
   "target_type": "quran",
   "target_id": "qrn-00118",
@@ -2101,9 +1771,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00195",
+  "citation_id": "cit-00165",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00593",
+  "passage_id": "psg-00559",
   "page_number": 515,
   "target_type": "quran",
   "target_id": "qrn-00119",
@@ -2112,9 +1782,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00196",
+  "citation_id": "cit-00166",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00593",
+  "passage_id": "psg-00559",
   "page_number": 515,
   "target_type": "quran",
   "target_id": "qrn-00120",
@@ -2123,9 +1793,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00197",
+  "citation_id": "cit-00167",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00594",
+  "passage_id": "psg-00560",
   "page_number": 516,
   "target_type": "quran",
   "target_id": "qrn-00121",
@@ -2134,9 +1804,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00198",
+  "citation_id": "cit-00168",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00594",
+  "passage_id": "psg-00560",
   "page_number": 516,
   "target_type": "quran",
   "target_id": "qrn-00122",
@@ -2145,9 +1815,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00199",
+  "citation_id": "cit-00169",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00600",
+  "passage_id": "psg-00566",
   "page_number": 520,
   "target_type": "quran",
   "target_id": "qrn-00124",
@@ -2156,9 +1826,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00200",
+  "citation_id": "cit-00170",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00612",
+  "passage_id": "psg-00578",
   "page_number": 531,
   "target_type": "quran",
   "target_id": "qrn-00125",
@@ -2167,9 +1837,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00201",
+  "citation_id": "cit-00171",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00612",
+  "passage_id": "psg-00578",
   "page_number": 531,
   "target_type": "quran",
   "target_id": "qrn-00126",
@@ -2178,9 +1848,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00202",
+  "citation_id": "cit-00172",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00618",
+  "passage_id": "psg-00584",
   "page_number": 537,
   "target_type": "quran",
   "target_id": "qrn-00127",
@@ -2189,9 +1859,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00203",
+  "citation_id": "cit-00173",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00624",
+  "passage_id": "psg-00590",
   "page_number": 543,
   "target_type": "quran",
   "target_id": "qrn-00128",
@@ -2200,9 +1870,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00204",
+  "citation_id": "cit-00174",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00632",
+  "passage_id": "psg-00598",
   "page_number": 551,
   "target_type": "quran",
   "target_id": "qrn-00129",
@@ -2211,9 +1881,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00205",
+  "citation_id": "cit-00175",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00632",
+  "passage_id": "psg-00598",
   "page_number": 551,
   "target_type": "quran",
   "target_id": "qrn-00130",
@@ -2222,9 +1892,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00206",
+  "citation_id": "cit-00176",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00653",
+  "passage_id": "psg-00617",
   "page_number": 570,
   "target_type": "quran",
   "target_id": "qrn-00131",
@@ -2233,9 +1903,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00207",
+  "citation_id": "cit-00177",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00653",
+  "passage_id": "psg-00617",
   "page_number": 570,
   "target_type": "quran",
   "target_id": "qrn-00132",
@@ -2244,9 +1914,9 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00208",
+  "citation_id": "cit-00178",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00653",
+  "passage_id": "psg-00617",
   "page_number": 570,
   "target_type": "quran",
   "target_id": "qrn-00133",
@@ -2255,34 +1925,23 @@
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00209",
+  "citation_id": "cit-00179",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00655",
-  "page_number": 572,
-  "target_type": "quran",
-  "target_id": "qrn-00134",
-  "citation_text": "[مريم: ٢٥]",
-  "reference_raw": "مريم: ٢٥",
-  "release_status": "public"
- },
- {
-  "citation_id": "cit-00210",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00664",
+  "passage_id": "psg-00628",
   "page_number": 581,
   "target_type": "quran",
-  "target_id": "qrn-00135",
+  "target_id": "qrn-00134",
   "citation_text": "[الصافات: ١٤٦]",
   "reference_raw": "الصافات: ١٤٦",
   "release_status": "public"
  },
  {
-  "citation_id": "cit-00211",
+  "citation_id": "cit-00180",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00664",
+  "passage_id": "psg-00628",
   "page_number": 581,
   "target_type": "quran",
-  "target_id": "qrn-00136",
+  "target_id": "qrn-00135",
   "citation_text": "[الصافات: ١٤٦]",
   "reference_raw": "الصافات: ١٤٦",
   "release_status": "public"

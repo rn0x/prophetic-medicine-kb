@@ -36,12 +36,6 @@
   "confidence": 0.8
  },
  {
-  "entity_id": "al_hawi",
-  "image_id": "img-ext-al_hawi",
-  "role": "illustration",
-  "confidence": 0.66
- },
- {
   "entity_id": "al_qanun",
   "image_id": "img-ext-al_qanun",
   "role": "illustration",
@@ -254,12 +248,6 @@
  {
   "entity_id": "chicken",
   "image_id": "img-ext-chicken",
-  "role": "illustration",
-  "confidence": 0.7
- },
- {
-  "entity_id": "chickpea",
-  "image_id": "img-ext-chickpea",
   "role": "illustration",
   "confidence": 0.7
  },
@@ -1056,12 +1044,6 @@
   "confidence": 0.55
  },
  {
-  "entity_id": "sesame_oil",
-  "image_id": "img-ext-sesame_oil",
-  "role": "illustration",
-  "confidence": 0.7
- },
- {
   "entity_id": "shabram",
   "image_id": "img-ext-shabram",
   "role": "illustration",
@@ -1322,12 +1304,6 @@
  {
   "entity_id": "wound",
   "image_id": "img-ext-wound",
-  "role": "illustration",
-  "confidence": 0.66
- },
- {
-  "entity_id": "zad_almaad",
-  "image_id": "img-ext-zad_almaad",
   "role": "illustration",
   "confidence": 0.66
  },

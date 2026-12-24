@@ -12,12 +12,13 @@
 
 ## سير العمل (Pull Request)
 ```bash
-python -m pytest -q            # اختبارات الوحدة
-python scripts/build_lexicon.py
+python -m pytest -q            # اختبارات الوحدة والقبول والموقع
 python -m pmkb extract && python -m pmkb knowledge && python -m pmkb build-db
+python -m pmkb build-db --db data/exports/public/pmkb_public.sqlite --public-only
 python -m pmkb export --formats json,jsonl,csv,parquet
 python -m pmkb rag && python -m pmkb training-set
-python -m pmkb validate        # يجب ok=true
+python -m pmkb validate        # يجب ok=true (27/27)
+python scripts/build_attribution.py && python scripts/build_brand.py && python scripts/build_site.py
 ```
 - فرع واحد لكل مساهمة، وصف واضح، وربط بالـ Issue.
 - **لا تُرفع** PDF، أوزان نماذج، أو صور/نصوص من الطبعة المحمية (انظر `.gitignore` و`data/release_policy.json`).

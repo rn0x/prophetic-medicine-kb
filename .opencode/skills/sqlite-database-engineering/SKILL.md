@@ -16,7 +16,7 @@ description: بناء قاعدة SQLite مترابطة للطب النبوي م�
 1. أمر البناء: `python -m pmkb build-db --db data/database/pmkb.sqlite` (يحذف القاعدة القديمة ويعيد البناء من الصفر).
 2. تحقق: `PRAGMA integrity_check; PRAGMA foreign_key_check;` ثم `python -m pmkb validate`.
 3. التصدير: `python -m pmkb export --formats json,jsonl,csv,parquet` → `data/exports/all/` (كامل محلياً) ثم `python -m pmkb export --public-only` → `data/exports/public/`.
-4. حدّث `docs/data-model/README.md` عند أي تغيير في الأعمدة.
+4. حدّث `docs/data-model.md` عند أي تغيير في الأعمدة.
 
 ## الجداول الأساسية
 `books, editions, pages, chapters, sections, passages, categories, entities, entity_aliases, entity_mentions, plants, foods, beverages, diseases, remedies, recipes, recipe_ingredients, claims, claim_entities, hadiths, quran_references, citations, external_sources, images, entity_images, relations, safety_notes, quality_reviews, knowledge_cards, card_passages, ocr_pages, ocr_quality, search_docs` (+ FTS5 `search_fts`).
@@ -43,4 +43,4 @@ LIMIT 5;
 ```
 
 ## ملفات ذات صلة
-`src/pmkb/db.py`, `src/pmkb/export.py`, `docs/data-model/README.md`, `docs/integration/`
+`src/pmkb/db.py`, `src/pmkb/export.py`, `docs/data-model.md`, `docs/integration/`

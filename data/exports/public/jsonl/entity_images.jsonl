@@ -4,7 +4,6 @@
 {"entity_id": "agarwood", "image_id": "img-ext-agarwood", "role": "illustration", "confidence": 0.66}
 {"entity_id": "ahmad", "image_id": "img-ext-ahmad", "role": "illustration", "confidence": 0.66}
 {"entity_id": "ajwa", "image_id": "img-ext-ajwa", "role": "illustration", "confidence": 0.8}
-{"entity_id": "al_hawi", "image_id": "img-ext-al_hawi", "role": "illustration", "confidence": 0.66}
 {"entity_id": "al_qanun", "image_id": "img-ext-al_qanun", "role": "illustration", "confidence": 0.66}
 {"entity_id": "almond", "image_id": "img-ext-almond", "role": "illustration", "confidence": 0.7}
 {"entity_id": "aloe", "image_id": "img-ext-aloe", "role": "illustration", "confidence": 0.7}
@@ -41,7 +40,6 @@
 {"entity_id": "cheese", "image_id": "img-ext-cheese", "role": "illustration", "confidence": 0.66}
 {"entity_id": "chest", "image_id": "img-ext-chest", "role": "illustration", "confidence": 0.66}
 {"entity_id": "chicken", "image_id": "img-ext-chicken", "role": "illustration", "confidence": 0.7}
-{"entity_id": "chickpea", "image_id": "img-ext-chickpea", "role": "illustration", "confidence": 0.7}
 {"entity_id": "chicory", "image_id": "img-ext-chicory", "role": "illustration", "confidence": 0.7}
 {"entity_id": "citron", "image_id": "img-ext-citron", "role": "illustration", "confidence": 0.7}
 {"entity_id": "clay", "image_id": "img-ext-clay", "role": "illustration", "confidence": 0.66}
@@ -174,7 +172,6 @@
 {"entity_id": "sciatica", "image_id": "img-ext-sciatica", "role": "illustration", "confidence": 0.66}
 {"entity_id": "sea_water", "image_id": "img-ext-sea_water", "role": "illustration", "confidence": 0.66}
 {"entity_id": "senna", "image_id": "img-ext-senna", "role": "illustration", "confidence": 0.55}
-{"entity_id": "sesame_oil", "image_id": "img-ext-sesame_oil", "role": "illustration", "confidence": 0.7}
 {"entity_id": "shabram", "image_id": "img-ext-shabram", "role": "illustration", "confidence": 0.7}
 {"entity_id": "shafii", "image_id": "img-ext-shafii", "role": "illustration", "confidence": 0.66}
 {"entity_id": "sheep", "image_id": "img-ext-sheep", "role": "illustration", "confidence": 0.7}
@@ -219,5 +216,4 @@
 {"entity_id": "wheat", "image_id": "img-ext-wheat", "role": "illustration", "confidence": 0.7}
 {"entity_id": "wormwood", "image_id": "img-ext-wormwood", "role": "illustration", "confidence": 0.7}
 {"entity_id": "wound", "image_id": "img-ext-wound", "role": "illustration", "confidence": 0.66}
-{"entity_id": "zad_almaad", "image_id": "img-ext-zad_almaad", "role": "illustration", "confidence": 0.66}
 {"entity_id": "zamzam", "image_id": "img-ext-zamzam", "role": "illustration", "confidence": 0.66}

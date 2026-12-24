@@ -15,9 +15,6 @@ alias_id,entity_id,alias,alias_search,is_primary
 111,ajwa,العجوة,العجوه,1
 112,ajwa,عجوة,عجوه,0
 113,ajwa,عجوة المدينة,عجوه المدينه,0
-695,al_hawi,الحاوي,الحاوي,1
-696,al_hawi,الحاوي الكبير,الحاوي الكبير,0
-697,al_hawi,حاوي الرازي,حاوي الرازي,0
 692,al_qanun,القانون في الطب,القانون في الطب,1
 693,al_qanun,قانون ابن سينا,قانون ابن سينا,0
 694,al_qanun,القانون,القانون,0
@@ -111,8 +108,6 @@ alias_id,entity_id,alias,alias_search,is_primary
 240,chicken,لحم الدجاج,لحم الدجاج,1
 241,chicken,الدجاج,الدجاج,0
 242,chicken,دجاج,دجاج,0
-210,chickpea,الحمص,الحمص,1
-211,chickpea,حمص,حمص,0
 59,chicory,الهندبا,الهندبا,1
 60,chicory,هندبا,هندبا,0
 61,chicory,الهندب,الهندب,0
@@ -501,9 +496,6 @@ alias_id,entity_id,alias,alias_search,is_primary
 10,senna,السنامكي,السنامكي,0
 11,senna,سنامكي,سنامكي,0
 12,senna,السنا المكي,السنا المكي,0
-193,sesame_oil,زيت السمسم,زيت السمسم,1
-194,sesame_oil,دهن السمسم,دهن السمسم,0
-195,sesame_oil,زيت الجلجلان,زيت الجلجلان,0
 72,shabram,الشبرم,الشبرم,1
 73,shabram,شبرم,شبرم,0
 671,shafii,الشافعي,الشافعي,1
@@ -640,7 +632,5 @@ alias_id,entity_id,alias,alias_search,is_primary
 397,wound,جرح,جرح,0
 398,wound,الجروح,الجروح,0
 399,wound,جراح,جراح,0
-690,zad_almaad,زاد المعاد,زاد المعاد,1
-691,zad_almaad,زاد المعاد في هدي خير العباد,زاد المعاد في هدي خير العباد,0
 285,zamzam,ماء زمزم,ما زمزم,1
 286,zamzam,زمزم,زمزم,0

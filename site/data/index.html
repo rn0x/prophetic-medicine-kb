@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>البيانات والتحميل — موسوعة الطب النبوي</title>
+<meta name="description" content="حمّل قاعدة SQLite وتصديرات JSON و JSONL و CSV و Parquet ومجموعة RAG ومجموعة التدريب والصور الحرة، مع أمثلة استخدام بلغات متعددة.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<link rel="canonical" href="https://rn0x.github.io/prophetic-medicine-kb/data/">
+<meta name="theme-color" content="#0e4a38">
+<meta name="color-scheme" content="light dark">
+<meta name="author" content="Prophetic-Medicine-KB contributors">
+<meta property="og:site_name" content="موسوعة الطب النبوي">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:type" content="website">
+<meta property="og:title" content="البيانات والتحميل — موسوعة الطب النبوي">
+<meta property="og:description" content="حمّل قاعدة SQLite وتصديرات JSON و JSONL و CSV و Parquet ومجموعة RAG ومجموعة التدريب والصور الحرة، مع أمثلة استخدام بلغات متعددة.">
+<meta property="og:url" content="https://rn0x.github.io/prophetic-medicine-kb/data/">
+<meta property="og:image" content="https://rn0x.github.io/prophetic-medicine-kb/assets/brand/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="موسوعة الطب النبوي — قاعدة معرفة رقمية مفتوحة المصدر">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="البيانات والتحميل — موسوعة الطب النبوي">
+<meta name="twitter:description" content="حمّل قاعدة SQLite وتصديرات JSON و JSONL و CSV و Parquet ومجموعة RAG ومجموعة التدريب والصور الحرة، مع أمثلة استخدام بلغات متعددة.">
+<meta name="twitter:image" content="https://rn0x.github.io/prophetic-medicine-kb/assets/brand/og-image.png">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){try{var t=localStorage.getItem('pmkb-theme');if(t!=='dark'&&t!=='light'){var q=new URLSearchParams(location.search).get('theme');if(q==='dark'||q==='light'){t=q;}}if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"موسوعة الطب النبوي — قاعدة معرفة رقمية","alternateName":"Prophetic Medicine Knowledge Base","description":"موسوعة رقمية مفتوحة المصدر تحوّل «الطب النبوي» لابن قيم الجوزية إلى قاعدة معرفة عربية منظمة: عناصر وبطاقات اقتباسية وأحاديث ومراجع قرآنية وصور موثقة الترخيص، جاهزة للبحث والتحليل والذكاء الاصطناعي.","url":"https://rn0x.github.io/prophetic-medicine-kb/","sameAs":"https://github.com/rn0x/prophetic-medicine-kb","inLanguage":"ar","version":"0.3.0","dateModified":"2026-12-24","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Prophetic-Medicine-KB contributors","url":"https://github.com/rn0x/prophetic-medicine-kb"},"isBasedOn":{"@type":"Book","name":"الطب النبوي","author":{"@type":"Person","name":"ابن قيم الجوزية"},"inLanguage":"ar"},"keywords":["الطب النبوي","ابن قيم الجوزية","موسوعة","قاعدة بيانات","ذكاء اصطناعي","RAG","SQLite","Prophetic Medicine","Arabic NLP"],"distribution":[{"@type":"DataDownload","name":"SQLite (public)","encodingFormat":"application/vnd.sqlite3","contentUrl":"https://rn0x.github.io/prophetic-medicine-kb/downloads/pmkb_public.sqlite","contentSize":15298560},{"@type":"DataDownload","name":"JSONL","encodingFormat":"application/zip","contentUrl":"https://rn0x.github.io/prophetic-medicine-kb/downloads/pmkb-public-jsonl.zip"},{"@type":"DataDownload","name":"Parquet","encodingFormat":"application/zip","contentUrl":"https://rn0x.github.io/prophetic-medicine-kb/downloads/pmkb-public-parquet.zip"},{"@type":"DataDownload","name":"Images (licensed)","encodingFormat":"application/zip","contentUrl":"https://rn0x.github.io/prophetic-medicine-kb/downloads/pmkb-public-images.zip"}],"measurementTechnique":"Local Arabic OCR (Nuqta-Arabic-OCR 0.8B) + rule-based extraction + external name verification (GBIF, iNaturalist, PubChem)","variableMeasured":[{"@type":"PropertyValue","name":"entities","value":233},{"@type":"PropertyValue","name":"passages","value":636},{"@type":"PropertyValue","name":"hadiths","value":337},{"@type":"PropertyValue","name":"claims","value":4319}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://rn0x.github.io/prophetic-medicine-kb/"},{"@type":"ListItem","position":2,"name":"البيانات والتحميل","item":"https://rn0x.github.io/prophetic-medicine-kb/data/"}]}</script>
+</head>
+<body data-page="data" data-base="../">
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="موسوعة الطب النبوي — الصفحة الرئيسية">
+      <span class="brand-mark">﻿<svg width="38" height="38" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="موسوعة الطب النبوي">
+  <rect  height="64" rx="15" fill="#0E4A38"/>
+  <circle cx="27.5" cy="38.5" r="12.6" fill="none" stroke="#F5EDDD" stroke-width="4.4"/>
+  <path d="M44.5 10.5v40.4" fill="none" stroke="#E3BD78" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M27.5 32.6c3.1 2.7 3.1 6.8 0 9.5-3.1-2.7-3.1-6.8 0-9.5Z" fill="#E3BD78"/>
+</svg>
+</span>
+      <span class="brand-text"><strong>موسوعة الطب النبوي</strong><small>Prophetic Medicine Knowledge Base</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي"><a href="../entities/index.html">العناصر</a><a href="../cards/index.html">البطاقات</a><a href="../chapters/index.html">الفصول</a><a href="../hadiths/index.html">الأحاديث</a><a href="../quran/index.html">القرآن</a><a href="../graph/index.html">الشبكة</a><a href="../data/index.html">البيانات</a><a href="../about/index.html">المنهجية</a></nav>
+    <div class="header-actions">
+      <a class="search-trigger" id="searchLink" href="../search/index.html" aria-label="بحث شامل في الموسوعة"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg><span>بحث</span><kbd>Ctrl K</kbd></a>
+      <a class="btn-github" href="https://github.com/rn0x/prophetic-medicine-kb" target="_blank" rel="noopener" aria-label="المستودع على GitHub" title="GitHub"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-1.9c-3.12.68-3.78-1.5-3.78-1.5-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.94.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.55 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.7.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.31-2.63 5.26-5.13 5.54.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"/></svg></a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="تبديل الوضع الليلي" title="الوضع النهاري / الليلي"><svg class="icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg><svg class="icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.6 8.6 0 1 0 11 11Z"/></svg></button>
+      <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="فتح القائمة" aria-expanded="false"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-head"><div class="container"><nav class="breadcrumbs" aria-label="مسار التنقل"><ol><li><a href="../index.html">الرئيسية</a></li><li class="sep" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m14.5 6-6 6 6 6"/></svg></li><li aria-current="page">البيانات والتحميل</li></ol></nav><span class="kicker">مركز البيانات</span><h1>حمّل <span class="grad">البيانات</span> واستخدمها</h1><p class="lead">قاعدة SQLite وتصديرات JSON و JSONL و CSV و Parquet ومجموعة RAG ومجموعة تدريب وصوراً بتراخيصها. جميع الملفات هنا من النطاق العام فقط (صفحات 11–598) وقابلة للاستخدام على أي استضافة ثابتة.</p><div class="page-meta"><span class="stat-pill"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="6" rx="7" ry="2.8"/><path d="M5 6v6c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8V6M5 12v6c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8v-6"/></svg> <b>35</b> جدولاً</span><span class="stat-pill"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 7.6 12 12.2l9-4.6L12 3Z"/><path d="m3 12.2 9 4.6 9-4.6M3 16.8l9 4.6 9-4.6"/></svg> <b>16</b> ملفاً</span><span class="stat-pill"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.2c0 4.5 2.9 7.9 7 9.8 4.1-1.9 7-5.3 7-9.8V6l-7-3Z"/><path d="m9 12 2.1 2.1L15 10"/></svg> الكود MIT · البيانات CC BY 4.0</span></div></div></section><section class="section" id="downloads"><div class="container">
+<div class="notice notice-emerald"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.8v.2"/></svg><div><strong>النطاق:</strong> هذه الملفات مبنية من التصدير العام فقط (ص 11–598). لا تتضمن مقدمات الطبعة (1–10) ولا الفهرس (599–617) ولا حواشي المحقق التحريرية ولا صور المسح. <strong>النص التراثي</strong> للمؤلف في الملك العام، و<strong>البيانات المنظمة</strong> بإعداد المشروع تحت CC BY 4.0، و<strong>الصور</strong> بحسب ترخيص كل ملف.</div></div>
+<h2 class="panel-title" style="font-size:1rem;margin:1.4rem 0 .7rem"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="6" rx="7" ry="2.8"/><path d="M5 6v6c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8V6M5 12v6c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8v-6"/></svg> قواعد البيانات</h2><div class="download-grid"><article class="dl-card"><div class="dl-card-head"><span class="file-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="6" rx="7" ry="2.8"/><path d="M5 6v6c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8V6M5 12v6c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8v-6"/></svg></span><div><h3>قاعدة SQLite العامة</h3><span class="dl-meta">SQLite 3 · FTS5 · 15.3 MB</span></div></div>
+<p class="dl-card-desc">القاعدة الكاملة للنطاق العام (ص 11–598): 35 جدولاً مع بحث FTS5 وجداول التحقق العلمي. جاهزة للاستعلام المباشر.</p><div class="dl-meta"><span>SHA-256: <code title="48908c6f4c6ef3881847137e4eb77d3850940c5aa48502431910f14bb8cd1ffb">48908c6f4c6ef388…</code></span></div>
+<div class="dl-actions"><a class="btn btn-primary btn-sm" href="../downloads/pmkb_public.sqlite" download><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10.5m0 0 4-4m-4 4-4-4M5 20h14"/></svg> تنزيل</a><a class="btn btn-soft btn-sm" href="../downloads/pmkb_public.sqlite" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg> فتح</a></div></article></div><h2 class="panel-title" style="font-size:1rem;margin:1.4rem 0 .7rem"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 7.6 12 12.2l9-4.6L12 3Z"/><path d="m3 12.2 9 4.6 9-4.6M3 16.8l9 4.6 9-4.6"/></svg> التصديرات المنظمة</h2><div class="download-grid"><article class="dl-card"><div class="dl-card-head"><span class="file-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3h7l4.5 4.5V21H7V3Z"/><path d="M14 3v4.5h4.5M10 12h5M10 16h5"/></svg></span><div><h3>تصدير JSONL</h3><span class="dl-meta">JSONL · 35 جدولاً · 2.1 MB</span></div></div>
+<p class="dl-card-desc">كل جداول التصدير العام بصيغة JSONL (سطر JSON لكل سجل) — الأنسب للبرمجة وخطوط RAG والتحليل.</p><div class="dl-meta"><span>SHA-256: <code title="bc707429e0e1170436b9cfd20ee766b73cd5347e793d39db8f18d28677f7ed38">bc707429e0e11704…</code></span></div>
+<div class="dl-actions"><a class="btn btn-primary btn-sm" href="../downloads/pmkb-public-jsonl.zip" download><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10.5m0 0 4-4m-4 4-4-4M5 20h14"/></svg> تنزيل</a><a class="btn btn-soft btn-sm" href="../downloads/pmkb-public-jsonl.zip" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg> فتح</a></div></article><article class="dl-card"><div class="dl-card-head"><span class="file-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3h7l4.5 4.5V21H7V3Z"/><path d="M14 3v4.5h4.5M10 12h5M10 16h5"/></svg></span><div><h3>تصدير JSON</h3><span class="dl-meta">JSON · 35 جدولاً · 2.2 MB</span></div></div>
+<p class="dl-card-desc">كل الجداول بصيغة JSON منسّقة (مصفوفة سجلات لكل جدول) للاستكشاف والتحميل السريع.</p><div class="dl-meta"><span>SHA-256: <code title="c713003c2fc2cb2cb16258df99c31c1d7caa3826a441dd50455dbbda040c0f7b">c713003c2fc2cb2c…</code></span></div>
+<div class="dl-actions"><a class="btn btn-primary btn-sm" href="../downloads/pmkb-public-json.zip" download><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10.5m0 0 4-4m-4 4-4-4M5 20h14"/></svg> تنزيل</a><a class="btn btn-soft btn-sm" href="../downloads/pmkb-public-json.zip" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg> فتح</a></div></article><article class="dl-card"><div class="dl-card-head"><span class="file-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3h7l4.5 4.5V21H7V3Z"/><path d="M14 3v4.5h4.5M10 12h5M10 16h5"/></svg></span><div><h3>تصدير CSV</h3><span class="dl-meta">CSV · 35 جدولاً · 2.0 MB</span></div></div>
+<p class="dl-card-desc">كل الجداول بصيغة CSV (UTF-8) لبرامج الجداول وأدوات التحليل.</p><div class="dl-meta"><span>SHA-256: <code title="5daacef7ffb39d14e8fd552d1f7ace90c404e6452cf0470346837df0d2054283">5daacef7ffb39d14…</code></span></div>
+<div class="dl-actions"><a class="btn btn-primary btn-sm" href="../downloads/pmkb-public-csv.zip" download><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10.5m0 0 4-4m-4 4-4-4M5 20h14"/></svg> تنزيل</a><a class="btn btn-soft btn-sm" href="../downloads/pmkb-public-csv.zip" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg> فتح</a></div></article><article class="dl-card"><div class="dl-card-head"><span class="file-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 7.6 12 12.2l9-4.6L12 3Z"/><path d="m3 12.2 9 4.6 9-4.6M3 16.8l9 4.6 9-4.6"/></svg></span><div><h3>تصدير Parquet</h3><span class="dl-meta">Parquet · 35 جدولاً · 2.1 MB</span></div></div>
+<p class="dl-card-desc">كل الجداول بصيغة Apache Parquet (Zstandard) لمستودعات البيانات ومحركات التحليل.</p><div class="dl-meta"><span>SHA-256: <code title="f00378b2e8e3affda8494e7ddadf03d5f860898d495a42a65e465b3972e02c97">f00378b2e8e3affd…</code></span></div>
+<div class="dl-actions"><a class="btn btn-primary btn-sm" href="../downloads/pmkb-public-parquet.zip" download><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10.5m0 0 4-4m-4 4-4-4M5 20h14"/></svg> تنزيل</a><a class="btn btn-soft btn-sm" href="../downloads/pmkb-public-parquet.zip" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg> فتح</a></div></article></div><h2 class="panel-title" style="font-size:1rem;margin:1.4rem 0 .7rem"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="6" r="2.6"/><circle cx="18" cy="18" r="2.6"/><path d="M8.3 10.8 15.7 7.2M8.3 13.2l7.4 3.6"/></svg> الذكاء الاصطناعي والاسترجاع</h2><div class="download-grid"><article class="dl-card"><div class="dl-card-head"><span class="file-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="6" r="2.6"/><circle cx="18" cy="18" r="2.6"/><path d="M8.3 10.8 15.7 7.2M8.3 13.2l7.4 3.6"/></svg></span><div><h3>مجموعة RAG العامة</h3><span class="dl-meta">JSONL + Manifest · 338 KB</span></div></div>
+<p class="dl-card-desc">مقاطع جاهزة للفهرسة الدلالية مع الصفحة والفصل والأقسام والكيانات والادعاءات وأنواعها — لبناء أنظمة استرجاع وأسئلة وأجوبة.</p><div class="dl-meta"><span>SHA-256: <code title="07d1c6ecf6434338aa1c1bf95021b07a49e3c712bb3c87fc320fb5da855a21db">07d1c6ecf6434338…</code></span></div>
+<div class="dl-actions"><a class="btn btn-primary btn-sm" href="../downloads/pmkb-public-rag.zip" download><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10.5m0 0 4-4m-4 4-4-4M5 20h14"/></svg> تنزيل</a><a class="btn btn-soft btn-sm" href="../downloads/pmkb-public-rag.zip" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg> فتح</a></div></article><article class="dl-card"><div class="dl-card-head"><span class="file-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 7.6 12 12.2l9-4.6L12 3Z"/><path d="m3 12.2 9 4.6 9-4.6M3 16.8l9 4.6 9-4.6"/></svg></span><div><h3>مجموعة التدريب المستخرجة حتمياً</h3><span class="dl-meta">JSONL + Dataset Card · 256 KB</span></div></div>
+<p class="dl-card-desc">أسئلة وأجوبة استخراجية مُشتقة حتمياً من سجلات الكتاب (بدون توليد حر): train / val / test وبطاقة مجموعة.</p><div class="dl-meta"><span>SHA-256: <code title="ab17b7943aadee22f28c3c9d70b5d79960a8cfcde612c08609278579e66ce193">ab17b7943aadee22…</code></span></div>
+<div class="dl-actions"><a class="btn btn-primary btn-sm" href="../downloads/pmkb-public-training.zip" download><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10.5m0 0 4-4m-4 4-4-4M5 20h14"/></svg> تنزيل</a><a class="btn btn-soft btn-sm" href="../downloads/pmkb-public-training.zip" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg> فتح</a></div></article></div><h2 class="panel-title" style="font-size:1rem;margin:1.4rem 0 .7rem"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="m4.5 17 4.8-4.6 3.6 3.3 2.8-2.6 3.8 3.6"/></svg> الوسائط والصور</h2><div class="download-grid"><article class="dl-card"><div class="dl-card-head"><span class="file-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="m4.5 17 4.8-4.6 3.6 3.3 2.8-2.6 3.8 3.6"/></svg></span><div><h3>الصور الحرة وتراخيصها</h3><span class="dl-meta">JPG + Manifest + Attribution · 32.6 MB</span></div></div>
+<p class="dl-card-desc">الصور الخارجية التوضيحية (Wikimedia Commons و iNaturalist و Openverse) بتراخيص CC0/Public Domain/CC BY/CC BY-SA مع ملف النسب وبيانات المصادر.</p><div class="dl-meta"><span>SHA-256: <code title="213e66a72a5f2d2c86b8ed0b64232ada5c11ebc94457c25c2d13f99d0d01818a">213e66a72a5f2d2c…</code></span></div>
+<div class="dl-actions"><a class="btn btn-primary btn-sm" href="../downloads/pmkb-public-images.zip" download><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10.5m0 0 4-4m-4 4-4-4M5 20h14"/></svg> تنزيل</a><a class="btn btn-soft btn-sm" href="../downloads/pmkb-public-images.zip" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg> فتح</a></div></article></div><h2 class="panel-title" style="font-size:1rem;margin:1.4rem 0 .7rem"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3h7l4.5 4.5V21H7V3Z"/><path d="M14 3v4.5h4.5M10 12h5M10 16h5"/></svg> التوثيق والتراخيص</h2><div class="download-grid"><article class="dl-card"><div class="dl-card-head"><span class="file-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3h7l4.5 4.5V21H7V3Z"/><path d="M14 3v4.5h4.5M10 12h5M10 16h5"/></svg></span><div><h3>مخطط قاعدة البيانات</h3><span class="dl-meta">SQL · 13 KB</span></div></div>
+<p class="dl-card-desc">مخطط SQL الكامل لجداول القاعدة وفهارسها و FTS5.</p><div class="dl-meta"><span>SHA-256: <code title="4121f720330dd324f377aa8d81a7088b43262d7516b616b733db1de826c49e2a">4121f720330dd324…</code></span></div>
+<div class="dl-actions"><a class="btn btn-primary btn-sm" href="../downloads/schema.sql"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10.5m0 0 4-4m-4 4-4-4M5 20h14"/></svg> تنزيل</a><a class="btn btn-soft btn-sm" href="../downloads/schema.sql" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg> فتح</a></div></article><article class="dl-card"><div class="dl-card-head"><span class="file-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 5.5A2.5 2.5 0 0 1 7.5 3H20v16H7.5A2.5 2.5 0 0 0 5 21.5v-16Z"/><path d="M5 19a2.5 2.5 0 0 1 2.5-2.5H20"/></svg></span><div><h3>الوثائق والتراخيص</h3><span class="dl-meta">Markdown + Licenses · 50 KB</span></div></div>
+<p class="dl-card-desc">README بالعربية والإنجليزية، النسب، التراخيص، سياسة النشر، تقارير التغطية والتحقق.</p><div class="dl-meta"><span>SHA-256: <code title="dcdb61f5d4a26943b94f14b665710b496c6e91532ad324a8ec2115ef7c9819a6">dcdb61f5d4a26943…</code></span></div>
+<div class="dl-actions"><a class="btn btn-primary btn-sm" href="../downloads/pmkb-public-docs.zip" download><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10.5m0 0 4-4m-4 4-4-4M5 20h14"/></svg> تنزيل</a><a class="btn btn-soft btn-sm" href="../downloads/pmkb-public-docs.zip" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg> فتح</a></div></article><article class="dl-card"><div class="dl-card-head"><span class="file-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3h7l4.5 4.5V21H7V3Z"/><path d="M14 3v4.5h4.5M10 12h5M10 16h5"/></svg></span><div><h3>نسب الصور والتراخيص</h3><span class="dl-meta">ملف نصي · 54 KB</span></div></div>
+<p class="dl-card-desc">ملف مباشر من مستندات المشروع.</p><div class="dl-meta"><span>SHA-256: <code title="da63f30420e9592a62056a538a5d5409e63f1173dc04476aa52000e21ecb6b7d">da63f30420e9592a…</code></span></div>
+<div class="dl-actions"><a class="btn btn-primary btn-sm" href="../downloads/ATTRIBUTION.md"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10.5m0 0 4-4m-4 4-4-4M5 20h14"/></svg> تنزيل</a><a class="btn btn-soft btn-sm" href="../downloads/ATTRIBUTION.md" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg> فتح</a></div></article><article class="dl-card"><div class="dl-card-head"><span class="file-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3h7l4.5 4.5V21H7V3Z"/><path d="M14 3v4.5h4.5M10 12h5M10 16h5"/></svg></span><div><h3>ترخيص البيانات</h3><span class="dl-meta">ملف نصي · 5 KB</span></div></div>
+<p class="dl-card-desc">ملف مباشر من مستندات المشروع.</p><div class="dl-meta"><span>SHA-256: <code title="4ac30ddb07f448025a41305016a2de56c16e87c17768980b0582af507350c46d">4ac30ddb07f44802…</code></span></div>
+<div class="dl-actions"><a class="btn btn-primary btn-sm" href="../downloads/LICENSE-DATA.txt"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10.5m0 0 4-4m-4 4-4-4M5 20h14"/></svg> تنزيل</a><a class="btn btn-soft btn-sm" href="../downloads/LICENSE-DATA.txt" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg> فتح</a></div></article><article class="dl-card"><div class="dl-card-head"><span class="file-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3h7l4.5 4.5V21H7V3Z"/><path d="M14 3v4.5h4.5M10 12h5M10 16h5"/></svg></span><div><h3>ترخيص الكود (MIT)</h3><span class="dl-meta">ملف نصي · 1 KB</span></div></div>
+<p class="dl-card-desc">ملف مباشر من مستندات المشروع.</p><div class="dl-meta"><span>SHA-256: <code title="e95f4f3d6de8a907547d8cf726c2253ad363d2d3a9cf5b0934a539aab8d3ae53">e95f4f3d6de8a907…</code></span></div>
+<div class="dl-actions"><a class="btn btn-primary btn-sm" href="../downloads/LICENSE.txt"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10.5m0 0 4-4m-4 4-4-4M5 20h14"/></svg> تنزيل</a><a class="btn btn-soft btn-sm" href="../downloads/LICENSE.txt" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg> فتح</a></div></article><article class="dl-card"><div class="dl-card-head"><span class="file-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3h7l4.5 4.5V21H7V3Z"/><path d="M14 3v4.5h4.5M10 12h5M10 16h5"/></svg></span><div><h3>ملف الاستشهاد</h3><span class="dl-meta">ملف نصي · 3 KB</span></div></div>
+<p class="dl-card-desc">ملف مباشر من مستندات المشروع.</p><div class="dl-meta"><span>SHA-256: <code title="90d6cec1069c2efad1d6af64159291d2f409ce39b93c872aa87e3572c0d8ef38">90d6cec1069c2efa…</code></span></div>
+<div class="dl-actions"><a class="btn btn-primary btn-sm" href="../downloads/CITATION.cff"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10.5m0 0 4-4m-4 4-4-4M5 20h14"/></svg> تنزيل</a><a class="btn btn-soft btn-sm" href="../downloads/CITATION.cff" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg> فتح</a></div></article><article class="dl-card"><div class="dl-card-head"><span class="file-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3h7l4.5 4.5V21H7V3Z"/><path d="M14 3v4.5h4.5M10 12h5M10 16h5"/></svg></span><div><h3>تقرير التغطية والجودة</h3><span class="dl-meta">ملف نصي · 11 KB</span></div></div>
+<p class="dl-card-desc">ملف مباشر من مستندات المشروع.</p><div class="dl-meta"><span>SHA-256: <code title="74edc9fb485e131619fa7850633fdac0b21dfca1e2d24e31526c6d637e339172">74edc9fb485e1316…</code></span></div>
+<div class="dl-actions"><a class="btn btn-primary btn-sm" href="../downloads/coverage-report.md"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10.5m0 0 4-4m-4 4-4-4M5 20h14"/></svg> تنزيل</a><a class="btn btn-soft btn-sm" href="../downloads/coverage-report.md" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg> فتح</a></div></article><article class="dl-card"><div class="dl-card-head"><span class="file-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3h7l4.5 4.5V21H7V3Z"/><path d="M14 3v4.5h4.5M10 12h5M10 16h5"/></svg></span><div><h3>تقرير التحقق والمراجعة</h3><span class="dl-meta">ملف نصي · 14 KB</span></div></div>
+<p class="dl-card-desc">ملف مباشر من مستندات المشروع.</p><div class="dl-meta"><span>SHA-256: <code title="f1e1b03ca5055b388b231e3907378efe1a14dab8d21b39b92c4478d42621f06e">f1e1b03ca5055b38…</code></span></div>
+<div class="dl-actions"><a class="btn btn-primary btn-sm" href="../downloads/verification-report.md"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10.5m0 0 4-4m-4 4-4-4M5 20h14"/></svg> تنزيل</a><a class="btn btn-soft btn-sm" href="../downloads/verification-report.md" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg> فتح</a></div></article></div>
+<div class="panel" style="margin-top:1.5rem"><h2 class="panel-title"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 7 5 5-5 5M12.5 17H19"/></svg> نسخة الإصدار الكاملة</h2><p class="small muted">يمكنك أيضاً الحصول على جميع الملفات مع الكود والوثائق من صفحة الإصدارات على GitHub، أو استنساخ المستودع وتشغيل الموقع محلياً بأمر <code>python -m http.server 8000</code>.</p><div class="cta-row"><a class="btn btn-soft btn-sm" href="https://github.com/rn0x/prophetic-medicine-kb/releases/latest" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></svg> الإصدارات على GitHub</a><a class="btn btn-soft btn-sm" href="https://github.com/rn0x/prophetic-medicine-kb" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-1.9c-3.12.68-3.78-1.5-3.78-1.5-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.94.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.55 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.7.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.31-2.63 5.26-5.13 5.54.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"/></svg> المستودع الكامل</a></div></div>
+</div></section>
+<section class="section section-alt" id="usage"><div class="container">
+<div class="section-head"><div><span class="kicker">أمثلة الاستخدام</span><h2>ابدأ في <span class="grad">دقائق</span></h2><p>أمثلة جاهزة للنسخ بلغات وأدوات متعددة. قاعدة SQLite واحدة تكفي للبدء، والتصديرات متاحة لمن لا يريد SQLite.</p></div><div class="section-count"><b>233</b> عنصراً · <b>4,319</b> جملة</div></div>
+<div data-code-group><div class="code-tabs" role="tablist"><button type="button" class="code-tab is-active" data-code-tab="sql">SQL</button><button type="button" class="code-tab" data-code-tab="python">Python</button><button type="button" class="code-tab" data-code-tab="js">Node.js</button><button type="button" class="code-tab" data-code-tab="android">Android (Kotlin)</button><button type="button" class="code-tab" data-code-tab="rag">RAG</button><button type="button" class="code-tab" data-code-tab="cli">CLI</button></div><div data-code-panel="sql"><div class="code-wrap"><button class="copy-btn" type="button" data-copy="#code-sql" data-copy-msg="تم نسخ المثال">نسخ</button><pre class="code-block" id="code-sql" dir="ltr">-- 1) بحث عربي مطبّع عبر FTS5 (يتجاهل التشكيل والهمزات والتاء المربوطة)
+SELECT kind, title, substr(body, 1, 160) AS snippet
+FROM search_docs
+WHERE doc_id IN (
+  SELECT rowid FROM search_fts
+  WHERE search_fts MATCH &#x27;&quot;الحبه&quot;* AND &quot;السودا&quot;*&#x27;
+)
+LIMIT 5;
+
+-- 2) العناصر الأكثر ذكراً مع حالة التحقق العلمي
+SELECT e.entity_id, e.name_ar, e.scientific_name, e.mentions,
+       t.verification_status, t.accepted_name, t.family
+FROM entities e
+LEFT JOIN taxonomy_verifications t USING (entity_id)
+ORDER BY e.mentions DESC
+LIMIT 10;
+
+-- 3) مقاطع ذكر العسل مع الصفحات
+SELECT p.passage_id, p.page_number, substr(p.text, 1, 140) AS excerpt
+FROM entity_mentions m
+JOIN passages p ON p.passage_id = m.passage_id
+WHERE m.entity_id = &#x27;honey&#x27;
+ORDER BY p.page_number
+LIMIT 5;</pre></div></div><div data-code-panel="python" hidden><div class="code-wrap"><button class="copy-btn" type="button" data-copy="#code-python" data-copy-msg="تم نسخ المثال">نسخ</button><pre class="code-block" id="code-python" dir="ltr">import sqlite3
+
+con = sqlite3.connect(&quot;data/exports/public/pmkb_public.sqlite&quot;)
+con.row_factory = sqlite3.Row
+
+# أكثر العناصر ذكراً مع الاسم العلمي وحالة التحقق الخارجي
+rows = con.execute(&quot;&quot;&quot;
+    SELECT e.name_ar, e.scientific_name, e.mentions,
+           t.verification_status, t.accepted_name, t.family
+    FROM entities e
+    LEFT JOIN taxonomy_verifications t USING (entity_id)
+    ORDER BY e.mentions DESC
+    LIMIT 8
+&quot;&quot;&quot;).fetchall()
+for r in rows:
+    print(f&quot;{r[&#x27;name_ar&#x27;]} — {r[&#x27;scientific_name&#x27;]} -&gt; {r[&#x27;accepted_name&#x27;]} ({r[&#x27;verification_status&#x27;]})&quot;)
+
+# بطاقة عنصر ومقاطعها المصدرية
+card = con.execute(
+    &quot;SELECT card_id, summary_ar FROM knowledge_cards WHERE entity_id = ?&quot;,
+    (&quot;black_seed&quot;,),
+).fetchone()
+print(card[&quot;card_id&quot;], card[&quot;summary_ar&quot;][:160])
+
+# مقاطع عنصر مع التظليل العددي للصفحات
+for row in con.execute(&quot;&quot;&quot;
+    SELECT p.page_number, substr(p.text, 1, 90) AS excerpt
+    FROM entity_mentions m JOIN passages p ON p.passage_id = m.passage_id
+    WHERE m.entity_id = &#x27;honey&#x27; ORDER BY p.page_number LIMIT 5
+&quot;&quot;&quot;):
+    print(row[&quot;page_number&quot;], row[&quot;excerpt&quot;])</pre></div></div><div data-code-panel="js" hidden><div class="code-wrap"><button class="copy-btn" type="button" data-copy="#code-js" data-copy-msg="تم نسخ المثال">نسخ</button><pre class="code-block" id="code-js" dir="ltr">// Node.js &gt;= 22.5 باستخدام node:sqlite المدمج (أو better-sqlite3)
+import { DatabaseSync } from &quot;node:sqlite&quot;;
+
+const db = new DatabaseSync(&quot;data/exports/public/pmkb_public.sqlite&quot;, { readOnly: true });
+
+const plants = db.prepare(`
+  SELECT e.name_ar, e.scientific_name, e.mentions, t.accepted_name, t.family
+  FROM entities e
+  LEFT JOIN taxonomy_verifications t USING (entity_id)
+  WHERE e.entity_type = &#x27;plant&#x27;
+  ORDER BY e.mentions DESC
+  LIMIT 8
+`).all();
+console.table(plants);
+
+const hadiths = db.prepare(`
+  SELECT hadith_id, page_number, substr(hadith_text, 1, 80) AS text
+  FROM hadiths ORDER BY page_number LIMIT 5
+`).all();
+console.log(hadiths);
+
+const hits = db.prepare(`
+  SELECT d.kind, d.title, substr(d.body, 1, 120) AS snippet
+  FROM search_docs d
+  WHERE d.doc_id IN (SELECT rowid FROM search_fts WHERE search_fts MATCH ?)
+  LIMIT 5
+`).all(&#x27;&quot;الحبه&quot;*&#x27;);
+console.log(hits);</pre></div></div><div data-code-panel="android" hidden><div class="code-wrap"><button class="copy-btn" type="button" data-copy="#code-android" data-copy-msg="تم نسخ المثال">نسخ</button><pre class="code-block" id="code-android" dir="ltr">// Android (Kotlin): انسخ pmkb_public.sqlite إلى app/src/main/assets/
+// ثم افتح القاعدة للقراءة فقط (أو استخدم Room مع ملف قاعدة مُعبَّأ مسبقاً)
+val dbFile = getDatabasePath(&quot;pmkb_public.sqlite&quot;)
+if (!dbFile.exists()) {
+    assets.open(&quot;pmkb_public.sqlite&quot;).use { input -&gt;
+        dbFile.parentFile?.mkdirs()
+        dbFile.outputStream().use { output -&gt; input.copyTo(output) }
+    }
+}
+val db = SQLiteDatabase.openDatabase(dbFile.path, null, SQLiteDatabase.OPEN_READONLY)
+db.rawQuery(
+    &quot;SELECT name_ar, scientific_name, mentions FROM entities ORDER BY mentions DESC LIMIT 5&quot;,
+    null
+).use { c -&gt;
+    while (c.moveToNext()) {
+        Log.d(&quot;PMKB&quot;, &quot;${c.getString(0)} — ${c.getString(1)} (${c.getInt(2)})&quot;)
+    }
+}
+db.close()</pre></div></div><div data-code-panel="rag" hidden><div class="code-wrap"><button class="copy-btn" type="button" data-copy="#code-rag" data-copy-msg="تم نسخ المثال">نسخ</button><pre class="code-block" id="code-rag" dir="ltr">import json
+
+# corpus_public.jsonl: كل سطر مقطع جاهز للفهرسة الدلالية
+# الحقول: chunk_id, page_number, chapter_title, section_title, text, entities, claim_types, ...
+docs = [json.loads(line) for line in open(&quot;data/exports/rag/corpus_public.jsonl&quot;, encoding=&quot;utf-8&quot;)]
+print(len(docs), &quot;chunk(s)&quot;)
+print(docs[0][&quot;page_number&quot;], docs[0][&quot;text&quot;][:120])
+
+# مثال فهرسة اختياري (يتطلب sentence-transformers):
+# from sentence_transformers import SentenceTransformer
+# model = SentenceTransformer(&quot;sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2&quot;)
+# vectors = model.encode([d[&quot;text&quot;] for d in docs], normalize_embeddings=True)
+# ثم استخدم فهرساً متجهاً (FAISS/Chroma) مع إرجاع source_ref لكل مقطع.</pre></div></div><div data-code-panel="cli" hidden><div class="code-wrap"><button class="copy-btn" type="button" data-copy="#code-cli" data-copy-msg="تم نسخ المثال">نسخ</button><pre class="code-block" id="code-cli" dir="ltr"># 1) تثبيت الحزمة (من جذر المستودع)
+pip install -e &quot;.[core,exports]&quot;
+
+# 2) بحث عربي في القاعدة المحلية
+python -m pmkb search &quot;الحبة السوداء&quot;
+
+# 3) أمثلة جاهزة
+python examples/python/query.py black_seed
+node examples/node/query.mjs honey
+
+# 4) فحوص القبول وتقرير التغطية
+python -m pmkb validate
+
+# 5) تشغيل هذا الموقع محلياً (يعمل أيضاً بفتح site/index.html مباشرة)
+python -m http.server 8000
+# ثم: http://localhost:8000/site/</pre></div></div></div>
+</div></section>
+<section class="section"><div class="container">
+<div class="section-head"><div><span class="kicker">نموذج البيانات</span><h2>جداول <span class="grad">رئيسية</span></h2><p>المخطط الكامل في <a href="../downloads/schema.sql" style="color:var(--brand)">schema.sql</a>. كل جدول معرفي مرتبط بالصفحة والمقطع المصدر.</p></div><div class="section-count"><b>35</b> جدولاً + <code>meta</code></div></div>
+<div class="table-wrap"><table><thead><tr><th>الجدول</th><th>الغرض</th><th>ملاحظات النطاق العام</th></tr></thead><tbody>
+<tr><td><code>passages</code></td><td>مقاطع متن المؤلف المنظّمة مع الصفحة والفصل والقسم</td><td>636 مقطعاً · ص 11–598 · بلا حواشي المحقق</td></tr>
+<tr><td><code>entities</code></td><td>العناصر المعرفية الموحّدة (نبات، غذاء، مرض، عضو، طريقة، عَلَم…)</td><td>233 عنصراً · عدّادات محسوبة من النطاق العام فقط</td></tr>
+<tr><td><code>knowledge_cards</code></td><td>بطاقات اقتباسية مع المصادر والصفحات</td><td>233 بطاقة</td></tr>
+<tr><td><code>claims</code></td><td>جمل مصنّفة بحسب قائلها مع الصفحة والمقطع</td><td>4,319 جملة · <code>modern_evidence_status=not_reviewed</code></td></tr>
+<tr><td><code>hadiths</code></td><td>أحاديث مستخرجة نصياً بلا أحكام</td><td>337 حديثاً · <code>grade*</code> فارغة</td></tr>
+<tr><td><code>quran_references</code></td><td>مراجع قرآنية مع السورة والآية عند توفرهما</td><td>132 مرجعاً</td></tr>
+<tr><td><code>taxonomy_verifications</code></td><td>تحقق خارجي من الأسماء اللاتينية/الكيميائية</td><td>86 صفاً · GBIF + iNaturalist + PubChem</td></tr>
+<tr><td><code>relations</code></td><td>علاقات تلازم بين العناصر على مستوى المقاطع</td><td>4,575 علاقة</td></tr>
+<tr><td><code>images</code>, <code>entity_images</code></td><td>الصور الحرة وتراخيصها ونسبها وربطها بالعناصر</td><td>219 صورة</td></tr>
+<tr><td><code>safety_notes</code></td><td>إشارات التحذير من الكتاب وتنبيهات المشروع المنفصلة</td><td>410 ملاحظة</td></tr>
+<tr><td><code>recipes</code>, <code>recipe_ingredients</code></td><td>وصفات/رقى مرشحة آلياً</td><td>4 صيغة</td></tr>
+<tr><td><code>search_docs</code>, <code>search_fts</code></td><td>فهرس بحث عربي مطبّع (FTS5)</td><td>جاهز للاستعلام بـ MATCH</td></tr>
+</tbody></table></div>
+</div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="brand footer-brand"><span class="brand-mark">﻿<svg width="38" height="38" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="موسوعة الطب النبوي">
+  <rect  height="64" rx="15" fill="#0E4A38"/>
+  <circle cx="27.5" cy="38.5" r="12.6" fill="none" stroke="#F5EDDD" stroke-width="4.4"/>
+  <path d="M44.5 10.5v40.4" fill="none" stroke="#E3BD78" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M27.5 32.6c3.1 2.7 3.1 6.8 0 9.5-3.1-2.7-3.1-6.8 0-9.5Z" fill="#E3BD78"/>
+</svg>
+</span><span class="brand-text"><strong>موسوعة الطب النبوي</strong><small>Prophetic Medicine Knowledge Base</small></span></div>
+      <p class="footer-desc">قاعدة معرفة رقمية مفتوحة المصدر تحوّل «الطب النبوي» لابن قيم الجوزية إلى بيانات عربية منظّمة قابلة للبحث والتحليل والذكاء الاصطناعي، مع توثيق المنشأ وفصل الحقوق وبيان الحدود العلمية.</p>
+    </div>
+    <div>
+      <h4>استكشف</h4>
+      <ul class="footer-links">
+        <li><a href="../entities/index.html">العناصر المعرفية</a></li>
+        <li><a href="../cards/index.html">البطاقات الاقتباسية</a></li>
+        <li><a href="../chapters/index.html">الفصول والأقسام</a></li>
+        <li><a href="../hadiths/index.html">الأحاديث المنقولة</a></li>
+        <li><a href="../quran/index.html">المراجع القرآنية</a></li>
+        <li><a href="../safety/index.html">ملاحظات السلامة</a></li>
+        <li><a href="../graph/index.html">شبكة الترابط</a></li>
+        <li><a href="../search/index.html">البحث الشامل</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>البيانات</h4>
+      <ul class="footer-links">
+        <li><a href="../data/index.html">مركز التحميل والاستخدام</a></li>
+        <li><a href="../data/index.html#downloads">ملفات SQLite و JSONL و Parquet</a></li>
+        <li><a href="../data/index.html#usage">أمثلة SQL و Python و Node و Android</a></li>
+        <li><a href="../attribution/index.html">نسب الصور وتراخيصها</a></li>
+        <li><a href="../about/index.html">المنهجية والحدود</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>توثيق ومراجع</h4>
+      <p class="footer-note">مشروع بحثي تراثي/تعليمي؛ ليس استشارة طبية ولا تخريجاً شرعياً معتمداً. الاستخراج آلي، والتحقق الخارجي يخص الأسماء اللاتينية/الكيميائية، وتلميحات حواشي المحقق محلية وغير منشورة.</p>
+      <ul class="footer-links" style="margin-top:.5rem">
+        <li><a href="https://github.com/rn0x/prophetic-medicine-kb" target="_blank" rel="noopener">المستودع على GitHub</a></li>
+        <li><a href="https://github.com/rn0x/prophetic-medicine-kb/blob/main/docs/coverage-report.md" target="_blank" rel="noopener">تقرير التغطية والجودة</a></li>
+        <li><a href="https://github.com/rn0x/prophetic-medicine-kb/blob/main/docs/verification-report.md" target="_blank" rel="noopener">تقرير التحقق والمراجعة</a></li>
+        <li><a href="https://github.com/rn0x/prophetic-medicine-kb/blob/main/CITATION.cff" target="_blank" rel="noopener">الاستشهاد (CITATION.cff)</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> موسوعة الطب النبوي · الكود بترخيص MIT · البيانات المنظمة بترخيص CC BY 4.0 · الصور بحسب ترخيص كل ملف</span>
+    <span>آخر بناء: 2026-12-24</span>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="العودة إلى الأعلى" hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg></button>
+
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

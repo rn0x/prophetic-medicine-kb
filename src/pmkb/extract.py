@@ -62,6 +62,11 @@ QUANTITY_RE = re.compile(
     r"نصف|ثلث|ربع|قبضة|قبضات|حفنة|كف|ملعقة|ملاعق|رطل|أرطال|صاع|أصوع|مد|أمداد|وزن|مقدار|كمية|قدر)\b"
 )
 RECIPE_ACTION_RE = re.compile(r"(يؤخذ|خذ|يخلط|اخلط|يعجن|اعجن|يسحق|اسحق|يدق|ادق|يطبخ|اطبخ|ينقع|انقع|يعصر|اعصر|يجفف|يجف|يشرب|اشرب|يؤكل|يؤخذ منه|يستعمل|يوضع|اجعل|يطلى|يضمد|يكتحل|يسعط|يحجم|يرقى)")
+# A real preparation candidate needs an explicit measure/weight unit (not just "ثلاث/خمس" in prose).
+RECIPE_UNIT_RE = re.compile(
+    r"(\d+|[٠-٩]+)\s*(?:درهم|دراهم|مثقال|مثاقيل|دينار|دنانير|أوقية|أوقيات|قيراط|قراريط|رطل|أرطال|صاع|أصوع|مد|أمداد|قبضة|قبضات|حفنة|حفنات|ملعقة|ملاعق|كف|كفوف|جزء|أجزاء|وزن|مقدار)\b"
+    r"|(?:مثقال|درهم|دينار|أوقية|قيراط|قبضة|حفنة|ملعقة|رطل|صاع|وزن|مقدار)\s+(?:من\s+)?\w+"
+)
 
 CLAIM_TYPES = {
     "hadith": "نص حديث نبوي منقول في الكتاب",
@@ -265,8 +270,8 @@ def extract_from_passage(p: dict[str, Any], matcher: AliasMatcher) -> dict[str, 
             "quantities": [], "actions": [], "method_note": "صيغة رقية مكتوبة وردت في عنوان القسم كما في الطبعة",
             "review_flag": "ruqyah_formula_text_requires_editorial_review",
         })
-    elif QUANTITY_RE.search(text) and RECIPE_ACTION_RE.search(text) and len(text) < 2200:
-        quantities = [m.group(0) for m in QUANTITY_RE.finditer(text)][:8]
+    elif RECIPE_UNIT_RE.search(text) and RECIPE_ACTION_RE.search(text) and len(text) < 2200:
+        quantities = [m.group(0) for m in RECIPE_UNIT_RE.finditer(text)][:8]
         actions = sorted(set(m.group(0) for m in RECIPE_ACTION_RE.finditer(text)))
         recipes.append({
             "kind": "ingredient_formula_candidate", "title": section_title or None,

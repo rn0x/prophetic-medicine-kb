@@ -112,27 +112,6 @@
   "is_primary": 0
  },
  {
-  "alias_id": 695,
-  "entity_id": "al_hawi",
-  "alias": "الحاوي",
-  "alias_search": "الحاوي",
-  "is_primary": 1
- },
- {
-  "alias_id": 696,
-  "entity_id": "al_hawi",
-  "alias": "الحاوي الكبير",
-  "alias_search": "الحاوي الكبير",
-  "is_primary": 0
- },
- {
-  "alias_id": 697,
-  "entity_id": "al_hawi",
-  "alias": "حاوي الرازي",
-  "alias_search": "حاوي الرازي",
-  "is_primary": 0
- },
- {
   "alias_id": 692,
   "entity_id": "al_qanun",
   "alias": "القانون في الطب",
@@ -781,20 +760,6 @@
   "entity_id": "chicken",
   "alias": "دجاج",
   "alias_search": "دجاج",
-  "is_primary": 0
- },
- {
-  "alias_id": 210,
-  "entity_id": "chickpea",
-  "alias": "الحمص",
-  "alias_search": "الحمص",
-  "is_primary": 1
- },
- {
-  "alias_id": 211,
-  "entity_id": "chickpea",
-  "alias": "حمص",
-  "alias_search": "حمص",
   "is_primary": 0
  },
  {
@@ -3514,27 +3479,6 @@
   "is_primary": 0
  },
  {
-  "alias_id": 193,
-  "entity_id": "sesame_oil",
-  "alias": "زيت السمسم",
-  "alias_search": "زيت السمسم",
-  "is_primary": 1
- },
- {
-  "alias_id": 194,
-  "entity_id": "sesame_oil",
-  "alias": "دهن السمسم",
-  "alias_search": "دهن السمسم",
-  "is_primary": 0
- },
- {
-  "alias_id": 195,
-  "entity_id": "sesame_oil",
-  "alias": "زيت الجلجلان",
-  "alias_search": "زيت الجلجلان",
-  "is_primary": 0
- },
- {
   "alias_id": 72,
   "entity_id": "shabram",
   "alias": "الشبرم",
@@ -4484,20 +4428,6 @@
   "entity_id": "wound",
   "alias": "جراح",
   "alias_search": "جراح",
-  "is_primary": 0
- },
- {
-  "alias_id": 690,
-  "entity_id": "zad_almaad",
-  "alias": "زاد المعاد",
-  "alias_search": "زاد المعاد",
-  "is_primary": 1
- },
- {
-  "alias_id": 691,
-  "entity_id": "zad_almaad",
-  "alias": "زاد المعاد في هدي خير العباد",
-  "alias_search": "زاد المعاد في هدي خير العباد",
   "is_primary": 0
  },
  {

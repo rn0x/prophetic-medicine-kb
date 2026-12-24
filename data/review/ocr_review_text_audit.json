@@ -1,0 +1,590 @@
+{
+ "generated_at": "2026-12-24T16:19:33+00:00",
+ "method": "AI-assisted review (OpenCode agent): programmatic scan of all 617 OCR records, visual checks of source PDF pages for all low-text/flagged public pages (30, 39, 237, 238, 282, 333, 405, 406, 540, 550, 559 and others), re-OCR with preprocessing for 282/333/540, rejection of ghost-page hallucinations 238/406. Not a human-scholar review.",
+ "reviewed_items": 51,
+ "by_classification": {
+  "accepted_no_text": 6,
+  "flag_only_heuristic": 30,
+  "natural_short_page": 6,
+  "outside_public_scope": 6,
+  "reocr_preprocessed_fixed": 3
+ },
+ "items": [
+  {
+   "page": 40,
+   "priority": "high",
+   "flags": [
+    "ocr_error",
+    "short_text",
+    "short_vs_neighbors"
+   ],
+   "chars_after": 0,
+   "classification": "accepted_no_text",
+   "action": "photo_plate",
+   "note": "صفحة لوحة فوتوغرافية ملونة كاملة (بلا نص مطبوع)؛ قُصّت ضمن تحليل صور الكتاب (book_scan_photo) وهي محلية فقط لحقوق الطبعة."
+  },
+  {
+   "page": 614,
+   "priority": "high",
+   "flags": [
+    "ocr_error",
+    "short_text"
+   ],
+   "chars_after": 0,
+   "classification": "accepted_no_text",
+   "action": "blank_or_faded_scan",
+   "note": "صفحة باهتة/بيضاء في نهاية الفهرس تحوي أثر طباعة خلفية غير مقروء في دقة المسح (448×659)؛ لا يوجد نص قابل للاستخراج، وليست ضمن نطاق النشر العام."
+  },
+  {
+   "page": 615,
+   "priority": "high",
+   "flags": [
+    "ocr_error",
+    "short_text"
+   ],
+   "chars_after": 0,
+   "classification": "accepted_no_text",
+   "action": "blank_or_faded_scan",
+   "note": "صفحة باهتة/بيضاء في نهاية الفهرس تحوي أثر طباعة خلفية غير مقروء؛ لا يوجد نص قابل للاستخراج، وليست ضمن نطاق النشر العام."
+  },
+  {
+   "page": 616,
+   "priority": "high",
+   "flags": [
+    "ocr_error",
+    "short_text"
+   ],
+   "chars_after": 0,
+   "classification": "accepted_no_text",
+   "action": "blank_or_faded_scan",
+   "note": "صفحة باهتة/بيضاء في نهاية الفهرس تحوي أثر طباعة خلفية غير مقروء؛ لا يوجد نص قابل للاستخراج، وليست ضمن نطاق النشر العام."
+  },
+  {
+   "page": 238,
+   "priority": "high",
+   "flags": [
+    "short_text",
+    "low_arabic_ratio",
+    "short_vs_neighbors"
+   ],
+   "chars_after": 50,
+   "classification": "accepted_no_text",
+   "action": "faded_ghost_scan",
+   "note": "صفحة شبه بيضاء تحوي طبعة شبحية باهتة جداً (حبر < 1% من المساحة) غير قابلة للقراءة في دقة المسح؛ النص السابق من OCR («المتوسط الحسابي ١٠٠٠…») هلوسة تكرارية رُفضت. استُبعدت من المقاط"
+  },
+  {
+   "page": 282,
+   "priority": "high",
+   "flags": [
+    "low_arabic_ratio",
+    "short_vs_neighbors"
+   ],
+   "chars_after": 1311,
+   "classification": "reocr_preprocessed_fixed",
+   "action": "re-OCR grayscale+autocontrast+mask",
+   "note": "استُعيد المتن الكامل؛ التفاصيل في data/review/ocr_reviewed.json (reocr_items)."
+  },
+  {
+   "page": 333,
+   "priority": "high",
+   "flags": [
+    "low_arabic_ratio",
+    "short_vs_neighbors"
+   ],
+   "chars_after": 850,
+   "classification": "reocr_preprocessed_fixed",
+   "action": "re-OCR grayscale+autocontrast",
+   "note": "استُعيد المتن الكامل؛ التفاصيل في data/review/ocr_reviewed.json (reocr_items)."
+  },
+  {
+   "page": 540,
+   "priority": "high",
+   "flags": [
+    "low_arabic_ratio",
+    "short_vs_neighbors"
+   ],
+   "chars_after": 777,
+   "classification": "reocr_preprocessed_fixed",
+   "action": "re-OCR grayscale+autocontrast",
+   "note": "استُعيد المتن الكامل؛ التفاصيل في data/review/ocr_reviewed.json (reocr_items)."
+  },
+  {
+   "page": 406,
+   "priority": "high",
+   "flags": [
+    "low_arabic_ratio",
+    "short_vs_neighbors"
+   ],
+   "chars_after": 298,
+   "classification": "accepted_no_text",
+   "action": "faded_ghost_scan",
+   "note": "صفحة شبه بيضاء تحوي طبعة شبحية باهتة جداً (حبر < 1%) غير قابلة للقراءة؛ النص السابق («وذلك في ١٩٨٠/١٠/١٦…») هلوسة رُفضت. استُبعدت من المقاطع."
+  },
+  {
+   "page": 10,
+   "priority": "high",
+   "flags": [
+    "short_text",
+    "short_vs_neighbors"
+   ],
+   "chars_after": 26,
+   "classification": "outside_public_scope",
+   "action": "local_only",
+   "note": "صفحة ضمن المقدمة (1-10) أو الفهرس (599-617)؛ خارج نطاق النشر العام."
+  },
+  {
+   "page": 39,
+   "priority": "high",
+   "flags": [
+    "short_text",
+    "short_vs_neighbors"
+   ],
+   "chars_after": 79,
+   "classification": "natural_short_page",
+   "action": "no_change",
+   "note": "صفحة فاصلة/عنوان فصل أو صفحة صورة مع تعليق قصير؛ النص المستخرج يطابق العنوان/التعليق الظاهر (تحقق بصري لعينات: 30، 39، 237، 405)."
+  },
+  {
+   "page": 237,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 160,
+   "classification": "natural_short_page",
+   "action": "no_change",
+   "note": "صفحة فاصلة/عنوان فصل أو صفحة صورة مع تعليق قصير؛ النص المستخرج يطابق العنوان/التعليق الظاهر (تحقق بصري لعينات: 30، 39، 237، 405)."
+  },
+  {
+   "page": 405,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 142,
+   "classification": "natural_short_page",
+   "action": "no_change",
+   "note": "صفحة فاصلة/عنوان فصل أو صفحة صورة مع تعليق قصير؛ النص المستخرج يطابق العنوان/التعليق الظاهر (تحقق بصري لعينات: 30، 39، 237، 405)."
+  },
+  {
+   "page": 30,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 265,
+   "classification": "natural_short_page",
+   "action": "no_change",
+   "note": "صفحة فاصلة/عنوان فصل أو صفحة صورة مع تعليق قصير؛ النص المستخرج يطابق العنوان/التعليق الظاهر (تحقق بصري لعينات: 30، 39، 237، 405)."
+  },
+  {
+   "page": 4,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors",
+    "replacement_chars"
+   ],
+   "chars_after": 347,
+   "classification": "outside_public_scope",
+   "action": "local_only",
+   "note": "صفحة ضمن المقدمة (1-10) أو الفهرس (599-617)؛ خارج نطاق النشر العام."
+  },
+  {
+   "page": 310,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 221,
+   "classification": "natural_short_page",
+   "action": "no_change",
+   "note": "صفحة فاصلة/عنوان فصل أو صفحة صورة مع تعليق قصير؛ النص المستخرج يطابق العنوان/التعليق الظاهر (تحقق بصري لعينات: 30، 39، 237، 405)."
+  },
+  {
+   "page": 2,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 242,
+   "classification": "outside_public_scope",
+   "action": "local_only",
+   "note": "صفحة ضمن المقدمة (1-10) أو الفهرس (599-617)؛ خارج نطاق النشر العام."
+  },
+  {
+   "page": 3,
+   "priority": "high",
+   "flags": [
+    "low_arabic_ratio",
+    "long_vs_neighbors"
+   ],
+   "chars_after": 2720,
+   "classification": "outside_public_scope",
+   "action": "local_only",
+   "note": "صفحة ضمن المقدمة (1-10) أو الفهرس (599-617)؛ خارج نطاق النشر العام."
+  },
+  {
+   "page": 279,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 289,
+   "classification": "natural_short_page",
+   "action": "no_change",
+   "note": "صفحة فاصلة/عنوان فصل أو صفحة صورة مع تعليق قصير؛ النص المستخرج يطابق العنوان/التعليق الظاهر (تحقق بصري لعينات: 30، 39، 237، 405)."
+  },
+  {
+   "page": 1,
+   "priority": "high",
+   "flags": [
+    "short_text"
+   ],
+   "chars_after": 94,
+   "classification": "outside_public_scope",
+   "action": "local_only",
+   "note": "صفحة ضمن المقدمة (1-10) أو الفهرس (599-617)؛ خارج نطاق النشر العام."
+  },
+  {
+   "page": 412,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 391,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 63,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 491,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 28,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 570,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 599,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 382,
+   "classification": "outside_public_scope",
+   "action": "local_only",
+   "note": "صفحة ضمن المقدمة (1-10) أو الفهرس (599-617)؛ خارج نطاق النشر العام."
+  },
+  {
+   "page": 358,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 503,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 167,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 438,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 339,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 370,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 401,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 485,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 274,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 367,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 362,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 610,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 559,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 600,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 23,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 767,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 335,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 609,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 249,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 473,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 392,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 635,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 592,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 482,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 84,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 490,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 97,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 721,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 72,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 580,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 213,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 486,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 56,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 774,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 239,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 671,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 150,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 646,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 311,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 510,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 444,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 656,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 51,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 853,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 460,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 671,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 380,
+   "priority": "high",
+   "flags": [
+    "short_vs_neighbors"
+   ],
+   "chars_after": 860,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 301,
+   "priority": "medium",
+   "flags": [
+    "replacement_chars"
+   ],
+   "chars_after": 1182,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 385,
+   "priority": "medium",
+   "flags": [
+    "replacement_chars"
+   ],
+   "chars_after": 995,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  },
+  {
+   "page": 309,
+   "priority": "medium",
+   "flags": [
+    "replacement_chars"
+   ],
+   "chars_after": 1163,
+   "classification": "flag_only_heuristic",
+   "action": "no_change",
+   "note": "التنبيه ناتج عن طول الصفحة/نسبة العربية/رموز استبدال؛ فُحص النص فوجد مكتملاً بلا تكرار هيوليسي. يبقى التحقق البشري الخبير مستحسناً."
+  }
+ ]
+}

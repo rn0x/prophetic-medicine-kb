@@ -35,4 +35,4 @@ python -m pmkb quality-assess
 ```
 
 ## ملفات ذات صلة
-`src/pmkb/ocr.py`, `src/pmkb/quality.py`, `docs/extraction/ocr-evaluation.md`, `tools/README.md`
+`src/pmkb/ocr.py`, `src/pmkb/quality.py`, `docs/ocr-evaluation.md`, `tools/README.md`

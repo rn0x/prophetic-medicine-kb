@@ -1,0 +1,34 @@
+# موسوعة الطب النبوي — Prophetic Medicine Knowledge Base
+
+> قاعدة معرفة عربية مفتوحة المصدر مبنية من كتاب «الطب النبوي» لابن قيم الجوزية (ص 11–598).
+> النسخة: 0.3.0 · اللغة: العربية · الإصدار: 2026-12-24
+> الكود: MIT · البيانات المنظمة: CC BY 4.0 · النص التراثي: الملك العام · الصور: بحسب كل ملف
+
+## الصفحات الأساسية
+- [الرئيسية](https://rn0x.github.io/prophetic-medicine-kb/): نظرة عامة وإحصاءات وروابط.
+- [العناصر](https://rn0x.github.io/prophetic-medicine-kb/entities/): 233 عنصراً معرفياً (نباتات، أغذية، أمراض، أعضاء، طرق علاج، أعلام، كتب).
+- [البطاقات](https://rn0x.github.io/prophetic-medicine-kb/cards/): 233 بطاقة اقتباسية من متن الكتاب.
+- [الفصول](https://rn0x.github.io/prophetic-medicine-kb/chapters/): 18 فصلاً و284 قسماً و636 مقطعاً.
+- [الأحاديث](https://rn0x.github.io/prophetic-medicine-kb/hadiths/): 337 نصاً حديثياً مستخرجاً (بلا تخريج خارجي أو أحكام).
+- [القرآن](https://rn0x.github.io/prophetic-medicine-kb/quran/): 132 مرجعاً قرآنياً.
+- [ملاحظات السلامة](https://rn0x.github.io/prophetic-medicine-kb/safety/): 410 ملاحظة.
+- [الوصفات والرقى](https://rn0x.github.io/prophetic-medicine-kb/recipes/): 4 صيغة مرشحة.
+- [شبكة الترابط](https://rn0x.github.io/prophetic-medicine-kb/graph/): 4575 علاقة تلازم.
+- [البحث](https://rn0x.github.io/prophetic-medicine-kb/search/): بحث فوري في كل المحتوى.
+- [البيانات والتحميل](https://rn0x.github.io/prophetic-medicine-kb/data/): SQLite و JSON/JSONL/CSV/Parquet و RAG و التدريب والصور.
+- [المنهجية والحدود](https://rn0x.github.io/prophetic-medicine-kb/about/): التوثيق العلمي والحقوقي الكامل.
+- [نسب الصور](https://rn0x.github.io/prophetic-medicine-kb/attribution/): 240 صورة حرة الترخيص.
+
+## ملفات البيانات المباشرة
+- SQLite: https://rn0x.github.io/prophetic-medicine-kb/downloads/pmkb_public.sqlite
+- JSONL: https://rn0x.github.io/prophetic-medicine-kb/downloads/pmkb-public-jsonl.zip
+- Parquet: https://rn0x.github.io/prophetic-medicine-kb/downloads/pmkb-public-parquet.zip
+- RAG: https://rn0x.github.io/prophetic-medicine-kb/downloads/pmkb-public-rag.zip
+- الصور: https://rn0x.github.io/prophetic-medicine-kb/downloads/pmkb-public-images.zip
+- sitemap: https://rn0x.github.io/prophetic-medicine-kb/sitemap.xml
+
+## حدود الاستخدام
+- المشروع بحثي/تعليمي وليس استشارة طبية ولا تخريجاً شرعياً.
+- الاستخراج آلي غير مراجع بشرياً بالكامل.
+- التحقق من الأسماء العلمية يثبت الاسم اللاتيني/الكيميائي لا التعيين التاريخي للاسم العربي.
+- حواشي المحقق غير منشورة ولا توجد أحكام صحة أو ضعف في البيانات العامة.

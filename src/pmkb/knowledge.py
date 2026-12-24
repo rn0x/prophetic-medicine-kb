@@ -110,9 +110,20 @@ def build_cards() -> dict[str, Any]:
         card_id = f"card-{n:04d}"
         aliases_norm = [normalize_arabic_search(a) for a in e["aliases"] if len(a) >= 3]
         mlist = mentions.get(eid, [])
-        per_passage: dict[str, int] = defaultdict(int)
+        per_passage_all: dict[str, int] = defaultdict(int)
         for m in mlist:
-            per_passage[m["passage_id"]] += 1
+            per_passage_all[m["passage_id"]] += 1
+        # Public entities are summarised from public passages only (11-598): a card's stats,
+        # summary, usage and sources never come from edition front matter/index pages.
+        public_here = {pid: n for pid, n in per_passage_all.items() if passages.get(pid, {}).get("release_status") == "public"}
+        if public_here:
+            per_passage: dict[str, int] = defaultdict(int, public_here)
+            card_release = "public"
+        else:
+            per_passage = per_passage_all
+            card_release = "edition_restricted"
+        card_mentions = sum(per_passage.values())
+        card_pages = sorted({passages[pid]["page_number"] for pid in per_passage if pid in passages})
         toc_page = section_first_page.get(eid)
 
         def rank(pid: str) -> tuple:
@@ -148,6 +159,9 @@ def build_cards() -> dict[str, Any]:
 
         # -------- claims, usage, dosage, warnings
         pclaims = claims_by_entity.get(eid, [])
+        if card_release == "public":
+            # public cards never draw usage/dosage/warnings from edition front matter or index pages
+            pclaims = [c for c in pclaims if (passages.get(c.get("passage_id")) or {}).get("release_status") == "public"]
         usage: list[dict[str, Any]] = []
         dosage: list[dict[str, Any]] = []
         warnings_book: list[dict[str, Any]] = []
@@ -169,6 +183,8 @@ def build_cards() -> dict[str, Any]:
                 what_book.append({"text": _clip(t, 360), "claim_type": c["claim_type"], "attributed_to": c.get("attributed_to"),
                                   "passage_id": c["passage_id"], "page": c["page_number"]})
         for s in safety_by_entity.get(eid, []):
+            if card_release == "public" and (passages.get(s.get("passage_id")) or {}).get("release_status") != "public":
+                continue
             t = s["note_text"]
             if t in seen_w:
                 continue
@@ -206,8 +222,8 @@ def build_cards() -> dict[str, Any]:
             "dosage_in_book": dosage[:4],
             "warnings_in_book": warnings_book,
             "modern_safety_notes": modern_notes,
-            "mentions": e["mentions"], "passage_count": e["passage_count"], "page_count": e["page_count"],
-            "pages": e["pages"][:60],
+            "mentions": card_mentions, "passage_count": len(per_passage), "page_count": len(card_pages),
+            "pages": card_pages[:60],
             "section_ids": sorted({passages[pid].get("section_id") for pid in per_passage if passages[pid].get("section_id")}),
             "chapter_ids": sorted({passages[pid].get("chapter_id") for pid in per_passage if passages[pid].get("chapter_id")}),
             "source_passage_ids": [passages[pid]["passage_id"] for pid in ranked[:12]],
@@ -217,7 +233,7 @@ def build_cards() -> dict[str, Any]:
             "card_confidence": confidence, "review_flags": flags,
             "verification_status": "extractive_unreviewed",
             "modern_evidence_status": "not_reviewed",
-            "release_status": "public" if not e["pages"] or min(e["pages"]) >= 11 else "edition_restricted",
+            "release_status": card_release,
         }
         cards.append(card)
 

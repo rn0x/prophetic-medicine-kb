@@ -1,13 +1,19 @@
 """Integration / acceptance tests over built artifacts. Skipped automatically if data was not built."""
 import json
+import re
 import sqlite3
 from pathlib import Path
 
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
+PUB = ROOT / "data/exports/public"
 DB = ROOT / "data/database/pmkb.sqlite"
 pytestmark = pytest.mark.skipif(not DB.exists(), reason="database not built yet (run python -m pmkb build-db)")
+
+
+def jl(path: Path) -> list[dict]:
+    return [json.loads(line) for line in open(path, encoding="utf-8") if line.strip()]
 
 
 @pytest.fixture(scope="module")
@@ -189,8 +195,103 @@ def test_rag_and_training_artifacts():
     assert total == stats["total"] and total > 100
 
 
+def test_public_passages_have_no_editorial_footnotes():
+    # high-precision footnote patterns (editorial takhrij/grading) must be absent from public passages
+    fn_pat = re.compile(r"\((?:١|٢|٣|٤|٥)\)\s*(?:صحيح|ضعيف|حسن|موضوع|منكر|أخرجه|أخرج|انظر:|رواه)\s*[-–]?")
+    for p in jl(PUB / "jsonl/passages.jsonl"):
+        assert "أخرجه" not in p["text"], p["passage_id"]
+        assert not fn_pat.search(p["text"]), p["passage_id"]
+        assert 11 <= p["page_number"] <= 598
+    # the specific inline footnote shown in review (p.53) is gone from the author's passage
+    p53 = [p for p in jl(PUB / "jsonl/passages.jsonl") if p["page_number"] == 53 and "الْعَسَلَ" in p["text"]]
+    assert p53 and all("انظر (ص٣١٣)" not in p["text"] for p in p53)
+    # local footnote blocks exist in the working tree (skipped in clean checkouts)
+    fo = ROOT / "data/processed/footnotes_local.jsonl"
+    if fo.exists():
+        blocks = jl(fo)
+        assert len(blocks) >= 300 and sum(b["chars"] for b in blocks) > 80_000
+    st = ROOT / "data/processed/structure.json"
+    if st.exists():
+        s = json.loads(st.read_text(encoding="utf-8"))
+        assert s["pages_with_footnotes_separated"] >= 300 and s["footnotes_chars_separated_local_only"] > 80_000
+
+
+def test_public_entity_counters_and_training_are_public_scope():
+    ents = {e["entity_id"]: e for e in jl(PUB / "jsonl/entities.jsonl")}
+    mentions = jl(PUB / "jsonl/entity_mentions.jsonl")
+    assert len(ents) == 233
+    for removed in ("al_hawi", "chickpea", "sesame_oil", "zad_almaad"):
+        assert removed not in ents, f"{removed} was mentioned only in editorial footnotes"
+    stats: dict[str, dict[str, int]] = {}
+    for m in mentions:
+        assert 11 <= m["page_number"] <= 598
+        s = stats.setdefault(m["entity_id"], {"m": 0, "p": set(), "pg": set()})
+        s["m"] += 1
+        s["p"].add(m["passage_id"])
+        s["pg"].add(m["page_number"])
+    for eid, e in ents.items():
+        s = stats.get(eid, {"m": 0, "p": set(), "pg": set()})
+        assert e["mentions"] == s["m"], (eid, e["mentions"], s["m"])
+        assert e["passage_count"] == len(s["p"]), eid
+        assert e["page_count"] == len(s["pg"]), eid
+        assert e["first_page"] == (min(s["pg"]) if s["pg"] else None), eid
+    assert ents["black_seed"]["mentions"] == 9 and ents["black_seed"]["page_count"] == 4
+    # public cards use public-scope stats and sources only
+    public_passages = {p["passage_id"] for p in jl(PUB / "jsonl/passages.jsonl")}
+    cards = jl(PUB / "jsonl/knowledge_cards.jsonl")
+    assert len(cards) == 233 and all(c["release_status"] == "public" for c in cards)
+    for cp in jl(PUB / "jsonl/card_passages.jsonl"):
+        assert cp["passage_id"] in public_passages
+    # training: every source page and every page-lookup answer stays in 11-598
+    tr = ROOT / "data/exports/training"
+    items = jl(tr / "qa_all.jsonl")
+    stats = json.loads((tr / "stats.json").read_text(encoding="utf-8"))
+    assert len(items) == stats["total"] >= 1400
+    for it in items:
+        assert 11 <= it["source"]["page"] <= 598, it["id"]
+        if it["task_type"] == "entity_pages_lookup":
+            nums = [int(x) for x in re.findall(r"\d+", it["answer_ar"])]
+            assert nums and all(11 <= n <= 598 for n in nums), it["answer_ar"]
+            assert "607" not in it["answer_ar"] and "608" not in it["answer_ar"]
+    # recipes: tightened rule -> only 4 written ruqyah formulas, no false positives
+    recipes = jl(PUB / "jsonl/recipes.jsonl")
+    assert len(recipes) == 4
+    assert all(r["kind"] == "prophetic_written_ruqyah_formula" for r in recipes)
+    assert all(r["page_number"] <= 598 for r in recipes)
+
+
+def test_ocr_review_and_reocr_records():
+    rev = json.loads((ROOT / "data/review/ocr_reviewed.json").read_text(encoding="utf-8"))
+    assert {int(x["page"]) for x in rev["items"] if x["decision"] == "accepted_no_text"} == {40, 238, 406, 614, 615, 616}
+    assert {int(x["page"]) for x in rev.get("reocr_items", [])} == {282, 333, 540}
+    corr = json.loads((ROOT / "data/review/text_corrections.json").read_text(encoding="utf-8"))
+    assert any(c["page"] == 282 and c["type"] == "replace_before" for c in corr["corrections"])
+    # pages accepted as "no text" have no passages in the working structure (when present)
+    ps = ROOT / "data/processed/passages.jsonl"
+    if ps.exists():
+        pages_with_text = {p["page_number"] for p in jl(ps)}
+        assert not ({40, 238, 406, 614, 615, 616} & pages_with_text)
+        p282 = [p for p in jl(ps) if p["page_number"] == 282]
+        assert p282 and "الحديد: ٢٢-٢٣" in p282[0]["text"] and "وَمِنْ عِلَاجِهِ" in p282[0]["text"]
+    for page in (282, 333, 540):
+        rec = json.loads((ROOT / "data/raw/ocr" / f"p{page:04d}.json").read_text(encoding="utf-8"))
+        assert len(rec["text"]) > 700 and "preprocess" in rec and rec.get("error") is None
+
+
+def test_no_emoji_in_public_data_and_docs():
+    emoji = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u2B00-\u2BFF]")
+    files = [PUB / "jsonl/entities.jsonl", PUB / "jsonl/images.jsonl", PUB / "jsonl/knowledge_cards.jsonl",
+             PUB / "jsonl/taxonomy_verifications.jsonl", ROOT / "ATTRIBUTION.md",
+             ROOT / "README.md", ROOT / "README_EN.md", ROOT / "docs/verification-report.md", ROOT / "docs/site.md"]
+    for f in files:
+        assert not emoji.search(f.read_text(encoding="utf-8")), f"emoji found in {f.relative_to(ROOT)}"
+    for im in jl(PUB / "jsonl/images.jsonl"):
+        assert "\u200d" not in (im.get("author") or ""), im["image_id"]
+
+
 def test_validation_report_ok():
     rep = ROOT / "data/review/validation_report.json"
     assert rep.exists()
     data = json.loads(rep.read_text(encoding="utf-8"))
     assert data["ok"] is True, f"failed checks: {data.get('critical_failed')}"
+    assert data["checks_passed"] == data["checks_total"] >= 27

@@ -86,7 +86,7 @@
  {
   "quran_ref_id": "qrn-00010",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00016",
+  "passage_id": "psg-00015",
   "page_number": 14,
   "verse_text": "وَإِن كُنْتُم مَّرْجَىَ أَوْ عَلَى سَفَرٍ أَوْ جَاءَ أَحَدٌ مِنكُم مِّنَ الْغَائِطِ أَوْ لَمَسْتُمُ النِّسَاءَ فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا",
   "reference_raw": "النساء: ٤٣",
@@ -100,7 +100,7 @@
  {
   "quran_ref_id": "qrn-00011",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00029",
+  "passage_id": "psg-00028",
   "page_number": 25,
   "verse_text": "تُدَمِّرُ كُلَّ شَيْءٍ بِأَمْرِيَهَا",
   "reference_raw": "الأحقاف: ٢٥",
@@ -114,7 +114,7 @@
  {
   "quran_ref_id": "qrn-00012",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00033",
+  "passage_id": "psg-00032",
   "page_number": 27,
   "verse_text": "لَوْ شَاءَ اللَّهُ مَا أَشْرَكْنَا وَلَا ءَابَآؤُنَا",
   "reference_raw": "الأنعام:١٤٨",
@@ -128,7 +128,7 @@
  {
   "quran_ref_id": "qrn-00013",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00033",
+  "passage_id": "psg-00032",
   "page_number": 27,
   "verse_text": "لَوْ شَاءَ اللَّهُ مَا عَبَدْنَا مِن دُونِهِ مِن شَيْءٍ نَحْنُ وَلَا ءَابَآؤُنَا",
   "reference_raw": "النحل:٣٥",
@@ -142,7 +142,7 @@
  {
   "quran_ref_id": "qrn-00014",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00072",
+  "passage_id": "psg-00064",
   "page_number": 56,
   "verse_text": "يَخْرُجُ مِنْ بُطُونِهَا شَرَابٌ مُخْتَلِفٌ أَلْوَنُهُ، فِيهِ شِفَاءٌ لِلنَّاسِ",
   "reference_raw": "النحل:٦٩",
@@ -156,7 +156,7 @@
  {
   "quran_ref_id": "qrn-00015",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00072",
+  "passage_id": "psg-00064",
   "page_number": 56,
   "verse_text": "فِيهِ",
   "reference_raw": null,
@@ -170,7 +170,7 @@
  {
   "quran_ref_id": "qrn-00016",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00081",
+  "passage_id": "psg-00071",
   "page_number": 62,
   "verse_text": "وَفُسِّرَ بِطُلُوعِ الشُّرَيَّا، وَفُسِّرَ بِطُلُوعِ النَّبَاتِ زَمَنَ الرَّبِيعِ، وَمِنْهُ: ﴿وَالنَّجَمُ وَالشَّجَرُ يَسْجُدَانِ",
   "reference_raw": "الرحمن: ٦",
@@ -184,7 +184,7 @@
  {
   "quran_ref_id": "qrn-00017",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00122",
+  "passage_id": "psg-00111",
   "page_number": 100,
   "verse_text": "أَفَصَبْتُمْ أَنَّمَا خَلَقْنَاكُمْ عَبَثًا وَأَنَّكُمْ إِلَيْنَا لَا تُرْجَعُونَ",
   "reference_raw": "المؤمنون:١١٥",
@@ -198,7 +198,7 @@
  {
   "quran_ref_id": "qrn-00018",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00137",
+  "passage_id": "psg-00126",
   "page_number": 113,
   "verse_text": "خَالِصَةً لَكَ مِن دُونِ الْمُؤْمِنِينَ",
   "reference_raw": "الأحزاب: ٥٠",
@@ -212,21 +212,7 @@
  {
   "quran_ref_id": "qrn-00019",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00171",
-  "page_number": 143,
-  "verse_text": "سَخَّرَهَا عَلَيْهِمْ سَبْعَ لَيَالٍ وَثَمَنِينَةَ أَيَادٍ حُسُومًا",
-  "reference_raw": "الحاقة: ٧",
-  "surah_name": "الحاقة",
-  "surah_number": 69,
-  "ayah": 7,
-  "verification_status": "reference_parsed_unverified",
-  "classification_method": "bracket_and_span_parser_v1",
-  "release_status": "public"
- },
- {
-  "quran_ref_id": "qrn-00020",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00172",
+  "passage_id": "psg-00160",
   "page_number": 144,
   "verse_text": "مَثَلُ الَّذِينَ يُنفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ كَمَثَلِ حَبَّةٍ أَثْبَتَتْ سَبْعَ سَنَابِلَ فِي كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ وَاللَّهُ يُصَِفُ لِمَن يَشَاءُ وَاللَّهُ وَاسِعٌ عَلِيمٌ",
   "reference_raw": "البقرة: ٢٦١",
@@ -238,9 +224,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00021",
+  "quran_ref_id": "qrn-00020",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00172",
+  "passage_id": "psg-00160",
   "page_number": 144,
   "verse_text": "وَقَالَ الْمَلِكُ إِنِّي أَرَى سَبْعَ بَقَرَاتٍ سِمَانٍ يَأْكُلُهُنَّ سَبْعٌ عِجَافٌ وَسَبْعَ سُنْبُلَاتٍ خُصْرٍ وَأُخَرَ يَابِسَاتٍ",
   "reference_raw": "يوسف: ٤٣",
@@ -252,9 +238,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00022",
+  "quran_ref_id": "qrn-00021",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00172",
+  "passage_id": "psg-00160",
   "page_number": 144,
   "verse_text": "قَالَ تَزْرَعُونَ سَبْعَ سِنِينَ دَابًّا فَمَا حَصَدتُّمْ فَذَرُوهُ فِي سُنْبُلِهِ إِلَّا قَلِيلًا مِمَّا تَأْكُلُونَ",
   "reference_raw": "يوسف: ٤٧",
@@ -266,9 +252,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00023",
+  "quran_ref_id": "qrn-00022",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00215",
+  "passage_id": "psg-00200",
   "page_number": 182,
   "verse_text": "أَفَكُلَّمَا جَاءَكُمْ رَسُولٌ بِمَا لَا نَهْوَى أَنفُسُكُمُ اسْتَكْبَرْتُمْ فَفَرِيقًا كَذَّبْتُمْ وَفَرِيقًا نَقْتُلُونَ",
   "reference_raw": "البقرة:٨٧",
@@ -280,9 +266,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00024",
+  "quran_ref_id": "qrn-00023",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00215",
+  "passage_id": "psg-00200",
   "page_number": 182,
   "verse_text": "كَذَّبْتُمْ",
   "reference_raw": null,
@@ -294,9 +280,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00025",
+  "quran_ref_id": "qrn-00024",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00215",
+  "passage_id": "psg-00200",
   "page_number": 182,
   "verse_text": "نَقْتُلُونَ",
   "reference_raw": null,
@@ -308,9 +294,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00026",
+  "quran_ref_id": "qrn-00025",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00264",
+  "passage_id": "psg-00248",
   "page_number": 229,
   "verse_text": "فَبِظُلْمٍ مِنَ الَّذِينَ هَادُوا حَرَّمْنَا عَلَيْهِمْ طَيِّبَاتٍ أُحِلَّتْ لَهُمْ",
   "reference_raw": "النساء: ١٦٠",
@@ -322,9 +308,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00027",
+  "quran_ref_id": "qrn-00026",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00270",
+  "passage_id": "psg-00254",
   "page_number": 234,
   "verse_text": "مَا كَانَ لِبَشَرٍ أَنْ يُؤْتِيَهُ اللَّهُ الْكِتَابَ وَالْحُكْمَ وَالنُّبُوَّةَ ثُمَّ يَقُولَ لِلنَّاسِ كُونُوا عِبَادًا لِي مِن دُونِ اللَّهِ وَلَكِنْ كُونُوا رَبَّتِهِنَ بِمَا كُنْتُمْ تَعْلَمُونَ الْكِتَابَ وَبِمَا كُنْتُمْ تَدْرُسُونَ ٧٩ وَلَا يَأْمُرْكُمْ أَنْ تَتَّخِذُوا الْمَلَئِكَةَ وَالنَّبِيِّينَ أَرْبَابًا أَيَّامُكُمْ بِالْكَفْرِ بَعْدَ إِذْ أَنْتُمْ مُسْلِمُونَ",
   "reference_raw": "آل عمران: ٧٩ - ٨٠",
@@ -336,9 +322,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00028",
+  "quran_ref_id": "qrn-00027",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00272",
+  "passage_id": "psg-00256",
   "page_number": 235,
   "verse_text": "وَادْخُلُوا الْبَابَ سُجَدًا",
   "reference_raw": "البقرة:٥٨",
@@ -350,9 +336,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00029",
+  "quran_ref_id": "qrn-00028",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00273",
+  "passage_id": "psg-00257",
   "page_number": 236,
   "verse_text": "تَاللَّهِ إِن كُنَّا لَفِي ضَلَٰلٍ مُّبِينٍ",
   "reference_raw": null,
@@ -364,9 +350,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00030",
+  "quran_ref_id": "qrn-00029",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00273",
+  "passage_id": "psg-00257",
   "page_number": 236,
   "verse_text": "وَمِنَ النَّاسِ مَن يَتَّخِذُ مِن دُونِ اللَّهِ أَندَادًا يُحِبُّونَهُمْ كَحُبِّ اللَّهِ",
   "reference_raw": null,
@@ -378,9 +364,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00031",
+  "quran_ref_id": "qrn-00030",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00283",
+  "passage_id": "psg-00265",
   "page_number": 244,
   "verse_text": "وَإِن يَكَادُ الَّذِينَ كَفَرُوا لَيَزْلُفُونَكَ بِأَبْصَرِهِمْ لَمَّا سَمِعُوا الذِكْرَ",
   "reference_raw": "القلم: ٥١",
@@ -392,9 +378,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00032",
+  "quran_ref_id": "qrn-00031",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00284",
+  "passage_id": "psg-00266",
   "page_number": 245,
   "verse_text": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ ١ مِن شَرِّ مَا خَلَقَ ٢ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ٣ وَمِن شَرِّ ٱلتَّفَثَثَتِ فِي ٱلْعُقَدِ ٤ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
   "reference_raw": "الفلق: ١-٥",
@@ -406,9 +392,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00033",
+  "quran_ref_id": "qrn-00032",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00298",
+  "passage_id": "psg-00278",
   "page_number": 257,
   "verse_text": "فَٱرْجِعِ الْبَصَرَ هَلْ تَرَى مِن فُطُورٍ",
   "reference_raw": null,
@@ -420,9 +406,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00034",
+  "quran_ref_id": "qrn-00033",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00301",
+  "passage_id": "psg-00281",
   "page_number": 260,
   "verse_text": "الْحَمْدُ لِلَّهِ نَبِّ الْمَلَمِينَ",
   "reference_raw": null,
@@ -434,9 +420,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00035",
+  "quran_ref_id": "qrn-00034",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00302",
+  "passage_id": "psg-00282",
   "page_number": 261,
   "verse_text": "وَنُنَزِّلُ مِنَ الْقُرْءَانِ مَا هُوَ شِفَاءٌ وَرَحْمَةٌ لِّلْمُؤْمِنِينَ",
   "reference_raw": "الإسراء: ٨٢",
@@ -448,9 +434,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00036",
+  "quran_ref_id": "qrn-00035",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00302",
+  "passage_id": "psg-00282",
   "page_number": 261,
   "verse_text": "وَعَدَ اللَّهُ الَّذِينَ ءَامَنُوا وَعَمِلُوا الصَّٰلِحَاتِ مِنْهُم مَّغْفِرَةً وَأَجْرًا عَظِيمًا",
   "reference_raw": null,
@@ -462,9 +448,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00037",
+  "quran_ref_id": "qrn-00036",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00305",
+  "passage_id": "psg-00285",
   "page_number": 263,
   "verse_text": "إِيَّاكَ تَعْبُدُ وَإِيَّاكَ نَسْتَعِين",
   "reference_raw": "الفاتحة: ٥",
@@ -476,9 +462,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00038",
+  "quran_ref_id": "qrn-00037",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00307",
+  "passage_id": "psg-00287",
   "page_number": 265,
   "verse_text": "وَمِن شَرِّ النَّفَّثَثِ فِي الْعُقَدِ",
   "reference_raw": "القلق: ٤",
@@ -490,9 +476,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00039",
+  "quran_ref_id": "qrn-00038",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00309",
+  "passage_id": "psg-00289",
   "page_number": 266,
   "verse_text": "قُلْ هُوَ اللَّهُ أَحَدٌ",
   "reference_raw": "الإخلاص: ١",
@@ -504,9 +490,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00040",
+  "quran_ref_id": "qrn-00039",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00312",
+  "passage_id": "psg-00292",
   "page_number": 269,
   "verse_text": "قُلْ هُوَ اللَّهُ أَحَدٌ",
   "reference_raw": "الإخلاص:١",
@@ -518,9 +504,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00041",
+  "quran_ref_id": "qrn-00040",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00324",
+  "passage_id": "psg-00304",
   "page_number": 280,
   "verse_text": "وَبَشِّرِ الصَّٰبِرِينَ",
   "reference_raw": null,
@@ -532,9 +518,23 @@
   "release_status": "public"
  },
  {
+  "quran_ref_id": "qrn-00041",
+  "book_id": "al-tibb-al-nabawi",
+  "passage_id": "psg-00306",
+  "page_number": 282,
+  "verse_text": "مَا أَصَابَ مِن مُّصِيبَةٍ فِي الْأَرْضِ وَلَا فِي أَنفُسِكُمْ إِلَّا فِي كِتَابٍ مِّن قَبْلِ أَن نَّبْرَأَهَا ۚ إِنَّ ذَٰلِكَ عَلَى اللَّهِ يَسِيرٌ ۝ لِّكَيْلَا تَأْسَوْا عَلَىٰ مَا فَاتَكُمْ وَلَا تَفْرَحُوا بِمَا آتَاكُمْ ۗ وَاللَّهُ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ",
+  "reference_raw": "الحديد: ٢٢-٢٣",
+  "surah_name": "الحديد",
+  "surah_number": 57,
+  "ayah": 22,
+  "verification_status": "reference_parsed_unverified",
+  "classification_method": "bracket_and_span_parser_v1",
+  "release_status": "public"
+ },
+ {
   "quran_ref_id": "qrn-00042",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00340",
+  "passage_id": "psg-00319",
   "page_number": 293,
   "verse_text": "وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ",
   "reference_raw": "البقرة: ٤٥",
@@ -548,7 +548,7 @@
  {
   "quran_ref_id": "qrn-00043",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00348",
+  "passage_id": "psg-00327",
   "page_number": 300,
   "verse_text": "وَإِلَهُكُمْ إِلَهٌ وَاحِدٌ لَآ إِلَهَ إِلَّا هُوَ الرَّحْمَنُ الرَّحِيمُ",
   "reference_raw": "البقرة: ١٦٣",
@@ -562,7 +562,7 @@
  {
   "quran_ref_id": "qrn-00044",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00348",
+  "passage_id": "psg-00327",
   "page_number": 300,
   "verse_text": "الَمَ (١) اللهَ لَآ إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ",
   "reference_raw": "آل عمران: ١ - ٢",
@@ -576,7 +576,7 @@
  {
   "quran_ref_id": "qrn-00045",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00351",
+  "passage_id": "psg-00330",
   "page_number": 302,
   "verse_text": "إِنِّي أَشْهِدُ اللَّهَ وَاشْهَدُوَا أَنِّي بَرِئٌ مِمَّا تُشْرِكُونَ (٥٤) مِن دُونِهِ، فَكِيدُونِي جَمِيعًا ثُمَّ لَا تُنظِرُونِ (٥٥) إِنِّي تَوَكَّلْتُ عَلَى اللَّهِ رَبِّي وَرَبِّكُمْ مَا مِن دَابَّةٍ إِلَّا هُوَ ءَاخِذُ بِنَاصِيَتِهَآ إِنَّ رَبِّي عَلَى صِرَاطٍ مُسْتَقِيمٍ",
   "reference_raw": "هود: ٥٤- ٥٦",
@@ -590,7 +590,7 @@
  {
   "quran_ref_id": "qrn-00046",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00352",
+  "passage_id": "psg-00331",
   "page_number": 303,
   "verse_text": "مَا مِن دَابَّةٍ إِلَّا هُوَ ءَاخِذٌ يَناصِيَهَا",
   "reference_raw": "هود: ٥٦",
@@ -604,7 +604,7 @@
  {
   "quran_ref_id": "qrn-00047",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00352",
+  "passage_id": "psg-00331",
   "page_number": 303,
   "verse_text": "إِنَّ رَبِّي عَلَى صِرَٰطٍ مُّسْتَقِيمٍ",
   "reference_raw": "هود: ٥٦",
@@ -618,7 +618,7 @@
  {
   "quran_ref_id": "qrn-00048",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00358",
+  "passage_id": "psg-00336",
   "page_number": 308,
   "verse_text": "فَتِلُوهُمْ يُعَذِّبْهُمُ اللَّهُ بِأَيْدِيكُمْ وَيُخْزِهِمْ وَيَنصُرَكُمْ عَلَيْهِمْ وَيَشْفِ صُدُورَ قَوْمٍ مُؤْمِنِينَ",
   "reference_raw": "التوبة: ١٤- ١٥",
@@ -632,7 +632,7 @@
  {
   "quran_ref_id": "qrn-00049",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00363",
+  "passage_id": "psg-00341",
   "page_number": 313,
   "verse_text": "وَكُلُوا وَاشْرَبُوا وَلَا تُسْرِفُوا",
   "reference_raw": "الأعراف: ٣١",
@@ -646,7 +646,7 @@
  {
   "quran_ref_id": "qrn-00050",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00382",
+  "passage_id": "psg-00359",
   "page_number": 329,
   "verse_text": "وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ",
   "reference_raw": "الأنبياء: ٣٠",
@@ -660,7 +660,7 @@
  {
   "quran_ref_id": "qrn-00051",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00390",
+  "passage_id": "psg-00367",
   "page_number": 337,
   "verse_text": "فَكُلُوهُ هَنِيئَامَ يَدًا",
   "reference_raw": "النساء: ٤",
@@ -674,7 +674,7 @@
  {
   "quran_ref_id": "qrn-00052",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00413",
+  "passage_id": "psg-00389",
   "page_number": 356,
   "verse_text": "فَإِنْ حَاجُّوكَ فَقُلْ أَسْلَمْتُ وَجْهِيَ لِلَّهِ وَمَنِ أَتَّبَعَنِ",
   "reference_raw": "آل عمران: ٢٠",
@@ -688,7 +688,7 @@
  {
   "quran_ref_id": "qrn-00053",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00414",
+  "passage_id": "psg-00390",
   "page_number": 357,
   "verse_text": "وَإِن يَمَسَّكَ اللَّهُ بِضُرٍّ فَلَا كَاشِفَ لَهُ، إِلَّا هُوَ",
   "reference_raw": "الأنعام: ١٧",
@@ -702,7 +702,7 @@
  {
   "quran_ref_id": "qrn-00054",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00414",
+  "passage_id": "psg-00390",
   "page_number": 357,
   "verse_text": "قُلْ مَن ذَا الَّذِي يَعْصِمُكُم مِّنَ اللَّهِ إِنْ أَرَادَ بِكُمْ سُوٓءًا أَوْ أَرَادَ بِكُمْ رَحْمَةً",
   "reference_raw": "الأحزاب: ١٧",
@@ -716,7 +716,7 @@
  {
   "quran_ref_id": "qrn-00055",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00428",
+  "passage_id": "psg-00404",
   "page_number": 370,
   "verse_text": "الرِّجَالُ قَوَّامُونَ عَلَى النِّسَاءِ",
   "reference_raw": "النساء: ٣٤",
@@ -730,7 +730,7 @@
  {
   "quran_ref_id": "qrn-00056",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00429",
+  "passage_id": "psg-00405",
   "page_number": 371,
   "verse_text": "هُنَّ يَاسٌ لَكُمْ وَأَنْتُمْ لِيَاسٌ لَهُنَّ",
   "reference_raw": "البقرة:١٨٧",
@@ -744,7 +744,7 @@
  {
   "quran_ref_id": "qrn-00057",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00430",
+  "passage_id": "psg-00406",
   "page_number": 372,
   "verse_text": "نِسَاؤُكُمْ حَرْثٌ لَكُمْ فَاتُوا حَرْثَكُمْ أَنَّى شِئْتُمْ",
   "reference_raw": "البقرة: ٢٢٣",
@@ -758,7 +758,7 @@
  {
   "quran_ref_id": "qrn-00058",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00430",
+  "passage_id": "psg-00406",
   "page_number": 372,
   "verse_text": "نِسَاؤُكُمْ حَرْثٌ لَكُمْ فَاتُوا حَرْثَكُمْ أَنَّى شِئْتُمْ",
   "reference_raw": "البقرة: ٢٢٣",
@@ -772,7 +772,7 @@
  {
   "quran_ref_id": "qrn-00059",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00432",
+  "passage_id": "psg-00408",
   "page_number": 374,
   "verse_text": "نِسَاؤُكُمْ حَرْثٌ",
   "reference_raw": "البقرة: ٢٢٣",
@@ -786,7 +786,7 @@
  {
   "quran_ref_id": "qrn-00060",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00433",
+  "passage_id": "psg-00409",
   "page_number": 375,
   "verse_text": "نِسَاؤُكُمْ حَرِّثْ لَكُمْ فَأْتُوا حَرَّثَكُمْ أَنَّى شِئْتُمْ",
   "reference_raw": "البقرة:٢٢٣",
@@ -800,7 +800,7 @@
  {
   "quran_ref_id": "qrn-00061",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00436",
+  "passage_id": "psg-00411",
   "page_number": 377,
   "verse_text": "فَأْتُوهُنَّ مِنْ حَيْثُ أَمَرَكُمُ اللهُ",
   "reference_raw": "البقرة: ٢٢٢",
@@ -814,7 +814,7 @@
  {
   "quran_ref_id": "qrn-00062",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00436",
+  "passage_id": "psg-00411",
   "page_number": 377,
   "verse_text": "فَأْتُوهُنَّ مِنْ حَيْثُ أَمَرَكُمُ اللهُ",
   "reference_raw": "البقرة: ٢٢٢",
@@ -828,7 +828,7 @@
  {
   "quran_ref_id": "qrn-00063",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00436",
+  "passage_id": "psg-00411",
   "page_number": 377,
   "verse_text": "مِنْ حَيْثُ أَمَرَكُمُ اللهُ",
   "reference_raw": null,
@@ -842,7 +842,7 @@
  {
   "quran_ref_id": "qrn-00064",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00436",
+  "passage_id": "psg-00411",
   "page_number": 377,
   "verse_text": "فَأْتُوا حَرَّكَكُمْ أَنَّى شِئْتُمْ",
   "reference_raw": "البقرة: ٢٢٣",
@@ -856,7 +856,7 @@
  {
   "quran_ref_id": "qrn-00065",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00436",
+  "passage_id": "psg-00411",
   "page_number": 377,
   "verse_text": "أَنَّى شِئْتُمْ",
   "reference_raw": null,
@@ -870,7 +870,7 @@
  {
   "quran_ref_id": "qrn-00066",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00438",
+  "passage_id": "psg-00412",
   "page_number": 378,
   "verse_text": "فَأْتُوا حَرَّكُمْ",
   "reference_raw": "البقرة: ٢٢٣",
@@ -884,7 +884,7 @@
  {
   "quran_ref_id": "qrn-00067",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00444",
+  "passage_id": "psg-00418",
   "page_number": 382,
   "verse_text": "وَجَاءَ أَهْلُ الْمَدِينَةِ يَسْتَبْشِرُونَ ٧٥ قَالَ إِنَّ هَٰٓؤُلَاءِ ضَيْفِي فَلَا نَفْضَحُونِ ٧٦ وَأَلْقُواْ ٱللَّهَ وَلَا تُخْزُونِ ٧٧ قَالُوٓا۟ أَوَلَمْ نَتَهَكَ عَنِ الْعَٰلَمِينَ ٧٨ قَالَ هَٰٓؤُلَاءِ بَنَاتِ إِن كُنتُمْ فَٰعِلِينَ ٧٩ لَعَمْرُكَ إِنَّهُمْ لَفِى سَكْرَتِهِمْ يَعْمَهُونَ ٨٠ فَأَخَذَتْهُمُ ٱلصَّيْحَةُ مُشْرِقِينَ",
   "reference_raw": "الحجر: ٦٧-٧٣",
@@ -898,7 +898,7 @@
  {
   "quran_ref_id": "qrn-00068",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00445",
+  "passage_id": "psg-00419",
   "page_number": 383,
   "verse_text": "آمْسِكْ عَلَيْكَ زَوْجَكَ وَآتَى ٱللَّهَ",
   "reference_raw": "الأحزاب:٣٧",
@@ -912,7 +912,7 @@
  {
   "quran_ref_id": "qrn-00069",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00446",
+  "passage_id": "psg-00420",
   "page_number": 384,
   "verse_text": "وَحَلَلٍ أَبْنَايِكُمُ الَّذِينَ مِنْ أَصْلَيْكُمْ",
   "reference_raw": "النساء: ٢٣",
@@ -926,7 +926,7 @@
  {
   "quran_ref_id": "qrn-00070",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00446",
+  "passage_id": "psg-00420",
   "page_number": 384,
   "verse_text": "مَا كَانَ مُحَمَّدٌ أَبَا آَحَدٍ مِّن رِجَالِكُمْ",
   "reference_raw": "الأحزاب: ٤٠",
@@ -940,7 +940,7 @@
  {
   "quran_ref_id": "qrn-00071",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00446",
+  "passage_id": "psg-00420",
   "page_number": 384,
   "verse_text": "وَمَا جَعَلَ أَدْعِيَاءَكُمْ أَبْنَاءَكُمْ ذَلِكُمْ قَوْلُكُم بِأَفْوَاهِكُمْ",
   "reference_raw": "الأحزاب: ٤",
@@ -954,7 +954,7 @@
  {
   "quran_ref_id": "qrn-00072",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00447",
+  "passage_id": "psg-00421",
   "page_number": 385,
   "verse_text": "كَذَلِكَ لِنَصْرِفَ عَنْهُ السُّو�َ وَالْفَحْشَاءَ إِنَّهُ مِنْ عِبَادِنَا الْمُخْلَصِينَ",
   "reference_raw": "يوسف: ٢٤",
@@ -968,7 +968,7 @@
  {
   "quran_ref_id": "qrn-00073",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00447",
+  "passage_id": "psg-00421",
   "page_number": 385,
   "verse_text": "وَأَصَبَحَ فُؤَادُ أُمِّ مُوسَى فَدِيًّا إِن كَادَتْ لَنُبْدِي بِهِ",
   "reference_raw": "القصص: ١٠",
@@ -982,7 +982,7 @@
  {
   "quran_ref_id": "qrn-00074",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00448",
+  "passage_id": "psg-00422",
   "page_number": 386,
   "verse_text": "هُوَ الَّذِي خَلَقَكُم مِّن نَّفْسٍ وَاحِدَةٍ وَجَعَلَ مِنْهَا زَوْجَهَا لِيَسْكَنَ إِلَيْهَا",
   "reference_raw": "الأعراف:١٨٩",
@@ -996,7 +996,7 @@
  {
   "quran_ref_id": "qrn-00075",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00450",
+  "passage_id": "psg-00424",
   "page_number": 388,
   "verse_text": "اَحْشُرُوا الَّذِينَ ظَلَمُوا وَأَزْوَٰجَهُمْ وَمَا كَانُوا يَعْبُدُونَ (١٢) مِن دُونِ اللَّهِ فَآهْدُوهُمْ إِلَى صِرَٰطِ الْجَحِيمِ",
   "reference_raw": "الصافات: ٢٢-٢٣",
@@ -1010,7 +1010,7 @@
  {
   "quran_ref_id": "qrn-00076",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00450",
+  "passage_id": "psg-00424",
   "page_number": 388,
   "verse_text": "وَإِذَا النَّفُوسُ زُوِّجَتْ",
   "reference_raw": "التكوير: ٧",
@@ -1024,7 +1024,7 @@
  {
   "quran_ref_id": "qrn-00077",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00455",
+  "passage_id": "psg-00429",
   "page_number": 392,
   "verse_text": "يُرِيدُ اللَّهُ أَن يُخَفِّفَ عَنكُمْ وَخُلِقَ الْإِنسَانُ ضَعِيفًا",
   "reference_raw": "النساء: ٢٨",
@@ -1038,7 +1038,7 @@
  {
   "quran_ref_id": "qrn-00078",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00491",
+  "passage_id": "psg-00462",
   "page_number": 424,
   "verse_text": "أَتَسْتَبْدِلُونَ الَّذِي هُوَ أَدْنَى بِالَّذِي هُوَ خَيْرٌ",
   "reference_raw": "البقرة: ٦١",
@@ -1052,7 +1052,7 @@
  {
   "quran_ref_id": "qrn-00079",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00495",
+  "passage_id": "psg-00466",
   "page_number": 428,
   "verse_text": "تُدَمِّرُكُلَّ شَيْءٍ بِآمْرَتِهَا",
   "reference_raw": "الأحقاف: ٢٥",
@@ -1066,7 +1066,7 @@
  {
   "quran_ref_id": "qrn-00080",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00515",
+  "passage_id": "psg-00485",
   "page_number": 446,
   "verse_text": "زُيِّنَ لِلنَّاسِ حُبُّ الشَّهَوَاتِ مِنَ النِّسَاءِ وَالْبَنِينَ وَالْقَنَطِيرِ الْمُقَنَطَرَةِ مِنَ الذَّهَبِ وَالْفِضَّةِ وَالْخَيْلِ الْمُسَوَّمَةِ وَالْأَنْعَمِ وَالْحَرْثِ",
   "reference_raw": "آل عمران: ١٤",
@@ -1080,7 +1080,7 @@
  {
   "quran_ref_id": "qrn-00081",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00517",
+  "passage_id": "psg-00487",
   "page_number": 448,
   "verse_text": "وَهُزِّيَ إِلَيْكِ بِمِنْعِ النَّخْلَةِ شَنَقِطْ عَلَيْكِ رُطَبًا جَنِيًّا",
   "reference_raw": "مريم: ٢٥-٢٦",
@@ -1094,7 +1094,7 @@
  {
   "quran_ref_id": "qrn-00082",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00518",
+  "passage_id": "psg-00488",
   "page_number": 449,
   "verse_text": "فَأَمَّا إِن كَانَ مِنَ الْمُقَرَّبِينَ",
   "reference_raw": null,
@@ -1108,7 +1108,7 @@
  {
   "quran_ref_id": "qrn-00083",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00518",
+  "passage_id": "psg-00488",
   "page_number": 449,
   "verse_text": "وَالْحَبُّ ذُو الْعَصْفِ وَالرَّيْحَانُ",
   "reference_raw": "الرحمن: ١٢",
@@ -1122,7 +1122,7 @@
  {
   "quran_ref_id": "qrn-00084",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00522",
+  "passage_id": "psg-00492",
   "page_number": 452,
   "verse_text": "فِيمَا فَٰكِهَةً وَنَخْلٌ وَرُمَّانٌ",
   "reference_raw": "الرحمن: ٦٨",
@@ -1136,7 +1136,7 @@
  {
   "quran_ref_id": "qrn-00085",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00525",
+  "passage_id": "psg-00495",
   "page_number": 455,
   "verse_text": "يُوقَدُ مِن شَجَرَةٍ مُبَٰرَكَةٍ زَيْتُونَةٍ لَا شَرَفِيَّةٍ وَلَا عَرَبِيَّةٍ يَكَادُ زَيْتُهَا يُضِيءُ وَلَوْ لَمْ تَمْسَسْهُ نَارٌ",
   "reference_raw": "النور: ٣٥",
@@ -1150,7 +1150,7 @@
  {
   "quran_ref_id": "qrn-00086",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00528",
+  "passage_id": "psg-00498",
   "page_number": 458,
   "verse_text": "وَيُسْقَوْنَ فِيهَا كَأْسًا كَانَ مِزَاجُهَا زَنَجِيلًا",
   "reference_raw": "الإنسان: ١٧",
@@ -1164,7 +1164,7 @@
  {
   "quran_ref_id": "qrn-00087",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00545",
+  "passage_id": "psg-00514",
   "page_number": 473,
   "verse_text": "فَمَا لَيثَ أَن جَاءَ بِعِجْلٍ حَنِيذٍ",
   "reference_raw": "هود: ٦٩",
@@ -1178,7 +1178,7 @@
  {
   "quran_ref_id": "qrn-00088",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00548",
+  "passage_id": "psg-00517",
   "page_number": 476,
   "verse_text": "وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى الْخَٰشِعِينَ",
   "reference_raw": "البقرة: ٤٥",
@@ -1192,7 +1192,7 @@
  {
   "quran_ref_id": "qrn-00089",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00548",
+  "passage_id": "psg-00517",
   "page_number": 476,
   "verse_text": "يَاأَيُّهَا الَّذِينَ ءَامَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ إِنَّ اللَّهَ مَعَ الصَّٰبِرِينَ",
   "reference_raw": "البقرة: ١٥٣",
@@ -1206,7 +1206,7 @@
  {
   "quran_ref_id": "qrn-00090",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00548",
+  "passage_id": "psg-00517",
   "page_number": 476,
   "verse_text": "وَأْمُرْ أَهْلَكَ بِالصَّلَاةِ وَاصْطَبِرْ عَلَيْهَا لَا نَسْأَلُكَ رِزْقًا نَّحْنُ نَرْزُقُكَ وَالْعَٰقِبَةُ لِلنَّقَوَى",
   "reference_raw": "طه: ١٣٢",
@@ -1220,7 +1220,7 @@
  {
   "quran_ref_id": "qrn-00091",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00551",
+  "passage_id": "psg-00519",
   "page_number": 478,
   "verse_text": "إِنَّ فِي ذَلِكَ لَآيَاتٍ لِكُلِّ صَبَّارٍ شُكُورٍ",
   "reference_raw": "إبراهيم: ٥",
@@ -1234,7 +1234,7 @@
  {
   "quran_ref_id": "qrn-00092",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00552",
+  "passage_id": "psg-00520",
   "page_number": 478,
   "verse_text": "وَلَئِن صَبَرْتُمْ لَهُوَ خَيْرٌ لِلصَّدِِّينَ",
   "reference_raw": "النحل:١٢٦",
@@ -1248,7 +1248,7 @@
  {
   "quran_ref_id": "qrn-00093",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00553",
+  "passage_id": "psg-00521",
   "page_number": 479,
   "verse_text": "يَاأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱصْبِرُواْ وَصَابِرُواْ وَرَابِطُواْ وَٱتَّقُواْ ٱللَّهَ لَعَلَّكُمْ تُفْلِحُونَ",
   "reference_raw": "آل عمران: ٢٠٠",
@@ -1262,7 +1262,7 @@
  {
   "quran_ref_id": "qrn-00094",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00555",
+  "passage_id": "psg-00523",
   "page_number": 481,
   "verse_text": "يَاأَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَذَّقُونَ",
   "reference_raw": "البقرة: ١٨٣",
@@ -1276,7 +1276,7 @@
  {
   "quran_ref_id": "qrn-00095",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00559",
+  "passage_id": "psg-00527",
   "page_number": 485,
   "verse_text": "إِذَا دُعِيْتُمْ فَادْخُلُوا فَإِذَا طَعِمْتُمْ فَانْتَشِرُوا وَلَا مُسْتَئِنِسِينَ لِحَدِيثٍ إِنَّ ذَلِكُمْ كَانَ يُؤْذِي الَّتِيَّ فَيَسْتَحْيِ. مِنكُمْ وَاللَّهُ لَا يَسْتَحْيِ. مِنَ الْحَقِّ",
   "reference_raw": "الأحزاب: ٥٣",
@@ -1290,7 +1290,7 @@
  {
   "quran_ref_id": "qrn-00096",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00560",
+  "passage_id": "psg-00528",
   "page_number": 486,
   "verse_text": "وَطَلْحٍ مَنْضُورٍ",
   "reference_raw": "الواقعة: ٢٩",
@@ -1304,7 +1304,7 @@
  {
   "quran_ref_id": "qrn-00097",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00561",
+  "passage_id": "psg-00529",
   "page_number": 487,
   "verse_text": "وَالنَّخْلَ بَاسِقَاتٍ لَهَا...",
   "reference_raw": null,
@@ -1318,7 +1318,7 @@
  {
   "quran_ref_id": "qrn-00098",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00561",
+  "passage_id": "psg-00529",
   "page_number": 487,
   "verse_text": "وَنَخْلِ طَلْعُهَا هَضِيمٌ",
   "reference_raw": "الشعراء:١٤٨",
@@ -1332,7 +1332,7 @@
  {
   "quran_ref_id": "qrn-00099",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "verse_text": "أَيَوَدُّ أَحَدُكُمْ أَن تَكُونَ لَهُ جَنَّةٌ مِن نَّخِيلٍ وَأَعْنَابٍ",
   "reference_raw": "البقرة: ٢٦٦",
@@ -1346,7 +1346,7 @@
  {
   "quran_ref_id": "qrn-00100",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "verse_text": "وَجَنَّتٍ مِنْ أَعْنَابٍ وَالزَّيْتُونَ وَالرُّمَّانَ",
   "reference_raw": "الأنعام: ٩٩",
@@ -1360,7 +1360,7 @@
  {
   "quran_ref_id": "qrn-00101",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "verse_text": "وَجَنَّتٌ مِنْ أَعْنَبٍ وَزَرْعٍ وَنَخِيلٌ صِنْوَانٌ وَغَيْرُ صِنْوَانٍ",
   "reference_raw": "الرعد: ٤",
@@ -1374,7 +1374,7 @@
  {
   "quran_ref_id": "qrn-00102",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "verse_text": "يُنْبِتُ لَكُمْ بِهِ الزَّرْعَ وَالزَّيْتُونَ وَالنَّخِيلَ وَالْأَعْنَبَ",
   "reference_raw": "النحل: ١١",
@@ -1388,7 +1388,7 @@
  {
   "quran_ref_id": "qrn-00103",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "verse_text": "وَمِن ثَمَرَتِ النَّخِيلِ وَالْأَغْنَبِ نَتَّخِذُونَ مِنْهُ سَكَرًا وَرِزْقًا حَسَنًا",
   "reference_raw": "النحل: ٦٧",
@@ -1402,7 +1402,7 @@
  {
   "quran_ref_id": "qrn-00104",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "verse_text": "أَوْ تَكُونَ لَكَ جَنَّةٌ مِن نَّخِيلٍ وَعِنَبٍ",
   "reference_raw": "الإسراء: ٩١",
@@ -1416,7 +1416,7 @@
  {
   "quran_ref_id": "qrn-00105",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "verse_text": "فَأَنْشَأْنَا لَكُمْ بِهِ جَنَّتٍ مِن نَّخِيلٍ وَأَعْنَبٍ",
   "reference_raw": "المؤمنون: ١٩",
@@ -1430,7 +1430,7 @@
  {
   "quran_ref_id": "qrn-00106",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "verse_text": "جَعَلْنَا لِأَحَدِهِمَا جَنَّتَيْنِ مِنْ أَعْنَبٍ وَحَفَفْنَاهُمَا بِنَخْلٍ",
   "reference_raw": "الكهف: ٣٢",
@@ -1444,7 +1444,7 @@
  {
   "quran_ref_id": "qrn-00107",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "verse_text": "وَجَعَلْنَا فِيهَا جَنَّتٍ مِن نَّخِيلٍ وَأَعْنَبٍ",
   "reference_raw": "يس: ٣٤",
@@ -1458,7 +1458,7 @@
  {
   "quran_ref_id": "qrn-00108",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "verse_text": "حَدَايِقَ وَأَعْنَابًا",
   "reference_raw": "النبأ: ٣٢",
@@ -1472,7 +1472,7 @@
  {
   "quran_ref_id": "qrn-00109",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00565",
+  "passage_id": "psg-00533",
   "page_number": 490,
   "verse_text": "وَعِنَاوَقَضَابًا",
   "reference_raw": "عبس: ٢٨",
@@ -1486,7 +1486,7 @@
  {
   "quran_ref_id": "qrn-00110",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00584",
+  "passage_id": "psg-00551",
   "page_number": 507,
   "verse_text": "وَنُنَزِّلُ مِنَ ٱلْقُرْءَانِ مَا هُوَ شِفَاءٌ وَرَحْمَةٌ لِّلْمُؤْمِنِينَ",
   "reference_raw": "الإسراء: ٨٢",
@@ -1500,7 +1500,7 @@
  {
   "quran_ref_id": "qrn-00111",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00584",
+  "passage_id": "psg-00551",
   "page_number": 507,
   "verse_text": "مِنَ",
   "reference_raw": null,
@@ -1514,7 +1514,7 @@
  {
   "quran_ref_id": "qrn-00112",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00584",
+  "passage_id": "psg-00551",
   "page_number": 507,
   "verse_text": "إِنَّا إِنَا ٱلنَّاسُ قَدْ جَاءَ فَكُمْ مَوْعِظَةٌ مِّن رَّبِّكُمْ وَشِفَاءٌ لِمَا فِي ٱلصُّدُورِ",
   "reference_raw": "يونس: ٥٧",
@@ -1528,7 +1528,7 @@
  {
   "quran_ref_id": "qrn-00113",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00585",
+  "passage_id": "psg-00552",
   "page_number": 508,
   "verse_text": "أَوَلَمْ يَكْفِهِمْ أَنَّا أَنزَلْنَا عَلَيْكَ الْكِتَابَ يُتْلَى عَلَيْهِمْ",
   "reference_raw": "العنكبوت: ٥١",
@@ -1542,7 +1542,7 @@
  {
   "quran_ref_id": "qrn-00114",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00590",
+  "passage_id": "psg-00557",
   "page_number": 513,
   "verse_text": "قُلْنَا يَٰنَارُ كُونِي بَرْدًا وَسَلَٰمًا عَلَىٰ إِبْرَٰهِيمَ ٦١ وَأَرَادُوا۟ بِهِۦ كَيْدࣰا فَجَعَلْنَٰهُمُ ٱلْأَخْسَرِينَ",
   "reference_raw": "الأنبياء: ٦٩-٧٠",
@@ -1556,7 +1556,7 @@
  {
   "quran_ref_id": "qrn-00115",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00591",
+  "passage_id": "psg-00558",
   "page_number": 514,
   "verse_text": "أَنَّهُمْ يَوْمَ يَرَوْنَ مَا يُوعَدُونَ لَمْ يَلْبَثُوْ إِلَّا سَاعَةً مِنْ تَهَارِ بَلَاحٌ",
   "reference_raw": "الأحقاف: ٣٥",
@@ -1570,7 +1570,7 @@
  {
   "quran_ref_id": "qrn-00116",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00591",
+  "passage_id": "psg-00558",
   "page_number": 514,
   "verse_text": "أَنَّهُمْ يَوْمَ يَرَوْنَهَا لَمْ يَلْبَثُوْ إِلَّا عَشِيَةً أَوْ ضُحَهَا",
   "reference_raw": "النازعات: ٤٦",
@@ -1584,7 +1584,7 @@
  {
   "quran_ref_id": "qrn-00117",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00593",
+  "passage_id": "psg-00559",
   "page_number": 515,
   "verse_text": "إِذَا السَّمَاءُ آنَشَقَّتْ (١) وَأَنَِتْ لِرَبِّهَا وَحُقَّتْ (٢) وَإِذَا الْأَرْضُ مُدَّتْ (٣) وَأَلْقَتْ مَا فِيهَا وَتَحَلَّتْ",
   "reference_raw": "الانشقاق: ١ - ٤",
@@ -1598,7 +1598,7 @@
  {
   "quran_ref_id": "qrn-00118",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00593",
+  "passage_id": "psg-00559",
   "page_number": 515,
   "verse_text": "وَقِيلَ يَتَأَرَضُ الْبَلْعِي مَاءَكِ وَيَنَسَمَاءُ أَقْلِعِي وَغِيضَ الْمَاءُ وَقُضِيَ الْأَمْرُ",
   "reference_raw": "هود: ٤٤",
@@ -1612,7 +1612,7 @@
  {
   "quran_ref_id": "qrn-00119",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00593",
+  "passage_id": "psg-00559",
   "page_number": 515,
   "verse_text": "يَمْحُوا اللَّهُ مَا يَشَاءُ وَيُثْبِتُ وَعِنْدَهُ، أُمُّ الْكِتَابِ",
   "reference_raw": "الرعد: ٣٩",
@@ -1626,7 +1626,7 @@
  {
   "quran_ref_id": "qrn-00120",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00593",
+  "passage_id": "psg-00559",
   "page_number": 515,
   "verse_text": "فَأَصَابَهَآ إِعْصَارٌ فِيهِ نَارٌ فَاحْتَرَقَتْ",
   "reference_raw": "البقرة: ٢٦٦",
@@ -1640,7 +1640,7 @@
  {
   "quran_ref_id": "qrn-00121",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00594",
+  "passage_id": "psg-00560",
   "page_number": 516,
   "verse_text": "قُلْ هُوَ الَّذِي أَنشَأَكُمْ وَجَعَلَ لَكُمُ السَّمْعَ وَالْأَبْصَارَ وَالْأَفَِْةَۖ قَلِيلًا مَا تَشْكُرُونَ",
   "reference_raw": "الملك:٢٣",
@@ -1654,7 +1654,7 @@
  {
   "quran_ref_id": "qrn-00122",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00594",
+  "passage_id": "psg-00560",
   "page_number": 516,
   "verse_text": "وَلَهُ مَا سَكَنَ فِي الْيَلِ وَالنَّهَارِۚ وَهُوَ السَّمِيعُ الْعَلِيمُ",
   "reference_raw": "الأنعام:١٣",
@@ -1668,7 +1668,7 @@
  {
   "quran_ref_id": "qrn-00123",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00594",
+  "passage_id": "psg-00560",
   "page_number": 516,
   "verse_text": "وَيَسَْٔلُونَكَ عَنِ الْجِبَالِ فَقُلْ يَنسِفُهَا رَبِّى نَسْفًا",
   "reference_raw": null,
@@ -1682,7 +1682,7 @@
  {
   "quran_ref_id": "qrn-00124",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00600",
+  "passage_id": "psg-00566",
   "page_number": 520,
   "verse_text": "طَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِيمَا كَسَبَتْ أَيْدِي النَّاسِ",
   "reference_raw": "الروم: ٤١",
@@ -1696,7 +1696,7 @@
  {
   "quran_ref_id": "qrn-00125",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00612",
+  "passage_id": "psg-00578",
   "page_number": 531,
   "verse_text": "وَأَمَدَدْنَٰهُم بِفَٰكِهَةٍ وَلَحْمٍ مِمَّا يَشْتَهُونَ",
   "reference_raw": "الطور: ٢٢",
@@ -1710,7 +1710,7 @@
  {
   "quran_ref_id": "qrn-00126",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00612",
+  "passage_id": "psg-00578",
   "page_number": 531,
   "verse_text": "وَلَحْمِ طَيْرٍ مِمَّا يَشْتَهُونَ",
   "reference_raw": "الواقعة: ٢١",
@@ -1724,7 +1724,7 @@
  {
   "quran_ref_id": "qrn-00127",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00618",
+  "passage_id": "psg-00584",
   "page_number": 537,
   "verse_text": "لِتَرْكَبُوهَا",
   "reference_raw": "النحل: ٨",
@@ -1738,7 +1738,7 @@
  {
   "quran_ref_id": "qrn-00128",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00624",
+  "passage_id": "psg-00590",
   "page_number": 543,
   "verse_text": "وَلَحْمٍ طَيْرٍ مِمَّا يَشْتَهُونَ",
   "reference_raw": "الواقعة: ٢١",
@@ -1752,7 +1752,7 @@
  {
   "quran_ref_id": "qrn-00129",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00632",
+  "passage_id": "psg-00598",
   "page_number": 551,
   "verse_text": "وَإِنَّ لَكُمْ فِي الْأَنْعَامِ لَعِبْرَةٌ شُتَقِيكُمْ مِمَّا فِي بُطُونِهِ مِنْ بَيْنِ فَرَثٍ وَدَمٍ لَبَّنَا خَالِصًا سَآئِعًا لِلشَّدِرِينَ",
   "reference_raw": "النحل: ٦٦",
@@ -1766,7 +1766,7 @@
  {
   "quran_ref_id": "qrn-00130",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00632",
+  "passage_id": "psg-00598",
   "page_number": 551,
   "verse_text": "فِيهَا أَنْهَرٌ مِنْ مَآءٍ غَيْرِ ءَاسِنٍ وَأَنْهَرٌ مِنْ لَبَنٍ لَمْ يَتَغَيَّرْ طَعْمُهُ",
   "reference_raw": "محمد: ١٥",
@@ -1780,7 +1780,7 @@
  {
   "quran_ref_id": "qrn-00131",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00653",
+  "passage_id": "psg-00617",
   "page_number": 570,
   "verse_text": "وَمِنَ النَّخْلِ مِن طَلْمِهَا قِنَوَانٌ دَانِيَةٌ وَجَنَّتٍ مِنْ أَعْنَابٍ",
   "reference_raw": "الأنعام: ٩٩",
@@ -1794,7 +1794,7 @@
  {
   "quran_ref_id": "qrn-00132",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00653",
+  "passage_id": "psg-00617",
   "page_number": 570,
   "verse_text": "وَالنَّخْلَ وَالزَّرْعَ مُخْلِفًا أُكُلُهُ",
   "reference_raw": "الأنعام: ١٤١",
@@ -1808,7 +1808,7 @@
  {
   "quran_ref_id": "qrn-00133",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00653",
+  "passage_id": "psg-00617",
   "page_number": 570,
   "verse_text": "وَحَفَفَتْهَا بِنَخْلٍ وَجَعَلْنَا بَيْنَهُمَا زَرْعًا",
   "reference_raw": "الكهف: ٣٢",
@@ -1822,21 +1822,7 @@
  {
   "quran_ref_id": "qrn-00134",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00655",
-  "page_number": 572,
-  "verse_text": "وَهُوَ رَبِّ إِلَيْكِ بِمِئَةِ الْخَلَةِ شَنَفِطْ عَلَيْكِ رُطَبًا جَنِيًّا",
-  "reference_raw": "مريم: ٢٥",
-  "surah_name": "مريم",
-  "surah_number": 19,
-  "ayah": 25,
-  "verification_status": "reference_parsed_unverified",
-  "classification_method": "bracket_and_span_parser_v1",
-  "release_status": "public"
- },
- {
-  "quran_ref_id": "qrn-00135",
-  "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00664",
+  "passage_id": "psg-00628",
   "page_number": 581,
   "verse_text": "وَأَبْنَتَا عَلَيْهِ شَجَرَةً مِنْ يَقْطِينٍ",
   "reference_raw": "الصافات: ١٤٦",
@@ -1848,9 +1834,9 @@
   "release_status": "public"
  },
  {
-  "quran_ref_id": "qrn-00136",
+  "quran_ref_id": "qrn-00135",
   "book_id": "al-tibb-al-nabawi",
-  "passage_id": "psg-00664",
+  "passage_id": "psg-00628",
   "page_number": 581,
   "verse_text": "شَجَرَةً مِنْ يَقْطِينٍ",
   "reference_raw": "الصافات: ١٤٦",

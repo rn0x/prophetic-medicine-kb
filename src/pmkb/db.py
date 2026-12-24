@@ -238,6 +238,13 @@ def build_database(db_path: str = "data/database/pmkb.sqlite", public_only: bool
             continue
         con.execute("INSERT INTO entity_mentions(entity_id,passage_id,page_number,alias_matched,match_method,confidence) VALUES (?,?,?,?,?,?)",
                     (m["entity_id"], m["passage_id"], m["page_number"], m.get("alias_matched"), m.get("match_method"), m.get("confidence")))
+    if public_only:
+        # Public-scope counters only: mentions/pages outside pp. 11-598 are never reflected here.
+        con.execute("""UPDATE entities SET
+            mentions = COALESCE((SELECT COUNT(*) FROM entity_mentions m WHERE m.entity_id = entities.entity_id), 0),
+            passage_count = COALESCE((SELECT COUNT(DISTINCT m.passage_id) FROM entity_mentions m WHERE m.entity_id = entities.entity_id), 0),
+            page_count = COALESCE((SELECT COUNT(DISTINCT m.page_number) FROM entity_mentions m WHERE m.entity_id = entities.entity_id), 0),
+            first_page = (SELECT MIN(m.page_number) FROM entity_mentions m WHERE m.entity_id = entities.entity_id)""")
 
     # claims
     for c in claims:
