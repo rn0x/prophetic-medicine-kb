@@ -108,6 +108,13 @@ def get_entity(entity_id: str, con: sqlite3.Connection | None = None) -> dict[st
     e["passages"] = [dict(r) for r in con.execute(
         "SELECT p.passage_id, p.page_number, p.section_id, p.text FROM entity_mentions m JOIN passages p ON p.passage_id = m.passage_id "
         "WHERE m.entity_id = ? GROUP BY p.passage_id ORDER BY p.order_index LIMIT 8", (entity_id,))]
+    try:
+        tv = con.execute(
+            "SELECT verification_status, accepted_name, rank, family, gbif_usage_key, inat_taxon_id, pubchem_cid "
+            "FROM taxonomy_verifications WHERE entity_id = ?", (entity_id,)).fetchone()
+        e["taxonomy_verification"] = dict(tv) if tv else None
+    except sqlite3.OperationalError:
+        e["taxonomy_verification"] = None  # older DB without the v0.2.0 table
     if own:
         con.close()
     return e
@@ -123,7 +130,18 @@ def search_cli(query: str, kind: str = "all", limit: int = 10) -> str:
         lines.append(f"■ العنصر: {full['name_ar']} ({full['entity_id']}) — {full['entity_type']} / {full['category_id']}")
         lines.append("  الأسماء: " + "، ".join(full["aliases"][:8]))
         if full.get("scientific_name"):
-            lines.append(f"  الاسم العلمي (ترشيح): {full['scientific_name']} [{full['scientific_name_status']}]")
+            lines.append(f"  الاسم العلمي (درجة تعريف المعجم): {full['scientific_name']} [{full['scientific_name_status']}]")
+            tv = full.get("taxonomy_verification")
+            if tv:
+                src = []
+                if tv.get("gbif_usage_key"):
+                    src.append(f"GBIF {tv['gbif_usage_key']}")
+                if tv.get("inat_taxon_id"):
+                    src.append(f"iNaturalist {tv['inat_taxon_id']}")
+                if tv.get("pubchem_cid"):
+                    src.append(f"PubChem CID {tv['pubchem_cid']}")
+                lines.append(f"  التحقق الخارجي للاسم: {tv['verification_status']} → {tv['accepted_name']} ({tv['rank']}, {tv['family']})"
+                             + (f" · {' · '.join(src)}" if src else ""))
         if full.get("card") and full["card"].get("summary_ar"):
             lines.append("  الخلاصة (اقتباس من الكتاب): " + full["card"]["summary_ar"])
         lines.append(f"  الذكر: {full['mentions']} إشارة في {full['passage_count']} مقطع؛ الصفحات: {full['pages'][:12] if isinstance(full['pages'], list) else full['pages']}")
