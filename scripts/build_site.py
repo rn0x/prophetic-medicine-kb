@@ -1680,7 +1680,12 @@ LIMIT 8;'''
             if not src.exists():
                 return
             dst = dl / name
-            shutil.copyfile(src, dst)
+            if src.suffix.lower() in (".md", ".sql", ".txt", ".cff", ".json") and name != "pmkb_public.sqlite":
+                # Normalise text downloads to LF so checkout EOL conversion can never change their size/hash.
+                data = src.read_bytes().replace(b"\r\n", b"\n").replace(b"\r", b"\n")
+                dst.write_bytes(data)
+            else:
+                shutil.copyfile(src, dst)
             entries.append({"name": name, "title": title, "desc": desc, "icon": ic, "group": group, "href": f"downloads/{name}",
                             "size": dst.stat().st_size, "sha256": sha256_file(dst), "meta": meta})
 
@@ -1738,7 +1743,7 @@ LIMIT 8;'''
             src = ROOT / src_rel
             if src.exists():
                 dst = dl / name
-                shutil.copyfile(src, dst)
+                dst.write_bytes(src.read_bytes().replace(b"\r\n", b"\n").replace(b"\r", b"\n"))
                 entries.append({"name": name, "title": title, "desc": "ملف مباشر من مستندات المشروع.", "icon": ic, "group": "docs", "href": f"downloads/{name}",
                                 "size": dst.stat().st_size, "sha256": sha256_file(dst), "meta": "ملف نصي"})
         self.downloads = entries

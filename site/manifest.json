@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:22:39+00:00",
+ "generated_at": "2026-12-24T17:31:51+00:00",
  "base_url": "https://rn0x.github.io/prophetic-medicine-kb",
  "version": "0.3.0",
  "counts": {
@@ -29,8 +29,8 @@
   },
   {
    "name": "schema.sql",
-   "size": 13018,
-   "sha256": "4121f720330dd324f377aa8d81a7088b43262d7516b616b733db1de826c49e2a"
+   "size": 12527,
+   "sha256": "bab465c6c6775e00b0016eaee6a83b2f16addd8509d27b517b66afe8d891334f"
   },
   {
    "name": "pmkb-public-jsonl.zip",
@@ -69,13 +69,13 @@
   },
   {
    "name": "pmkb-public-docs.zip",
-   "size": 49851,
-   "sha256": "dcdb61f5d4a26943b94f14b665710b496c6e91532ad324a8ec2115ef7c9819a6"
+   "size": 49862,
+   "sha256": "0ed79a8f5adc8b259094292e8c7d7a3109cb274f8bb0d9a2e9c2a229d7dc2c91"
   },
   {
    "name": "ATTRIBUTION.md",
-   "size": 54319,
-   "sha256": "da63f30420e9592a62056a538a5d5409e63f1173dc04476aa52000e21ecb6b7d"
+   "size": 54025,
+   "sha256": "26efb392b5a4a966389706747f7e041f2ed0174588e0802435051d633371be00"
   },
   {
    "name": "LICENSE-DATA.txt",
@@ -94,13 +94,13 @@
   },
   {
    "name": "coverage-report.md",
-   "size": 11074,
-   "sha256": "74edc9fb485e131619fa7850633fdac0b21dfca1e2d24e31526c6d637e339172"
+   "size": 10919,
+   "sha256": "27d466aa6bf1340375ecc1b0937ab6ec2dac8fd9da73f21fc9d91a78c330000d"
   },
   {
    "name": "verification-report.md",
-   "size": 14365,
-   "sha256": "f1e1b03ca5055b388b231e3907378efe1a14dab8d21b39b92c4478d42621f06e"
+   "size": 14287,
+   "sha256": "e71ab6a70af5e090824b87bb5e0f865c877467153dbf1ee6ae0666baf926b15a"
   }
  ],
  "files": {
