@@ -48,6 +48,8 @@ OUT = ROOT / "site"
 SRC = ROOT / "site_src"
 IMG_OUT = OUT / "assets" / "img"
 
+PDF_ASSET_NAME = "al-tibb-al-nabawi-original-scan.pdf"  # source scan attached to GitHub Releases (not in git, >100 MB)
+PDF_SIZE_MB = 137
 TASH_RE = re.compile(r"[\u064B-\u065F\u0670\u0640]")
 AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "0123456789" * 2)
 # No emoji in any generated page (house style): strip emoji/zwj/variation selectors from external credit strings.
@@ -213,6 +215,7 @@ class Site:
                      or self.cfg.get("base_url") or "https://tibb-nabawi.i8x.net").rstrip("/")
         self.repo = (self.cfg.get("repo_url") or "https://github.com/rn0x/prophetic-medicine-kb").rstrip("/")
         self.version = config.VERSION
+        self.pdf_url = f"{self.repo}/releases/download/v{self.version}/{PDF_ASSET_NAME}"
         self.build_date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
         self.load()
         self.pages: list[dict[str, Any]] = []
@@ -1772,6 +1775,7 @@ LIMIT 8;'''
         body += f'''<section class="section" id="downloads"><div class="container">
 <div class="notice notice-emerald">{icon("info", 18)}<div><strong>النطاق:</strong> هذه الملفات مبنية من التصدير العام فقط (ص 11–598). لا تتضمن مقدمات الطبعة (1–10) ولا الفهرس (599–617) ولا حواشي المحقق التحريرية ولا صور المسح. <strong>النص التراثي</strong> للمؤلف في الملك العام، و<strong>البيانات المنظمة</strong> بإعداد المشروع تحت CC BY 4.0، و<strong>الصور</strong> بحسب ترخيص كل ملف.</div></div>
 {cards_html}
+<div class="panel" style="margin-top:1.2rem"><h2 class="panel-title">{icon("file", 18)} النسخة المصورة الأصلية (PDF)</h2><p class="small muted">المصدر الأصلي الذي بُني عليه المشروع: 617 صفحة سكان بلا طبقة نصية ({PDF_SIZE_MB} MB)، مرفقة كأصل في إصدار GitHub Releases كمرجع للمصدر. لا يشمله ترخيص CC BY 4.0 للبيانات المنظمة؛ حقوق الطبعة ومقدماتها وفهرسها وحواشيها وصور مسحها لجهة الطبعة. الملفات أعلاه (SQLite والتصديرات) هي النطاق العام النظيف (ص 11–598).</p><div class="cta-row"><a class="btn btn-soft btn-sm" href="{esc(self.pdf_url)}" target="_blank" rel="noopener">{icon("download", 14)} تنزيل PDF الأصلي ({PDF_SIZE_MB} MB)</a><a class="btn btn-soft btn-sm" href="{esc(self.repo)}/releases/latest" target="_blank" rel="noopener">{icon("external", 14)} صفحة الإصدار</a></div></div>
 <div class="panel" style="margin-top:1.5rem"><h2 class="panel-title">{icon("terminal", 18)} نسخة الإصدار الكاملة</h2><p class="small muted">يمكنك أيضاً الحصول على جميع الملفات مع الكود والوثائق من صفحة الإصدارات على GitHub، أو استنساخ المستودع وتشغيل الموقع محلياً بأمر <code>python -m http.server 8000</code>.</p><div class="cta-row"><a class="btn btn-soft btn-sm" href="{esc(self.repo)}/releases/latest" target="_blank" rel="noopener">{icon("external", 14)} الإصدارات على GitHub</a><a class="btn btn-soft btn-sm" href="{esc(self.repo)}" target="_blank" rel="noopener">{GITHUB_SVG} المستودع الكامل</a></div></div>
 </div></section>
 <section class="section section-alt" id="usage"><div class="container">
@@ -1949,8 +1953,8 @@ python -m http.server 8000
 <p>موسوعة رقمية مفتوحة المصدر تحوّل كتاب <strong>«الطب النبوي» لابن قيم الجوزية</strong> (ت 751هـ / 1350م) من نسخة مصوّرة (617 صفحة، بلا طبقة نصية) إلى ثلاث طبقات بيانات: نص خام ناتج OCR محلي، ثم نص منظّم إلى فصول وأقسام ومقاطع، ثم معرفة مختصرة (عناصر، بطاقات اقتباسية، ادعاءات مصنّفة، أحاديث، مراجع قرآنية، علاقات تلازم، ملاحظات سلامة). تُنشر الطبقات العامة فقط (صفحات 11–598) بصيغ SQLite و JSON و JSONL و CSV و Parquet ومجموعة RAG ومجموعة تدريب.</p>
 <h2>2. المصدر والنطاق</h2>
 <ul>
-<li><strong>المصدر:</strong> «الطب النبوي لابن القيم الجوزية — مصور.pdf» (617 صفحة، SHA-256 موثق في <code>config/book.json</code>). الكتاب الثاني المكتشف («مختصر الطب النبوي») كتاب مختلف ولم يُدمج.</li>
-<li><strong>النطاق العام:</strong> صفحات 11–598 (متن المؤلف). <strong>مستبعد محلياً:</strong> صفحات 1–10 (مقدمات الطبعة/المحقق)، وصفحات 599–617 (الفهرس)، وحواشي المحقق التحريرية، وصور المسح، و<a href="{self.repo}" target="_blank" rel="noopener">الملف الأصلي</a>.</li>
+<li><strong>المصدر:</strong> «الطب النبوي لابن القيم الجوزية — مصور.pdf» (617 صفحة، SHA-256 موثق في <code>config/book.json</code>). <a href="{esc(self.pdf_url)}" target="_blank" rel="noopener">النسخة المصورة الأصلية (PDF، {PDF_SIZE_MB} MB)</a> مرفقة كأصل في GitHub Releases كمرجع للمصدر ولا يغطيها ترخيص البيانات. الكتاب الثاني المكتشف («مختصر الطب النبوي») كتاب مختلف ولم يُدمج.</li>
+<li><strong>النطاق العام:</strong> صفحات 11–598 (متن المؤلف). <strong>مستبعد من البيانات المنظمة والموقع:</strong> صفحات 1–10 (مقدمات الطبعة/المحقق)، وصفحات 599–617 (الفهرس)، وحواشي المحقق التحريرية، وصور المسح.</li>
 <li><strong>الصفحات التي لا نص فيها:</strong> ص40 (لوحة فوتوغرافية كاملة)، وص614–616 (بيضاء/باهتة)، وص238 و406 (شبح باهت غير مقروء، حبر أقل من 1%) — رُوجعت وقُبلت كـ«لا نص» ورُفض النص الهلوسي المسجل فيها.</li>
 </ul>
 <h2>3. OCR والمراجعة</h2>

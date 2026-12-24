@@ -74,10 +74,11 @@ A research/educational heritage project that turns a scanned, image-only PDF (61
 | [Training set](site/downloads/pmkb-public-training.zip) | 1427 deterministic extractive QA items (train/val/test + dataset card) |
 | [Images](site/downloads/pmkb-public-images.zip) | 240 images + manifest + `ATTRIBUTION.md` |
 | [Docs & licenses](site/downloads/pmkb-public-docs.zip) | README, attribution, licenses, reports |
+| [Original scanned PDF](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/al-tibb-al-nabawi-original-scan.pdf) | The source scan the project was built from: 617 pages, no text layer — attached to the release as a source reference | PDF · 137 MB |
 
 - All files are also listed with sizes and SHA-256 checksums on the site's data page: [site/data/index.html](site/data/index.html), together with copy-ready **SQL · Python · Node.js · Android (Kotlin) · RAG · CLI** examples.
 - Release archives: [GitHub Releases](https://github.com/rn0x/prophetic-medicine-kb/releases/latest); the live count of release downloads is shown in the `release downloads` badge at the top.
-- **Scope:** the public-domain author text only (pp. 11–598). Edition front matter (1–10), the index (599–617), editor footnotes, scan images and the source PDF are **not** published.
+- **Scope:** the public-domain author text only (pp. 11–598). Edition front matter (1–10), the index (599–617), editor footnotes and scan images are not included in the clean dataset. The **original scanned PDF** is attached to the GitHub Release as a source reference only; it is not covered by the CC BY 4.0 data license and the edition's own material remains the edition rights holder's.
 
 ## <img src="docs/assets/icons/terminal.svg" width="22" height="22" alt=""> Quick start
 
@@ -160,7 +161,7 @@ More: [examples/README.md](examples/README.md) · [docs/integration.md](docs/int
 | **Project-created structured data** (entities, cards, claims, relations, verification metadata, RAG/training) | **CC BY 4.0** | [LICENSE-DATA](LICENSE-DATA) |
 | **External images** | **CC0 / Public Domain / CC BY / CC BY-SA** per file with attribution | [ATTRIBUTION.md](ATTRIBUTION.md) |
 | **Fonts** (Amiri · IBM Plex Sans Arabic · Noto Naskh Arabic for honorific ligatures) | **SIL OFL 1.1** | [LICENSE-NOTICE.md](site/assets/fonts/LICENSE-NOTICE.md) |
-| **Edition matter** (front matter 1–10, index 599–617, editor footnotes, scan images, PDF) | unresolved rights — **local only, not published** | [data/release_policy.json](data/release_policy.json) |
+| **Edition matter** (front matter 1–10, index 599–617, editor footnotes, scan images) | unresolved rights — **not included in the dataset/site**; the original PDF is attached to the release as a source reference only | [data/release_policy.json](data/release_policy.json) |
 
 ## <img src="docs/assets/icons/alert.svg" width="22" height="22" alt=""> Known limitations
 

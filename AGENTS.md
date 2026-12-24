@@ -82,7 +82,7 @@ python -m pytest -q                    # الاختبارات (47)
 
 ## 6. سياسة النشر (data/release_policy.json)
 - **عام:** صفحات 11–598 + البطاقات والعناصر والادعاءات والأحاديث والمراجع القرآنية والعلاقات المحسوبة منها + 219 صورة حرة مرتبطة بالعناصر العامة + تحقق 86 اسماً + RAG 596 + تدريب 1,427.
-- **محلي فقط (مستبعد من Git):** صفحات 1–10 و599–617، `data/raw/`، `data/processed/` (يشمل `footnotes_local.jsonl`)، `data/knowledge/`، `data/database/`، `data/exports/all/`، `data/images/book/`، `data/images/manifest.json`، `data/images/book_candidates.json`، كاش/حالة الإثراء، PDF الأصلي، `tools/`، وتلميحات الحواشي.
+- **محلي فقط (مستبعد من Git):** صفحات 1–10 و599–617، `data/raw/`، `data/processed/` (يشمل `footnotes_local.jsonl`)، `data/knowledge/`، `data/database/`، `data/exports/all/`، `data/images/book/`، `data/images/manifest.json`، `data/images/book_candidates.json`، كاش/حالة الإثراء، `tools/`، وتلميحات الحواشي. **ملف PDF الأصلي لا يدخل شجرة Git (>100MB)؛ يُرفق كأصل إصدار (release asset) على GitHub Releases باسم `al-tibb-al-nabawi-original-scan.pdf` كمرجع للمصدر.**
 - **التراخيص:** الكود MIT (`LICENSE`) · النص التراثي (متن المؤلف) ملك عام · البيانات المنظمة بإعداد المشروع CC BY 4.0 (`LICENSE-DATA`) · الصور بحسب كل ملف (`ATTRIBUTION.md`) · الخطوط SIL OFL 1.1.
 - **`site/`** يُبنى من `data/exports/public/` + `data/images/external/` + `data/images/external_manifest.json` + `ATTRIBUTION.md` فقط؛ لا يقرأ `data/knowledge/` أو `data/raw/` أو `data/processed/` أو `data/database/`.
 

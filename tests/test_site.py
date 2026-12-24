@@ -306,6 +306,11 @@ def test_custom_domain_cname_and_site_domain_seo():
     assert (SITE / "index.html").stat().st_size < 120_000
     assert (SITE / "cards/index.html").stat().st_size < 600_000
     assert "PMKB Honorifics" in (SITE / "assets/css/site.css").read_text(encoding="utf-8")
+    # the original scan PDF (too large for git) is linked from the data/about pages and READMEs via Releases
+    pdf = "al-tibb-al-nabawi-original-scan.pdf"
+    assert pdf in (SITE / "data/index.html").read_text(encoding="utf-8")
+    assert pdf in (SITE / "about/index.html").read_text(encoding="utf-8")
+    assert pdf in (ROOT / "README.md").read_text(encoding="utf-8") and pdf in (ROOT / "README_EN.md").read_text(encoding="utf-8")
 
 
 def test_social_and_brand_assets_correct_size():

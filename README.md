@@ -74,10 +74,11 @@
 | [مجموعة التدريب](site/downloads/pmkb-public-training.zip) | 1427 مثالاً استخراجياً حتمياً (train/val/test + بطاقة) | ZIP |
 | [الصور الحرة](site/downloads/pmkb-public-images.zip) | 240 صورة + بيانات المصادر + `ATTRIBUTION.md` | ZIP |
 | [الوثائق والتراخيص](site/downloads/pmkb-public-docs.zip) | README والنسب والتراخيص والتقارير | ZIP |
+| [النسخة المصورة الأصلية (PDF)](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/al-tibb-al-nabawi-original-scan.pdf) | المصدر الأصلي الذي بُني عليه المشروع: 617 صفحة سكان بلا طبقة نصية — مرفق بالإصدار كمرجع للمصدر | PDF · 137 MB |
 
 - كل الملفات متاحة أيضاً في صفحة التحميل [site/data/index.html](site/data/index.html) ومع أحجام وبصمات SHA-256، ومعها أمثلة **SQL · Python · Node.js · Android (Kotlin) · RAG · CLI**.
 - الإصدار الحالي وأرشيفاته الكاملة على [GitHub Releases](https://github.com/rn0x/prophetic-medicine-kb/releases/latest)، وعدد تنزيلات الإصدارات يظهر حياً في شارة `release downloads` أعلى الصفحة.
-- **نطاق الملفات:** النص التراثي للمؤلف (ص 11–598) فقط. لا تشمل مقدمات الطبعة (1–10)، ولا الفهرس (599–617)، ولا حواشي المحقق التحريرية، ولا صور المسح، ولا الملف الأصلي.
+- **نطاق الملفات:** النص التراثي للمؤلف (ص 11–598) فقط. لا تشمل مقدمات الطبعة (1–10)، ولا الفهرس (599–617)، ولا حواشي المحقق التحريرية، ولا صور المسح. **النسخة المصورة الأصلية (PDF)** مرفقة كأصل بإصدار GitHub Releases (كمرجع للمصدر) ولا يغطيها ترخيص CC BY 4.0 للبيانات؛ حقوق الطبعة ومقدماتها وفهرسها وحواشيها وصور مسحها لجهة الطبعة.
 
 ## <img src="docs/assets/icons/terminal.svg" width="22" height="22" alt=""> بدء سريع
 
@@ -221,7 +222,7 @@ db.close()
 | **البيانات المنظمة** (عناصر، بطاقات، ادعاءات، علاقات، تحقق، RAG، تدريب) | **CC BY 4.0** — استخدام تجاري وتعديل وتوزيع مع النسب | [LICENSE-DATA](LICENSE-DATA) |
 | **الصور الخارجية** | **CC0 / Public Domain / CC BY / CC BY-SA** لكل ملف على حدة مع النسب | [ATTRIBUTION.md](ATTRIBUTION.md) |
 | **الخطوط** (Amiri · IBM Plex Sans Arabic · Noto Naskh Arabic لأيقونات التحية) | **SIL OFL 1.1** | [LICENSE-NOTICE.md](site/assets/fonts/LICENSE-NOTICE.md) |
-| **مواد الطبعة** (مقدمات 1–10، فهرس 599–617، حواشي المحقق، صور المسح، PDF) | غير محسومة الحقوق — **محلية فقط وغير منشورة** | [data/release_policy.json](data/release_policy.json) |
+| **مواد الطبعة** (مقدمات 1–10، فهرس 599–617، حواشي المحقق، صور المسح) | غير محسومة الحقوق — **غير منشورة ضمن البيانات/الموقع**؛ ملف PDF الأصلي مرفق بملف الإصدار كمرجع للمصدر فقط | [data/release_policy.json](data/release_policy.json) |
 
 **النسب المقترح للبيانات:** «موسوعة الطب النبوي — Prophetic-Medicine-KB contributors (2026)، الإصدار 0.3.0، https://github.com/rn0x/prophetic-medicine-kb، رخصة البيانات CC BY 4.0. المصدر: الطب النبوي لابن قيم الجوزية (الملك العام).»
 

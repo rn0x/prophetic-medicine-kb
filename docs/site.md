@@ -56,6 +56,7 @@ python -m http.server 8000
 - **النطاق المخصص:** `base_url` في `config/site.json` هو `https://tibb-nabawi.i8x.net`، ويولّد `build_site.py` الملف `site/CNAME` تلقائياً من المضيف. في إعدادات DNS للنطاق `i8x.net` أضف سجلاً: `CNAME` · الاسم `tibb-nabawi` · الهدف `rn0x.github.io` (وضع DNS only إن كان النطاق على Cloudflare). في GitHub: `Settings → Pages → Custom domain: tibb-nabawi.i8x.net` ثم `Enforce HTTPS` بعد إصدار الشهادة.
 - إن أردت استضافة الموقع على نطاق آخر أو مستودع مختلف، عدّل `base_url` (أو مرّر `SITE_BASE_URL` عند البناء) ثم أعد البناء؛ يُحدَّث `CNAME` و`canonical` و`sitemap.xml` و`robots.txt` و`llms.txt` وJSON-LD معاً. الروابط الداخلية نسبية.
 - ملف `.nojekyll` موجود داخل `site/` حتى لا يتجاوز Jekyll أي مسار.
+- صفحة `data/` وصفحة `about/` تربطان النسخة المصورة الأصلية (PDF) المرفقة كأصل في GitHub Releases كمرجع للمصدر؛ وهي ليست ضمن ملفات التحميل المتتبعة في `site/downloads/`.
 
 ## SEO والروابط الدائمة
 

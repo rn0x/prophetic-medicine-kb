@@ -11,6 +11,7 @@
 - **إصلاح عرض الأقواس والتحيات:** أُعيد بناء خطوط Amiri/Plex من TTFs الأصلية لتشمل القوسين `(` و`)` معاً (كان القوس `)` مفقوداً من مقتطف Fontsource فظهر `(١).` بقوسين متشابهين رغم سلامة النص المنسوخ)، وأُضيف `pmkb-honorifics.woff2` (Noto Naskh Arabic، `unicode-range` محدود) لأيقونات التحية `﵀–﵄` و`﷿`.
 - **README جديد:** `README.md` عربي غني بالصور والجداول والشارات (منها شارتا `release downloads` و`release` الديناميكيتان من GitHub Releases) والأيقونات، و`README_EN.md` إنجليزي، وتقليل ملفات README المتفرقة (حذف `README_AR.md`، وتحويل ملفات docs/examples الداخلية إلى ملفات مسطحة).
 - **تراخيص:** الكود MIT · النص التراثي ملك عام · البيانات المنظمة CC BY 4.0 · الصور بحسب كل ملف (`LICENSE-DATA` و`CITATION.cff` و`data/release_policy.json` محدّثة) · خطوط SIL OFL 1.1.
+- **المصدر الأصلي (PDF):** أُرفق PDF المصوّر (617 صفحة، 137 MB) كأصل (release asset) في GitHub Releases باسم `al-tibb-al-nabawi-original-scan.pdf` بعد استبعاده من شجرة Git (>100MB)، مع رابط في README والموقع؛ لا يغطيه ترخيص CC BY 4.0.
 - **تقارير:** `docs/verification-report.md`، `docs/site.md`، `docs/release-notes-v0.3.0.md`؛ **27/27 فحص قبول** و**47 اختبار pytest**؛ تحديث `AGENTS.md` و`THIRD_PARTY_NOTICES.md` وسير عمل CI/الإصدار.
 
 ### Changed (v0.3.0)

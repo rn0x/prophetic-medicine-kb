@@ -52,7 +52,8 @@
       "reason": "صور وزخارف الطبعة الحديثة وحقوقها غير محسومة (publication_status=needs_review)"
     },
     "original_pdf": {
-      "reason": "لا يُرفع ملف PDF الأصلي إلى المستودع"
+      "reason": "لا يُرفع ملف PDF الأصلي داخل شجرة Git (>100MB وحقوق الطبعة غير محسومة)؛ يُرفق كأصل إصدار (release asset) باسم al-tibb-al-nabawi-original-scan.pdf على GitHub Releases بوسم الإصدار كمرجع للمصدر، ولا يشمله ترخيص CC BY 4.0 للبيانات.",
+      "release_asset": "al-tibb-al-nabawi-original-scan.pdf"
     },
     "raw_ocr_and_all_exports": {
       "paths": [

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:13:25+00:00",
+ "generated_at": "2026-12-24T18:30:24+00:00",
  "base_url": "https://tibb-nabawi.i8x.net",
  "version": "0.3.0",
  "counts": {
@@ -69,8 +69,8 @@
   },
   {
    "name": "pmkb-public-docs.zip",
-   "size": 51094,
-   "sha256": "a655b0b65ee5c50f249d23bc8c3c1eb6f6d221c4dc11091755fe862fb03f4e08"
+   "size": 51856,
+   "sha256": "a4630de333cbd4fad1c6d9b5320e03e9c0975ae5052ed2bb11dfff73149a6abd"
   },
   {
    "name": "ATTRIBUTION.md",
@@ -79,8 +79,8 @@
   },
   {
    "name": "LICENSE-DATA.txt",
-   "size": 5162,
-   "sha256": "4ac30ddb07f448025a41305016a2de56c16e87c17768980b0582af507350c46d"
+   "size": 5502,
+   "sha256": "923ef90ccec01180252894c9ea5e781d2a1ea525f55e5b0859c8dc2ed77bbe3a"
   },
   {
    "name": "LICENSE.txt",
@@ -99,8 +99,8 @@
   },
   {
    "name": "verification-report.md",
-   "size": 15446,
-   "sha256": "23a4e0ed0da2cdf9f0cc6be7f2193c1d7494856007db123df9aade5e3a2894f0"
+   "size": 15660,
+   "sha256": "37eaa72f0010deb491a690fe3d9900d523c9d05e52d56a3ef8d9dc0d6f5af9ac"
   }
  ],
  "files": {

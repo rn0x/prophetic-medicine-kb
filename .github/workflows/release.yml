@@ -12,8 +12,8 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Install package
@@ -31,14 +31,20 @@ jobs:
           cp ATTRIBUTION.md LICENSE LICENSE-DATA CITATION.cff README.md README_EN.md dist/
           (cd dist && sha256sum * > SHA256SUMS.txt)
           ls -lh dist
-      - name: Create GitHub release
+      - name: Create or update GitHub release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           TAG="${GITHUB_REF_NAME}"
           NOTES="docs/release-notes-${TAG}.md"
           if [ ! -f "$NOTES" ]; then NOTES="docs/verification-report.md"; fi
-          gh release create "$TAG" dist/* \
-            --title "Prophetic Medicine Knowledge Base ${TAG}" \
-            --notes-file "$NOTES" \
-            --verify-tag
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            # Idempotent re-run (e.g. tag moved): refresh generated bundles and notes; extra source assets stay.
+            gh release upload "$TAG" dist/* --clobber
+            gh release edit "$TAG" --title "Prophetic Medicine Knowledge Base ${TAG}" --notes-file "$NOTES"
+          else
+            gh release create "$TAG" dist/* \
+              --title "Prophetic Medicine Knowledge Base ${TAG}" \
+              --notes-file "$NOTES" \
+              --verify-tag
+          fi
