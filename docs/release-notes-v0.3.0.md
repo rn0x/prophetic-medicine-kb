@@ -18,9 +18,9 @@
 | [al-tibb-al-nabawi-original-scan.pdf](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/al-tibb-al-nabawi-original-scan.pdf) | النسخة المصورة الأصلية (617 صفحة، بلا طبقة نصية) — مرجع للمصدر | 137 MB |
 | [pmkb_public.sqlite](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/pmkb_public.sqlite) | قاعدة SQLite العامة + بحث FTS5 | 15.3 MB |
 | [JSON](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/pmkb-public-json.zip) · [JSONL](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/pmkb-public-jsonl.zip) · [CSV](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/pmkb-public-csv.zip) · [Parquet](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/pmkb-public-parquet.zip) | التصديرات المنظمة كاملة | 2 MB لكل ملف |
-| [pmkb-public-rag.zip](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/pmkb-public-rag.zip) | مجموعة RAG (596 مقطعاً) | 338 KB |
-| [pmkb-public-training.zip](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/pmkb-public-training.zip) | مجموعة التدريب (1,389 مثالاً) | 256 KB |
-| [pmkb-public-images.zip](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/pmkb-public-images.zip) | 240 صورة حرة + بيانات النسب والتراخيص | 32.6 MB |
+| [pmkb-public-rag.zip](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/pmkb-public-rag.zip) | مجموعة RAG (596 مقطعاً) | 337 KB |
+| [pmkb-public-training.zip](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/pmkb-public-training.zip) | مجموعة التدريب (1,389 مثالاً) | 243 KB |
+| [pmkb-public-images.zip](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/pmkb-public-images.zip) | 240 صورة حرة + بيانات النسب والتراخيص | 32.1 MB |
 | [pmkb-public-docs.zip](https://github.com/rn0x/prophetic-medicine-kb/releases/download/v0.3.0/pmkb-public-docs.zip) | الوثائق والتراخيص والنسب والتقارير | 52 KB |
 
 ## التراخيص والحدود
