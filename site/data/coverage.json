@@ -1,0 +1,129 @@
+{
+ "validation": {
+  "ok": true,
+  "checks_passed": 25,
+  "checks_total": 25,
+  "critical_failed": [],
+  "generated_at": "2026-12-24T14:39:25+00:00"
+ },
+ "ocr": {
+  "total_pages": 617,
+  "pages_extracted": 613,
+  "pages_failed_ocr": 4,
+  "pages_with_empty_ocr_are_photo_plates": 1,
+  "photo_plate_pages": [
+   40
+  ],
+  "ocr_failure_note": "الصفحات التي أعادت OCR نصاً فارغاً (4 صفحات) هي: ص40 لوحة فوتوغرافية كاملة، وص614–616 صفحات بيضاء/باهتة في المسح؛ وليست فشلاً في المحرك وقد رُوجعت وقُبلت كـ«لا نص» في data/review/ocr_reviewed.json. ص238 صفحة باهتة أعادت 50 حرفاً غير موثوق وهي باقية في أولوية المراجعة العالية. تم قصّ لوحة ص40 ضمن تحليل الصور.",
+  "ocr_failed_pages_reviewed_no_text": [
+   40,
+   614,
+   615,
+   616
+  ],
+  "pages_flagged_for_review": 51,
+  "pages_high_priority": 48,
+  "ocr_engine": "Nuqta-Arabic-OCR 0.8B (Q8_0 GGUF, llama.cpp CUDA) — 100% of pages need OCR (no text layer)",
+  "mean_chars_per_page": 1298.8,
+  "mean_heuristic_quality_score": 0.92
+ },
+ "structure": {
+  "chapters": 20,
+  "sections": 290,
+  "headings_verified_in_ocr": 286,
+  "headings_total": 310,
+  "passages": 699,
+  "passages_public": 672
+ },
+ "entities": {
+  "total": 259,
+  "matched_in_text": 237,
+  "by_type": {
+   "food": 47,
+   "plant": 40,
+   "disease": 34,
+   "body_part": 25,
+   "method": 17,
+   "person": 16,
+   "substance": 14,
+   "symptom": 12,
+   "book": 11,
+   "beverage": 8,
+   "animal": 5,
+   "mineral": 4,
+   "oil": 4
+  },
+  "plants": 40,
+  "foods": 47,
+  "diseases_symptoms": 46,
+  "treatment_methods": 17,
+  "with_scientific_name": 88,
+  "scientific_name_status": {
+   "commonly_identified": 71,
+   "genus_level": 15,
+   "uncertain": 2
+  }
+ },
+ "knowledge": {
+  "claims": 5485,
+  "claims_by_type": {
+   "author_statement": 3767,
+   "quoted_other": 1243,
+   "hadith": 337,
+   "quran_verse": 111,
+   "transmitted_experience": 15,
+   "author_inference": 12
+  },
+  "hadiths": 383,
+  "hadiths_externally_verified": 0,
+  "quran_references": 136,
+  "quran_with_surah_ayah": 119,
+  "recipes_and_formulas": 16,
+  "recipes_by_kind": {
+   "ingredient_formula_candidate": 11,
+   "prophetic_written_ruqyah_formula": 5
+  },
+  "citations": 211,
+  "external_sources": 17,
+  "safety_notes_book_statements": 440,
+  "safety_notes_modern_project_flags": 4,
+  "relations": 5944,
+  "knowledge_cards": 237,
+  "cards_public": 232
+ },
+ "images": {
+  "total": 301,
+  "publishable": 240,
+  "by_source": {
+   "book_scan_crop": 60,
+   "book_scan_photo": 1,
+   "inaturalist": 12,
+   "openverse": 3,
+   "wikimedia_commons": 225
+  },
+  "book_scan_candidates": 60
+ },
+ "taxonomy_verification": {
+  "names_total": 98,
+  "verification_rows": 98,
+  "verified_or_resolved": 98,
+  "unresolved": 0,
+  "by_status": {
+   "verified_accepted": 70,
+   "verified_genus": 15,
+   "verified_chemical_identity": 5,
+   "verified_multi_candidate": 3,
+   "verified_synonym": 3,
+   "verified_name_in_use": 2
+  },
+  "by_type": {
+   "chemical": 5,
+   "taxon": 90,
+   "taxon_multi_candidate": 3
+  },
+  "with_gbif_key": 93,
+  "with_inat_id": 93,
+  "with_pubchem_cid": 5,
+  "note": "التحقق يثبت صحة الاسم اللاتيني/الكيميائي وحالته في قواعد خارجية؛ ولا يثبت وحده أن الاسم العربي التاريخي يدل على النوع نفسه (راجع docs/taxonomy-verification.md)."
+ }
+}

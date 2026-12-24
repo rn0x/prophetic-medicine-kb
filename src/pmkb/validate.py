@@ -13,7 +13,7 @@ REQUIRED_TABLES = [
     "books", "editions", "pages", "chapters", "sections", "passages", "categories", "entities", "entity_aliases",
     "plants", "foods", "diseases", "remedies", "recipes", "recipe_ingredients", "claims", "hadiths",
     "quran_references", "citations", "external_sources", "images", "entity_images", "relations", "safety_notes",
-    "quality_reviews", "knowledge_cards", "ocr_pages", "search_docs",
+    "quality_reviews", "knowledge_cards", "ocr_pages", "search_docs", "taxonomy_verifications", "takhrij_hints",
 ]
 
 
@@ -48,9 +48,20 @@ def run_validation(strict: bool = False) -> dict[str, Any]:
     total_pages = q("SELECT COUNT(*) FROM pages")
     ocr_pages = q("SELECT COUNT(*) FROM ocr_pages")
     ocr_failed = q("SELECT COUNT(*) FROM ocr_pages WHERE error IS NOT NULL AND error != ''")
+    failed_pages = [r["page_number"] for r in con.execute("SELECT page_number FROM ocr_pages WHERE error IS NOT NULL AND error != ''")]
+    ocr_review_path = config.path("data", "review", "ocr_reviewed.json")
+    reviewed_no_text: set[int] = set()
+    if ocr_review_path.exists():
+        try:
+            _rv = json.loads(ocr_review_path.read_text(encoding="utf-8"))
+            reviewed_no_text = {int(it["page"]) for it in _rv.get("items", []) if it.get("decision") == "accepted_no_text"}
+        except Exception:  # noqa: BLE001
+            reviewed_no_text = set()
+    ocr_failed_unreviewed = [p for p in failed_pages if p not in reviewed_no_text]
     check("all_pages_present", "جميع صفحات PDF مسجلة في جدول pages", total_pages == config.load_book()["book"]["source_pdf"]["pages"], {"pages": total_pages})
     check("all_pages_have_ocr_record", "لكل صفحة سجل OCR أو نص", ocr_pages == total_pages, {"ocr_records": ocr_pages, "pages": total_pages})
-    check("ocr_errors_reviewed", "لا صفحات فشل OCR دون تسجيل", ocr_failed == 0, {"failed": ocr_failed}, critical=False)
+    check("ocr_errors_reviewed", "لا صفحات فشل OCR دون مراجعة/قبول موثق", len(ocr_failed_unreviewed) == 0,
+          {"failed": ocr_failed, "reviewed_accepted_no_text": sorted(reviewed_no_text & set(failed_pages)), "unreviewed": ocr_failed_unreviewed})
 
     # orphan checks
     orphan_checks = {
@@ -94,6 +105,25 @@ def run_validation(strict: bool = False) -> dict[str, Any]:
     bad_sci = q("SELECT COUNT(*) FROM entities WHERE scientific_name IS NOT NULL AND (scientific_name_status IS NULL OR scientific_name_status NOT IN ('commonly_identified','genus_level','uncertain'))")
     check("scientific_names_flagged", "كل اسم علمي يحمل حالة تحقق (غير مؤكدة افتراضياً)", bad_sci == 0, {"bad": bad_sci})
 
+    # external verification of scientific names / chemical identities (GBIF + iNaturalist + PubChem)
+    sci_total = q("SELECT COUNT(*) FROM entities WHERE scientific_name IS NOT NULL")
+    tax_rows = q("SELECT COUNT(*) FROM taxonomy_verifications")
+    tax_missing = q("SELECT COUNT(*) FROM entities e WHERE e.scientific_name IS NOT NULL AND NOT EXISTS (SELECT 1 FROM taxonomy_verifications t WHERE t.entity_id = e.entity_id)")
+    tax_unresolved = q("SELECT COUNT(*) FROM taxonomy_verifications WHERE verification_status IN ('needs_review','not_found','partially_verified','verified_inat_only')")
+    check("taxonomy_names_verified", "كل اسم علمي/كيميائي في المعجم متحقق من وجوده خارجياً (GBIF/iNaturalist/PubChem)", tax_missing == 0 and tax_unresolved == 0 and tax_rows >= sci_total,
+          {"entities_with_scientific_name": sci_total, "verification_rows": tax_rows, "missing": tax_missing, "unresolved": tax_unresolved})
+
+    # edition-footnote takhrij hints: extracted locally, never public and never merged into hadiths.grade
+    hints_total = q("SELECT COUNT(*) FROM takhrij_hints")
+    hints_linked = q("SELECT COUNT(*) FROM takhrij_hints WHERE hadith_id IS NOT NULL")
+    hadiths_with_hint = q("SELECT COUNT(DISTINCT hadith_id) FROM takhrij_hints WHERE hadith_id IS NOT NULL")
+    hints_with_grade = q("SELECT COUNT(*) FROM takhrij_hints WHERE grade_hint IS NOT NULL")
+    check("takhrij_hints_local_extracted", "حَواشي المحقق (تخريج الطبعة) مستخرجة محلياً كتلميحات منفصلة غير منشورة", hints_total > 0 and hints_linked > 0,
+          {"hints_total": hints_total, "linked_to_hadith": hints_linked, "hadiths_with_hint": hadiths_with_hint, "with_grade_hint": hints_with_grade,
+           "note": "local only — release_status=edition_restricted; not independent verification"}, critical=False)
+    hint_public_leak = q("SELECT COUNT(*) FROM takhrij_hints WHERE release_status = 'public'")
+    check("takhrij_hints_not_public", "لا تلميحات حواشي منشورة كعامة ولا أحكام محقق مدخلة في حقول grade", hint_public_leak == 0 and grades_filled == 0, {"public_hints": hint_public_leak})
+
     # images licensing
     img_total = q("SELECT COUNT(*) FROM images")
     img_publish = q("SELECT COUNT(*) FROM images WHERE publication_status = 'publishable'")
@@ -115,6 +145,11 @@ def run_validation(strict: bool = False) -> dict[str, Any]:
         check("public_export_scope", "التصدير العام لا يتضمن مقدمات الطبعة أو الفهرس (1-10، 599-617)", bad_pages == 0, {"public_passages": len(pubs), "out_of_scope": bad_pages})
         imgs = [json.loads(l) for l in open(pub_dir / "jsonl" / "images.jsonl", encoding="utf-8") if l.strip()]
         check("public_images_licensed", "التصدير العام لا يتضمن صوراً غير مرخصة", all(i["publication_status"] == "publishable" for i in imgs), {"public_images": len(imgs)})
+        hint_file = pub_dir / "jsonl" / "takhrij_hints.jsonl"
+        pub_hints = sum(1 for l in open(hint_file, encoding="utf-8") if l.strip()) if hint_file.exists() else 0
+        pub_taxver = sum(1 for l in open(pub_dir / "jsonl" / "taxonomy_verifications.jsonl", encoding="utf-8") if l.strip()) if (pub_dir / "jsonl" / "taxonomy_verifications.jsonl").exists() else 0
+        check("public_export_enrichment_scope", "التصدير العام يخلو من حواشي المحقق ويضم تحقق الأسماء العلمية", pub_hints == 0 and pub_taxver > 0,
+              {"public_takhrij_hints": pub_hints, "public_taxonomy_verifications": pub_taxver})
     else:
         check("public_export_exists", "التصدير العام موجود", False, "run export", critical=False)
 
@@ -161,7 +196,8 @@ def run_validation(strict: bool = False) -> dict[str, Any]:
             "pages_failed_ocr": ocr_failed,
             "pages_with_empty_ocr_are_photo_plates": q("SELECT COUNT(*) FROM images WHERE source_type = 'book_scan_photo'"),
             "photo_plate_pages": [r[0] for r in con.execute("SELECT page_number FROM images WHERE source_type = 'book_scan_photo' ORDER BY page_number")],
-            "ocr_failure_note": "الصفحات التي أعادت OCR نصاً فارغاً (4 صفحات) هي: ص40 لوحة فوتوغرافية كاملة، وص614–616 صفحات بيضاء/باهتة في المسح؛ وليست فشلاً في المحرك. ص238 صفحة باهتة أعادت 50 حرفاً فقط وهي موسومة للمراجعة. تم قصّ لوحة ص40 ضمن تحليل الصور.",
+            "ocr_failure_note": "الصفحات التي أعادت OCR نصاً فارغاً (4 صفحات) هي: ص40 لوحة فوتوغرافية كاملة، وص614–616 صفحات بيضاء/باهتة في المسح؛ وليست فشلاً في المحرك وقد رُوجعت وقُبلت كـ«لا نص» في data/review/ocr_reviewed.json. ص238 صفحة باهتة أعادت 50 حرفاً غير موثوق وهي باقية في أولوية المراجعة العالية. تم قصّ لوحة ص40 ضمن تحليل الصور.",
+            "ocr_failed_pages_reviewed_no_text": sorted(reviewed_no_text),
             "pages_flagged_for_review": q("SELECT COUNT(*) FROM ocr_quality WHERE review_priority IN ('high','medium')"),
             "pages_high_priority": q("SELECT COUNT(*) FROM ocr_quality WHERE review_priority = 'high'"),
             "ocr_engine": "Nuqta-Arabic-OCR 0.8B (Q8_0 GGUF, llama.cpp CUDA) — 100% of pages need OCR (no text layer)",
@@ -184,6 +220,18 @@ def run_validation(strict: bool = False) -> dict[str, Any]:
             "with_scientific_name": q("SELECT COUNT(*) FROM entities WHERE scientific_name IS NOT NULL AND mentions > 0"),
             "scientific_name_status": {r[0]: r[1] for r in con.execute("SELECT scientific_name_status, COUNT(*) FROM entities WHERE scientific_name IS NOT NULL AND mentions > 0 GROUP BY 1")},
         },
+        "taxonomy_verification": {
+            "names_total": sci_total,
+            "verification_rows": tax_rows,
+            "verified_or_resolved": tax_rows - tax_unresolved,
+            "unresolved": tax_unresolved,
+            "by_status": {r[0]: r[1] for r in con.execute("SELECT verification_status, COUNT(*) FROM taxonomy_verifications GROUP BY 1 ORDER BY 2 DESC")},
+            "by_type": {r[0]: r[1] for r in con.execute("SELECT verification_type, COUNT(*) FROM taxonomy_verifications GROUP BY 1")},
+            "with_gbif_key": q("SELECT COUNT(*) FROM taxonomy_verifications WHERE gbif_usage_key IS NOT NULL"),
+            "with_inat_id": q("SELECT COUNT(*) FROM taxonomy_verifications WHERE inat_taxon_id IS NOT NULL"),
+            "with_pubchem_cid": q("SELECT COUNT(*) FROM taxonomy_verifications WHERE pubchem_cid IS NOT NULL"),
+            "note": "التحقق يثبت صحة الاسم اللاتيني/الكيميائي وحالته في قواعد خارجية؛ ولا يثبت وحده أن الاسم العربي التاريخي يدل على النوع نفسه (راجع docs/taxonomy-verification.md).",
+        },
         "knowledge": {
             "claims": q("SELECT COUNT(*) FROM claims"),
             "claims_by_type": {r[0]: r[1] for r in con.execute("SELECT claim_type, COUNT(*) FROM claims GROUP BY 1 ORDER BY 2 DESC")},
@@ -200,6 +248,15 @@ def run_validation(strict: bool = False) -> dict[str, Any]:
             "relations": q("SELECT COUNT(*) FROM relations"),
             "knowledge_cards": q("SELECT COUNT(*) FROM knowledge_cards"),
             "cards_public": q("SELECT COUNT(*) FROM knowledge_cards WHERE release_status = 'public'"),
+        },
+        "takhrij_hints_local": {
+            "hints_total": hints_total,
+            "linked_to_hadith": hints_linked,
+            "hadiths_with_linked_hint": hadiths_with_hint,
+            "hadiths_total": q("SELECT COUNT(*) FROM hadiths"),
+            "with_grade_hint": hints_with_grade,
+            "grade_hint_counts": {r[0]: r[1] for r in con.execute("SELECT grade_hint, COUNT(*) FROM takhrij_hints WHERE grade_hint IS NOT NULL GROUP BY 1 ORDER BY 2 DESC")},
+            "policy_note": "محلية فقط (edition_restricted)؛ حواشي المحقق لا تُنشر ولا تُدمج في حقول grade ولا تُعد تخريجاً خارجياً متحققاً. تُستبعد من التصدير العام والقاعدة العامة.",
         },
         "images": {"total": img_total, "publishable": img_publish,
                    "by_source": {r[0]: r[1] for r in con.execute("SELECT source_type, COUNT(*) FROM images GROUP BY 1")},
@@ -268,7 +325,14 @@ def _render_coverage_md(cov: dict[str, Any], checks: list[dict[str, Any]]) -> st
     L.append(f"| الأغذية | {e['foods']} |")
     L.append(f"| الأمراض والأعراض | {e['diseases_symptoms']} |")
     L.append(f"| طرق العلاج والممارسات | {e['treatment_methods']} |")
-    L.append(f"| عناصر لها اسم علمي مرشح | {e['with_scientific_name']} |\n")
+    L.append(f"| عناصر لها اسم علمي مرشح (ظهرت في النص) | {e['with_scientific_name']} |")
+    tv = cov.get("taxonomy_verification")
+    if tv:
+        L.append(f"| أسماء علمية/كيميائية في المعجم (كل العناصر) | {tv['names_total']} |")
+        L.append(f"| أسماء متحقق منها خارجياً (GBIF + iNaturalist + PubChem) | {tv['verified_or_resolved']} من {tv['verification_rows']} (غير محلولة: {tv['unresolved']}) |")
+        for kk, vv in tv["by_status"].items():
+            L.append(f"| — حالة تحقق: {kk} | {vv} |")
+    L.append("")
     L.append("## 4. المعرفة والتوثيق\n")
     L.append("| المؤشر | القيمة |\n|---|---|")
     L.append(f"| الادعاءات/الجمل المصنفة | {k['claims']} |")
@@ -284,6 +348,15 @@ def _render_coverage_md(cov: dict[str, Any], checks: list[dict[str, Any]]) -> st
     L.append(f"| تنبيهات سلامة حديثة (إعداد المشروع) | {k['safety_notes_modern_project_flags']} |")
     L.append(f"| علاقات التزامن بين العناصر | {k['relations']} |")
     L.append(f"| البطاقات المعرفية | {k['knowledge_cards']} (عامة: {k['cards_public']}) |\n")
+    th = cov.get("takhrij_hints_local")
+    if th:
+        L.append("### تلميحات تخريج حواشي المحقق (محلية فقط — غير منشورة)\n")
+        L.append("| المؤشر | القيمة |\n|---|---|")
+        L.append(f"| حواشي/تلميحات مستخرجة من حواشي الطبعة (OCR) | {th['hints_total']} |")
+        L.append(f"| مرتبطة بحديث عبر (الصفحة + رقم الحاشية) | {th['linked_to_hadith']} (حديثاً: {th['hadiths_with_linked_hint']} من {th['hadiths_total']}) |")
+        L.append(f"| تحتوي حكماً من المحقق/نقله (صحيح، حسن، ضعيف...) | {th['with_grade_hint']} |")
+        L.append(f"| مواضع الحكم | {' · '.join(f'{k}: {v}' for k, v in th['grade_hint_counts'].items())} |")
+        L.append("\n> ⚠️ هذه الحواشي عمل المحقق/الطبعة وحقوقها غير محسومة؛ تخزن محلياً في جدول `takhrij_hints` بوسم `edition_restricted` ولا تُصدَّر علناً. ليست تخريجاً خارجياً متحققاً ولا تُدمج في `hadiths.grade*`.\n")
     L.append("## 5. الصور\n")
     L.append("| المؤشر | القيمة |\n|---|---|")
     L.append(f"| إجمالي الصور المسجلة | {im['total']} |")
@@ -300,8 +373,10 @@ def _render_coverage_md(cov: dict[str, Any], checks: list[dict[str, Any]]) -> st
     L.append("\n## 8. ملاحظات صريحة حول الحدود\n")
     L.append(f"- {cov['ocr_coverage_note']}")
     L.append(f"- {cov['data_completeness_note']}")
-    L.append("- فحص `ocr_errors_reviewed` (غير حرج) لا يزال فاشلاً لأن 4 صفحات أعادت نصاً فارغاً: ص40 لوحة فوتوغرافية كاملة، وص614–616 صفحات بيضاء/باهتة في المسح. هذه ليست أخطاء محرك ولا تحتاج إعادة معالجة. الصفحة 238 باهتة (50 حرفاً) وهي ضمن قائمة المراجعة.")
+    L.append("- الصفحات الأربع التي أعادت نصاً فارغاً (ص40 لوحة فوتوغرافية كاملة، وص614–616 صفحات بيضاء/باهتة في المسح) رُوجعت وقُبلت كـ«لا نص» في `data/review/ocr_reviewed.json`؛ ليست أخطاء محرك. الصفحة 238 باهتة (50 حرفاً غير موثوق) وهي باقية في أولوية المراجعة العالية.")
     L.append("- الحواشي التحريرية للطبعة (أرقام التخريج التي أضافها المحقق) تظهر ضمن النص المستخرج للصفحات 11–598 لأن OCR لا يفصلها دائماً عن المتن؛ يجب تنقيتها قبل أي نشر تجاري.")
+    L.append("- الأسماء العلمية: الاسم اللاتيني/الكيميائي متحقق خارجياً لكل العناصر الـ98 (GBIF + iNaturalist + PubChem؛ راجع docs/taxonomy-verification.md)، لكن التعيين التاريخي للاسم العربي يبقى تقدير المشروع (commonly_identified / genus_level / uncertain).")
+    L.append("- تخريج الأحاديث: لا يوجد تخريج خارجي متحقق ولا أحكام في `hadiths.grade*`؛ ما استُخرج هو تلميحات حواشي المحقق محلياً فقط (جدول `takhrij_hints` بوسم `edition_restricted`) ولا يُنشر ولا يُعد حكماً معتمداً.")
     return "\n".join(L) + "\n"
 
 

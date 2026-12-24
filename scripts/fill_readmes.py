@@ -40,13 +40,14 @@ def main() -> int:
         "HADITHS": k["hadiths"], "QURAN": k["quran_references"], "QURAN_SURAH": k["quran_with_surah_ayah"],
         "RECIPES": k["recipes_and_formulas"], "RELATIONS": k["relations"], "CITATIONS": k["citations"],
         "CARDS": k["knowledge_cards"], "CARDS_PUBLIC": k["cards_public"],
-        "IMAGES_PUBLIC": im["publishable"], "BOOK_IMAGES": im["book_scan_candidates"],
+        "IMAGES_LICENSED": im["publishable"], "IMAGES_PUBLIC": (pubman.get("table_counts", {}) or {}).get("images", ""), "BOOK_IMAGES": im["book_scan_candidates"],
+        "TAXONOMY_ROWS": (cov.get("taxonomy_verification", {}) or {}).get("verification_rows", ""), "TAXONOMY_NAMES": (cov.get("taxonomy_verification", {}) or {}).get("names_total", ""),
         "DB_TABLES": len([t for t in pubman.get("table_counts", {}) if t not in ("meta",)]),
         "RAG_CHUNKS": rag.get("chunks_public", ""),
         "TRAIN_ITEMS": train.get("total", ""),
         "CHECKS_PASSED": rep.get("checks_passed", ""), "CHECKS_TOTAL": rep.get("checks_total", ""),
     }
-    targets = ["README.md", "README_AR.md", "README_EN.md", "docs/release-notes-v0.1.0.md"]
+    targets = ["README.md", "README_AR.md", "README_EN.md", "docs/release-notes-v0.2.0.md"]
     for rel in targets:
         p = ROOT / rel
         if not p.exists():

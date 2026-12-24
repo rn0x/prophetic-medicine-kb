@@ -155,11 +155,6 @@
   "notes": null
  },
  {
-  "entity_id": "fistula",
-  "category_id": "other_diseases",
-  "notes": null
- },
- {
   "entity_id": "toothache",
   "category_id": "other_diseases",
   "notes": null
@@ -233,10 +228,5 @@
   "entity_id": "incontinence",
   "category_id": "urinary_reproductive",
   "notes": null
- },
- {
-  "entity_id": "diabetes",
-  "category_id": "urinary_reproductive",
-  "notes": "المصطلح القديم قد يختلف عن المفهوم الحديث للسكري."
  }
 ]

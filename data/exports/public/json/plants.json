@@ -5,7 +5,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": "تعددت أسماؤها في كتب الطب القديم؛ الشونيز اسم فارسي شائع لها.",
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Nigella sativa L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "fenugreek",
@@ -13,7 +13,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Trigonella foenum-graecum L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "senna",
@@ -21,7 +21,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": "يُعرف أيضاً بالسنامكي؛ يشمل الجنس أنواعاً عدة.",
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Senna alexandrina Mill. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "miswak",
@@ -29,7 +29,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": "السواك في النص هو عود الأراك غالباً؛ الاسم العلمي يخص الأراك.",
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Salvadora persica L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "henna",
@@ -37,7 +37,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Lawsonia inermis L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "ginger",
@@ -45,7 +45,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Zingiber officinale Roscoe (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "garlic",
@@ -53,7 +53,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Allium sativum L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "onion",
@@ -61,7 +61,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Allium cepa L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "costus",
@@ -69,7 +69,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": "القسط أنواع (بحري/هندي)؛ التعيين العلمي المذكور للقسط الهندي الشائع.",
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_synonym — Dolomiaea costus (Falc.) Kasana & A.K.Pandey (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "aloe",
@@ -77,7 +77,7 @@
   "scientific_name_status": "genus_level",
   "identification_note": "«الصبر» في النص قد يعني نبات الصبار/or الصبر بمعنى الاحتمال؛ يحتاج السياق للتمييز.",
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_genus — Aloe L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "colocynth",
@@ -85,7 +85,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": "نبات سام؛ التحذيرات المتعلقة به مهمة.",
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Citrullus colocynthis (L.) Schrad. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "wormwood",
@@ -93,7 +93,7 @@
   "scientific_name_status": "genus_level",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_name_in_use — Artemisia L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "saffron",
@@ -101,7 +101,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Crocus sativus L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "rose",
@@ -109,7 +109,7 @@
   "scientific_name_status": "genus_level",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_genus — Rosa L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "camphor",
@@ -117,23 +117,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": "الكافور مادة بلورية عطرية تُستخرج من شجر الكافور.",
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
- },
- {
-  "entity_id": "clove",
-  "scientific_name": "Syzygium aromaticum",
-  "scientific_name_status": "commonly_identified",
-  "identification_note": null,
-  "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
- },
- {
-  "entity_id": "mint",
-  "scientific_name": "Mentha spp.",
-  "scientific_name_status": "genus_level",
-  "identification_note": null,
-  "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Cinnamomum camphora (L.) J.Presl (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "marjoram",
@@ -141,7 +125,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Origanum majorana L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "basil",
@@ -149,7 +133,7 @@
   "scientific_name_status": "genus_level",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_genus — Ocimum L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "chicory",
@@ -157,7 +141,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Cichorium intybus L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "narcissus",
@@ -165,7 +149,7 @@
   "scientific_name_status": "genus_level",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_genus — Narcissus L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "idhkhir",
@@ -173,7 +157,7 @@
   "scientific_name_status": "genus_level",
   "identification_note": "نبات عشبي عطري يُشبه الإذخر في الجزيرة العربية.",
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_genus — Cymbopogon Spreng. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "wars",
@@ -181,7 +165,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": "نبات صبغي أصفر يُستعمل في الطب القديم.",
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Flemingia grahamiana Wight & Arn. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "wasma",
@@ -189,7 +173,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": "تُستعمل صبغاً؛ التعيين العلمي شائع ويُحتمل Isatis tinctoria.",
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Indigofera tinctoria L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "katam",
@@ -197,7 +181,7 @@
   "scientific_name_status": null,
   "identification_note": "نبات صبغي لم يُحسم تعيينه العلمي؛ لا يُنسب إلى نوع محدد.",
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ لم يُتحقق من الاسم اللاتيني خارجياً بعد."
  },
  {
   "entity_id": "shabram",
@@ -205,7 +189,7 @@
   "scientific_name_status": "uncertain",
   "identification_note": "نبات مسهل قوي/سام؛ التعيين العلمي غير محسوم.",
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_name_in_use — Euphorbia L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "anzarot",
@@ -213,7 +197,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Astragalus sarcocolla Dymock (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "myrrh",
@@ -221,39 +205,7 @@
   "scientific_name_status": "genus_level",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
- },
- {
-  "entity_id": "asafoetida",
-  "scientific_name": "Ferula spp.",
-  "scientific_name_status": "genus_level",
-  "identification_note": null,
-  "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
- },
- {
-  "entity_id": "harmal",
-  "scientific_name": "Peganum harmala",
-  "scientific_name_status": "commonly_identified",
-  "identification_note": "نبات سام عند سوء الاستعمال.",
-  "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
- },
- {
-  "entity_id": "safflower",
-  "scientific_name": "Carthamus tinctorius",
-  "scientific_name_status": "commonly_identified",
-  "identification_note": null,
-  "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
- },
- {
-  "entity_id": "lupin",
-  "scientific_name": "Lupinus spp.",
-  "scientific_name_status": "genus_level",
-  "identification_note": null,
-  "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_genus — Commiphora Jacq. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "mustard",
@@ -261,7 +213,7 @@
   "scientific_name_status": "genus_level",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_multi_candidate — Sinapis L. / Brassica L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "flax",
@@ -269,23 +221,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
- },
- {
-  "entity_id": "black_myrobalan",
-  "scientific_name": "Terminalia chebula",
-  "scientific_name_status": "commonly_identified",
-  "identification_note": null,
-  "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
- },
- {
-  "entity_id": "terminalia",
-  "scientific_name": null,
-  "scientific_name_status": null,
-  "identification_note": null,
-  "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Linum usitatissimum L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "date_palm",
@@ -293,7 +229,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Phoenix dactylifera L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "palm_pollen",
@@ -301,7 +237,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Phoenix dactylifera L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "faghiyah",
@@ -309,7 +245,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": "زهر النخل/طلعه عند بعض أهل اللغة.",
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Phoenix dactylifera L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "fig",
@@ -317,7 +253,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Ficus carica L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "olive",
@@ -325,7 +261,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Olea europaea L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "citron",
@@ -333,7 +269,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Citrus medica L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "nabq",
@@ -341,7 +277,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Ziziphus spina-christi (L.) Desf. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "talh",
@@ -349,7 +285,7 @@
   "scientific_name_status": "genus_level",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_genus — Vachellia Wight & Arn. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "kabath",
@@ -357,7 +293,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": "ثمر الأراك قبل نضجه.",
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Salvadora persica L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "sugar_cane",
@@ -365,7 +301,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Saccharum officinarum L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "wheat",
@@ -373,7 +309,7 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Triticum aestivum L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  },
  {
   "entity_id": "barley",
@@ -381,6 +317,6 @@
   "scientific_name_status": "commonly_identified",
   "identification_note": null,
   "family": null,
-  "verification_notes": "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."
+  "verification_notes": "ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Hordeum vulgare L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
  }
 ]

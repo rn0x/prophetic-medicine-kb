@@ -1,26 +1,73 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "summary": "سياسة النشر العام للمستودع: ما يُدرج في GitHub وما يبقى محلياً فقط بسبب حقوق الطبعة أو عدم اكتمال المراجعة.",
   "public": {
-    "pages": [11, 598],
+    "pages": [
+      11,
+      598
+    ],
     "rationale": "نص «الطب النبوي» لابن قيم الجوزية (توفي 751هـ) في الملك العام. الصفحات 11-598 تغطي متن الكتاب.",
     "entities": "العناصر الموسومة release_status=public",
     "knowledge_cards": "البطاقات ضمن الصفحات 11-598",
     "passages": "المقاطع ضمن الصفحات 11-598",
-    "images": "صور Wikimedia Commons ذات ترخيص حر (CC0/PD/CC BY/CC BY-SA) مع بيانات النسبة الكاملة فقط",
+    "images": "الصور الخارجية فقط من ويكيميديا كومنز/iNaturalist/Openverse بتراخيص CC0 أو Public Domain أو CC BY أو CC BY-SA، مع حفظ المؤلف والترخيص ورابط المصدر (بدون أي صورة من مسح الطبعة).",
     "exports": "data/exports/public/",
     "rag": "data/exports/rag/corpus_public.jsonl",
     "training": "data/exports/training/ (المصدر صفحات 11-598)",
-    "database": "data/exports/public/pmkb_public.sqlite إن وُجد، أو يُبنى بالأمر build-db مع التصدير العام"
+    "database": "data/exports/public/pmkb_public.sqlite إن وُجد، أو يُبنى بالأمر build-db مع التصدير العام",
+    "taxonomy_verification": "حقائق التحقق من الأسماء اللاتينية/الكيميائية (GBIF/iNaturalist/PubChem) ضمن التصدير العام للعناصر العامة (88 اسماً)؛ لا تثبت التعيين التاريخي للاسم العربي.",
+    "enrichment_scope_note": "التصدير العام متطابق مع القاعدة العامة: 237 عنصراً (231 غير تحريري)، 223 صورة مرخصة مرتبطة بها، 88 تحقق اسم علمي؛ تستبعد 17 صورة لعناصر معجمية غير واردة في المتن وتبقى في التصدير المحلي all/."
   },
   "local_only_not_for_public_repo": {
-    "edition_front_matter": {"pages": [1, 10], "reason": "مقدمة المحقق/الناشر وترجمة المصنف وعملي في الكتاب: حقوق الطبعة/التحقيق غير محسومة"},
-    "edition_index": {"pages": [599, 617], "reason": "فهرس الطبعة"},
-    "edition_footnotes": {"reason": "الحواشي التي أضافها المحقق داخل الصفحات قد تكون محمية؛ تظهر ضمن OCR للنطاق العام ويجب تنقيتها قبل أي نشر تجاري للطبعة"},
-    "book_scan_images": {"reason": "صور وزخارف الطبعة الحديثة وحقوقها غير محسومة (publication_status=needs_review)"},
-    "original_pdf": {"reason": "لا يُرفع ملف PDF الأصلي إلى المستودع"},
-    "raw_ocr_and_all_exports": {"paths": ["data/raw/", "data/exports/all/", "data/database/pmkb.sqlite"], "reason": "تضم صفحات الطبعة المحمية؛ تبقى محلية"},
-    "ocr_model_weights": {"paths": ["tools/models/", "tools/llama.cpp/", "tools/venv312/"], "reason": "ملفات ضخمة/أدوات محلية غير مرفوعة"}
+    "edition_front_matter": {
+      "pages": [
+        1,
+        10
+      ],
+      "reason": "مقدمة المحقق/الناشر وترجمة المصنف وعملي في الكتاب: حقوق الطبعة/التحقيق غير محسومة"
+    },
+    "edition_index": {
+      "pages": [
+        599,
+        617
+      ],
+      "reason": "فهرس الطبعة"
+    },
+    "edition_footnotes": {
+      "reason": "الحواشي التي أضافها المحقق داخل الصفحات قد تكون محمية؛ تظهر ضمن OCR للنطاق العام ويجب تنقيتها قبل أي نشر تجاري للطبعة"
+    },
+    "book_scan_images": {
+      "reason": "صور وزخارف الطبعة الحديثة وحقوقها غير محسومة (publication_status=needs_review)"
+    },
+    "original_pdf": {
+      "reason": "لا يُرفع ملف PDF الأصلي إلى المستودع"
+    },
+    "raw_ocr_and_all_exports": {
+      "paths": [
+        "data/raw/",
+        "data/exports/all/",
+        "data/database/pmkb.sqlite"
+      ],
+      "reason": "تضم صفحات الطبعة المحمية؛ تبقى محلية"
+    },
+    "ocr_model_weights": {
+      "paths": [
+        "tools/models/",
+        "tools/llama.cpp/",
+        "tools/venv312/"
+      ],
+      "reason": "ملفات ضخمة/أدوات محلية غير مرفوعة"
+    },
+    "edition_footnotes_hints": {
+      "paths": [
+        "data/knowledge/takhrij_hints_local.jsonl",
+        "data/knowledge/takhrij_hints_summary.json",
+        "data/knowledge/taxonomy_api_cache.json",
+        "data/images/enrich_state.json",
+        "data/images/commons_cache.json"
+      ],
+      "reason": "حواشي المحقق (تخريج/أحكام الطبعة) المستخرجة من OCR محلية فقط بوسم edition_restricted ولا تُنشر ولا تُدمج في hadiths.grade*؛ وملفات الكاش/الحالة قابلة لإعادة التوليد."
+    }
   },
   "unresolved_rights_policy": "عند عدم حسم الحقوق: يبقى المحتوى محلياً وموسوماً، ولا يُحذف من القاعدة المحلية، ولا يُنشر في GitHub حتى مراجعة حقوقية.",
   "third_party_rights": {
@@ -28,7 +75,10 @@
     "edition_typography_scan": "unresolved — do not publish",
     "editor_notes_intro": "unresolved — do not publish",
     "external_commons_images": "per-file license recorded in images table and ATTRIBUTION.md",
-    "code": "MIT (LICENSE-CODE)"
+    "code": "MIT (LICENSE-CODE)",
+    "external_image_sources": "Wikimedia Commons (through Wikipedia lead images), iNaturalist research-grade observations (CC0/CC BY/CC BY-SA), retained Openverse items — per-file license recorded in images table and ATTRIBUTION.md",
+    "taxonomy_and_chemistry_sources": "GBIF Backbone Taxonomy (CC BY 4.0), iNaturalist taxa (per API terms), PubChem PUG REST (NLM public data) — factual verification metadata, not copied text",
+    "showcase_fonts": "Amiri and IBM Plex Sans Arabic (SIL OFL 1.1) — site/assets/fonts/ only, not part of the dataset"
   },
   "data_license_note": "بيانات النص المستخرج من متن المؤلف (الملك العام) متاحة بموجب CC0 1.0 / Public Domain Dedication حيث ينطبق؛ أما عناصر الطبعة المحمية والصور غير المرخصة فلا تشملها هذه الإتاحة. راجع LICENSE-DATA."
 }

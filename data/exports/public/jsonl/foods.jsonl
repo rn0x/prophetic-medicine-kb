@@ -16,16 +16,13 @@
 {"entity_id": "leek", "food_group": "الخضروات", "notes": null}
 {"entity_id": "celery", "food_group": "الخضروات", "notes": null}
 {"entity_id": "truffle", "food_group": "الخضروات", "notes": "فطر صحراوي (كمأة)؛ الأنواع متعددة."}
-{"entity_id": "sidr_honey", "food_group": "العسل ومنتجات النحل", "notes": "يُنسب إلى رحيق شجر السدر؛ لم يرد كعنصر مستقل بالضرورة."}
 {"entity_id": "apple", "food_group": "الفواكه", "notes": null}
 {"entity_id": "banana", "food_group": "الفواكه", "notes": null}
 {"entity_id": "almond", "food_group": "الحبوب والبقول", "notes": null}
-{"entity_id": "sesame", "food_group": "الحبوب والبقول", "notes": null}
 {"entity_id": "walnut", "food_group": "الحبوب والبقول", "notes": null}
 {"entity_id": "rice", "food_group": "الحبوب والبقول", "notes": "في حرف الألف ورد «الأرز» في صفحتين؛ قد تتداخل الإحالة مع شجر الأرز (الصنوبر) عند بعض اللغويين."}
 {"entity_id": "lentil", "food_group": "الحبوب والبقول", "notes": null}
 {"entity_id": "chickpea", "food_group": "الحبوب والبقول", "notes": null}
-{"entity_id": "fava_bean", "food_group": "الحبوب والبقول", "notes": null}
 {"entity_id": "bread", "food_group": "الحبوب والبقول", "notes": "غذاء مركب من دقيق الحبوب (غالباً القمح)."}
 {"entity_id": "tharid", "food_group": "الأطعمة المركبة والأطباق", "notes": "طعام من خبز مبلول بمرق اللحم."}
 {"entity_id": "talbinah", "food_group": "الأطعمة المركبة والأطباق", "notes": "حساء/عصيدة من دقيق الشعير."}
@@ -48,4 +45,3 @@
 {"entity_id": "ghee", "food_group": "الألبان والبيض", "notes": "السمن الحيواني (المطبوخ من الزبد)."}
 {"entity_id": "roasted_meat", "food_group": "الأطعمة المركبة والأطباق", "notes": null}
 {"entity_id": "honey", "food_group": "العسل ومنتجات النحل", "notes": "النحل منتج العسل لا النبات نفسه."}
-{"entity_id": "royal_jelly", "food_group": "العسل ومنتجات النحل", "notes": null}

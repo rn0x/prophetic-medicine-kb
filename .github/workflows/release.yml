@@ -20,18 +20,23 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -e ".[core,exports,dev]"
-      - name: Run unit tests
-        run: python -m pytest -q tests/test_normalize.py tests/test_lexicon.py tests/test_agents_skills.py
+      - name: Run test suite
+        run: python -m pytest -q
       - name: Pack public dataset archive
         run: |
           mkdir -p dist
           tar -czf "dist/prophetic-medicine-kb-public-${{ github.ref_name }}.tar.gz" \
-            data/exports/public data/exports/rag/corpus_public.jsonl data/exports/rag/manifest.json \
-            data/exports/training docs/coverage-report.md data/release_policy.json LICENSE-DATA ATTRIBUTION.md
+            data/exports/public data/exports/rag data/exports/training \
+            site data/images/external data/images/external_manifest.json \
+            docs/coverage-report.md docs/taxonomy-verification.md docs/enrichment-report.md \
+            docs/release-notes-v0.2.0.md data/release_policy.json \
+            LICENSE-DATA LICENSE-CODE ATTRIBUTION.md THIRD_PARTY_NOTICES.md site/README.md
       - name: Create GitHub release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          NOTES="docs/release-notes-v0.2.0.md"
+          if [ ! -f "$NOTES" ]; then NOTES="docs/coverage-report.md"; fi
           gh release create "${GITHUB_REF_NAME}" "dist/prophetic-medicine-kb-public-${{ github.ref_name }}.tar.gz" \
             --title "Prophetic-Medicine-KB ${GITHUB_REF_NAME}" \
-            --notes-file "docs/release-notes-v0.1.0.md"
+            --notes-file "$NOTES"

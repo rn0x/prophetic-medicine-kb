@@ -1,49 +1,41 @@
 entity_id,scientific_name,scientific_name_status,identification_note,family,verification_notes
-black_seed,Nigella sativa,commonly_identified,تعددت أسماؤها في كتب الطب القديم؛ الشونيز اسم فارسي شائع لها.,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-fenugreek,Trigonella foenum-graecum,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-senna,Senna alexandrina,commonly_identified,يُعرف أيضاً بالسنامكي؛ يشمل الجنس أنواعاً عدة.,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-miswak,Salvadora persica,commonly_identified,السواك في النص هو عود الأراك غالباً؛ الاسم العلمي يخص الأراك.,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-henna,Lawsonia inermis,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-ginger,Zingiber officinale,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-garlic,Allium sativum,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-onion,Allium cepa,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-costus,Saussurea costus,commonly_identified,القسط أنواع (بحري/هندي)؛ التعيين العلمي المذكور للقسط الهندي الشائع.,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-aloe,Aloe spp.,genus_level,«الصبر» في النص قد يعني نبات الصبار/or الصبر بمعنى الاحتمال؛ يحتاج السياق للتمييز.,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-colocynth,Citrullus colocynthis,commonly_identified,نبات سام؛ التحذيرات المتعلقة به مهمة.,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-wormwood,Artemisia spp.,genus_level,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-saffron,Crocus sativus,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-rose,Rosa spp.,genus_level,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-camphor,Cinnamomum camphora,commonly_identified,الكافور مادة بلورية عطرية تُستخرج من شجر الكافور.,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-clove,Syzygium aromaticum,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-mint,Mentha spp.,genus_level,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-marjoram,Origanum majorana,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-basil,Ocimum spp.,genus_level,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-chicory,Cichorium intybus,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-narcissus,Narcissus spp.,genus_level,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-idhkhir,Cymbopogon spp.,genus_level,نبات عشبي عطري يُشبه الإذخر في الجزيرة العربية.,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-wars,Flemingia grahamiana,commonly_identified,نبات صبغي أصفر يُستعمل في الطب القديم.,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-wasma,Indigofera tinctoria,commonly_identified,تُستعمل صبغاً؛ التعيين العلمي شائع ويُحتمل Isatis tinctoria.,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-katam,,,نبات صبغي لم يُحسم تعيينه العلمي؛ لا يُنسب إلى نوع محدد.,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-shabram,Euphorbia spp.,uncertain,نبات مسهل قوي/سام؛ التعيين العلمي غير محسوم.,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-anzarot,Astragalus sarcocolla,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-myrrh,Commiphora spp.,genus_level,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-asafoetida,Ferula spp.,genus_level,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-harmal,Peganum harmala,commonly_identified,نبات سام عند سوء الاستعمال.,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-safflower,Carthamus tinctorius,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-lupin,Lupinus spp.,genus_level,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-mustard,Sinapis/Brassica spp.,genus_level,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-flax,Linum usitatissimum,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-black_myrobalan,Terminalia chebula,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-terminalia,,,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-date_palm,Phoenix dactylifera,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-palm_pollen,Phoenix dactylifera,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-faghiyah,Phoenix dactylifera,commonly_identified,زهر النخل/طلعه عند بعض أهل اللغة.,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-fig,Ficus carica,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-olive,Olea europaea,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-citron,Citrus medica,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-nabq,Ziziphus spina-christi,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-talh,Vachellia spp. (Acacia),genus_level,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-kabath,Salvadora persica,commonly_identified,ثمر الأراك قبل نضجه.,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-sugar_cane,Saccharum officinarum,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-wheat,Triticum aestivum,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
-barley,Hordeum vulgare,commonly_identified,,,ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية.
+black_seed,Nigella sativa,commonly_identified,تعددت أسماؤها في كتب الطب القديم؛ الشونيز اسم فارسي شائع لها.,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Nigella sativa L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+fenugreek,Trigonella foenum-graecum,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Trigonella foenum-graecum L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+senna,Senna alexandrina,commonly_identified,يُعرف أيضاً بالسنامكي؛ يشمل الجنس أنواعاً عدة.,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Senna alexandrina Mill. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+miswak,Salvadora persica,commonly_identified,السواك في النص هو عود الأراك غالباً؛ الاسم العلمي يخص الأراك.,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Salvadora persica L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+henna,Lawsonia inermis,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Lawsonia inermis L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+ginger,Zingiber officinale,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Zingiber officinale Roscoe (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+garlic,Allium sativum,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Allium sativum L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+onion,Allium cepa,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Allium cepa L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+costus,Saussurea costus,commonly_identified,القسط أنواع (بحري/هندي)؛ التعيين العلمي المذكور للقسط الهندي الشائع.,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_synonym — Dolomiaea costus (Falc.) Kasana & A.K.Pandey (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+aloe,Aloe spp.,genus_level,«الصبر» في النص قد يعني نبات الصبار/or الصبر بمعنى الاحتمال؛ يحتاج السياق للتمييز.,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_genus — Aloe L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+colocynth,Citrullus colocynthis,commonly_identified,نبات سام؛ التحذيرات المتعلقة به مهمة.,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Citrullus colocynthis (L.) Schrad. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+wormwood,Artemisia spp.,genus_level,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_name_in_use — Artemisia L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+saffron,Crocus sativus,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Crocus sativus L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+rose,Rosa spp.,genus_level,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_genus — Rosa L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+camphor,Cinnamomum camphora,commonly_identified,الكافور مادة بلورية عطرية تُستخرج من شجر الكافور.,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Cinnamomum camphora (L.) J.Presl (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+marjoram,Origanum majorana,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Origanum majorana L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+basil,Ocimum spp.,genus_level,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_genus — Ocimum L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+chicory,Cichorium intybus,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Cichorium intybus L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+narcissus,Narcissus spp.,genus_level,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_genus — Narcissus L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+idhkhir,Cymbopogon spp.,genus_level,نبات عشبي عطري يُشبه الإذخر في الجزيرة العربية.,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_genus — Cymbopogon Spreng. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+wars,Flemingia grahamiana,commonly_identified,نبات صبغي أصفر يُستعمل في الطب القديم.,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Flemingia grahamiana Wight & Arn. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+wasma,Indigofera tinctoria,commonly_identified,تُستعمل صبغاً؛ التعيين العلمي شائع ويُحتمل Isatis tinctoria.,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Indigofera tinctoria L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+katam,,,نبات صبغي لم يُحسم تعيينه العلمي؛ لا يُنسب إلى نوع محدد.,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ لم يُتحقق من الاسم اللاتيني خارجياً بعد.
+shabram,Euphorbia spp.,uncertain,نبات مسهل قوي/سام؛ التعيين العلمي غير محسوم.,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_name_in_use — Euphorbia L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+anzarot,Astragalus sarcocolla,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Astragalus sarcocolla Dymock (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+myrrh,Commiphora spp.,genus_level,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_genus — Commiphora Jacq. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+mustard,Sinapis/Brassica spp.,genus_level,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_multi_candidate — Sinapis L. / Brassica L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+flax,Linum usitatissimum,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Linum usitatissimum L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+date_palm,Phoenix dactylifera,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Phoenix dactylifera L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+palm_pollen,Phoenix dactylifera,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Phoenix dactylifera L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+faghiyah,Phoenix dactylifera,commonly_identified,زهر النخل/طلعه عند بعض أهل اللغة.,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Phoenix dactylifera L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+fig,Ficus carica,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Ficus carica L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+olive,Olea europaea,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Olea europaea L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+citron,Citrus medica,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Citrus medica L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+nabq,Ziziphus spina-christi,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Ziziphus spina-christi (L.) Desf. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+talh,Vachellia spp. (Acacia),genus_level,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_genus — Vachellia Wight & Arn. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+kabath,Salvadora persica,commonly_identified,ثمر الأراك قبل نضجه.,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Salvadora persica L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+sugar_cane,Saccharum officinarum,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Saccharum officinarum L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+wheat,Triticum aestivum,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Triticum aestivum L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.
+barley,Hordeum vulgare,commonly_identified,,,ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ تحقق الاسم اللاتيني خارجياً: verified_accepted — Hordeum vulgare L. (GBIF/iNaturalist). راجع جدول taxonomy_verifications.

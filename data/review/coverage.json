@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:43:42+00:00",
+ "generated_at": "2026-12-24T14:39:25+00:00",
  "book": "الطب النبوي — ابن قيم الجوزية (نسخة PDF مصورة، 617 صفحة)",
  "ocr": {
   "total_pages": 617,
@@ -9,7 +9,13 @@
   "photo_plate_pages": [
    40
   ],
-  "ocr_failure_note": "الصفحات التي أعادت OCR نصاً فارغاً (4 صفحات) هي: ص40 لوحة فوتوغرافية كاملة، وص614–616 صفحات بيضاء/باهتة في المسح؛ وليست فشلاً في المحرك. ص238 صفحة باهتة أعادت 50 حرفاً فقط وهي موسومة للمراجعة. تم قصّ لوحة ص40 ضمن تحليل الصور.",
+  "ocr_failure_note": "الصفحات التي أعادت OCR نصاً فارغاً (4 صفحات) هي: ص40 لوحة فوتوغرافية كاملة، وص614–616 صفحات بيضاء/باهتة في المسح؛ وليست فشلاً في المحرك وقد رُوجعت وقُبلت كـ«لا نص» في data/review/ocr_reviewed.json. ص238 صفحة باهتة أعادت 50 حرفاً غير موثوق وهي باقية في أولوية المراجعة العالية. تم قصّ لوحة ص40 ضمن تحليل الصور.",
+  "ocr_failed_pages_reviewed_no_text": [
+   40,
+   614,
+   615,
+   616
+  ],
   "pages_flagged_for_review": 51,
   "pages_high_priority": 48,
   "ocr_engine": "Nuqta-Arabic-OCR 0.8B (Q8_0 GGUF, llama.cpp CUDA) — 100% of pages need OCR (no text layer)",
@@ -53,6 +59,29 @@
    "uncertain": 2
   }
  },
+ "taxonomy_verification": {
+  "names_total": 98,
+  "verification_rows": 98,
+  "verified_or_resolved": 98,
+  "unresolved": 0,
+  "by_status": {
+   "verified_accepted": 70,
+   "verified_genus": 15,
+   "verified_chemical_identity": 5,
+   "verified_multi_candidate": 3,
+   "verified_synonym": 3,
+   "verified_name_in_use": 2
+  },
+  "by_type": {
+   "chemical": 5,
+   "taxon": 90,
+   "taxon_multi_candidate": 3
+  },
+  "with_gbif_key": 93,
+  "with_inat_id": 93,
+  "with_pubchem_cid": 5,
+  "note": "التحقق يثبت صحة الاسم اللاتيني/الكيميائي وحالته في قواعد خارجية؛ ولا يثبت وحده أن الاسم العربي التاريخي يدل على النوع نفسه (راجع docs/taxonomy-verification.md)."
+ },
  "knowledge": {
   "claims": 5485,
   "claims_by_type": {
@@ -73,21 +102,39 @@
    "prophetic_written_ruqyah_formula": 5
   },
   "citations": 211,
-  "external_sources": 9,
+  "external_sources": 17,
   "safety_notes_book_statements": 440,
   "safety_notes_modern_project_flags": 4,
   "relations": 5944,
   "knowledge_cards": 237,
   "cards_public": 232
  },
+ "takhrij_hints_local": {
+  "hints_total": 618,
+  "linked_to_hadith": 236,
+  "hadiths_with_linked_hint": 236,
+  "hadiths_total": 383,
+  "with_grade_hint": 315,
+  "grade_hint_counts": {
+   "صحيح": 137,
+   "ضعيف": 125,
+   "حسن": 33,
+   "موضوع": 8,
+   "حسن لغيره": 7,
+   "صحيح لغيره": 4,
+   "منكر": 1
+  },
+  "policy_note": "محلية فقط (edition_restricted)؛ حواشي المحقق لا تُنشر ولا تُدمج في حقول grade ولا تُعد تخريجاً خارجياً متحققاً. تُستبعد من التصدير العام والقاعدة العامة."
+ },
  "images": {
-  "total": 68,
-  "publishable": 7,
+  "total": 301,
+  "publishable": 240,
   "by_source": {
    "book_scan_crop": 60,
    "book_scan_photo": 1,
+   "inaturalist": 12,
    "openverse": 3,
-   "wikimedia_commons": 4
+   "wikimedia_commons": 225
   },
   "book_scan_candidates": 60
  },

@@ -1,4 +1,4 @@
--- Prophetic Medicine Knowledge Base — SQLite schema (v0.1.0)
+-- Prophetic Medicine Knowledge Base — SQLite schema (v0.2.0)
 -- All knowledge tables carry provenance columns (page/passage/claim ids) back to the book.
 
 PRAGMA foreign_keys = ON;
@@ -128,6 +128,39 @@ CREATE TABLE IF NOT EXISTS entities (
   toc_section_id TEXT REFERENCES sections(section_id),
   has_dedicated_section INTEGER DEFAULT 0,
   status TEXT,
+  release_status TEXT DEFAULT 'public'
+);
+
+-- External verification of the Latin scientific name / chemical identity attached to an entity
+-- (GBIF Backbone + iNaturalist for taxa, PubChem for minerals/chemicals). Verification of the NAME
+-- does not prove that the historical Arabic name refers to that taxon (see scientific_name_status).
+CREATE TABLE IF NOT EXISTS taxonomy_verifications (
+  entity_id TEXT PRIMARY KEY REFERENCES entities(entity_id),
+  scientific_name_raw TEXT,
+  verification_type TEXT,
+  verification_status TEXT NOT NULL,
+  accepted_name TEXT,
+  canonical_name TEXT,
+  rank TEXT,
+  kingdom TEXT,
+  family TEXT,
+  genus TEXT,
+  gbif_usage_key INTEGER,
+  gbif_match_type TEXT,
+  gbif_confidence REAL,
+  gbif_taxon_status TEXT,
+  inat_taxon_id INTEGER,
+  inat_name TEXT,
+  inat_rank TEXT,
+  inat_active INTEGER,
+  pubchem_cid INTEGER,
+  molecular_formula TEXT,
+  molecular_weight TEXT,
+  sources TEXT,
+  source_url TEXT,
+  verified_at TEXT,
+  notes TEXT,
+  details_json TEXT,
   release_status TEXT DEFAULT 'public'
 );
 
@@ -261,6 +294,26 @@ CREATE TABLE IF NOT EXISTS hadiths (
   classification_method TEXT,
   review_flags_json TEXT,
   release_status TEXT
+);
+
+-- LOCAL-ONLY extraction of the edition editor's footnote takhrij (rights unresolved, not independent
+-- verification). Rows carry release_status='edition_restricted' and are excluded from public exports;
+-- public hadiths.grade* columns remain NULL. Present in the local DB only (empty in public DB).
+CREATE TABLE IF NOT EXISTS takhrij_hints (
+  hint_id TEXT PRIMARY KEY,
+  hadith_id TEXT REFERENCES hadiths(hadith_id),
+  page_number INTEGER,
+  footnote_marker TEXT,
+  hint_text TEXT,
+  grade_hint TEXT,
+  books_json TEXT,
+  numbers_json TEXT,
+  hadith_match TEXT,
+  source TEXT,
+  confidence REAL,
+  verification_status TEXT,
+  release_status TEXT DEFAULT 'edition_restricted',
+  note TEXT
 );
 
 CREATE TABLE IF NOT EXISTS quran_references (

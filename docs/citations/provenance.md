@@ -21,7 +21,7 @@
 ## الأحاديث
 - يُستخرج النص بين «» فقط، مع `isnad_or_context_raw` (السياق السابق) و`narrator` إن التُقط.
 - `verification_status = not_verified_externally`، `takhrij_status = pending_external_verification`، الحقول `grade/grade_by/grade_source/external_url` **فارغة**.
-- تخريج المحقق المطبوع داخل الحواشي يظهر ضمن نص الحاشية المستخرج لكنه **لم يُدمج بعد** في حقول التخريج (يحتاج مراجعة بشرية).
+- **تلميحات حواشي المحقق (v0.2.0):** استُخرجت آلياً 618 حاشية/تلميحاً من حواشي الطبعة في OCR (236 مرتبطة بحديث عبر الصفحة + رقم الحاشية؛ 315 تحمل حكماً للمحقق/نقله) في `data/knowledge/takhrij_hints_local.jsonl` وجدول `takhrij_hints` **محلياً فقط** بوسم `edition_restricted`. **لا تُنشر** (فارغة في التصدير العام والقاعدة العامة) ولا تُدمج في `hadiths.grade*`، وليست تخريجاً خارجياً متحققاً. تبقى حقول الأحكام فارغة.
 - إجراءات التخريج في `docs/citations/takhrij-workflow.md`.
 
 ## الآيات

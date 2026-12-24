@@ -7,9 +7,6 @@
 {"entity_id": "saoot", "method_category": "other_methods", "notes": "إدخال الدواء إلى الأنف."}
 {"entity_id": "enema", "method_category": "manual_surgical", "notes": null}
 {"entity_id": "wajoor", "method_category": "other_methods", "notes": "صب الدواء في الفم من جانبه."}
-{"entity_id": "takhmid", "method_category": "other_methods", "notes": "وضع كمادة ساخنة أو دوائية على العضو."}
-{"entity_id": "natul", "method_category": "other_methods", "notes": "صب ماء ساخن/دواء على العضو."}
-{"entity_id": "tahdeein", "method_category": "other_methods", "notes": null}
 {"entity_id": "massage", "method_category": "other_methods", "notes": null}
 {"entity_id": "hima", "method_category": "diet_therapy", "notes": null}
 {"entity_id": "fasting", "method_category": "diet_therapy", "notes": null}

@@ -29,7 +29,20 @@ def main() -> None:
     print("  aliases:", ", ".join(r["alias"] for r in con.execute(
         "SELECT alias FROM entity_aliases WHERE entity_id = ? ORDER BY is_primary DESC", (entity_id,))))
     if ent["scientific_name"]:
-        print(f"  scientific name (candidate): {ent['scientific_name']} [{ent['scientific_name_status']}]")
+        print(f"  scientific name (historical-ID confidence): {ent['scientific_name']} [{ent['scientific_name_status']}]")
+        tax = con.execute("SELECT * FROM taxonomy_verifications WHERE entity_id = ?", (entity_id,)).fetchone()
+        if tax:
+            print(f"  external verification: {tax['verification_status']} -> {tax['accepted_name']}"
+                  f" ({tax['rank']}, {tax['family']})")
+            links = []
+            if tax["gbif_usage_key"]:
+                links.append(f"GBIF {tax['gbif_usage_key']} ({tax['gbif_match_type']}/{tax['gbif_taxon_status']})")
+            if tax["inat_taxon_id"]:
+                links.append(f"iNaturalist {tax['inat_taxon_id']}")
+            if tax["pubchem_cid"]:
+                links.append(f"PubChem CID {tax['pubchem_cid']} ({tax['molecular_formula']})")
+            print("  verification sources:", " · ".join(links) or "—")
+            print("  note: Latin/chemical name verified externally; the historical Arabic identification remains a curated estimate.")
     card = con.execute("SELECT * FROM knowledge_cards WHERE entity_id = ?", (entity_id,)).fetchone()
     if card:
         print(f"  card {card['card_id']} (confidence {card['card_confidence']}): {card['summary_ar']}")

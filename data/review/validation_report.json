@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T06:43:42+00:00",
+ "generated_at": "2026-12-24T14:39:25+00:00",
  "ok": true,
  "critical_failed": [],
- "checks_passed": 20,
- "checks_total": 21,
+ "checks_passed": 25,
+ "checks_total": 25,
  "checks": [
   {
    "id": "db_exists",
@@ -54,11 +54,18 @@
   },
   {
    "id": "ocr_errors_reviewed",
-   "description": "لا صفحات فشل OCR دون تسجيل",
-   "passed": false,
-   "critical": false,
+   "description": "لا صفحات فشل OCR دون مراجعة/قبول موثق",
+   "passed": true,
+   "critical": true,
    "details": {
-    "failed": 4
+    "failed": 4,
+    "reviewed_accepted_no_text": [
+     40,
+     614,
+     615,
+     616
+    ],
+    "unreviewed": []
    }
   },
   {
@@ -144,14 +151,48 @@
    }
   },
   {
+   "id": "taxonomy_names_verified",
+   "description": "كل اسم علمي/كيميائي في المعجم متحقق من وجوده خارجياً (GBIF/iNaturalist/PubChem)",
+   "passed": true,
+   "critical": true,
+   "details": {
+    "entities_with_scientific_name": 98,
+    "verification_rows": 98,
+    "missing": 0,
+    "unresolved": 0
+   }
+  },
+  {
+   "id": "takhrij_hints_local_extracted",
+   "description": "حَواشي المحقق (تخريج الطبعة) مستخرجة محلياً كتلميحات منفصلة غير منشورة",
+   "passed": true,
+   "critical": false,
+   "details": {
+    "hints_total": 618,
+    "linked_to_hadith": 236,
+    "hadiths_with_hint": 236,
+    "with_grade_hint": 315,
+    "note": "local only — release_status=edition_restricted; not independent verification"
+   }
+  },
+  {
+   "id": "takhrij_hints_not_public",
+   "description": "لا تلميحات حواشي منشورة كعامة ولا أحكام محقق مدخلة في حقول grade",
+   "passed": true,
+   "critical": true,
+   "details": {
+    "public_hints": 0
+   }
+  },
+  {
    "id": "images_publishable_have_license",
    "description": "كل صورة قابلة للنشر تحمل مصدراً وترخيصاً ونسبة",
    "passed": true,
    "critical": true,
    "details": {
-    "publishable": 7,
+    "publishable": 240,
     "violations": 0,
-    "total_images": 68
+    "total_images": 301
    }
   },
   {
@@ -179,7 +220,17 @@
    "passed": true,
    "critical": true,
    "details": {
-    "public_images": 7
+    "public_images": 223
+   }
+  },
+  {
+   "id": "public_export_enrichment_scope",
+   "description": "التصدير العام يخلو من حواشي المحقق ويضم تحقق الأسماء العلمية",
+   "passed": true,
+   "critical": true,
+   "details": {
+    "public_takhrij_hints": 0,
+    "public_taxonomy_verifications": 88
    }
   },
   {
@@ -264,14 +315,14 @@
  ],
  "summary": {
   "ok": true,
-  "checks_passed": 20,
-  "checks_total": 21,
+  "checks_passed": 25,
+  "checks_total": 25,
   "critical_failed": [],
   "passages": 699,
   "entities_matched": 237,
   "cards": 237,
   "hadiths": 383,
   "claims": 5485,
-  "images_publishable": 7
+  "images_publishable": 240
  }
 }

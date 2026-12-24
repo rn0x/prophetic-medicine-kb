@@ -1,5 +1,5 @@
 {
-  "description": "مصادر خارجية استُخدمت فعلياً في بناء المشروع (أدوات/نماذج/مراجع). لا تحتوي هذه القائمة على تخريج أحاديث؛ لم يتم التحقق الخارجي من أي حديث بعد.",
+  "description": "مصادر خارجية استُخدمت فعلياً في بناء المشروع (OCR، تحقق الأسماء العلمية، إثراء الصور، خطوط صفحة العرض). لا تحتوي هذه القائمة على تخريج أحاديث؛ لم يتم التحقق الخارجي من أي حديث بعد.",
   "accessed_default": "2026-12-24",
   "sources": [
     {
@@ -92,14 +92,102 @@
     },
     {
       "id": "src-wikimedia-commons",
-      "title": "Wikimedia Commons API (image search, license metadata)",
+      "title": "Wikimedia Commons API (imageinfo, license & author metadata)",
       "author": "Wikimedia Commons contributors",
       "type": "image_repository",
       "url": "https://commons.wikimedia.org/w/api.php",
       "accessed": "2026-12-24",
       "license": "per-file (recorded in images table)",
-      "note": "مصدر الصور الخارجية إن وُجدت؛ كل صورة تحمل ترخيصها ونسبتها في جدول images وملف ATTRIBUTION.md.",
+      "note": "مصدر 225 صورة من أصل 240 صورة قابلة للنشر (تُجلب عبر صورة مقالة ويكيبيديا الرئيسية ثم يُتحقق من ترخيص الملف في كومنز)؛ كل صورة تحمل ترخيصها ونسبتها في جدول images وملف ATTRIBUTION.md.",
       "verification_status": "api_source"
+    },
+    {
+      "id": "src-gbif-backbone",
+      "title": "GBIF Backbone Taxonomy — species/match API",
+      "author": "Global Biodiversity Information Facility (GBIF)",
+      "type": "taxonomy_database",
+      "url": "https://api.gbif.org/v1/species/match",
+      "accessed": "2026-12-24",
+      "license": "CC BY 4.0 (GBIF data)",
+      "note": "التحقق من 93 اسماً تصنيفياً (نباتات/حيوانات/فطريات) واسم الجنس/المرادفات عبر GBIF Backbone.",
+      "verification_status": "fetched_from_primary_source"
+    },
+    {
+      "id": "src-inaturalist",
+      "title": "iNaturalist API — taxa + research-grade observations (CC0/CC BY/CC BY-SA photos)",
+      "author": "iNaturalist / California Academy of Sciences",
+      "type": "taxonomy_database_and_images",
+      "url": "https://api.inaturalist.org/v1",
+      "accessed": "2026-12-24",
+      "license": "شروط استخدام iNaturalist API للبيانات الوصفية؛ صور الملاحظات لكل صورة ترخيصها (نقبل CC0/CC BY/CC BY-SA فقط)",
+      "note": "تحقق تصنيفي مساند وتوفير 12 صورة توضيحية من ملاحظات بحثية (Research Grade) بتراخيص حرة.",
+      "verification_status": "fetched_from_primary_source"
+    },
+    {
+      "id": "src-pubchem",
+      "title": "PubChem PUG REST API",
+      "author": "National Library of Medicine (NCBI/NIH)",
+      "type": "chemistry_database",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug",
+      "accessed": "2026-12-24",
+      "license": "Public domain / النقل الحر للمعطيات (NLM)",
+      "note": "التحقق من 5 هويات كيميائية/معدنية (كلوريد الصوديوم، الفضة، الذهب، كبريتيد الإثمد، هيدروكسيد الكالسيوم) بصيغها الجزيئية وأوزانها.",
+      "verification_status": "fetched_from_primary_source"
+    },
+    {
+      "id": "src-wikidata",
+      "title": "Wikidata API (wbgetclaims P18 fallback)",
+      "author": "Wikimedia Foundation / Wikidata contributors",
+      "type": "knowledge_graph",
+      "url": "https://www.wikidata.org/w/api.php",
+      "accessed": "2026-12-24",
+      "license": "CC0",
+      "note": "مسار احتياطي لاسم ملف الصورة (P18) عندما لا توجد صورة رئيسية في مقالة ويكيبيديا؛ لم تُجلب منه أي صورة نهائية في هذا الإصدار.",
+      "verification_status": "api_source"
+    },
+    {
+      "id": "src-wikipedia-rest",
+      "title": "Wikipedia REST API (page/summary, page/media-list)",
+      "author": "Wikimedia Foundation contributors",
+      "type": "encyclopedia_api",
+      "url": "https://en.wikipedia.org/api/rest_v1/",
+      "accessed": "2026-12-24",
+      "license": "نصوص المقالات CC BY-SA 4.0؛ الصور لكل ملف ترخيصه",
+      "note": "اكتشاف ملف الصورة الرئيسي لكل مقالة (النسخة الإنجليزية ثم العربية) قبل التحقق من ترخيصه في كومنز.",
+      "verification_status": "fetched_from_primary_source"
+    },
+    {
+      "id": "src-openverse",
+      "title": "Openverse API",
+      "author": "WordPress Foundation",
+      "type": "image_repository",
+      "url": "https://api.openverse.org/v1/",
+      "accessed": "2026-12-24",
+      "license": "صور بتراخيص حرة لكل صورة",
+      "note": "أُبقي على 3 صور من إصدار v0.1.0؛ استدعاءات v0.2 قوبلت بجدار تحديد معدل (HTTP 429) فاستُعيض عنه بمسار ويكيميديا/iNaturalist.",
+      "verification_status": "api_source_rate_limited"
+    },
+    {
+      "id": "src-font-amiri",
+      "title": "Amiri Arabic font (Fontsource / aliftype)",
+      "author": "Khaled Hosny / Amiri Project Authors",
+      "type": "font",
+      "url": "https://github.com/aliftype/amiri",
+      "accessed": "2026-12-24",
+      "license": "SIL OFL 1.1",
+      "note": "خط عناوين صفحة العرض site/ (WOFF2 عربي مُذكَّر محلياً)؛ ليس جزءاً من البيانات.",
+      "verification_status": "fetched_from_primary_source"
+    },
+    {
+      "id": "src-font-plex-arabic",
+      "title": "IBM Plex Sans Arabic (Fontsource / IBM)",
+      "author": "IBM Corp.",
+      "type": "font",
+      "url": "https://github.com/IBM/plex",
+      "accessed": "2026-12-24",
+      "license": "SIL OFL 1.1",
+      "note": "خط نصوص صفحة العرض site/ (WOFF2 عربي مُذكَّر محلياً)؛ ليس جزءاً من البيانات.",
+      "verification_status": "fetched_from_primary_source"
     }
   ]
 }

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import sys
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -16,22 +17,39 @@ def main() -> int:
     imgs = [x for x in manifest.get("images", []) if x.get("publication_status") == "publishable"]
     local = [x for x in manifest.get("images", []) if x.get("publication_status") != "publishable"]
     sources = config.load_sources().get("sources", [])
+    by_src = Counter(x.get("source_type") for x in imgs)
+    by_lic = Counter(x.get("license") for x in imgs)
     lines = ["# Attribution — النسب والتراخيص", "",
              "هذا الملف يُولَّد آلياً بواسطة `scripts/build_attribution.py`. لا تحرّره يدوياً.", "",
-             "## 1. صور خارجية قابلة للنشر (Openverse / Wikimedia Commons بتراخيص حرة)", "",
-             "كل صورة توضيحية مرشحة لعنصر في الكتاب؛ الهوية النباتية لم تُعتمد تصنيفياً من مختص. أبقِ النسبة والترخيص مع أي إعادة استخدام.", "",
-             "| العنصر | الملف | المؤلف | الترخيص | المصدر (صفحة الملف) |", "|---|---|---|---|---|"]
+             "## 1. صور توضيحية خارجية قابلة للنشر (تراخيص حرة فقط)", "",
+             f"**الإجمالي: {len(imgs)} صورة** (ويكيميديا كومنز: {by_src.get('wikimedia_commons', 0)} · iNaturalist: {by_src.get('inaturalist', 0)} · Openverse: {by_src.get('openverse', 0)}). "
+             "كل صورة توضيحية مرشحة لعنصر في الكتاب، وليست صورة من الطبعة ولا تحققاً تصنيفياً للهوية. "
+             "التراخيص المقبولة فقط: CC0 / Public Domain / CC BY / CC BY-SA؛ رُفضت NC وND وGFDL-only وملفات الويكي المحلية.",
+             "",
+             "توزيع التراخيص: " + " · ".join(f"{k}: {v}" for k, v in by_lic.most_common()),
+             "",
+             "| العنصر | الملف | المؤلف | الترخيص | المصدر (صفحة الملف) |",
+             "|---|---|---|---|---|"]
     for im in sorted(imgs, key=lambda x: x.get("entity_id") or ""):
-        lines.append(f"| {im.get('entity_id')} | `{im.get('file_path')}` | {im.get('author') or '—'} | {im.get('license')} ({im.get('license_url') or ''}) | {im.get('source_page_url') or '—'} |")
-    lines += ["", "## 2. صور الطبعة (محلية — غير منشورة)", "",
-              f"عدد الصور/القطع المحلية: **{len(local)}** (صور فوتوغرافية لصفحات الطبعة ومرشحات زخرفية). حقوقها غير محسومة، لذلك `publication_status != publishable` ومستبعدة من `data/exports/public/` وGit.", ""]
-    lines += ["## 3. أدوات ومصادر خارجية مستخدمة", "", "| المعرّف | المصدر | الترخيص | الرابط |", "|---|---|---|---|"]
+        author = (im.get("author") or "—").replace("|", "/")[:120]
+        lic = f"{im.get('license') or '—'} ({im.get('license_url') or '—'})".replace("|", "/")
+        lines.append(f"| {im.get('entity_id')} | `{im.get('file_path')}` | {author} | {lic} | {im.get('source_page_url') or '—'} |")
+    lines += ["", "> صفحة العرض `site/assets/img/` تستخدم نسخاً مصغّرة (≤760px) من هذه الصور نفسها، مع نسبة المؤلف والترخيص ورابط المصدر داخل نافذة كل عنصر.",
+              "", "## 2. صور الطبعة (محلية — غير منشورة)", "",
+              f"عدد الصور/القطع المحلية: **{len(local)}** (صورة فوتوغرافية كاملة لصفحة الطبعة ص 40 + مرشحات قصّ زخرفية). "
+              "حقوقها غير محسومة، لذلك `publication_status != publishable` ومستبعدة من `data/exports/public/` وGit.", ""]
+    lines += ["## 3. خطوط صفحة العرض (SIL OFL 1.1)", "",
+              "| الخط | المؤلف | الترخيص | المصدر |", "|---|---|---|---|",
+              "| Amiri (Regular/Bold) | Khaled Hosny / Amiri Project Authors | SIL OFL 1.1 | https://github.com/aliftype/amiri |",
+              "| IBM Plex Sans Arabic (Regular/SemiBold) | IBM Corp. | SIL OFL 1.1 | https://github.com/IBM/plex |", "",
+              "التفاصيل في `site/assets/fonts/LICENSE-NOTICE.md`؛ الخطوط ليست جزءاً من البيانات.", ""]
+    lines += ["## 4. أدوات ومصادر خارجية مستخدمة", "", "| المعرّف | المصدر | الترخيص | الرابط |", "|---|---|---|---|"]
     for s in sources:
         lines.append(f"| {s['id']} | {s.get('title')} | {s.get('license')} | {s.get('url')} |")
-    lines += ["", "## 4. نص الكتاب", "",
-              "«الطب النبوي» لابن قيم الجوزية (ت 751هـ) في الملك العام. النسخة المصورة المستخدمة طبعة حديثة حقوق مقدمتها وحواشيها وصورها غير محسومة (راجع `LICENSE-DATA` و`data/release_policy.json`).", ""]
+    lines += ["", "## 5. نص الكتاب", "",
+              "«الطب النبوي» لابن قيم الجوزية (ت 751هـ) في الملك العام. النسخة المصورة المستخدمة طبعة حديثة حقوق مقدمتها وحواشيها وصورها غير محسومة (راجع `LICENSE-DATA` و`data/release_policy.json` و`THIRD_PARTY_NOTICES.md`).", ""]
     (ROOT / "ATTRIBUTION.md").write_text("\n".join(lines), encoding="utf-8")
-    print(f"ATTRIBUTION.md written: {len(imgs)} publishable images, {len(local)} local images")
+    print(f"ATTRIBUTION.md written: {len(imgs)} publishable images, {len(local)} local images, {len(sources)} sources")
     return 0
 
 

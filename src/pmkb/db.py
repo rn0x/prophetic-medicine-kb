@@ -67,6 +67,8 @@ def build_database(db_path: str = "data/database/pmkb.sqlite", public_only: bool
     recipes = _read_jsonl(kdir / "recipes.jsonl")
     relations = _read_jsonl(kdir / "relations.jsonl")
     safety = _read_jsonl(kdir / "safety_notes.jsonl")
+    taxver_doc = _read_json(kdir / "taxonomy_verification.json", {"items": []})
+    taxver_by_entity = {it["entity_id"]: it for it in taxver_doc.get("items", [])}
     taxonomy = config.load_taxonomy()
 
     now = _now()
@@ -162,9 +164,11 @@ def build_database(db_path: str = "data/database/pmkb.sqlite", public_only: bool
     def in_scope(rel: str | None) -> bool:
         return (not public_only) or rel == "public"
 
+    kept_entity_ids: set[str] = set()
     for e in entities:
         if public_only and e.get("status") == "lexicon_only":
             continue
+        kept_entity_ids.add(e["entity_id"])
         con.execute("""INSERT INTO entities(entity_id,name_ar,entity_type,category_id,scientific_name,scientific_name_status,identification_note,identification_source,
                        mentions,passage_count,page_count,first_page,toc_section_id,has_dedicated_section,status,release_status) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
                     (e["entity_id"], e["name_ar"], e["entity_type"], e.get("category_id"), e.get("scientific_name"),
@@ -181,9 +185,13 @@ def build_database(db_path: str = "data/database/pmkb.sqlite", public_only: bool
                         (e["entity_id"], a, an, 1 if i == 0 else 0))
         t = e["entity_type"]
         if t == "plant":
+            tv = taxver_by_entity.get(e["entity_id"])
+            tv_note = ("ترشيح تعريفي من فريق المشروع (درجة التعريف في scientific_name_status)؛ "
+                       + (f"تحقق الاسم اللاتيني خارجياً: {tv['verification_status']} — {tv.get('accepted_name') or ''} (GBIF/iNaturalist). راجع جدول taxonomy_verifications."
+                          if tv else "لم يُتحقق من الاسم اللاتيني خارجياً بعد."))
             con.execute("INSERT INTO plants(entity_id,scientific_name,scientific_name_status,identification_note,verification_notes) VALUES (?,?,?,?,?)",
                         (e["entity_id"], e.get("scientific_name"), e.get("scientific_name_status"), e.get("identification_note"),
-                         "ترشيح تعريفي أولي من فريق المشروع؛ لم يُتحقق منه آلياً في قاعدة تصنيف نباتية خارجية."))
+                         tv_note))
         elif t == "food":
             cat = next((c for c in taxonomy["categories"] if c["id"] == e.get("category_id")), {})
             con.execute("INSERT INTO foods(entity_id,food_group,notes) VALUES (?,?,?)", (e["entity_id"], cat.get("name_ar"), e.get("identification_note")))
@@ -194,8 +202,37 @@ def build_database(db_path: str = "data/database/pmkb.sqlite", public_only: bool
         elif t == "method":
             con.execute("INSERT INTO remedies(entity_id,method_category,notes) VALUES (?,?,?)", (e["entity_id"], e.get("category_id"), e.get("identification_note")))
 
+    # external verification of scientific names / chemical identities
+    for eid, tv in taxver_by_entity.items():
+        if eid not in kept_entity_ids:
+            continue
+        gbif = tv.get("gbif")
+        gbif0 = gbif[0] if isinstance(gbif, list) and gbif else (gbif if isinstance(gbif, dict) else {})
+        gbif0 = gbif0 or {}
+        inat = tv.get("inat")
+        inat_candidates = [x for x in (inat if isinstance(inat, list) else [inat]) if isinstance(x, dict)]
+        inat0 = inat_candidates[0] if inat_candidates else {}
+        pc = tv.get("pubchem") if isinstance(tv.get("pubchem"), dict) else {}
+        src_url = (f"https://www.gbif.org/species/{gbif0.get('usageKey')}" if gbif0.get("usageKey")
+                   else (tv.get("sources") and None))
+        if pc.get("cid"):
+            src_url = f"https://pubchem.ncbi.nlm.nih.gov/compound/{pc.get('cid')}"
+        elif inat0.get("source_url") and not gbif0.get("usageKey"):
+            src_url = inat0.get("source_url")
+        con.execute("""INSERT INTO taxonomy_verifications(entity_id,scientific_name_raw,verification_type,verification_status,accepted_name,canonical_name,
+                       rank,kingdom,family,genus,gbif_usage_key,gbif_match_type,gbif_confidence,gbif_taxon_status,inat_taxon_id,inat_name,inat_rank,inat_active,
+                       pubchem_cid,molecular_formula,molecular_weight,sources,source_url,verified_at,notes,details_json,release_status)
+                       VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                    (eid, tv.get("scientific_name_raw"), tv.get("verification_type"), tv.get("verification_status"),
+                     tv.get("accepted_name"), tv.get("canonical_name"), tv.get("rank"), tv.get("kingdom"), tv.get("family"), tv.get("genus"),
+                     gbif0.get("usageKey"), gbif0.get("matchType"), gbif0.get("confidence"), gbif0.get("status"),
+                     inat0.get("id"), inat0.get("name"), inat0.get("rank"), 1 if inat0.get("is_active") else (0 if inat0 else None),
+                     pc.get("cid"), pc.get("molecular_formula"), str(pc.get("molecular_weight")) if pc.get("molecular_weight") is not None else None,
+                     " | ".join(tv.get("sources") or []), src_url, tv.get("verified_at"), tv.get("notes"),
+                     json.dumps(tv.get("results") or [], ensure_ascii=False), tv.get("release_status", "public")))
+
     # mentions (only in-scope passages/entities)
-    ent_ids = {e["entity_id"] for e in entities}
+    ent_ids = kept_entity_ids
     for m in mentions:
         if m["passage_id"] not in passage_ids or m["entity_id"] not in ent_ids:
             continue
@@ -219,9 +256,11 @@ def build_database(db_path: str = "data/database/pmkb.sqlite", public_only: bool
                 con.execute("INSERT OR IGNORE INTO claim_entities(claim_id,entity_id) VALUES (?,?)", (c["claim_id"], eid))
 
     # hadiths
+    kept_hadith_ids: set[str] = set()
     for h in hadiths:
         if h["passage_id"] not in passage_ids:
             continue
+        kept_hadith_ids.add(h["hadith_id"])
         con.execute("""INSERT INTO hadiths(hadith_id,book_id,passage_id,page_number,section_id,hadith_text,matn,narrator,source_reference_raw,source_book_guess,isnad_or_context_raw,
                        footnote_marker,external_source_id,external_hadith_number,external_url,grade,grade_by,grade_source,verification_status,takhrij_status,verification_notes,
                        classification_method,review_flags_json,release_status) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
@@ -229,6 +268,19 @@ def build_database(db_path: str = "data/database/pmkb.sqlite", public_only: bool
                      h.get("narrator"), h.get("source_reference_raw"), h.get("source_book_guess"), h.get("isnad_or_context_raw"),
                      h.get("footnote_marker"), None, None, None, None, None, None, h.get("verification_status"), h.get("takhrij_status"),
                      h.get("verification_notes"), h.get("classification_method"), json.dumps(h.get("review_flags", []), ensure_ascii=False), h.get("release_status", "public")))
+    # edition-footnote takhrij hints — LOCAL ONLY (edition rights unresolved; not independent verification)
+    if not public_only:
+        for tkh in _read_jsonl(kdir / "takhrij_hints_local.jsonl"):
+            hid = tkh.get("hadith_id") if tkh.get("hadith_id") in kept_hadith_ids else None
+            con.execute("""INSERT INTO takhrij_hints(hint_id,hadith_id,page_number,footnote_marker,hint_text,grade_hint,books_json,numbers_json,
+                           hadith_match,source,confidence,verification_status,release_status,note) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                        (tkh["hint_id"], hid, tkh.get("page_number"), tkh.get("footnote_marker"), tkh.get("hint_text"),
+                         tkh.get("grade_hint"), json.dumps(tkh.get("books_mentioned") or [], ensure_ascii=False),
+                         json.dumps(tkh.get("numbers_mentioned") or [], ensure_ascii=False), tkh.get("hadith_match") or ("linked" if hid else "unmatched"),
+                         tkh.get("source") or "edition_footnote_ocr", tkh.get("confidence"),
+                         tkh.get("verification_status") or "editor_footnote_extracted_not_independently_verified",
+                         "edition_restricted", tkh.get("note")))
+
     # quran
     for q in quran:
         if q["passage_id"] not in passage_ids:
@@ -417,6 +469,10 @@ def build_database(db_path: str = "data/database/pmkb.sqlite", public_only: bool
         "CREATE INDEX IF NOT EXISTS idx_reviews_status ON quality_reviews(status, severity)",
         "CREATE INDEX IF NOT EXISTS idx_entities_type ON entities(entity_type)",
         "CREATE INDEX IF NOT EXISTS idx_entities_category ON entities(category_id)",
+        "CREATE INDEX IF NOT EXISTS idx_taxver_status ON taxonomy_verifications(verification_status)",
+        "CREATE INDEX IF NOT EXISTS idx_images_entity ON images(entity_id)",
+        "CREATE INDEX IF NOT EXISTS idx_takhrij_hadith ON takhrij_hints(hadith_id)",
+        "CREATE INDEX IF NOT EXISTS idx_takhrij_release ON takhrij_hints(release_status)",
     ]
     for stmt in idx:
         con.execute(stmt)

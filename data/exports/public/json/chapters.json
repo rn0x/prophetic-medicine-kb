@@ -1,33 +1,5 @@
 [
  {
-  "chapter_id": "ch-001",
-  "book_id": "al-tibb-al-nabawi",
-  "chapter_number": 1,
-  "level": 1,
-  "title": "الطب النبوي",
-  "title_search": "الطب النبوي",
-  "page_start": 1,
-  "page_end": 4,
-  "parent_chapter_id": null,
-  "heading_match_score": 1.0,
-  "heading_verified": 1,
-  "toc_index": 0
- },
- {
-  "chapter_id": "ch-002",
-  "book_id": "al-tibb-al-nabawi",
-  "chapter_number": 2,
-  "level": 2,
-  "title": "مقدمة",
-  "title_search": "مقدمه",
-  "page_start": 5,
-  "page_end": 10,
-  "parent_chapter_id": "ch-001",
-  "heading_match_score": 1.0,
-  "heading_verified": 1,
-  "toc_index": 1
- },
- {
   "chapter_id": "ch-003",
   "book_id": "al-tibb-al-nabawi",
   "chapter_number": 3,

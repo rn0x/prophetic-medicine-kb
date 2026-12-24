@@ -22,6 +22,19 @@ console.log(`■ ${ent.name_ar} (${entityId}) — ${ent.entity_type} / ${ent.cat
 const aliases = db.prepare("SELECT alias FROM entity_aliases WHERE entity_id = ? ORDER BY is_primary DESC").all(entityId);
 console.log("  aliases:", aliases.map((a) => a.alias).join(", "));
 
+if (ent.scientific_name) {
+  const tax = db.prepare("SELECT * FROM taxonomy_verifications WHERE entity_id = ?").get(entityId);
+  if (tax) {
+    console.log(`  scientific name: ${ent.scientific_name} [historical-ID confidence: ${ent.scientific_name_status}]`);
+    console.log(`  external verification: ${tax.verification_status} -> ${tax.accepted_name} (${tax.rank}, ${tax.family})`);
+    const links = [];
+    if (tax.gbif_usage_key) links.push(`GBIF ${tax.gbif_usage_key} (${tax.gbif_match_type}/${tax.gbif_taxon_status})`);
+    if (tax.inat_taxon_id) links.push(`iNaturalist ${tax.inat_taxon_id}`);
+    if (tax.pubchem_cid) links.push(`PubChem CID ${tax.pubchem_cid} (${tax.molecular_formula})`);
+    console.log("  verification sources:", links.join(" · ") || "—");
+  }
+}
+
 const card = db.prepare("SELECT * FROM knowledge_cards WHERE entity_id = ?").get(entityId);
 if (card) console.log(`  card ${card.card_id}: ${card.summary_ar}`);
 

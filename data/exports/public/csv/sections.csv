@@ -1,10 +1,4 @@
 section_id,book_id,chapter_id,parent_section_id,section_number,level,title,title_search,page_start,page_end,heading_match_score,heading_verified,toc_index
-sec-001,al-tibb-al-nabawi,ch-002,,1,3,ترجمة المصنف,ترجمه المصنف,6,6,1.0,1,2
-sec-002,al-tibb-al-nabawi,ch-002,,2,3,أشهر تلاميذه,اشهر تلاميذه,7,7,0.5,0,3
-sec-003,al-tibb-al-nabawi,ch-002,,3,3,أشهر مصنفاته,اشهر مصنفاته,7,7,1.0,1,4
-sec-004,al-tibb-al-nabawi,ch-002,,4,3,وفاته,وفاته,7,7,1.0,1,5
-sec-005,al-tibb-al-nabawi,ch-002,,5,3,عملي في الكتاب,عملي في الكتاب,8,8,1.0,1,6
-sec-006,al-tibb-al-nabawi,ch-002,,6,3,ختاما,ختاما,9,40,1.0,1,7
 sec-007,al-tibb-al-nabawi,ch-010,,7,3,فصل في هديه في علاج الحمى,فصل في هديه في علاج الحمي,41,50,0.833,1,16
 sec-008,al-tibb-al-nabawi,ch-010,,8,3,فصل هديه في علاج استطلاق البطن,فصل هديه في علاج استطلاق البطن,51,55,0.833,1,17
 sec-009,al-tibb-al-nabawi,ch-010,,9,3,فصل بيان أن العسل فيه شفاء للناس,فصل بيان ان العسل فيه شفا للناس,56,56,1.0,1,18

@@ -30,7 +30,6 @@ constipation,digestive_diseases,
 vomiting,digestive_diseases,
 indigestion,digestive_diseases,
 piles,digestive_diseases,
-fistula,other_diseases,
 toothache,other_diseases,
 epistaxis,other_diseases,
 herpes,skin_diseases,الحزاز/القوباء من الأسماء القديمة للأمراض الجلدية المتنوعة.
@@ -46,4 +45,3 @@ insomnia,mental_psychological,
 kidney_stones,urinary_reproductive,
 dysuria,urinary_reproductive,
 incontinence,urinary_reproductive,
-diabetes,urinary_reproductive,المصطلح القديم قد يختلف عن المفهوم الحديث للسكري.

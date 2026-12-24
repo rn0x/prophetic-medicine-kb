@@ -4,7 +4,7 @@ title: "Prophetic-Medicine-Knowledge-Base: Open-source digital knowledge base of
 type: dataset
 authors:
   - name: "Prophetic-Medicine-KB contributors"
-version: 0.1.0
+version: 0.2.0
 date-released: "2026-12-24"
 license: "MIT (code) / CC0-1.0 for public-domain author text (data) / per-file for images"
 url: "https://github.com/<org>/prophetic-medicine-kb"
@@ -26,8 +26,8 @@ references:
     url: "https://huggingface.co/SalahALHaismawi/Nuqta-Arabic-OCR-0.8B"
 preferred-citation:
   type: dataset
-  title: "Prophetic-Medicine-Knowledge-Base (v0.1.0): extracted text, knowledge cards, SQLite database and RAG/training datasets from Al-Tibb al-Nabawi"
+  title: "Prophetic-Medicine-Knowledge-Base (v0.2.0): extracted text, knowledge cards, SQLite database and RAG/training datasets from Al-Tibb al-Nabawi"
   authors:
     - name: "Prophetic-Medicine-KB contributors"
   year: 2026
-  version: 0.1.0
+  version: 0.2.0

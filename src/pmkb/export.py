@@ -12,6 +12,10 @@ from typing import Any
 from . import config
 
 EXCLUDED = {"sqlite_sequence", "search_fts"}
+# Keep the public export consistent with `build-db --public-only`: public pages (11-598) and
+# public entities only (entry entities with release_status='public' AND status != 'lexicon_only').
+_PUBLIC_ENTITY = "SELECT entity_id FROM entities WHERE release_status = 'public' AND status != 'lexicon_only'"
+_PUBLIC_CHAPTER = "SELECT chapter_id FROM chapters WHERE page_end >= 11"
 FILTER_PUBLIC = {
     "passages": "release_status = 'public'",
     "claims": "release_status = 'public'",
@@ -23,15 +27,27 @@ FILTER_PUBLIC = {
     "pages": "release_status = 'public'",
     "ocr_pages": "page_number BETWEEN 11 AND 598",
     "ocr_quality": "page_number BETWEEN 11 AND 598",
-    "images": "publication_status = 'publishable'",
+    "chapters": "page_end >= 11",
+    "sections": f"page_end >= 11 AND (chapter_id IS NULL OR chapter_id IN ({_PUBLIC_CHAPTER}))",
+    "images": f"publication_status = 'publishable' AND (entity_id IS NULL OR entity_id IN ({_PUBLIC_ENTITY}))",
     "card_passages": "card_id IN (SELECT card_id FROM knowledge_cards WHERE release_status = 'public') AND passage_id IN (SELECT passage_id FROM passages WHERE release_status = 'public')",
     "entity_mentions": "passage_id IN (SELECT passage_id FROM passages WHERE release_status = 'public')",
     "claim_entities": "claim_id IN (SELECT claim_id FROM claims WHERE release_status = 'public')",
     "recipe_ingredients": "recipe_id IN (SELECT recipe_id FROM recipes WHERE release_status = 'public')",
     "relations": "evidence_passage_id IN (SELECT passage_id FROM passages WHERE release_status = 'public')",
     "citations": "release_status = 'public'",
-    "search_docs": "release_status = 'public'",
-    "entity_images": "image_id IN (SELECT image_id FROM images WHERE publication_status = 'publishable') AND entity_id IN (SELECT entity_id FROM entities WHERE release_status = 'public')",
+    "search_docs": f"release_status = 'public' AND (kind != 'entity' OR ref_id IN ({_PUBLIC_ENTITY}))",
+    "entity_images": f"image_id IN (SELECT image_id FROM images WHERE publication_status = 'publishable' AND (entity_id IS NULL OR entity_id IN ({_PUBLIC_ENTITY}))) AND entity_id IN ({_PUBLIC_ENTITY})",
+    "taxonomy_verifications": f"entity_id IN ({_PUBLIC_ENTITY})",
+    "entity_aliases": f"entity_id IN ({_PUBLIC_ENTITY})",
+    "plants": f"entity_id IN ({_PUBLIC_ENTITY})",
+    "foods": f"entity_id IN ({_PUBLIC_ENTITY})",
+    "beverages": f"entity_id IN ({_PUBLIC_ENTITY})",
+    "diseases": f"entity_id IN ({_PUBLIC_ENTITY})",
+    "remedies": f"entity_id IN ({_PUBLIC_ENTITY})",
+    "quality_reviews": "(target_type != 'page' OR (page_number IS NOT NULL AND page_number BETWEEN 11 AND 598))",
+    # edition editor footnotes are local-only (rights unresolved) — never exported publicly
+    "takhrij_hints": "1 = 0",
 }
 
 

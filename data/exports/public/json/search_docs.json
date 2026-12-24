@@ -6183,24 +6183,6 @@
   "release_status": "public"
  },
  {
-  "doc_id": 715,
-  "kind": "entity",
-  "ref_id": "clove",
-  "title": "القرنفل",
-  "body": "القرنفل, قرنفل | Syzygium aromaticum",
-  "body_norm": "القرنفل القرنفل قرنفل syzygium aromaticum",
-  "release_status": "public"
- },
- {
-  "doc_id": 716,
-  "kind": "entity",
-  "ref_id": "mint",
-  "title": "النعناع",
-  "body": "النعناع, نعناع | Mentha spp.",
-  "body_norm": "النعناع النعناع نعناع mentha spp",
-  "release_status": "public"
- },
- {
   "doc_id": 717,
   "kind": "entity",
   "ref_id": "marjoram",
@@ -6300,42 +6282,6 @@
   "release_status": "public"
  },
  {
-  "doc_id": 728,
-  "kind": "entity",
-  "ref_id": "asafoetida",
-  "title": "الحلتيت",
-  "body": "الحلتيت, حلتيت, الأنجذان | Ferula spp.",
-  "body_norm": "الحلتيت الحلتيت حلتيت الانجذان ferula spp",
-  "release_status": "public"
- },
- {
-  "doc_id": 729,
-  "kind": "entity",
-  "ref_id": "harmal",
-  "title": "الحرمل",
-  "body": "الحرمل, حرمل, السذاب البري | Peganum harmala",
-  "body_norm": "الحرمل الحرمل حرمل السذاب البري peganum harmala",
-  "release_status": "public"
- },
- {
-  "doc_id": 730,
-  "kind": "entity",
-  "ref_id": "safflower",
-  "title": "العصفر",
-  "body": "العصفر, عصفر | Carthamus tinctorius",
-  "body_norm": "العصفر العصفر عصفر carthamus tinctorius",
-  "release_status": "public"
- },
- {
-  "doc_id": 731,
-  "kind": "entity",
-  "ref_id": "lupin",
-  "title": "الترمس",
-  "body": "الترمس, ترمس | Lupinus spp.",
-  "body_norm": "الترمس الترمس ترمس lupinus spp",
-  "release_status": "public"
- },
- {
   "doc_id": 732,
   "kind": "entity",
   "ref_id": "mustard",
@@ -6351,24 +6297,6 @@
   "title": "الكتان",
   "body": "الكتان, كتان, بزر الكتان, زيت الكتان | Linum usitatissimum | فَمَلَابِسُ الْأَوْبَارِ وَالْأَصْوَافِ تُسَخِّنُ وَتُدَفِّئُ، وَمَلَابِسُ الْكَتَّانِ وَالْحَرِيرِ وَالْقُطْنِ تُدَفِّئُ وَلَا تُسَخِّنُ. قَالَ الرَّازِيُّ: «الْإِبْرَيْسَمُ» أَسْخَنُ مِنَ «الْكَتَّانِ»، وَأَبْرَدُ مِنَ الْقُطْنِ، يُرَبِّي اللَّحْمَ، وَكُلُّ لِبَاسٍ خَشِنٍ؛",
   "body_norm": "الكتان الكتان كتان بزر الكتان زيت الكتان linum usitatissimum فملابس الاوبار والاصواف تسخن وتدفي وملابس الكتان والحرير والقطن تدفي ولا تسخن قال الرازي الابريسم اسخن من الكتان وابرد من القطن يربي اللحم وكل لباس خشن",
-  "release_status": "public"
- },
- {
-  "doc_id": 734,
-  "kind": "entity",
-  "ref_id": "black_myrobalan",
-  "title": "الأهليلج",
-  "body": "الأهليلج, اهليلج, الهليلج, هليلج, الكابلي | Terminalia chebula",
-  "body_norm": "الاهليلج الاهليلج اهليلج الهليلج هليلج الكابلي terminalia chebula",
-  "release_status": "public"
- },
- {
-  "doc_id": 735,
-  "kind": "entity",
-  "ref_id": "terminalia",
-  "title": "البليلة",
-  "body": "البليلة, بليلة",
-  "body_norm": "البليله البليله بليله",
   "release_status": "public"
  },
  {
@@ -6468,15 +6396,6 @@
   "title": "الزيتون",
   "body": "الزيتون, زيتون | Olea europaea | الطب النبوي وَمِنَ الزَّيْتُونِ الْأَحْمَرِ: مُتَوَسِّطٌ بَيْنَ الزَّيْتَيْنِ، وَمِنَ الْأَسْوَدِ: يُسَخِّنُ وَيُرَطِّبُ بِاعْتِدَالٍ، وَيَنْفَعُ مِنَ السُّمُومِ، وَيُطْلِقُ الْبَطْنَ، وَيُخْرِجُ الدُّودَ، وَالْعَتِيقُ مِنْهُ أَشَدُّ تَسْخِينًا وَتَحْلِيلًا، وَمَا اسْتُخْرِجَ مِنْهُ بِالْمَاءِ؛",
   "body_norm": "الزيتون الزيتون زيتون olea europaea الطب النبوي ومن الزيتون الاحمر متوسط بين الزيتين ومن الاسود يسخن ويرطب باعتدال وينفع من السموم ويطلق البطن ويخرج الدود والعتيق منه اشد تسخينا وتحليلا وما استخرج منه بالما",
-  "release_status": "public"
- },
- {
-  "doc_id": 747,
-  "kind": "entity",
-  "ref_id": "olive_oil",
-  "title": "زيت الزيتون",
-  "body": "زيت الزيتون, زيت زيتون, دهن الزيتون | Olea europaea",
-  "body_norm": "زيت الزيتون زيت الزيتون زيت زيتون دهن الزيتون olea europaea",
   "release_status": "public"
  },
  {
@@ -6633,15 +6552,6 @@
   "release_status": "public"
  },
  {
-  "doc_id": 765,
-  "kind": "entity",
-  "ref_id": "sidr_honey",
-  "title": "عسل السدر",
-  "body": "عسل السدر, عسل سدر",
-  "body_norm": "عسل السدر عسل السدر عسل سدر",
-  "release_status": "public"
- },
- {
   "doc_id": 766,
   "kind": "entity",
   "ref_id": "apple",
@@ -6666,15 +6576,6 @@
   "title": "اللوز",
   "body": "اللوز, لوز | Prunus dulcis | الطب النبوي وَيَابِسُهُ يَعْدُو وَيَنْفَعُ الْعَصَبَ، وَهُوَ مَعَ الْجَوْزِ وَاللَّوْزِ مَحْمُودٌ، قَالَ جَالِينُوس: «وَإِذَا أُكِلَ مَعَ الْجَوْزِ وَالسَّذَابِ قَبْلَ أَخْذِ السُّمِّ الْقَاتِلِ: نَفَعَ وَحَفِظَ مِنَ الضَّرَرِ».",
   "body_norm": "اللوز اللوز لوز prunus dulcis الطب النبوي ويابسه يعدو وينفع العصب وهو مع الجوز واللوز محمود قال جالينوس واذا اكل مع الجوز والسذاب قبل اخذ السم القاتل نفع وحفظ من الضرر",
-  "release_status": "public"
- },
- {
-  "doc_id": 769,
-  "kind": "entity",
-  "ref_id": "sesame",
-  "title": "السمسم",
-  "body": "السمسم, سمسم, الجلجلان | Sesamum indicum",
-  "body_norm": "السمسم السمسم سمسم الجلجلان sesamum indicum",
   "release_status": "public"
  },
  {
@@ -6738,15 +6639,6 @@
   "title": "الحمص",
   "body": "الحمص, حمص | Cicer arietinum | زهرة البان (١) البان: ضرب من الشجر، سبط القوام، يزرع في آسيا القطبية، ورقه لين كورق الصفصاف، وحبه أكبر من الحمص، مائل إلى البياض، طيب الرائحة، وله لب دهني.",
   "body_norm": "الحمص الحمص حمص cicer arietinum زهره البان 1 البان ضرب من الشجر سبط القوام يزرع في اسيا القطبيه ورقه لين كورق الصفصاف وحبه اكبر من الحمص مايل الي البياض طيب الرايحه وله لب دهني",
-  "release_status": "public"
- },
- {
-  "doc_id": 777,
-  "kind": "entity",
-  "ref_id": "fava_bean",
-  "title": "الفول",
-  "body": "الفول, فول, الباقلى | Vicia faba",
-  "body_norm": "الفول الفول فول الباقلي vicia faba",
   "release_status": "public"
  },
  {
@@ -6957,15 +6849,6 @@
   "release_status": "public"
  },
  {
-  "doc_id": 801,
-  "kind": "entity",
-  "ref_id": "royal_jelly",
-  "title": "غذاء الملكات",
-  "body": "غذاء الملكات, غذاء الملكة",
-  "body_norm": "غذا الملكات غذا الملكات غذا الملكه",
-  "release_status": "public"
- },
- {
   "doc_id": 802,
   "kind": "entity",
   "ref_id": "silk",
@@ -7110,15 +6993,6 @@
   "release_status": "public"
  },
  {
-  "doc_id": 818,
-  "kind": "entity",
-  "ref_id": "armenian_clay",
-  "title": "الطين الأرمني",
-  "body": "الطين الأرمني, طين أرمني, الأرمني",
-  "body_norm": "الطين الارمني الطين الارمني طين ارمني الارمني",
-  "release_status": "public"
- },
- {
   "doc_id": 819,
   "kind": "entity",
   "ref_id": "lime",
@@ -7170,15 +7044,6 @@
   "title": "الذريرة",
   "body": "الذريرة, ذريرة | حرف الذال ذَرِيرَةٌ: ثَبَتَ فِي «الصَّحِيحَيْنِ»: عَنْ عَائِشَةَ ﵂ قَالَتْ: طَيَّبْتُ رَسُولَ اللهِ ﷺ بِيَدَيَّ، بِذَرِيرَةٍ فِي حَجَّةِ الْوَدَاعِ لِحِلِّهِ وَإِحْرَامِهِ (١).",
   "body_norm": "الذريره الذريره ذريره حرف الذال ذريره ثبت في الصحيحين عن عايشه قالت طيبت رسول الله صلي الله عليه وسلم بيدي بذريره في حجه الوداع لحله واحرامه 1",
-  "release_status": "public"
- },
- {
-  "doc_id": 825,
-  "kind": "entity",
-  "ref_id": "saffron_subst",
-  "title": "أقراص الذهب",
-  "body": "أقراص الذهب",
-  "body_norm": "اقراص الذهب اقراص الذهب",
   "release_status": "public"
  },
  {
@@ -7461,15 +7326,6 @@
   "release_status": "public"
  },
  {
-  "doc_id": 857,
-  "kind": "entity",
-  "ref_id": "fistula",
-  "title": "الناسور",
-  "body": "الناسور, ناسور",
-  "body_norm": "الناسور الناسور ناسور",
-  "release_status": "public"
- },
- {
   "doc_id": 858,
   "kind": "entity",
   "ref_id": "toothache",
@@ -7605,15 +7461,6 @@
   "release_status": "public"
  },
  {
-  "doc_id": 873,
-  "kind": "entity",
-  "ref_id": "diabetes",
-  "title": "السكري",
-  "body": "السكري, الذيابيطس, البول السكري, ذوابة",
-  "body_norm": "السكري السكري الذيابيطس البول السكري ذوابه",
-  "release_status": "public"
- },
- {
   "doc_id": 874,
   "kind": "entity",
   "ref_id": "hijama",
@@ -7692,33 +7539,6 @@
   "title": "الوجور",
   "body": "الوجور, وجور, اللجور | الطب النبوي قَالَ أَبُو عُبَيْدٍ، عَنِ الأَصْمَعِيِّ: «اللُّدُودُ»: مَا يُسْقَى الْإِنْسَانُ فِي أَحَدِ شِقَّيِ الْفَمِ، أُخِذَ مِنْ لَدِيدَيِ الْوَادِي؛",
   "body_norm": "الوجور الوجور وجور اللجور الطب النبوي قال ابو عبيد عن الاصمعي اللدود ما يسقي الانسان في احد شقي الفم اخذ من لديدي الوادي",
-  "release_status": "public"
- },
- {
-  "doc_id": 883,
-  "kind": "entity",
-  "ref_id": "takhmid",
-  "title": "التكميد",
-  "body": "التكميد, تكميد, الكماد, الكمادة",
-  "body_norm": "التكميد التكميد تكميد الكماد الكماده",
-  "release_status": "public"
- },
- {
-  "doc_id": 884,
-  "kind": "entity",
-  "ref_id": "natul",
-  "title": "النطول",
-  "body": "النطول, نطول, النطولة",
-  "body_norm": "النطول النطول نطول النطوله",
-  "release_status": "public"
- },
- {
-  "doc_id": 885,
-  "kind": "entity",
-  "ref_id": "tahdeein",
-  "title": "التدهين",
-  "body": "التدهين, تدهين, دهن العضو",
-  "body_norm": "التدهين التدهين تدهين دهن العضو",
   "release_status": "public"
  },
  {
@@ -8115,24 +7935,6 @@
   "title": "ابن بختيشوع",
   "body": "ابن بختيشوع, بختيشوع | فصل [مَحَاذِيرُطِيبِيَّةٌ] وَقَالَ ابْنُ بَخْتَيْشُوعَ: احْذَرْ أَنْ تَجْمَعَ الْبَيْضَ وَالسَّمَكَ؛",
   "body_norm": "ابن بختيشوع ابن بختيشوع بختيشوع فصل محاذيرطيبيه وقال ابن بختيشوع احذر ان تجمع البيض والسمك",
-  "release_status": "public"
- },
- {
-  "doc_id": 930,
-  "kind": "entity",
-  "ref_id": "dioscorides",
-  "title": "ديسقوريدس",
-  "body": "ديسقوريدس, ديوسقوريدس",
-  "body_norm": "ديسقوريدس ديسقوريدس ديوسقوريدس",
-  "release_status": "public"
- },
- {
-  "doc_id": 931,
-  "kind": "entity",
-  "ref_id": "ibn_albitar",
-  "title": "ابن البيطار",
-  "body": "ابن البيطار, البيطار",
-  "body_norm": "ابن البيطار ابن البيطار البيطار",
   "release_status": "public"
  },
  {

@@ -29,7 +29,6 @@
 {"entity_id": "vomiting", "category_id": "digestive_diseases", "notes": null}
 {"entity_id": "indigestion", "category_id": "digestive_diseases", "notes": null}
 {"entity_id": "piles", "category_id": "digestive_diseases", "notes": null}
-{"entity_id": "fistula", "category_id": "other_diseases", "notes": null}
 {"entity_id": "toothache", "category_id": "other_diseases", "notes": null}
 {"entity_id": "epistaxis", "category_id": "other_diseases", "notes": null}
 {"entity_id": "herpes", "category_id": "skin_diseases", "notes": "الحزاز/القوباء من الأسماء القديمة للأمراض الجلدية المتنوعة."}
@@ -45,4 +44,3 @@
 {"entity_id": "kidney_stones", "category_id": "urinary_reproductive", "notes": null}
 {"entity_id": "dysuria", "category_id": "urinary_reproductive", "notes": null}
 {"entity_id": "incontinence", "category_id": "urinary_reproductive", "notes": null}
-{"entity_id": "diabetes", "category_id": "urinary_reproductive", "notes": "المصطلح القديم قد يختلف عن المفهوم الحديث للسكري."}

@@ -1,9 +1,429 @@
 [
  {
+  "entity_id": "abscess",
+  "image_id": "img-ext-abscess",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "abu_dawud",
+  "image_id": "img-ext-abu_dawud",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "abu_hanifa",
+  "image_id": "img-ext-abu_hanifa",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "agarwood",
+  "image_id": "img-ext-agarwood",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "ahmad",
+  "image_id": "img-ext-ahmad",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "ajwa",
+  "image_id": "img-ext-ajwa",
+  "role": "illustration",
+  "confidence": 0.8
+ },
+ {
+  "entity_id": "al_hawi",
+  "image_id": "img-ext-al_hawi",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "al_qanun",
+  "image_id": "img-ext-al_qanun",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "almond",
+  "image_id": "img-ext-almond",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "aloe",
+  "image_id": "img-ext-aloe",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "alopecia",
+  "image_id": "img-ext-alopecia",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "ambergris",
+  "image_id": "img-ext-ambergris",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "animal_fat",
+  "image_id": "img-ext-animal_fat",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "antimony",
+  "image_id": "img-ext-antimony",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "anzarot",
+  "image_id": "img-ext-anzarot",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "apple",
+  "image_id": "img-ext-apple",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "asthma",
+  "image_id": "img-ext-asthma",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "avicenna",
+  "image_id": "img-ext-avicenna",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "back",
+  "image_id": "img-ext-back",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "banana",
+  "image_id": "img-ext-banana",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "barley",
+  "image_id": "img-ext-barley",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "barley_water",
+  "image_id": "img-ext-barley_water",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "basil",
+  "image_id": "img-ext-basil",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "beef",
+  "image_id": "img-ext-beef",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "bisr",
+  "image_id": "img-ext-bisr",
+  "role": "illustration",
+  "confidence": 0.8
+ },
+ {
   "entity_id": "black_seed",
   "image_id": "img-ext-black_seed",
   "role": "illustration",
   "confidence": 0.55
+ },
+ {
+  "entity_id": "bladder",
+  "image_id": "img-ext-bladder",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "blood",
+  "image_id": "img-ext-blood",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "bones",
+  "image_id": "img-ext-bones",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "brain",
+  "image_id": "img-ext-brain",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "bread",
+  "image_id": "img-ext-bread",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "bukhari",
+  "image_id": "img-ext-bukhari",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "butter",
+  "image_id": "img-ext-butter",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "camel_animal",
+  "image_id": "img-ext-camel_animal",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "camel_meat",
+  "image_id": "img-ext-camel_meat",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "camel_milk",
+  "image_id": "img-ext-camel_milk",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "camphor",
+  "image_id": "img-ext-camphor",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "cautery",
+  "image_id": "img-ext-cautery",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "celery",
+  "image_id": "img-ext-celery",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "chard",
+  "image_id": "img-ext-chard",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "cheese",
+  "image_id": "img-ext-cheese",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "chest",
+  "image_id": "img-ext-chest",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "chicken",
+  "image_id": "img-ext-chicken",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "chickpea",
+  "image_id": "img-ext-chickpea",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "chicory",
+  "image_id": "img-ext-chicory",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "citron",
+  "image_id": "img-ext-citron",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "clay",
+  "image_id": "img-ext-clay",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "colocynth",
+  "image_id": "img-ext-colocynth",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "constipation",
+  "image_id": "img-ext-constipation",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "costus",
+  "image_id": "img-ext-costus",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "cough",
+  "image_id": "img-ext-cough",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "cucumber",
+  "image_id": "img-ext-cucumber",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "dabb",
+  "image_id": "img-ext-dabb",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "date_fruit",
+  "image_id": "img-ext-date_fruit",
+  "role": "illustration",
+  "confidence": 0.8
+ },
+ {
+  "entity_id": "date_palm",
+  "image_id": "img-ext-date_palm",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "diarrhea",
+  "image_id": "img-ext-diarrhea",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "dropsy",
+  "image_id": "img-ext-dropsy",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "dua",
+  "image_id": "img-ext-dua",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "dysuria",
+  "image_id": "img-ext-dysuria",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "ear",
+  "image_id": "img-ext-ear",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "egg",
+  "image_id": "img-ext-egg",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "eggplant",
+  "image_id": "img-ext-eggplant",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "enema",
+  "image_id": "img-ext-enema",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "epilepsy",
+  "image_id": "img-ext-epilepsy",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "epistaxis",
+  "image_id": "img-ext-epistaxis",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "exercise",
+  "image_id": "img-ext-exercise",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "eye",
+  "image_id": "img-ext-eye",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "facial_palsy",
+  "image_id": "img-ext-facial_palsy",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "faghiyah",
+  "image_id": "img-ext-faghiyah",
+  "role": "illustration",
+  "confidence": 0.8
+ },
+ {
+  "entity_id": "fasting",
+  "image_id": "img-ext-fasting",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "fat",
+  "image_id": "img-ext-fat",
+  "role": "illustration",
+  "confidence": 0.66
  },
  {
   "entity_id": "fenugreek",
@@ -12,22 +432,64 @@
   "confidence": 0.55
  },
  {
-  "entity_id": "senna",
-  "image_id": "img-ext-senna",
+  "entity_id": "fever",
+  "image_id": "img-ext-fever",
   "role": "illustration",
-  "confidence": 0.55
+  "confidence": 0.66
  },
  {
-  "entity_id": "miswak",
-  "image_id": "img-ext-miswak",
+  "entity_id": "fig",
+  "image_id": "img-ext-fig",
   "role": "illustration",
-  "confidence": 0.55
+  "confidence": 0.7
  },
  {
-  "entity_id": "henna",
-  "image_id": "img-ext-henna",
+  "entity_id": "fish",
+  "image_id": "img-ext-fish",
   "role": "illustration",
-  "confidence": 0.55
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "flax",
+  "image_id": "img-ext-flax",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "fly",
+  "image_id": "img-ext-fly",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "frankincense",
+  "image_id": "img-ext-frankincense",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "frog",
+  "image_id": "img-ext-frog",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "galen",
+  "image_id": "img-ext-galen",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "garlic",
+  "image_id": "img-ext-garlic",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "ghee",
+  "image_id": "img-ext-ghee",
+  "role": "illustration",
+  "confidence": 0.66
  },
  {
   "entity_id": "ginger",
@@ -36,9 +498,843 @@
   "confidence": 0.55
  },
  {
-  "entity_id": "garlic",
-  "image_id": "img-ext-garlic",
+  "entity_id": "goat_meat",
+  "image_id": "img-ext-goat_meat",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "gold",
+  "image_id": "img-ext-gold",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "gout",
+  "image_id": "img-ext-gout",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "grape",
+  "image_id": "img-ext-grape",
+  "role": "illustration",
+  "confidence": 0.8
+ },
+ {
+  "entity_id": "hair",
+  "image_id": "img-ext-hair",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "head",
+  "image_id": "img-ext-head",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "headache",
+  "image_id": "img-ext-headache",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "health_preservation",
+  "image_id": "img-ext-health_preservation",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "heart",
+  "image_id": "img-ext-heart",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "henna",
+  "image_id": "img-ext-henna",
   "role": "illustration",
   "confidence": 0.55
+ },
+ {
+  "entity_id": "herpes",
+  "image_id": "img-ext-herpes",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "hijama",
+  "image_id": "img-ext-hijama",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "hima",
+  "image_id": "img-ext-hima",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "hippocrates",
+  "image_id": "img-ext-hippocrates",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "honey",
+  "image_id": "img-ext-honey",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "ibn_majah",
+  "image_id": "img-ext-ibn_majah",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "ibn_masawayh",
+  "image_id": "img-ext-ibn_masawayh",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "idhkhir",
+  "image_id": "img-ext-idhkhir",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "incontinence",
+  "image_id": "img-ext-incontinence",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "indigestion",
+  "image_id": "img-ext-indigestion",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "insomnia",
+  "image_id": "img-ext-insomnia",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "intestines",
+  "image_id": "img-ext-intestines",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "itching",
+  "image_id": "img-ext-itching",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "jammar",
+  "image_id": "img-ext-jammar",
+  "role": "illustration",
+  "confidence": 0.8
+ },
+ {
+  "entity_id": "joint_pain",
+  "image_id": "img-ext-joint_pain",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "joints",
+  "image_id": "img-ext-joints",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "kabath",
+  "image_id": "img-ext-kabath",
+  "role": "illustration",
+  "confidence": 0.8
+ },
+ {
+  "entity_id": "khalal",
+  "image_id": "img-ext-khalal",
+  "role": "illustration",
+  "confidence": 0.8
+ },
+ {
+  "entity_id": "kidney",
+  "image_id": "img-ext-kidney",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "kidney_stones",
+  "image_id": "img-ext-kidney_stones",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "leek",
+  "image_id": "img-ext-leek",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "lentil",
+  "image_id": "img-ext-lentil",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "lice",
+  "image_id": "img-ext-lice",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "lime",
+  "image_id": "img-ext-lime",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "liver",
+  "image_id": "img-ext-liver",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "locust",
+  "image_id": "img-ext-locust",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "lungs",
+  "image_id": "img-ext-lungs",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "malik",
+  "image_id": "img-ext-malik",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "marjoram",
+  "image_id": "img-ext-marjoram",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "massage",
+  "image_id": "img-ext-massage",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "measles",
+  "image_id": "img-ext-measles",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "meat",
+  "image_id": "img-ext-meat",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "melancholia",
+  "image_id": "img-ext-melancholia",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "melasma",
+  "image_id": "img-ext-melasma",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "migraine",
+  "image_id": "img-ext-migraine",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "milk",
+  "image_id": "img-ext-milk",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "miswak",
+  "image_id": "img-ext-miswak",
+  "role": "illustration",
+  "confidence": 0.55
+ },
+ {
+  "entity_id": "musk",
+  "image_id": "img-ext-musk",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "muslim",
+  "image_id": "img-ext-muslim",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "musnad_ahmad",
+  "image_id": "img-ext-musnad_ahmad",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "mustard",
+  "image_id": "img-ext-mustard",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "mutton",
+  "image_id": "img-ext-mutton",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "muwatta",
+  "image_id": "img-ext-muwatta",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "myrrh",
+  "image_id": "img-ext-myrrh",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "nabq",
+  "image_id": "img-ext-nabq",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "narcissus",
+  "image_id": "img-ext-narcissus",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "nasai",
+  "image_id": "img-ext-nasai",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "nile_water",
+  "image_id": "img-ext-nile_water",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "nose",
+  "image_id": "img-ext-nose",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "numbness",
+  "image_id": "img-ext-numbness",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "obsession",
+  "image_id": "img-ext-obsession",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "oil",
+  "image_id": "img-ext-oil",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "olive",
+  "image_id": "img-ext-olive",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "onion",
+  "image_id": "img-ext-onion",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "ophthalmia",
+  "image_id": "img-ext-ophthalmia",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "palm_pollen",
+  "image_id": "img-ext-palm_pollen",
+  "role": "illustration",
+  "confidence": 0.8
+ },
+ {
+  "entity_id": "phlebotomy",
+  "image_id": "img-ext-phlebotomy",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "pigeon",
+  "image_id": "img-ext-pigeon",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "piles",
+  "image_id": "img-ext-piles",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "plague",
+  "image_id": "img-ext-plague",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "pleurisy",
+  "image_id": "img-ext-pleurisy",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "pomegranate",
+  "image_id": "img-ext-pomegranate",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "pumpkin",
+  "image_id": "img-ext-pumpkin",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "pustule",
+  "image_id": "img-ext-pustule",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "quince",
+  "image_id": "img-ext-quince",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "quran_healing",
+  "image_id": "img-ext-quran_healing",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "rain_water",
+  "image_id": "img-ext-rain_water",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "raisin",
+  "image_id": "img-ext-raisin",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "rhazes",
+  "image_id": "img-ext-rhazes",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "rice",
+  "image_id": "img-ext-rice",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "roasted_meat",
+  "image_id": "img-ext-roasted_meat",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "rose",
+  "image_id": "img-ext-rose",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "ruqyah",
+  "image_id": "img-ext-ruqyah",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "rutab",
+  "image_id": "img-ext-rutab",
+  "role": "illustration",
+  "confidence": 0.8
+ },
+ {
+  "entity_id": "saffron",
+  "image_id": "img-ext-saffron",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "sahih_bukhari",
+  "image_id": "img-ext-sahih_bukhari",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "sahih_muslim",
+  "image_id": "img-ext-sahih_muslim",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "salt",
+  "image_id": "img-ext-salt",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "sawiq",
+  "image_id": "img-ext-sawiq",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "scabies",
+  "image_id": "img-ext-scabies",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "sciatica",
+  "image_id": "img-ext-sciatica",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "sea_water",
+  "image_id": "img-ext-sea_water",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "senna",
+  "image_id": "img-ext-senna",
+  "role": "illustration",
+  "confidence": 0.55
+ },
+ {
+  "entity_id": "sesame_oil",
+  "image_id": "img-ext-sesame_oil",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "shabram",
+  "image_id": "img-ext-shabram",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "shafii",
+  "image_id": "img-ext-shafii",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "sheep",
+  "image_id": "img-ext-sheep",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "silk",
+  "image_id": "img-ext-silk",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "silver",
+  "image_id": "img-ext-silver",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "skin",
+  "image_id": "img-ext-skin",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "sleep",
+  "image_id": "img-ext-sleep",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "smallpox",
+  "image_id": "img-ext-smallpox",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "snow_water",
+  "image_id": "img-ext-snow_water",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "spleen",
+  "image_id": "img-ext-spleen",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "stomach",
+  "image_id": "img-ext-stomach",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "stroke",
+  "image_id": "img-ext-stroke",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "sugar_cane",
+  "image_id": "img-ext-sugar_cane",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "sunan_ibn_majah",
+  "image_id": "img-ext-sunan_ibn_majah",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "sunan_nasai",
+  "image_id": "img-ext-sunan_nasai",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "sunan_tirmidhi",
+  "image_id": "img-ext-sunan_tirmidhi",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "sunen_abi_dawud",
+  "image_id": "img-ext-sunen_abi_dawud",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "tadawi",
+  "image_id": "img-ext-tadawi",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "talbinah",
+  "image_id": "img-ext-talbinah",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "talh",
+  "image_id": "img-ext-talh",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "teeth",
+  "image_id": "img-ext-teeth",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "tharid",
+  "image_id": "img-ext-tharid",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "throat",
+  "image_id": "img-ext-throat",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "tirmidhi",
+  "image_id": "img-ext-tirmidhi",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "tongue",
+  "image_id": "img-ext-tongue",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "toothache",
+  "image_id": "img-ext-toothache",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "truffle",
+  "image_id": "img-ext-truffle",
+  "role": "illustration",
+  "confidence": 0.8
+ },
+ {
+  "entity_id": "tuberculosis",
+  "image_id": "img-ext-tuberculosis",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "tumor",
+  "image_id": "img-ext-tumor",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "uterus",
+  "image_id": "img-ext-uterus",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "veins",
+  "image_id": "img-ext-veins",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "vinegar",
+  "image_id": "img-ext-vinegar",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "vitiligo",
+  "image_id": "img-ext-vitiligo",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "vomiting",
+  "image_id": "img-ext-vomiting",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "walnut",
+  "image_id": "img-ext-walnut",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "wars",
+  "image_id": "img-ext-wars",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "warts",
+  "image_id": "img-ext-warts",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "wasma",
+  "image_id": "img-ext-wasma",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "water",
+  "image_id": "img-ext-water",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "watermelon",
+  "image_id": "img-ext-watermelon",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "well_water",
+  "image_id": "img-ext-well_water",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "wheat",
+  "image_id": "img-ext-wheat",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "wormwood",
+  "image_id": "img-ext-wormwood",
+  "role": "illustration",
+  "confidence": 0.7
+ },
+ {
+  "entity_id": "wound",
+  "image_id": "img-ext-wound",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "zad_almaad",
+  "image_id": "img-ext-zad_almaad",
+  "role": "illustration",
+  "confidence": 0.66
+ },
+ {
+  "entity_id": "zamzam",
+  "image_id": "img-ext-zamzam",
+  "role": "illustration",
+  "confidence": 0.66
  }
 ]

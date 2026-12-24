@@ -1,0 +1,35 @@
+{
+ "generated_at": "2026-12-24T00:00:00+00:00",
+ "method": "فحص صفحات المصدر التي أعاد فيها OCR نصاً فارغاً + سجلات الجودة + قصّ الصور؛ القرار: قبول «لا نص» مع توثيق السبب.",
+ "items": [
+  {
+   "page": 40,
+   "decision": "accepted_no_text",
+   "category": "photo_plate",
+   "reason": "صفحة لوحة فوتوغرافية ملونة كاملة (بلا نص مطبوع)؛ قُصّت ضمن تحليل صور الكتاب (book_scan_photo) وهي محلية فقط لحقوق الطبعة.",
+   "evidence": ["data/raw/ocr/p0040.json", "data/images/book/p0040_plate.jpg"]
+  },
+  {
+   "page": 614,
+   "decision": "accepted_no_text",
+   "category": "blank_or_faded_scan",
+   "reason": "صفحة باهتة/بيضاء في نهاية الفهرس تحوي أثر طباعة خلفية غير مقروء في دقة المسح (448×659)؛ لا يوجد نص قابل للاستخراج، وليست ضمن نطاق النشر العام.",
+   "evidence": ["data/raw/ocr/p0614.json"]
+  },
+  {
+   "page": 615,
+   "decision": "accepted_no_text",
+   "category": "blank_or_faded_scan",
+   "reason": "صفحة باهتة/بيضاء في نهاية الفهرس تحوي أثر طباعة خلفية غير مقروء؛ لا يوجد نص قابل للاستخراج، وليست ضمن نطاق النشر العام.",
+   "evidence": ["data/raw/ocr/p0615.json"]
+  },
+  {
+   "page": 616,
+   "decision": "accepted_no_text",
+   "category": "blank_or_faded_scan",
+   "reason": "صفحة باهتة/بيضاء في نهاية الفهرس تحوي أثر طباعة خلفية غير مقروء؛ لا يوجد نص قابل للاستخراج، وليست ضمن نطاق النشر العام.",
+   "evidence": ["data/raw/ocr/p0616.json"]
+  }
+ ],
+ "not_accepted_note": "الصفحة 238 باهتة وأعادت نصاً غير موثوق (50 حرفاً) وهي باقية في أولوية المراجعة العالية ولم تُقبل كـ«لا نص»."
+}

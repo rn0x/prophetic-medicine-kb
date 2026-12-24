@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://prophetic-medicine-kb.local/schemas/taxonomy_verification.schema.json",
+  "title": "Taxonomy / chemical verification record",
+  "description": "External verification of the Latin scientific name or chemical identity attached to an entity (GBIF Backbone + iNaturalist for taxa, PubChem for minerals/chemicals). Verification of the NAME does not prove that the historical Arabic name refers to this taxon; that remains the curated scientific_name_status on the entity.",
+  "type": "object",
+  "required": ["entity_id", "scientific_name_raw", "verification_type", "verification_status", "accepted_name", "verified_at", "sources", "release_status"],
+  "properties": {
+    "entity_id": {"type": "string"},
+    "scientific_name_raw": {"type": "string"},
+    "verification_type": {"type": "string", "enum": ["taxon", "taxon_multi_candidate", "chemical"]},
+    "verification_status": {
+      "type": "string",
+      "enum": ["verified_accepted", "verified_genus", "verified_synonym", "verified_name_in_use", "verified_multi_candidate", "verified_chemical_identity", "verified_inat_only", "partially_verified", "needs_review", "not_found"]
+    },
+    "accepted_name": {"type": ["string", "null"]},
+    "canonical_name": {"type": ["string", "null"]},
+    "rank": {"type": ["string", "null"], "description": "Species/genus/form/… or MULTI for multi-candidate taxa"},
+    "kingdom": {"type": ["string", "null"]},
+    "family": {"type": ["string", "null"]},
+    "genus": {"type": ["string", "null"]},
+    "gbif": {
+      "type": ["object", "array", "null"],
+      "description": "GBIF species/match summary (usageKey, acceptedUsageKey, scientificName, canonicalName, rank, status, confidence, matchType, kingdom, family, …)"
+    },
+    "inat": {
+      "type": ["object", "array", "null"],
+      "description": "iNaturalist taxon summary (id, name, rank, is_active, observations_count, source_url, …)"
+    },
+    "pubchem": {
+      "type": ["object", "null"],
+      "description": "PubChem identity for chemical/mineral entries: cid, molecular_formula, molecular_weight, title, iupac_name"
+    },
+    "sources": {"type": "array", "items": {"type": "string"}},
+    "verified_at": {"type": "string", "format": "date-time"},
+    "notes": {"type": "string"},
+    "release_status": {"type": "string", "const": "public"}
+  }
+}

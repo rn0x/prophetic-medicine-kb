@@ -3,7 +3,7 @@
     "name": "Prophetic-Medicine-Knowledge-Base",
     "name_ar": "موسوعة الطب النبوي الرقمية",
     "slug": "prophetic-medicine-kb",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "license_code": "MIT",
     "license_data": "See LICENSE-DATA and data/release_policy.json"
   },
@@ -23,15 +23,27 @@
       "text_layer": false,
       "note": "نسخة مصورة (سكان) من طبعة حديثة ذات ترقيم صفحات 1-617؛ لا تحتوي طبقة نصية."
     },
-    "inputs_glob": ["../*.pdf", "data/input/*.pdf"],
+    "inputs_glob": [
+      "../*.pdf",
+      "data/input/*.pdf"
+    ],
     "rights": {
       "author_text": "public_domain (author died 751 AH / 1350 CE)",
       "edition_front_matter": "edition_dependent_do_not_publish",
       "edition_notes_and_toc": "edition_dependent_review_required",
       "scan_images": "edition_dependent_do_not_publish",
-      "front_matter_pages": [1, 10],
-      "index_pages": [599, 617],
-      "main_text_pages": [11, 598]
+      "front_matter_pages": [
+        1,
+        10
+      ],
+      "index_pages": [
+        599,
+        617
+      ],
+      "main_text_pages": [
+        11,
+        598
+      ]
     }
   },
   "second_source": {

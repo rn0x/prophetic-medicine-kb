@@ -28,13 +28,16 @@ images ──▶ manifest ──▶ build-db (SQLite) ──▶ export (JSON/JSO
 2. **llama.cpp + GGUF** لتشغيل Nuqta محلياً (CUDA على RTX 2050 4GB) مع 4 فتحات متوازية (`-c 32768 --parallel 4`). لا اتصال خارجي أثناء OCR.
 3. **الفهرس المدمج (310 مدخلاً، 5 مستويات)** هو مصدر الفصول والأقسام؛ يُتحقق من كل عنوان بمطابقته مع نص OCR للصفحة (`heading_match_score`) وتُسجَّل العناوين غير المتحققة للمراجعة.
 4. **الاستخراج الآلي قائم على قواعد شفافة** (`rule_based_v1`): معجم أسماء بديلة للكيانات، أنماط للأحاديث «…» في سياق نبوي، ﴿…﴾ للآيات، وأفعال/مقادير للوصفات، وصيغ للتحذير. كل مخرج موسوم `machine_extracted_unreviewed`.
-5. **لا تخريج خارجي** ولا أحكام حديث ولا أسماء علمية مؤكدة في هذه النسخة؛ الحقول تبقى فارغة/موسومة بدل التخمين.
-6. **فصل السلامة الحديثة:** `modern_evidence_status = not_reviewed` افتراضاً؛ التنبيهات الحديثة `note_source = project_curation`.
-7. **الحقوق:** النص العام = صفحات 11–598؛ مقدمات الطبعة (1–10) والفهرس (599–617) وصور الطبعة تبقى محلية ومستبعدة من التصدير العام.
-8. **قابلية التوسع:** كل كتاب جديد = `config/book.json` جديد (أو تغيير `source_pdf.path`) + معجم/تصنيف قابلين لإعادة الاستخدام؛ لا تغيير جوهري في المخطط.
+5. **التحقق الخارجي للأسماء العلمية (v0.2.0):** كل اسم لاتيني/كيميائي في المعجم (98) يُفحص عبر GBIF Backbone + iNaturalist (تصنيف) وPubChem (كيمياء) في `scripts/verify_taxonomy.py` ويُخزَّن في جدول `taxonomy_verifications`. يثبت ذلك صحة الاسم المقبول والرتبة والعائلة؛ ولا يثبت أن الاسم العربي التاريخي يعادل النوع (درجة التعريف تبقى في `scientific_name_status`).
+6. **إثراء الصور (v0.2.0):** `scripts/enrich_images.py` يجلب صوراً توضيحية من ويكيميديا كومنز (عبر صورة مقالة ويكيبيديا) وملاحظات iNaturalist البحثية بتراخيص CC0/PD/CC BY/CC BY-SA فقط (240 صورة، 223 في النطاق العام)، مع رفض NC/ND/GFDL وملفات الويكي المحلية؛ الهدف لكل عنصر في `config/images/targets.json`.
+7. **تلميحات حواشي المحقق:** `scripts/extract_takhrij_hints.py` يستخرج 618 تلميحاً (236 مرتبطة بحديث) في `data/knowledge/takhrij_hints_local.jsonl` وجدول `takhrij_hints` **محلياً فقط** بوسم `edition_restricted`؛ لا تُنشر ولا تُدمج في `hadiths.grade*`. لا يزال **لا يوجد تخريج خارجي متحقق** ولا أحكام حديث في الحقول العامة.
+8. **صفحة العرض:** `scripts/build_site.py` يبني `site/assets/data.js` والصور المصغّرة وملفات `site/data/` من التصدير العام فقط (دون قراءة `data/knowledge` أو `data/raw`)؛ الواجهة في `site/index.html` + `site/assets/{style.css,app.js}` (بدون CDN).
+9. **فصل السلامة الحديثة:** `modern_evidence_status = not_reviewed` افتراضاً؛ التنبيهات الحديثة `note_source = project_curation`.
+10. **الحقوق:** النص العام = صفحات 11–598؛ مقدمات الطبعة (1–10) والفهرس (599–617) وصور الطبعة تبقى محلية ومستبعدة من التصدير العام. التصدير العام (JSON/JSONL/CSV/Parquet) والقاعدة العامة (`pmkb_public.sqlite`) يطبقان نفس الفلاتر (عناصر `status != lexicon_only`، صفحات 11–598، صور مرتبطة بالعناصر العامة فقط).
+11. **قابلية التوسع:** كل كتاب جديد = `config/book.json` جديد (أو تغيير `source_pdf.path`) + معجم/تصنيف قابلين لإعادة الاستخدام؛ لا تغيير جوهري في المخطط.
 
 ## ملاحظة حول الملفات المرفوعة
-`data/raw/` و`data/processed/` و`data/knowledge/` و`data/database/` و`data/exports/all/` عمل محلية غير مرفوعة (قد تتضمن صفحات الطبعة المحمية 1–10 و599–617). النسخ المرفوعة والمتحقق منها هي: `data/exports/public/` (JSON/JSONL/CSV/Parquet + `pmkb_public.sqlite`)، `data/exports/rag/corpus_public.jsonl`، `data/exports/training/`، `data/review/{coverage,validation_report,ocr_review_queue,heading_verification}.json`، و`data/images/external/` (7 صور).
+`data/raw/` و`data/processed/` و`data/knowledge/` و`data/database/` و`data/exports/all/` عمل محلية غير مرفوعة (قد تتضمن صفحات الطبعة المحمية 1–10 و599–617 وحواشي المحقق). النسخ المرفوعة والمتحقق منها هي: `data/exports/public/` (JSON/JSONL/CSV/Parquet + `pmkb_public.sqlite`)، `data/exports/rag/corpus_public.jsonl`، `data/exports/training/`، `data/review/{coverage,validation_report,ocr_review_queue,heading_verification,ocr_reviewed}.json`، `data/images/external/` (240 صورة حرة) و`external_manifest.json` و`manifest` المتحقق منه في السكربتات، و`site/` (صفحة العرض)، و`docs/taxonomy-verification.md` و`docs/enrichment-report.md`.
 
 ## مراحل التشغيل
 | المرحلة | الأمر | المخرج الرئيسي |
@@ -50,8 +53,13 @@ images ──▶ manifest ──▶ build-db (SQLite) ──▶ export (JSON/JSO
 | 17 | `python -m pmkb export` | `data/exports/all`, `data/exports/public` |
 | 18 | `python -m pmkb rag` / `training-set` | `data/exports/rag`, `data/exports/training` |
 | 19 | `python -m pmkb validate` | `docs/coverage-report.md`, `data/review/*` |
+| 20 | `python scripts/verify_taxonomy.py` / `extract_takhrij_hints.py` | `data/knowledge/taxonomy_verification.json`, `docs/taxonomy-verification.md` / `takhrij_hints_local.jsonl` (محلي) |
+| 21 | `python scripts/enrich_images.py` (قابل للاستكمال) | `data/images/external/*.jpg`, `external_manifest.json` |
+| 22 | `python scripts/build_attribution.py` / `fill_readmes.py` / `build_site.py` | `ATTRIBUTION.md`, READMEs، `site/` |
+| — | `python -m pytest -q` | اختبارات الوحدة والقبول (37 اختباراً تشمل التحقق العلمي والصور والصفحة) |
 
 ## الاعتماديات
 - أساسية: Python ≥3.10، `pymupdf`، `pillow`، `numpy`.
-- اختيارية: `opencv-python-headless` (تحليل الصور)، `pyarrow` (Parquet)، `requests` (جلب الصور)، `pytest` (الاختبارات).
+- اختيارية: `opencv-python-headless` (تحليل الصور)، `pyarrow` (Parquet)، `requests` (جلب الصور والتحقق الخارجي)، `pytest` (الاختبارات).
+- المصادر المفتوحة للتحقق والإثراء (بلا مفاتيح): GBIF API · iNaturalist API · PubChem PUG REST · Wikimedia Commons/Wikipedia REST · Wikidata · Openverse (اختياري). التفاصيل في `THIRD_PARTY_NOTICES.md`.
 - OCR: `llama-server` + Nuqta GGUF (محلي، غير مرفوعين)؛ بديل Tesseract.

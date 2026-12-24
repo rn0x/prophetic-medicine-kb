@@ -1,6 +1,6 @@
 # Schemas
 
-- `sqlite_schema.sql` — مخطط قاعدة SQLite الكامل (المصدر التنفيذي لـ `build-db`).
+- `sqlite_schema.sql` — مخطط قاعدة SQLite الكامل (المصدر التنفيذي لـ `build-db`؛ **35 جدول بيانات + `meta`**، يشمل `taxonomy_verifications` و`takhrij_hints` المحلي).
 - مخططات JSON للكيانات الرئيسية (توثيقية، تصف المخرجات في `data/knowledge/` و`data/exports/`):
   - `passage.schema.json` — المقطع النصي.
   - `entity.schema.json` — العنصر الموحد.
@@ -8,6 +8,8 @@
   - `claim.schema.json` — الادعاء/الجملة المصنفة.
   - `hadith.schema.json` — الحديث المستخرج (مع شرط عدم وجود حكم عند `not_verified_externally`).
   - `image.schema.json` — بيانات الصورة وترخيصها.
+  - `taxonomy_verification.schema.json` — صف التحقق الخارجي من الاسم العلمي/الكيميائي (GBIF + iNaturalist + PubChem) ويفرّق بينه وبين `scientific_name_status`.
+- `takhrij_hints` ليس له مخطط عام: صفوفه محلية فقط (`release_status=edition_restricted`) وجدوله فارغ في القاعدة العامة.
 
 ## RAG chunk
 `data/exports/rag/corpus_public.jsonl` — كل سطر:

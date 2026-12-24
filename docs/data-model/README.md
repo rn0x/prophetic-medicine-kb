@@ -6,6 +6,7 @@
 - كل جدول معرفي مربوط بالصفحة/المقطع المصدر.
 - `release_status` = `public` (ص 11–598) أو `edition_restricted` (مقدمات/فهرس/خارج النطاق).
 - **لا تخترع قيماً لحقول فارغة**: `grade`, `grade_by`, `external_url` فارغة لأن التخريج الخارجي لم يُنفَّذ بعد.
+- **التصدير العام والقاعدة العامة متطابقان** منذ v0.2.0 (237 عنصراً، 232 بطاقة، 223 صورة، 88 تحقق اسم علمي، 18 فصلاً، 284 قسماً، 5,469 علاقة).
 
 ## الجداول الرئيسية
 | الجدول | الغرض | مفاتيح/ملاحظات |
@@ -16,7 +17,9 @@
 | `sections` | أقسام الفهرس (مستوى 3–5) | `section_id sec-001..`, `parent_section_id`, `chapter_id` |
 | `passages` | المقاطع النصية المنظّمة | `passage_id psg-00001..`, `text`, `text_search`, `order_index` |
 | `categories` | التصنيف الهرمي | `category_id`, `parent_id`, `entity_types_json` |
-| `entities` | العناصر الموحدة (نبات/غذاء/مرض/طريقة/...) | `entity_id`, `entity_type`, `category_id`, `scientific_name_status`, `mentions` |
+| `entities` | العناصر الموحدة (نبات/غذاء/مرض/طريقة/...) | `entity_id`, `entity_type`, `category_id`, `scientific_name_status` (درجة تعريف المشروع), `mentions` |
+| `taxonomy_verifications` | **التحقق الخارجي من الاسم العلمي/الكيميائي** (GBIF + iNaturalist + PubChem) | `entity_id` PK/FK · `verification_status`, `accepted_name`, `rank`, `family`, `gbif_usage_key`, `gbif_match_type`, `gbif_confidence`, `inat_taxon_id`, `inat_active`, `pubchem_cid`, `molecular_formula`, `molecular_weight`, `sources`, `notes` (98 صفاً محلياً / 88 عاماً) |
+| `takhrij_hints` | **محلي فقط** — تلميحات تخريج حواشي المحقق المستخرجة من OCR | `hint_id`, `hadith_id`, `page_number`, `footnote_marker`, `hint_text`, `grade_hint`, `books_json`, `numbers_json`, `release_status = edition_restricted`. فارغ في القاعدة/التصدير العام (618 صفاً محلياً) |
 | `entity_aliases` | الأسماء والأسماء البديلة | فريد لكل `alias_search` |
 | `entity_mentions` | ربط العنصر بالمقطع | `entity_id`, `passage_id`, `page_number`, `alias_matched` |
 | `plants`, `foods`, `beverages`, `diseases`, `remedies` | جداول فرعية حسب النوع | `entity_id` PK/FK |
@@ -54,8 +57,10 @@
 - `claims.verification_status = machine_extracted_unreviewed` (كل الادعاءات).
 - `hadiths.verification_status = not_verified_externally`, `takhrij_status = pending_external_verification`.
 - `knowledge_cards.verification_status = extractive_unreviewed`.
-- `entities.scientific_name_status ∈ {commonly_identified, genus_level, uncertain}` — ترشيحات غير متحققة خارجياً.
-- `images.publication_status`: `publishable` (ترخيص حر موثق) أو `needs_review` (صور الطبعة).
+- `entities.scientific_name_status ∈ {commonly_identified, genus_level, uncertain}` — **درجة تعريف المشروع للاسم العربي التاريخي** (لا تغيّرها نتائج التحقق).
+- `taxonomy_verifications.verification_status`: `verified_accepted` (70) · `verified_genus` (15) · `verified_synonym` (3) · `verified_name_in_use` (2) · `verified_multi_candidate` (3) · `verified_chemical_identity` (5) — تثبت صحة **الاسم اللاتيني/الكيميائي** خارجياً؛ لا تثبت تعيين الاسم العربي على النوع. راجع `docs/taxonomy-verification.md`.
+- `images.publication_status`: `publishable` (ترخيص حر موثق: CC0/PD/CC BY/CC BY-SA) أو `needs_review` (صور الطبعة). 240 صورة قابلة للنشر محلياً (225 ويكيميديا كومنز · 12 iNaturalist · 3 Openverse)، 223 منها مرتبطة بعناصر التصدير العام.
+- `takhrij_hints.verification_status = editor_footnote_extracted_not_independently_verified` و`release_status = edition_restricted` (محلي فقط؛ لا يُصدَّر ولا يُدمج في `hadiths.grade*`).
 
 ## أمثلة استعلامات
 ```sql
@@ -77,10 +82,22 @@ SELECT name_ar, entity_type, mentions FROM entities ORDER BY mentions DESC LIMIT
 SELECT i.file_path, i.license, i.author, i.source_page_url
 FROM entity_images ei JOIN images i ON i.image_id = ei.image_id
 WHERE ei.entity_id = 'ginger' AND i.publication_status = 'publishable';
+
+-- التحقق الخارجي من الاسم العلمي (GBIF/iNaturalist/PubChem) مع تمييزه عن درجة تعريف المعجم
+SELECT e.name_ar, e.scientific_name, e.scientific_name_status, t.verification_status,
+       t.accepted_name, t.family, t.gbif_usage_key, t.inat_taxon_id, t.pubchem_cid
+FROM entities e JOIN taxonomy_verifications t USING (entity_id)
+WHERE e.entity_id IN ('black_seed', 'costus', 'lentil', 'almond', 'shabram', 'salt');
+
+-- بحث عربي مطبّع عبر FTS5 (الحبة السوداء بلا تشكيل/همزات)
+SELECT d.kind, d.title, substr(d.body, 1, 120) AS snippet
+FROM search_docs d
+WHERE d.doc_id IN (SELECT rowid FROM search_fts WHERE search_fts MATCH '"الحبه"* AND "السودا"*')
+LIMIT 5;
 ```
 
 ## مخرجات التصدير
-- `data/exports/public/`: `json/`, `jsonl/`, `csv/`, `parquet/`, `manifest.json`, `schema.sql` (النطاق العام).
+- `data/exports/public/`: `json/`, `jsonl/`, `csv/`, `parquet/`, `manifest.json`, `schema.sql`, `pmkb_public.sqlite` (النطاق العام؛ **35 جدول بيانات + meta**؛ يشمل `taxonomy_verifications` ويعرض `takhrij_hints` فارغاً).
 - `data/exports/all/`: النطاق الكامل المحلي (غير مرفوع).
 - `data/exports/rag/`: `corpus_public.jsonl`, `corpus_full_local.jsonl`, `manifest.json`.
 - `data/exports/training/`: `train/val/test/qa_all`, `stats.json`, `DATASET_CARD.md`.

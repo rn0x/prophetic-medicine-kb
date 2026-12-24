@@ -1,0 +1,26 @@
+{
+ "generated_at": "2026-12-24T14:39:29+00:00",
+ "data_js_bytes": 5753010,
+ "images": 223,
+ "image_bytes": 19992508,
+ "counts": {
+  "entities": 231,
+  "cards": 226,
+  "passages": 672,
+  "hadiths": 383,
+  "quran": 133,
+  "recipes": 16,
+  "safety": 436,
+  "claims": 5404,
+  "relations": 5376,
+  "images": 223,
+  "chapters": 16,
+  "entities_total_public": 237,
+  "toc_headings": 6,
+  "taxonomy_verified": 88,
+  "tables": 35
+ },
+ "public_export_manifest": "2026-12-24T14:39:24+00:00",
+ "data_js_sha256": "6eb7b3d3c8138f61d6b2d4ae3d3275c4db31fbd3b8b41b9f7f4a50249123be6b",
+ "notes": "generated from data/exports/public only; see site/README.md and docs/demo-site.md"
+}

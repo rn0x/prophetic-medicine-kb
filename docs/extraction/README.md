@@ -33,7 +33,16 @@
 - وصفات: صيغ «كتاب لـ…» (رقى مكتوبة) أو جمل فيها مقدار + فعل تحضير (مرشحات).
 - تحذيرات: جمل فيها ألفاظ ضرر/تحذير من نص الكتاب (`book_statement`).
 
-## 6. حدود يجب معرفتها
+## 6. التحقق العلمي وإثراء الصور والتلميحات المحلية (v0.2.0)
+- **`scripts/verify_taxonomy.py`** → `data/knowledge/taxonomy_verification.json` + `docs/taxonomy-verification.md`: لكل اسم علمي (98) نستدعي GBIF `species/match` (مع `kingdom`/`rank` من صيغة الاسم)، وإذا أعاد `HIGHERRANK` أو حالة `SYNONYM/DOUBTFUL` نبحث في GBIF Backbone ونقارن مع iNaturalist `taxa` (taxon فعال)؛ وللمعادن/المواد (5) نستدعي PubChem PUG REST. يُخزَّن الاسم المقبول والرتبة والعائلة وGBIF key وiNat id وPubChem CID والصيغة الجزيئية والملاحظات في جدول `taxonomy_verifications`.
+- **`scripts/enrich_images.py`** → `data/images/external/*.jpg` + `external_manifest.json`: لكل هدف في `config/images/targets.json` (241) نفضّل صورة مقالة ويكيبيديا الرئيسية (إنجليزية ثم عربية) عبر Wikipedia REST، ثم نتحقق من ترخيص ملف كومنز (`imageinfo` + extmetadata: CC0/PD/CC BY/CC BY-SA فقط، رفض NC/ND/GFDL وملفات الويكي المحلية). للأنواع يُستخدم أيضاً iNaturalist (ملاحظات بحثية بتراخيص مقبولة). الصور تُصغَّر إلى 900px وتُحفظ مع المؤلف والترخيص ورابط المصدر. لا تُستخدم أي صورة من الطبعة.
+- **`scripts/extract_takhrij_hints.py`** → `data/knowledge/takhrij_hints_local.jsonl`: يلتقط أنماط الحواشي في OCR `(رقم) + (حكم? + أخرجه/رواه/انظر/ذكره...)` مع الكتب والأرقام المذكورة، ويربطها بالحديث عبر (الصفحة + `footnote_marker`). **محلية فقط** (`edition_restricted`)؛ لا تُصدَّر ولا تُدمج في `hadiths.grade*`.
+- **`scripts/build_site.py`** → `site/`: يقرأ `data/exports/public/` فقط ويولّد `data.js` وصور مصغّرة و`manifest.json`.
+- التفاصيل والنتائج والحدود: `docs/enrichment-report.md` و`docs/taxonomy-verification.md` و`site/README.md`.
+
+## 7. حدود يجب معرفتها
 - التصنيف آلي وقابل للخطأ في الجمل الطويلة المختلطة (اقتباس داخل جملة كلام للمؤلف)؛ لذلك `review_flags` و`classification_confidence` موجودان.
 - أسماء عامة (العين، القلب، المر، الورد) قد تُلتقط في سياقات مجازية؛ `entity_mentions` لا تدّعي الحسم.
-- الحواشي التحريرية للطبعة تظهر ضمن OCR للنطاق العام؛ يجب تنقيتها قبل أي نشر تجاري.
+- الحواشي التحريرية للطبعة تظهر ضمن OCR للنطاق العام؛ يجب تنقيتها قبل أي نشر تجاري. استُخرجت منها تلميحات تخريج **محلية فقط** (618) ولا تُنشر.
+- التحقق العلمي يثبت الاسم اللاتيني/الكيميائي وحالته التصنيفية/الكيميائية؛ لا يثبت أن الاسم العربي التاريخي يدل على النوع.
+- الصور الإلكترونية توضيحية مرشحة وليست تحققاً تصنيفياً؛ راجع `docs/enrichment-report.md`.

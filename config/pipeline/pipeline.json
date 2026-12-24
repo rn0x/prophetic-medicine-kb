@@ -1,5 +1,5 @@
 {
-  "pipeline_version": "0.1.0",
+  "pipeline_version": "0.2.0",
   "paths": {
     "input_book_config": "config/book.json",
     "raw_dir": "data/raw",
@@ -10,7 +10,8 @@
     "exports_dir": "data/exports",
     "images_dir": "data/images",
     "review_dir": "data/review",
-    "embeddings_dir": "data/embeddings"
+    "embeddings_dir": "data/embeddings",
+    "site_dir": "site"
   },
   "pdf": {
     "min_text_layer_chars": 40,
@@ -50,7 +51,9 @@
       "psm": 3,
       "oem": 1,
       "upscale": 1.5,
-      "config": ["preserve_interword_spaces=1"]
+      "config": [
+        "preserve_interword_spaces=1"
+      ]
     },
     "workers": 4,
     "resume": true,
@@ -58,10 +61,10 @@
     "page_render_scale": 1.0
   },
   "quality": {
-    "ocr_flag_below_mean_conf": 0.80,
+    "ocr_flag_below_mean_conf": 0.8,
     "ocr_flag_arabic_ratio_below": 0.45,
     "ocr_flag_chars_below": 120,
-    "ocr_review_below_mean_conf": 0.70,
+    "ocr_review_below_mean_conf": 0.7,
     "severe_review_below_mean_conf": 0.55,
     "min_passage_chars": 40,
     "max_passage_chars": 1800,
@@ -80,7 +83,10 @@
     "quran_min_chars": 10
   },
   "release": {
-    "public_pages": [11, 598],
+    "public_pages": [
+      11,
+      598
+    ],
     "exclude_edition_front_matter": true,
     "exclude_unlicensed_images": true
   },
@@ -88,5 +94,42 @@
     "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
     "enabled_by_default": false,
     "note": "اختياري؛ يتطلب sentence-transformers وtorch (غير مضمّنين)."
+  },
+  "enrichment": {
+    "taxonomy_verification": {
+      "gbif_match_api": "https://api.gbif.org/v1/species/match",
+      "gbif_backbone_dataset_key": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+      "inaturalist_taxa_api": "https://api.inaturalist.org/v1/taxa",
+      "pubchem_pug_rest": "https://pubchem.ncbi.nlm.nih.gov/rest/pug",
+      "note": "يثبت وجود الاسم اللاتيني/الكيميائي خارجياً؛ لا يثبت أن الاسم العربي التاريخي يعادل النوع."
+    },
+    "images": {
+      "targets_config": "config/images/targets.json",
+      "sources": [
+        "wikipedia_lead_image_via_commons",
+        "inaturalist_research_grade_cc",
+        "wikidata_p18_fallback",
+        "retained_openverse"
+      ],
+      "allowed_licenses": [
+        "CC0",
+        "Public domain",
+        "CC BY",
+        "CC BY-SA"
+      ],
+      "reject_license_patterns": [
+        "NC",
+        "ND",
+        "GFDL-only"
+      ],
+      "max_dimension_px": 900,
+      "note": "الهوية توضيحية مرشحة وليست تحققاً تصنيفياً؛ كل صورة تحمل المؤلف والترخيص ورابط المصدر."
+    },
+    "takhrij_hints": {
+      "source": "edition_footnote_ocr",
+      "release_status": "edition_restricted",
+      "public_export": false,
+      "note": "حواشي المحقق/الطبعة تُستخرج محلياً فقط كتلميحات ولا تُدمج في حقول grade ولا تُنشر."
+    }
   }
 }

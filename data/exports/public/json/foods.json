@@ -90,11 +90,6 @@
   "notes": "فطر صحراوي (كمأة)؛ الأنواع متعددة."
  },
  {
-  "entity_id": "sidr_honey",
-  "food_group": "العسل ومنتجات النحل",
-  "notes": "يُنسب إلى رحيق شجر السدر؛ لم يرد كعنصر مستقل بالضرورة."
- },
- {
   "entity_id": "apple",
   "food_group": "الفواكه",
   "notes": null
@@ -106,11 +101,6 @@
  },
  {
   "entity_id": "almond",
-  "food_group": "الحبوب والبقول",
-  "notes": null
- },
- {
-  "entity_id": "sesame",
   "food_group": "الحبوب والبقول",
   "notes": null
  },
@@ -131,11 +121,6 @@
  },
  {
   "entity_id": "chickpea",
-  "food_group": "الحبوب والبقول",
-  "notes": null
- },
- {
-  "entity_id": "fava_bean",
   "food_group": "الحبوب والبقول",
   "notes": null
  },
@@ -248,10 +233,5 @@
   "entity_id": "honey",
   "food_group": "العسل ومنتجات النحل",
   "notes": "النحل منتج العسل لا النبات نفسه."
- },
- {
-  "entity_id": "royal_jelly",
-  "food_group": "العسل ومنتجات النحل",
-  "notes": null
  }
 ]

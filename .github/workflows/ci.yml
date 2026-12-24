@@ -20,15 +20,26 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -e ".[core,exports,dev]"
-      - name: Unit tests (normalization, lexicon, agents & skills)
-        run: python -m pytest -q tests/test_normalize.py tests/test_lexicon.py tests/test_agents_skills.py
-      - name: Public dataset sanity (committed exports / RAG / training)
+      - name: Test suite (unit + public-exports acceptance + enrichment + site)
+        run: python -m pytest -q
+        # tests requiring the local working DB/raw OCR are skipped automatically in CI;
+        # public-export, taxonomy, image-manifest, hints-policy and site tests run against tracked files.
+      - name: Public dataset sanity (committed exports / RAG / training / site)
         run: |
           python - <<'PY'
           import json, pathlib, sys
           root = pathlib.Path('.')
           ok = True
-          for rel in ['data/exports/public/manifest.json', 'data/exports/rag/manifest.json', 'data/exports/training/stats.json', 'data/knowledge/cards_summary.json', 'data/review/coverage.json', 'docs/coverage-report.md']:
+          required = [
+              'data/exports/public/manifest.json', 'data/exports/public/pmkb_public.sqlite',
+              'data/exports/public/schema.sql', 'data/exports/rag/manifest.json',
+              'data/exports/training/stats.json', 'data/review/coverage.json',
+              'data/review/validation_report.json', 'data/review/ocr_reviewed.json',
+              'docs/coverage-report.md', 'docs/taxonomy-verification.md', 'docs/enrichment-report.md',
+              'site/index.html', 'site/assets/data.js', 'site/assets/app.js', 'site/assets/style.css',
+              'site/manifest.json', 'data/images/external_manifest.json', 'ATTRIBUTION.md',
+          ]
+          for rel in required:
               p = root / rel
               print(('OK  ' if p.exists() else 'MISS'), rel)
               ok &= p.exists()
@@ -39,12 +50,21 @@ jobs:
           # publishable images must carry license metadata
           for line in open('data/exports/public/jsonl/images.jsonl', encoding='utf-8'):
               im = json.loads(line)
-              ok &= im['publication_status'] == 'publishable' and bool(im['license']) and bool(im['source_url'])
+              ok &= im['publication_status'] == 'publishable' and bool(im['license']) and bool(im['source_url']) and bool(im['attribution_text'])
           # hadiths must not contain grades unless externally documented
           for line in open('data/exports/public/jsonl/hadiths.jsonl', encoding='utf-8'):
               h = json.loads(line)
               if h['grade'] or h['grade_by'] or h['external_url']:
                   ok &= h['verification_status'].startswith('verified_external')
+          # edition-footnote hints must never be exported publicly
+          hp = root / 'data/exports/public/jsonl/takhrij_hints.jsonl'
+          ok &= (not hp.exists()) or all(not l.strip() for l in open(hp, encoding='utf-8'))
+          # taxonomy verification of scientific names (public scope)
+          tax = [json.loads(l) for l in open('data/exports/public/jsonl/taxonomy_verifications.jsonl', encoding='utf-8') if l.strip()]
+          ok &= len(tax) >= 80 and all(t['verification_status'].startswith('verified_') for t in tax)
+          # public site data must not contain local-only footnote hints
+          site_js = open('site/assets/data.js', encoding='utf-8').read()
+          ok &= 'takhrij_hints' not in site_js and 'edition_restricted' not in site_js
           print('PUBLIC DATASET SANITY:', 'OK' if ok else 'FAILED')
           sys.exit(0 if ok else 1)
           PY
